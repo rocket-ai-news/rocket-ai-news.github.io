@@ -252,6 +252,7 @@
 
       /* ---------- list view ---------- */
       .list-head { display: flex; align-items: baseline; justify-content: space-between; gap: 6px 20px; flex-wrap: wrap; margin: 40px 0 0; }
+      .list-head[hidden] { display: none; }
       .list-head h2 { font-size: 30px; font-weight: 700; letter-spacing: -0.035em; line-height: 1.25; margin: 0; }
       :lang(en) .list-head h2 { letter-spacing: -0.025em; }
       .count-line { color: var(--muted); font-size: 13px; margin: 0; font-variant-numeric: tabular-nums; }
@@ -514,7 +515,7 @@
         <main class="main" id="main" tabindex="-1">
           <!-- ======== 목록 뷰 ======== -->
           <div id="listView">
-            <div class="list-head">
+            <div class="list-head" id="listHead">
               <h2 id="monthTitle"></h2>
               <p class="count-line" id="countLine" aria-live="polite"></p>
             </div>
@@ -579,7 +580,7 @@
         prev: "← 이전 글", next: "다음 글 →", all: "전체",
         am: "오전", pm: "오후",
         themeLabel: "테마", tAuto: "자동", tLight: "라이트", tDark: "다크",
-        dateNav: "날짜 바로가기", archiveAll: "전체 아카이브",
+        dateNav: "날짜 바로가기",
         calPrev: "이전 달", calNext: "다음 달", calLabel: "날짜 선택 달력",
         weekdays: ["일요일", "월요일", "화요일", "수요일", "목요일", "금요일", "토요일"],
         weekdaysShort: ["일", "월", "화", "수", "목", "금", "토"],
@@ -607,7 +608,7 @@
         prev: "← Previous", next: "Next →", all: "All",
         am: "AM", pm: "PM",
         themeLabel: "Theme", tAuto: "Auto", tLight: "Light", tDark: "Dark",
-        dateNav: "Jump to date", archiveAll: "Full archive",
+        dateNav: "Jump to date",
         calPrev: "Previous month", calNext: "Next month", calLabel: "Date picker calendar",
         weekdays: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
         weekdaysShort: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
@@ -1461,9 +1462,11 @@
       var searching = !!searchQuery;
       var shownDates = searching || !activeDate ? dates : [activeDate];
       var titleEl = $("monthTitle");
+      // 기본 전체 목록에서는 제목/총건수 행을 숨김. 검색·날짜 선택 시에만 표시.
+      $("listHead").hidden = !searching && !activeDate;
       if (searching) titleEl.textContent = ui.searchTitle(searchQuery);
       else if (activeDate) titleEl.textContent = fmtDateLong(activeDate) + " " + ui.weekdays[parseD(activeDate).wd];
-      else titleEl.textContent = dates.length ? ui.archiveAll : ui.month;
+      else titleEl.textContent = "";
       buildMeta();
       archiveList.innerHTML = "";
       var shownCount = 0, lastMonth = null;
