@@ -271,18 +271,12 @@
       .chip:hover { color: var(--ink); }
       .chip[aria-pressed="true"] { color: var(--ink); font-weight: 700; border-bottom-color: var(--line-strong); }
 
-      /* month dividers */
-      .archive-month { margin: 64px 0 0; padding-bottom: 8px; border-bottom: 3px solid var(--line-strong); }
-      .archive-month:first-child { margin-top: 28px; }
-      .archive-month h2 { margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -0.03em; line-height: 1.3; }
-
       /* day headers */
       .day-head {
         display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
         margin: 44px 0 0; padding-bottom: 10px; border-bottom: 1px solid var(--line-strong);
         scroll-margin-top: 16px;
       }
-      .archive-month + .day-section .day-head { margin-top: 20px; }
       #archiveList > .day-section:first-child .day-head { margin-top: 28px; }
       .day-head h3 { font-size: 15px; font-weight: 700; letter-spacing: -0.015em; margin: 0; }
       .day-head .day-count { color: var(--muted); font-size: 12.5px; font-weight: 500; white-space: nowrap; font-variant-numeric: tabular-nums; }
@@ -430,10 +424,6 @@
         .meta-left { gap: 12px; }
         .list-head { margin-top: 14px; }
         .list-head h2 { font-size: 19px; }
-        .archive-month { margin-top: 48px; }
-        .archive-month:first-child { margin-top: 16px; }
-        .archive-month h2 { font-size: 17px; }
-        .archive-month + .day-section .day-head { margin-top: 14px; }
         .filters { gap: 16px; margin-top: 6px; }
         .chip { min-height: 34px; font-size: 12.5px; }
         .post-card { grid-template-columns: 50px minmax(0, 1fr); column-gap: 14px; padding: 20px 0 22px; }
@@ -1233,7 +1223,10 @@
       POSTS.forEach(function (p) { if (postDate(p) === ds) n++; });
       return n;
     }
-    function fmtMonth(ds) { var p = parseD(ds); return lang === "ko" ? p.y + "년 " + p.m + "월" : MONTHS_EN[p.m - 1] + " " + p.y; }
+    function fmtDayHeading(ds) {
+      var p = parseD(ds), ui = UI[lang];
+      return lang === "ko" ? p.y + "년 " + p.m + "월 " + p.d + "일 " + ui.weekdays[p.wd] : ui.weekdays[p.wd] + ", " + MONTHS_EN[p.m - 1] + " " + p.d + ", " + p.y;
+    }
     function fmtDayFull(ds) {
       var p = parseD(ds), ui = UI[lang];
       return lang === "ko" ? p.m + "월 " + p.d + "일 " + ui.weekdays[p.wd] : ui.weekdays[p.wd] + ", " + MONTHS_EN[p.m - 1] + " " + p.d;
@@ -1469,27 +1462,18 @@
       else titleEl.textContent = "";
       buildMeta();
       archiveList.innerHTML = "";
-      var shownCount = 0, lastMonth = null;
+      var shownCount = 0;
       shownDates.forEach(function (ds) {
         var dayPosts = POSTS.filter(function (p) {
           return postDate(p) === ds && (activeFilter === "all" || p.cat === activeFilter) && matchesSearch(p);
         });
         if (!dayPosts.length) return;
-        var pd = parseD(ds), mk = pd.y + "-" + pd.m;
-        if (!activeDate && !searching && mk !== lastMonth) {
-          lastMonth = mk;
-          var mh = document.createElement("div");
-          mh.className = "archive-month";
-          mh.id = "month-" + pd.y + "-" + pad2(pd.m);
-          mh.innerHTML = "<h2>" + esc(fmtMonth(ds)) + "</h2>";
-          archiveList.appendChild(mh);
-        }
         var sec = document.createElement("section");
         sec.className = "day-section";
         sec.id = "day-" + ds;
         var head = document.createElement("div");
         head.className = "day-head";
-        head.innerHTML = "<h3>" + esc(searching ? fmtDateLong(ds) + " " + ui.weekdays[pd.wd] : fmtDayFull(ds)) + '</h3><span class="day-count">' + esc(ui.dayCount(dayPosts.length)) + "</span>";
+        head.innerHTML = "<h3>" + esc(fmtDayHeading(ds)) + '</h3><span class="day-count">' + esc(ui.dayCount(dayPosts.length)) + "</span>";
         sec.appendChild(head);
         var ul = document.createElement("ul");
         ul.className = "post-list";
