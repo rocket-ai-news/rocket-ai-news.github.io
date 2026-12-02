@@ -115,17 +115,15 @@
 
       /* ---------- masthead ---------- */
       .topbar {
-        display: flex; align-items: center; justify-content: space-between; gap: 6px 24px; flex-wrap: wrap;
-        min-height: 48px; padding: 8px 0; border-bottom: 1px solid var(--line);
-        font-size: 12.5px; color: var(--muted); font-variant-numeric: tabular-nums;
+        display: flex; align-items: center; justify-content: flex-end;
+        min-height: 36px; padding: 2px 0; border-bottom: 1px solid var(--line);
+        font-size: 12px; color: var(--muted);
       }
-      .dateline { margin: 0; }
-      .dateline strong { color: var(--ink); font-weight: 600; }
-      .header-controls { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+      .header-controls { display: flex; align-items: center; gap: 20px; }
       .seg { display: inline-flex; align-items: center; }
       .seg button {
-        position: relative; min-height: 32px; padding: 0 9px; border: 0; background: transparent;
-        color: var(--muted); font-size: 12.5px; font-weight: 500; letter-spacing: 0; white-space: nowrap;
+        position: relative; min-height: 30px; padding: 0 8px; border: 0; background: transparent;
+        color: var(--muted); font-size: 12px; font-weight: 500; letter-spacing: 0; white-space: nowrap;
       }
       .seg button + button::before {
         content: ""; position: absolute; left: 0; top: 50%; height: 10px; margin-top: -5px; border-left: 1px solid var(--line);
@@ -135,23 +133,30 @@
       .seg button:hover { color: var(--ink); }
       .seg button[aria-pressed="true"] { color: var(--ink); font-weight: 700; }
 
-      .nameplate { padding: 52px 0 30px; text-align: center; }
-      .nameplate h1 { margin: 0; font-size: 68px; font-weight: 800; line-height: 1.02; letter-spacing: -0.05em; }
+      .nameplate { padding: 30px 0 20px; text-align: center; }
+      .nameplate h1 { margin: 0; font-size: 52px; font-weight: 800; line-height: 1.02; letter-spacing: -0.05em; }
       :lang(en) .nameplate h1 { letter-spacing: -0.04em; }
       .nameplate h1 a { color: inherit; text-decoration: none; }
-      .tagline { margin: 14px 0 0; color: var(--ink-2); font-size: 16px; letter-spacing: -0.01em; }
+      .tagline { margin: 8px 0 0; color: var(--ink-2); font-size: 15px; letter-spacing: -0.01em; }
 
       /* meta row: framed by a heavy rule above and a fine rule below */
       .meta-row {
-        display: flex; align-items: center; justify-content: space-between; gap: 10px 28px; flex-wrap: wrap;
+        display: flex; align-items: center; justify-content: space-between; gap: 0 24px; flex-wrap: wrap;
         border-top: 3px solid var(--line-strong); border-bottom: 1px solid var(--line-strong);
-        min-height: 54px;
+        min-height: 46px;
       }
       .meta-left { display: flex; align-items: center; gap: 16px; min-width: 0; flex-wrap: wrap; }
       .stats { margin: 0; font-size: 13px; color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
       .stats strong { color: var(--ink); font-weight: 700; }
 
-      .search-row { display: flex; align-items: center; gap: 12px; flex: 0 1 360px; min-width: 0; margin: 0; }
+      .search-row { display: flex; align-items: center; gap: 12px; flex: 0 1 340px; min-width: 0; margin: 0; }
+      /* search toggle: shown only on narrow screens, where the field collapses into one slim line */
+      .search-toggle {
+        display: none; align-items: center; gap: 6px; min-height: 36px; padding: 0; margin-left: auto;
+        border: 0; background: transparent; color: var(--muted); font-size: 12.5px; font-weight: 500; white-space: nowrap;
+      }
+      .search-toggle svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: square; }
+      .search-toggle:hover, .search-toggle[aria-expanded="true"] { color: var(--ink); }
       .search-row label { flex: 0 0 auto; font-size: 12px; font-weight: 700; color: var(--ink); letter-spacing: 0.02em; white-space: nowrap; }
       :lang(en) .search-row label { text-transform: uppercase; font-size: 11px; letter-spacing: 0.08em; }
       .search-field { flex: 1 1 auto; min-width: 0; display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--line); }
@@ -175,15 +180,14 @@
       /* date button (narrow screens; on wide screens the rail calendar replaces it) */
       .date-picker { position: relative; display: flex; align-items: center; gap: 14px; }
       .today-btn {
-        display: inline-flex; align-items: center; gap: 7px; min-height: 34px; padding: 0 10px;
-        border: 1px solid var(--line); border-radius: 0; background: transparent; color: var(--ink);
-        font-size: 13px; font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums;
+        display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0;
+        border: 0; border-radius: 0; background: transparent; color: var(--ink);
+        font-size: 13px; font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums;
       }
       .today-btn svg { display: block; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: square; }
       .today-cal { width: 13px; height: 13px; color: var(--muted); }
       .today-caret { width: 9px; height: 9px; color: var(--muted); transition: transform .15s ease; }
-      .today-btn:hover { border-color: var(--ink-2); background: var(--hover); }
-      .today-btn[aria-expanded="true"] { border-color: var(--line-strong); }
+      .today-btn:hover #todayDate { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
       .today-btn[aria-expanded="true"] .today-caret { transform: rotate(180deg); color: var(--ink); }
       .cal-pop {
         position: absolute; top: calc(100% + 8px); left: 0; z-index: 30;
@@ -254,14 +258,14 @@
 
       /* category tabs (narrow screens; the rail lists categories on wide screens) */
       .filters {
-        display: none; gap: 22px; margin-top: 14px; padding: 0;
+        display: none; gap: 18px; margin-top: 10px; padding: 0;
         overflow-x: auto; scrollbar-width: none; border-bottom: 1px solid var(--line);
       }
       .filters::-webkit-scrollbar { display: none; }
       .chip {
-        flex: 0 0 auto; min-height: 42px; padding: 0;
+        flex: 0 0 auto; min-height: 36px; padding: 0;
         border: 0; border-bottom: 2px solid transparent; background: transparent;
-        color: var(--muted); font-size: 14px; font-weight: 500; letter-spacing: -0.01em; white-space: nowrap;
+        color: var(--muted); font-size: 13px; font-weight: 500; letter-spacing: -0.01em; white-space: nowrap;
       }
       .chip:hover { color: var(--ink); }
       .chip[aria-pressed="true"] { color: var(--ink); font-weight: 700; border-bottom-color: var(--line-strong); }
@@ -382,6 +386,8 @@
         font-variant-numeric: tabular-nums;
       }
       footer.page .brand { color: var(--ink); font-weight: 700; letter-spacing: -0.01em; }
+      .updated { font-size: 12px; color: var(--muted); }
+      .updated strong { font-weight: 500; color: var(--muted); }
       footer.page a { color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 4px; }
       footer.page a:hover { color: var(--accent); }
 
@@ -402,25 +408,33 @@
         body[data-view="list"] .rail { display: none; }
         body[data-view="detail"] .rail { margin-top: 56px; max-width: var(--measure); }
         .filters { display: flex; }
-        .nameplate { padding: 40px 0 24px; }
-        .nameplate h1 { font-size: 52px; }
-        .meta-row { padding: 9px 0; }
+        .nameplate { padding: 24px 0 16px; }
+        .nameplate h1 { font-size: 42px; }
+        .meta-row { min-height: 0; padding: 2px 0; }
+        .stats { display: none; }
+        .search-toggle { display: inline-flex; }
+        .search-row { display: none; flex: 1 1 100%; padding: 0 0 8px; }
+        .meta-row.search-open .search-row { display: flex; }
+        .search-row label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+        .search-input { min-height: 34px; font-size: 16px; }
       }
       @media (max-width: 600px) {
         .wrap { padding: 0 18px 48px; }
-        .topbar { gap: 2px 16px; }
-        .header-controls { flex: 1 1 100%; justify-content: space-between; gap: 14px; }
-        .nameplate { padding: 30px 0 18px; }
-        .nameplate h1 { font-size: 36px; }
-        .tagline { font-size: 14px; margin-top: 8px; }
-        .meta-row { gap: 10px; }
-        .meta-left { flex: 1 1 100%; justify-content: space-between; }
-        .search-row { flex: 1 1 100%; }
-        .list-head { margin-top: 28px; }
-        .list-head h2 { font-size: 24px; }
+        .topbar { min-height: 32px; }
+        .header-controls { flex: 1 1 100%; justify-content: space-between; gap: 12px; }
+        .seg button { min-height: 30px; padding: 0 7px; font-size: 11.5px; }
+        .nameplate { padding: 12px 0 10px; }
+        .nameplate h1 { font-size: 26px; line-height: 1.15; letter-spacing: -0.04em; }
+        .tagline { font-size: 12.5px; margin-top: 2px; line-height: 1.4; }
+        .meta-left { gap: 12px; }
+        .list-head { margin-top: 14px; }
+        .list-head h2 { font-size: 19px; }
         .archive-month { margin-top: 48px; }
-        .archive-month h2 { font-size: 19px; }
-        .filters { gap: 18px; margin-top: 10px; }
+        .archive-month:first-child { margin-top: 16px; }
+        .archive-month h2 { font-size: 17px; }
+        .archive-month + .day-section .day-head { margin-top: 14px; }
+        .filters { gap: 16px; margin-top: 6px; }
+        .chip { min-height: 34px; font-size: 12.5px; }
         .post-card { grid-template-columns: 50px minmax(0, 1fr); column-gap: 14px; padding: 20px 0 22px; }
         .post-time .hhmm { font-size: 13px; }
         .post-title { font-size: 17px; }
@@ -445,7 +459,6 @@
     <div class="wrap">
       <header class="masthead">
         <div class="topbar">
-          <p class="dateline" id="dateline"></p>
           <div class="header-controls">
             <div class="seg" role="group" aria-label="Language">
               <button type="button" id="langKo" aria-pressed="true" lang="ko">한국어</button>
@@ -462,7 +475,7 @@
           <h1><a href="#/" id="siteTitle">Rocket AI 뉴스 🚀</a></h1>
           <p class="tagline" id="siteTagline">AI 정보를 로켓배송으로 전해요</p>
         </div>
-        <div class="meta-row">
+        <div class="meta-row" id="metaRow">
           <div class="meta-left">
             <div class="date-picker">
               <button type="button" class="today-btn" id="todayBtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="calPop">
@@ -484,6 +497,9 @@
             </div>
             <p class="stats" id="stats"></p>
           </div>
+          <button type="button" class="search-toggle" id="searchToggle" aria-expanded="false" aria-controls="searchForm">
+            <svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="4.25"/><path d="M9.2 9.2l3.3 3.3"/></svg><span id="searchToggleLabel">검색</span>
+          </button>
           <form class="search-row" id="searchForm" role="search" onsubmit="return false;">
             <label for="searchInput" id="searchLabel">검색</label>
             <span class="search-field">
@@ -542,7 +558,7 @@
 
       <footer class="page">
         <span class="brand">Rocket AI</span>
-        <span id="footerDate"></span>
+        <span class="updated" id="footerDate"></span>
       </footer>
     </div>
 
@@ -1175,6 +1191,17 @@
     var prevNext = $("prevNext");
     var searchInput = $("searchInput");
     var searchClear = $("searchClear");
+    var searchToggle = $("searchToggle");
+    var metaRow = $("metaRow");
+    var searchOpen = false;
+
+    /* 좁은 화면: 검색창은 접혀 있다가 토글을 누르면 한 줄로 펼쳐진다. 넓은 화면에서는 항상 보인다(CSS). */
+    function setSearchOpen(open, focus) {
+      searchOpen = !!open;
+      metaRow.classList.toggle("search-open", searchOpen);
+      searchToggle.setAttribute("aria-expanded", searchOpen ? "true" : "false");
+      if (searchOpen && focus) searchInput.focus();
+    }
 
     /* Two calendars share one month cursor: the popover (narrow screens) and the rail (wide screens). */
     var CALS = [
@@ -1279,7 +1306,7 @@
     function pad2(n) { return (n < 10 ? "0" : "") + n; }
     function dsOf(y, m, d) { return y + "-" + pad2(m) + "-" + pad2(d); }
 
-    /* 마스트헤드 메타: 최종 업데이트, 기사 수와 기간, 날짜 버튼, 검색 라벨. 달력도 함께 갱신한다. */
+    /* 마스트헤드 메타: 기사 수와 기간, 날짜 버튼, 검색 라벨, 푸터의 최종 업데이트. 달력도 함께 갱신한다. */
     function buildMeta() {
       var ui = UI[lang];
       var dates = allDates();
@@ -1287,7 +1314,6 @@
       var shown = activeDate || latest;
       var latestTime = "";
       POSTS.forEach(function (p) { if (postDate(p) === latest && p.time && p.time > latestTime) latestTime = p.time; });
-      $("dateline").innerHTML = ui.updated(esc(fmtDateLong(latest) + (latestTime ? " " + latestTime + " KST" : "")));
       $("stats").innerHTML = ui.stats(POSTS.length, esc(fmtMonthDay(dates[dates.length - 1] || latest)), esc(fmtMonthDay(latest)));
       todayDateEl.textContent = activeDate ? fmtDayFull(shown) : ui.allDates;
       todayBtn.setAttribute("aria-label", ui.dateNav + ": " + (activeDate ? fmtDayFull(shown) : ui.allDates));
@@ -1305,7 +1331,9 @@
       searchInput.placeholder = ui.searchPh;
       searchClear.textContent = ui.clear;
       searchClear.hidden = !searchQuery;
-      $("footerDate").textContent = fmtDateLong(latest);
+      $("searchToggleLabel").textContent = ui.search;
+      setSearchOpen(searchOpen || !!searchQuery, false);
+      $("footerDate").innerHTML = ui.updated(esc(fmtDateLong(latest) + (latestTime ? " " + latestTime + " KST" : "")));
       renderCalendar();
     }
 
@@ -1619,6 +1647,12 @@
     });
     searchInput.addEventListener("keydown", function (e) { if (e.key === "Escape" && searchInput.value) { e.preventDefault(); showAllDates(); } });
     searchClear.addEventListener("click", function () { showAllDates(); searchInput.focus(); });
+    searchToggle.addEventListener("click", function () {
+      if (!searchOpen) { setSearchOpen(true, true); return; }
+      setSearchOpen(false);
+      if (searchQuery || searchInput.value) showAllDates();
+      searchToggle.focus();
+    });
 
     /* restore saved preferences, then render */
     (function () {
