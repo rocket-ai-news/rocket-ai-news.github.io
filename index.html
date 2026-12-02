@@ -629,6 +629,54 @@
 
     var POSTS = [
     {
+      id: "justin-evening", cat: "justin", time: "20:18", date: "2026-12-02",
+      ko: {
+        title: `세포가 약에 어떻게 반응할지, AI가 미리 본다`,
+        summary: `딥마인드가 세포의 약물 반응을 예측하는 오픈 모델 CellGemma를 공개했다. 웨이모의 AMD 칩 채택, 허깅페이스 로봇 데이터 급증, 구글 검색의 개인 지식 에이전트 전환 구상까지 4건을 묶었다.`,
+        source: `Google DeepMind`,
+        items: [
+          { head: `딥마인드 CellGemma 공개`, text: `Gemma 4 E4B 기반 오픈 파운데이션 모델. 5억6천4백만 개 넘는 세포 상태 학습, 워크스테이션 GPU 1장 구동, 32개 벤치마크 전부 단순 평균 예측 상회, 아파치 2.0.` },
+          { head: `웨이모, 로보택시 두뇌에 AMD 칩 채택`, text: `수년 계약, AMD 임베디드 x86이 인식·계획·실시간 차량 제어 담당. 미국 15개 도시 운영, 계약 금액 비공개, 발표 당일 AMD 주가 7%↑.` },
+          { head: `허깅페이스, 로봇 데이터 공유 급증`, text: `반기 보고서에서 로봇 데이터가 2026년 데이터셋 인기 2위. 텍스트 생성 다음, 다른 모든 분야를 제쳤다.` },
+          { head: `구글 검색, 개인 지식 에이전트 전환 예고`, text: `2027년 이후 내부 로드맵, 학습·조언·행동 3축. 비즈니스인사이더가 본 내부 문서로 아직 발표는 아니다.` }
+        ],
+        blocks: [
+          { label: `대표글`, text: `세포가 약에 어떻게 반응할지, AI가 미리 본다\n\n📌 방금 들어온 소식\n• 딥마인드 CellGemma 공개, 세포 반응 예측\n• 웨이모, 로보택시 두뇌에 AMD 칩 채택\n• 허깅페이스, 로봇 데이터 공유 폭발적 증가\n• 구글 검색, 개인 지식 에이전트로 전환 예고\n\n출처: Google DeepMind\n\n암 치료의 판이 바뀔 수도 있는 소식, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1 · CellGemma + 웨이모`, text: `딥마인드가 CellGemma를 공개했다\nGemma 4 E4B 기반의 오픈 파운데이션 모델이다\n5억6천4백만 개가 넘는 세포 상태를 학습했다\n약, 사이토카인, CRISPR, 환자 종양 데이터까지\n4가지 자극에 세포가 어떻게 반응하는지 예측한다\n\n워크스테이션 GPU 1장으로 대규모 가상 스크리닝이 돌아간다\n32개 벤치마크 전부에서 단순 평균 예측을 앞섰다\n아파치 2.0으로 공개돼 누구나 내려받을 수 있다\n\n웨이모는 AMD와 수년 계약을 맺었다\nAMD 임베디드 x86 프로세서가 로보택시의 인식과 계획, 실시간 차량 제어를 맡는다\n미국 15개 도시에서 무인 로보택시를 운영하는 웨이모의 확장 속도를 받쳐준다\n계약 금액은 비공개, 발표 당일 AMD 주가는 7% 넘게 올랐다` },
+          { label: `상세 댓글 2 · 허깅페이스 + 구글 검색`, text: `허깅페이스 반기 보고서에서 눈에 띈 숫자\n로봇 데이터가 2026년 데이터셋 인기 2위에 올랐다\n텍스트 생성 다음으로, 다른 모든 분야를 제쳤다\n수천 명이 자기 로봇의 텔레메트리를 기록해 공유하고 있다\n피지컬 AI를 학습시킬 데이터가 임계점에 닿았다는 신호다\n\n구글 검색은 2027년 이후 로드맵에서 방향을 틀었다\n비즈니스인사이더가 본 내부 문서에 따르면 검색 책임자 리즈 리드는 검색을 개인 지식 에이전트로 바꾸려 한다\n학습과 조언, 행동이 3가지 축이다\n문서는 단언한다\n당신을 극도로 잘 알지 않고는 만들 수 없다고\n아직 발표가 아닌 내부 계획이라는 점은 기억하고 보자\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` }
+        ],
+        sources: [
+          { label: `Google DeepMind · CellGemma`, url: `https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/` },
+          { label: `Dow Jones (Morningstar) · 웨이모×AMD`, url: `https://www.morningstar.com/news/dow-jones/202612016199/waymo-picks-amd-chips-to-power-autonomous-ride-hailing-fleet` },
+          { label: `TechCrunch · 로봇 데이터`, url: `https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/` }
+        ]
+      },
+      en: {
+        title: `AI can now preview how your cells react to a drug`,
+        summary: `DeepMind released CellGemma, an open model that predicts how cells respond to drugs. Also: Waymo picks AMD chips for its robotaxis, robotics data surges on Hugging Face, and Google Search plans a turn toward a personal knowledge agent.`,
+        source: `Google DeepMind`,
+        items: [
+          { head: `DeepMind unveils CellGemma`, text: `Open foundation model built on Gemma 4 E4B. Learned from over 564 million cell states, runs on a single workstation GPU, beat simple average predictions on all 32 benchmarks, Apache 2.0.` },
+          { head: `Waymo picks AMD for robotaxi brains`, text: `Multiyear deal, AMD embedded x86 handles perception, planning and real-time vehicle control. 15 US cities, terms undisclosed, AMD shares up over 7%.` },
+          { head: `Robot data surges on Hugging Face`, text: `Robotics is now the No. 2 dataset category of 2026, second only to text generation.` },
+          { head: `Google Search to become a personal knowledge agent`, text: `Internal 2027-and-beyond roadmap built on learning, advice and action. Seen by Business Insider, not yet announced.` }
+        ],
+        blocks: [
+          { label: `Main post`, text: `AI can now preview how your cells react to a drug\n\n📌 Just in\n• DeepMind's CellGemma predicts cell drug responses\n• Waymo picks AMD chips for its robotaxi brains\n• Robot data surges to No. 2 on Hugging Face\n• Google Search to become a personal knowledge agent\n\nSource: Google DeepMind\n\nA shift that could change cancer research, full breakdown in the replies 👇` },
+          { label: `Detail 1 · CellGemma`, text: `DeepMind unveiled CellGemma, an open foundation model\nBuilt on Gemma 4 E4B, it learned from over 564 million cell states\nIt predicts how cells react to drugs, cytokines, CRISPR edits and patient tumor data\nLarge virtual screens run on a single workstation GPU\nIt beat simple average predictions across all 32 benchmarks\nReleased under Apache 2.0, free for researchers everywhere` },
+          { label: `Detail 2 · Lab test`, text: `The lab test is what makes it real\nCellGemma screened nearly 20,000 genes and 15,000 drugs\nIt picked drugs that raise GPNMB on resistant thyroid cancer cells\nPretreated tumor cells were then wiped out by human CAR T cells\nCAR T alone could not clear them` },
+          { label: `Detail 3 · Waymo`, text: `Waymo signed a multiyear deal with AMD\nAMD embedded x86 processors will handle perception, planning and real-time vehicle control\nWaymo runs driverless ride-hailing in 15 US cities and keeps expanding\nTerms were not disclosed, AMD shares jumped over 7% on the news` },
+          { label: `Detail 4 · Hugging Face`, text: `Hugging Face's half-year report has a striking number\nRobotics data is now the No. 2 dataset category of 2026\nSecond only to text generation, ahead of every other field\nThousands of people record telemetry from their own robots and share it\nPhysical AI training data may finally be reaching critical mass` },
+          { label: `Detail 5 · Google Search`, text: `Google Search is set to change direction in its 2027 and beyond roadmap\nBusiness Insider saw an internal document from Search chief Liz Reid\nSearch would become a personal knowledge agent\nLearning, advice and action are the three pillars\nThe document is blunt\nIt cannot be built without knowing you extremely well\nRemember this is an internal plan, not an announcement yet\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` }
+        ],
+        sources: [
+          { label: `Google DeepMind · CellGemma`, url: `https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/` },
+          { label: `Dow Jones (Morningstar) · Waymo and AMD`, url: `https://www.morningstar.com/news/dow-jones/202612016199/waymo-picks-amd-chips-to-power-autonomous-ride-hailing-fleet` },
+          { label: `TechCrunch · Robotics data`, url: `https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/` }
+        ]
+      }
+    },
+    {
       id: "nm-grok-lawsuit", cat: "breaking", time: "19:41", date: "2026-12-02",
       ko: {
         title: `뉴멕시코주, 그록 아동 성착취물로 머스크·xAI 고소`,
