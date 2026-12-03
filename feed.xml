@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:19:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 19:35:00 GMT</lastBuildDate>
+    <item>
+      <title>메타 광고 3개 중 1개가 사기?</title>
+      <link>https://rocket-ai-news.github.io/</link>
+      <guid isPermaLink="false">2026-12-04-04:35-meta-dsa-1204</guid>
+      <pubDate>Thu, 03 Dec 2026 19:35:00 GMT</pubDate>
+      <category>방금 들어온 소식</category>
+      <description>유럽집행위가 12월 3일 메타에 DSA 위반 예비 판정을 내렸다. 수백만 건의 사기 광고가 EU에서 수십억 회 노출됐고 유럽에서 메타 광고 3개 중 1개가 사기·피싱·악성코드로 꼽혔다. AI 유명인 딥페이크 투자 광고가 대표 수법이며 확정되면 전 세계 매출 최대 6% 과징금이 나올 수 있다. 아이키도는 시리즈C 3억7천만 달러를 유치해 기업가치 40억 달러가 됐다. 코그니션 데빈이 AWS 트랜스폼에 탑재됐고 메르세데스벤츠는 8개월 분량 코볼 작업을 8일 만에 끝냈다. 젠슨 황은 상원 청문회에서 칩 밀수를 처음 공개 시인했다.</description>
+      <content:encoded><![CDATA[<p>유럽집행위가 12월 3일 메타에 DSA 위반 예비 판정을 내렸다. 수백만 건의 사기 광고가 EU에서 수십억 회 노출됐고 유럽에서 메타 광고 3개 중 1개가 사기·피싱·악성코드로 꼽혔다. AI 유명인 딥페이크 투자 광고가 대표 수법이며 확정되면 전 세계 매출 최대 6% 과징금이 나올 수 있다. 아이키도는 시리즈C 3억7천만 달러를 유치해 기업가치 40억 달러가 됐다. 코그니션 데빈이 AWS 트랜스폼에 탑재됐고 메르세데스벤츠는 8개월 분량 코볼 작업을 8일 만에 끝냈다. 젠슨 황은 상원 청문회에서 칩 밀수를 처음 공개 시인했다.</p>
+<p><a href="https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and">유럽집행위 · 메타 DSA 예비 판정</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>오픈 웹 에이전트가 클로드를 넘었다</title>
       <link>https://rocket-ai-news.github.io/</link>

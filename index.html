@@ -6,6 +6,7 @@
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#fbfbf9" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#121315" media="(prefers-color-scheme: dark)" />
+    <link rel="alternate" type="application/rss+xml" title="Rocket AI 뉴스" href="feed.xml" />
     <title>Rocket AI 뉴스 🚀</title>
     <meta name="description" content="Rocket AI가 매일 전하는 AI 뉴스 아카이브. 속보, 국내 소식, 오전 요약, 심층 분석을 날짜별로 모아 봅니다." />
     <meta property="og:type" content="website" />
@@ -132,6 +133,9 @@
       .seg button:last-child { padding-right: 0; }
       .seg button:hover { color: var(--ink); }
       .seg button[aria-pressed="true"] { color: var(--ink); font-weight: 700; }
+      .rss-link { display: inline-flex; align-items: center; gap: 4px; min-height: 30px; padding: 0 2px; color: var(--muted); font-size: 12px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+      .rss-link:hover { color: var(--ink); }
+      .rss-link svg { width: 13px; height: 13px; fill: #ee802f; }
 
       .nameplate { padding: 30px 0 20px; text-align: center; }
       .nameplate h1 { margin: 0; font-size: 52px; font-weight: 800; line-height: 1.02; letter-spacing: -0.05em; }
@@ -460,6 +464,7 @@
               <button type="button" id="themeLight" aria-pressed="false">라이트</button>
               <button type="button" id="themeDark" aria-pressed="false">다크</button>
             </div>
+            <a class="rss-link" href="feed.xml" title="RSS로 구독하기" aria-label="RSS로 구독하기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.44v2.83c7.03 0 12.73 5.7 12.73 12.73h2.83c0-8.59-6.97-15.56-15.56-15.56zm0 5.66v2.83c3.9 0 7.07 3.17 7.07 7.07h2.83c0-5.47-4.43-9.9-9.9-9.9zM6.18 15.64a2.18 2.18 0 1 0 0 4.36 2.18 2.18 0 0 0 0-4.36z"/></svg><span>RSS</span></a>
           </div>
         </div>
         <div class="nameplate">
