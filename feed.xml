@@ -6,7 +6,42 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 03 Dec 2026 19:35:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 23:00:00 GMT</lastBuildDate>
+    <item>
+      <title>샌더스, AI를 국가 비상사태로 선언했다</title>
+      <link>https://rocket-ai-news.github.io/</link>
+      <guid isPermaLink="false">2026-12-04-08:00-daily-1204</guid>
+      <pubDate>Thu, 03 Dec 2026 23:00:00 GMT</pubDate>
+      <category>daily</category>
+      <description>샌더스의 AI 비상사태 선언과 초지능 금지 추진, 오픈AI 재단의 1,670억 달러 자산, 미 의회의 데이터센터 전기요금 부담법, 클로드의 70년 수학 난제 반례. 오토매틱의 마일스 인수, 오픈AI의 넵튠.ai 인수, 구글의 조지아 데이터센터 170억 달러, 클로드 애플워치 앱까지. The Rundown AI 12-03호 요약.</description>
+      <content:encoded><![CDATA[<p>샌더스의 AI 비상사태 선언과 초지능 금지 추진, 오픈AI 재단의 1,670억 달러 자산, 미 의회의 데이터센터 전기요금 부담법, 클로드의 70년 수학 난제 반례. 오토매틱의 마일스 인수, 오픈AI의 넵튠.ai 인수, 구글의 조지아 데이터센터 170억 달러, 클로드 애플워치 앱까지. The Rundown AI 12-03호 요약.</p>
+<p><strong>샌더스, AI 국가 비상사태 선언·초지능 금지 추진</strong><br/>12월 2일 상원 연설에서 AI 연구소 리더 10여 명의 경고를 인용해 초지능 일시 중단과 금지를 촉구했다. 미국인 81%가 AI 규제 강화를 원하고, 47개 지역사회 중 46곳이 데이터센터 중단·제한에 찬성했다. 2027년 민주당이 의회를 장악하면 금지 법안을 다시 추진한다.</p>
+<p><strong>오픈AI 재단, 자산 1,670억 달러로 미 최대 자선단체</strong><br/>세금 신고 기준 영리법인 지분 1,402억 달러와 주식 권리 268억 달러를 합쳤다. 게이츠 재단 890억 달러와 하버드를 제쳤고, 2025년 기부금은 4,100만 달러로 200여 단체에 나눠 줬다.</p>
+<p><strong>미 의회, 데이터센터 전기요금 부담법 통과</strong><br/>하원 249대 176, 상원 62대 33으로 가결했고 트럼프 대통령이 12월 3일 서명했다. 대형 환경 심사는 2년 목표, 20MW 이상 시설은 전력망 비용 재정 보증도 내야 한다.</p>
+<p><strong>클로드, 70년 수학 난제 반례 제시</strong><br/>불변 부분공간 문제에 대한 5쪽 논문을 앤트로픽 깃허브에 공개했다. 내부 클로드 연구 모델이 11월 14일 증명을 만들었고, 약 3,700줄의 Lean 4 형식 증명도 함께 냈다. 독립 검증은 아직 없는 주장 단계다.</p>
+<p><strong>한 줄 뉴스</strong><br/>오토매틱, 워드프레스 AI 디자인 도구 마일스 인수 · 오픈AI, ML옵스 스타트업 넵튠.ai 인수 · 구글, 조지아 데이터센터에 170억 달러 투자 · 클로드 애플워치 앱 출시, 무료 요금제 포함.</p>
+<p><a href="https://therundownai.beehiiv.com/p/bernie-sanders-declares-ai-a-national-emergency">The Rundown AI (2026-12-03호)</a> · <a href="https://dailyaibrief.com/news/openai-foundation-167-billion-assets-largest-us-charity-lxDD7Zer">Daily AI Brief · 오픈AI 재단 1,670억 달러</a> · <a href="https://www.reuters.com/legal/litigation/trump-signs-energy-infrastructure-permitting-bill-into-law-2026-12-03/">Reuters · 에너지 허가법 서명</a> · <a href="https://interestingengineering.com/culture/claude-counterexample-hilbert-space-invariant-subspace-problem">Interesting Engineering · 클로드 수학 반례</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>베이슨, 30억 달러 유치에 기업가치 300억 달러</title>
+      <link>https://rocket-ai-news.github.io/</link>
+      <guid isPermaLink="false">2026-12-04-07:45-baseten-30b</guid>
+      <pubDate>Thu, 03 Dec 2026 22:45:00 GMT</pubDate>
+      <category>속보</category>
+      <description>AI 추론 인프라 베이슨이 시리즈G 30억 달러를 유치하며 기업가치 300억 달러가 됐다. 6월 130억 달러에서 두 배 넘게 뛰었고, 연환산 매출은 6월 이후 3배로 늘었다. 오픈 모델 전환 시 총소유비용을 최대 70%까지 줄일 수 있다는 게 베이슨의 설명이다.</description>
+      <content:encoded><![CDATA[<p>AI 추론 인프라 베이슨이 시리즈G 30억 달러를 유치하며 기업가치 300억 달러가 됐다. 6월 130억 달러에서 두 배 넘게 뛰었고, 연환산 매출은 6월 이후 3배로 늘었다. 오픈 모델 전환 시 총소유비용을 최대 70%까지 줄일 수 있다는 게 베이슨의 설명이다.</p>
+<p><a href="https://www.globenewswire.com/news-release/2026/12/03/3415029/0/en/baseten-raises-3-billion-to-help-companies-build-durable-intelligence.html">GlobeNewswire · Baseten 시리즈G</a></p>]]></content:encoded>
+    </item>
+    <item>
+      <title>코그니션, 30억 달러 유치에 기업가치 780억 달러</title>
+      <link>https://rocket-ai-news.github.io/</link>
+      <guid isPermaLink="false">2026-12-04-07:25-cognition-78b</guid>
+      <pubDate>Thu, 03 Dec 2026 22:25:00 GMT</pubDate>
+      <category>속보</category>
+      <description>데빈 만든 코그니션이 30억 달러 넘게 유치하며 기업가치 780억 달러가 됐다. 9월 480억 달러에서 3개월 만에 60% 넘게 뛰었고, 매출 연환산은 9억 달러에서 14억 달러를 넘겼다. 시티는 엔지니어 1만4천 명에 데빈을 깔아 벤더 비용 30%를 줄였다.</description>
+      <content:encoded><![CDATA[<p>데빈 만든 코그니션이 30억 달러 넘게 유치하며 기업가치 780억 달러가 됐다. 9월 480억 달러에서 3개월 만에 60% 넘게 뛰었고, 매출 연환산은 9억 달러에서 14억 달러를 넘겼다. 시티는 엔지니어 1만4천 명에 데빈을 깔아 벤더 비용 30%를 줄였다.</p>
+<p><a href="https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/">Reuters · Cognition 30억 달러 유치</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>메타 광고 3개 중 1개가 사기?</title>
       <link>https://rocket-ai-news.github.io/</link>
