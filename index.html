@@ -629,6 +629,27 @@
 
     var POSTS = [
     {
+      id: "meta-dsa-1204", cat: "justin", time: "04:35", date: "2026-12-04",
+      ko: {
+        title: `메타 광고 3개 중 1개가 사기?`,
+        summary: `유럽집행위가 12월 3일 메타에 DSA 위반 예비 판정을 내렸다. 수백만 건의 사기 광고가 EU에서 수십억 회 노출됐고 유럽에서 메타 광고 3개 중 1개가 사기·피싱·악성코드로 꼽혔다. AI 유명인 딥페이크 투자 광고가 대표 수법이며 확정되면 전 세계 매출 최대 6% 과징금이 나올 수 있다. 아이키도는 시리즈C 3억7천만 달러를 유치해 기업가치 40억 달러가 됐다. 코그니션 데빈이 AWS 트랜스폼에 탑재됐고 메르세데스벤츠는 8개월 분량 코볼 작업을 8일 만에 끝냈다. 젠슨 황은 상원 청문회에서 칩 밀수를 처음 공개 시인했다.`,
+        source: `유럽집행위 외`,
+        blocks: [
+          { label: `대표글`, text: `메타 광고 3개 중 1개가 사기?\n\n📌 방금 들어온 소식\n• EU, 메타 AI 사기 광고 방치로 DSA 위반 예비 판정\n• 아이키도, 3억7천만 달러 유치해 기업가치 40억 달러\n• 코그니션 데빈, AWS 트랜스폼에 탑재돼 8개월 일 8일로\n• 젠슨 황, 상원 청문회서 칩 밀수 첫 공개 시인\n\n출처: 유럽집행위 외\n\n사기 광고는 왜 못 막았을까, 숫자로 확인해 보세요\n댓글에 이어서 풀어드릴게요 👇` }
+        ],
+        sources: [ { label: `유럽집행위 · 메타 DSA 예비 판정`, url: `https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and` } ]
+      },
+      en: {
+        title: `1 in 3 Meta ads is a scam?`,
+        summary: `On December 3 the European Commission preliminarily found Meta in breach of the DSA. Millions of scam ads were shown billions of times in the EU, and 1 in 3 Meta ads in Europe was flagged as scam, phishing or malware. AI celebrity deepfake investment ads are the main tactic, and if confirmed, fines could reach up to 6% of global revenue. Aikido raised a $370M Series C at a $4B valuation. Cognition's Devin is now built into AWS Transform, and Mercedes-Benz finished 8 months of COBOL work in 8 days. Jensen Huang publicly admitted chip smuggling for the first time at a Senate hearing.`,
+        source: `European Commission and others`,
+        blocks: [
+          { label: `Main post`, text: `1 in 3 Meta ads is a scam?\n\n📌 Just in\n• EU finds Meta in preliminary DSA breach over AI scam ads\n• Aikido raises $370M at a $4B valuation\n• Devin joins AWS Transform, 8-month COBOL job in 8 days\n• Jensen Huang admits chips are being smuggled to China\n\nSource: European Commission and others\n\nWhy couldn't the scam ads be stopped? The numbers tell the story\nFull breakdown in the replies 👇` }
+        ],
+        sources: [ { label: `European Commission · Meta DSA preliminary findings`, url: `https://digital-strategy.ec.europa.eu/en/news/commission-preliminarily-finds-meta-breach-digital-services-act-failure-protect-instagram-and` } ]
+      }
+    },
+    {
       id: "justin-evening-1203", cat: "justin", time: "20:19", date: "2026-12-03",
       ko: {
         title: `오픈 웹 에이전트가 클로드를 넘었다`,
@@ -1592,7 +1613,7 @@
     var listScrollY = 0;
     var MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
     var MONTHS_EN_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-    var DEFAULT_DATE = "2026-12-03";
+    var DEFAULT_DATE = "2026-12-04";
     function $(id) { return document.getElementById(id); }
     var listView = $("listView");
     var detailView = $("detailView");
