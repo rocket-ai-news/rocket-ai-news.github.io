@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 04 Dec 2026 01:22:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 02:26:00 GMT</lastBuildDate>
+    <item>
+      <title>앤트로픽, 나스닥100 편입 확정</title>
+      <link>https://rocket-ai-news.github.io/</link>
+      <guid isPermaLink="false">2026-12-04-11:26-anthropic-nasdaq100</guid>
+      <pubDate>Fri, 04 Dec 2026 02:26:00 GMT</pubDate>
+      <category>속보</category>
+      <description>앤트로픽이 나스닥100에 편입된다. 12월 21일 장 시작부터 발효되고, JP모건은 지수 추종 자금이 약 127억 달러어치 주식을 사야 한다고 추산했다. 목요일 주가는 9.3% 급등해 사상 최고가 122.18달러를 찍었다. 순수 AI 기업 최초의 나스닥100 입성이다.</description>
+      <content:encoded><![CDATA[<p>앤트로픽이 나스닥100에 편입된다. 12월 21일 장 시작부터 발효되고, JP모건은 지수 추종 자금이 약 127억 달러어치 주식을 사야 한다고 추산했다. 목요일 주가는 9.3% 급등해 사상 최고가 122.18달러를 찍었다. 순수 AI 기업 최초의 나스닥100 입성이다.</p>
+<p><a href="https://www.globenewswire.com/news-release/2026/12/04/3415341/6948/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html">Nasdaq · 나스닥100 편입 발표</a> · <a href="https://www.reuters.com/business/anthropic-secures-nasdaq-100-spot-after-volatile-post-ipo-ride-2026-12-04/">Reuters · 나스닥100 편입</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>샌더스, AI 국가 비상사태 선언</title>
       <link>https://rocket-ai-news.github.io/</link>
