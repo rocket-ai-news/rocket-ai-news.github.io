@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 04 Dec 2026 10:25:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 11:05:00 GMT</lastBuildDate>
+    <item>
+      <title>이미지 1장 만드는 데 3초면 됩니다</title>
+      <link>https://rocket-ai-news.github.io/</link>
+      <guid isPermaLink="false">2026-12-04-20:05-flux31-open-models-1204</guid>
+      <pubDate>Fri, 04 Dec 2026 11:05:00 GMT</pubDate>
+      <category>방금 들어온 소식</category>
+      <description>블랙 포레스트 랩스가 FLUX 3.1 이미지를 공개했다. 1MP 이미지를 약 3초, 16MP를 15초 안에 만든다. 같은 날 알리바바 큐원 4, 구글 메드젬마 2, EU 프렐류드 9B까지 오픈 모델 4종이 쏟아졌다.</description>
+      <content:encoded><![CDATA[<p>블랙 포레스트 랩스가 FLUX 3.1 이미지를 공개했다. 1MP 이미지를 약 3초, 16MP를 15초 안에 만든다. 같은 날 알리바바 큐원 4, 구글 메드젬마 2, EU 프렐류드 9B까지 오픈 모델 4종이 쏟아졌다.</p>
+<p><a href="https://bfl.ai/blog/flux-3-1">BFL · FLUX 3.1 Image 공개</a> · <a href="https://huggingface.co/blog/qwen4">허깅페이스 · Qwen 4 공개</a> · <a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/">구글 · MedGemma 2 공개</a> · <a href="https://huggingface.co/openeurollm/prelude-base">OpenEuroLLM · Prelude 9B</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>오픈AI 매출, 내부 목표 20% 밑돌았다?</title>
       <link>https://rocket-ai-news.github.io/</link>
