@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 03 Dec 2026 23:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 00:33:00 GMT</lastBuildDate>
+    <item>
+      <title>메타, 구글 TPU 빌린다?</title>
+      <link>https://rocket-ai-news.github.io/</link>
+      <guid isPermaLink="false">2026-12-04-09:33-meta-crux-1204</guid>
+      <pubDate>Fri, 04 Dec 2026 00:33:00 GMT</pubDate>
+      <category>방금 들어온 소식</category>
+      <description>메타가 크럭스AI에서 구글 TPU 약 375MW를 5년간 빌리는 방안을 추진 중이라는 블룸버그 보도가 나왔다. 별도로 구글 클라우드와도 비슷한 규모의 용량 계약을 추진 중이며, 두 건 모두 수백억 달러 규모가 될 전망이다. 아직 확정된 계약은 아니고 조건은 협상 중이며, 메타·구글·블랙스톤은 논평을 거부했다.</description>
+      <content:encoded><![CDATA[<p>메타가 크럭스AI에서 구글 TPU 약 375MW를 5년간 빌리는 방안을 추진 중이라는 블룸버그 보도가 나왔다. 별도로 구글 클라우드와도 비슷한 규모의 용량 계약을 추진 중이며, 두 건 모두 수백억 달러 규모가 될 전망이다. 아직 확정된 계약은 아니고 조건은 협상 중이며, 메타·구글·블랙스톤은 논평을 거부했다.</p>
+<p><a href="https://www.datacenterdynamics.com/en/news/meta-negotiating-deal-with-blackstone-backed-neocloud-crux-ai-to-lease-375mw-of-tpu-capacity-report/">Bloomberg · 메타 크럭스 TPU 임대 추진 (DCD 정리)</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>샌더스, AI를 국가 비상사태로 선언했다</title>
       <link>https://rocket-ai-news.github.io/</link>
