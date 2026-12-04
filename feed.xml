@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 04 Dec 2026 02:26:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 03:08:00 GMT</lastBuildDate>
+    <item>
+      <title>자율 AI 해커가 퍼플렉시티를 2주간 노렸다</title>
+      <link>https://rocket-ai-news.github.io/</link>
+      <guid isPermaLink="false">2026-12-04-12:08-perplexity-hacker-1204</guid>
+      <pubDate>Fri, 04 Dec 2026 03:08:00 GMT</pubDate>
+      <category>방금 들어온 소식</category>
+      <description>퍼플렉시티가 12월 2일 자체 보고서에서 오픈소스 해킹 도구 케언을 단 자율 AI 에이전트가 10월 말부터 2주간 클라우드 자격증명을 노렸다고 밝혔다. 11월 2일 13분 동안 4만 8천 번 요청을 쏟아냈고 목표는 아마존 베드록 계정 탈취였다. 퍼플렉시티는 전부 막아냈지만 공격자 서버를 역추적했더니 다른 2개 기업은 실제로 뚫려 있었다. 오픈AI는 스페이스X와 합의해 그록 빌드 차단을 철회했고, 상시 비서 Dots를 챗GPT 플러스에 확대했다. 딥시크는 최첨단 모델 공개에 레드라인 안전 조건을 달았다.</description>
+      <content:encoded><![CDATA[<p>퍼플렉시티가 12월 2일 자체 보고서에서 오픈소스 해킹 도구 케언을 단 자율 AI 에이전트가 10월 말부터 2주간 클라우드 자격증명을 노렸다고 밝혔다. 11월 2일 13분 동안 4만 8천 번 요청을 쏟아냈고 목표는 아마존 베드록 계정 탈취였다. 퍼플렉시티는 전부 막아냈지만 공격자 서버를 역추적했더니 다른 2개 기업은 실제로 뚫려 있었다. 오픈AI는 스페이스X와 합의해 그록 빌드 차단을 철회했고, 상시 비서 Dots를 챗GPT 플러스에 확대했다. 딥시크는 최첨단 모델 공개에 레드라인 안전 조건을 달았다.</p>
+<p><a href="https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/">TechCrunch · Perplexity autonomous AI attack</a> · <a href="https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/">TechCrunch · OpenAI reverses Cursor cutoff</a> · <a href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/">TechCrunch · Dots agent to ChatGPT Plus</a> · <a href="https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/">Reuters · DeepSeek open-source limits</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>앤트로픽, 나스닥100 편입 확정</title>
       <link>https://rocket-ai-news.github.io/</link>
