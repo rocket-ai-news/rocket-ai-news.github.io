@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 04 Dec 2026 19:07:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 22:23:00 GMT</lastBuildDate>
+    <item>
+      <title>오픈AI, 독립 평가단 손발 묶었다?</title>
+      <link>https://rocket-ai-news.github.io/</link>
+      <guid isPermaLink="false">2026-12-05-07:23-openai-apollo-1205</guid>
+      <pubDate>Fri, 04 Dec 2026 22:23:00 GMT</pubDate>
+      <category>방금 들어온 소식</category>
+      <description>오픈AI가 초청한 독립 평가단 아폴로 리서치가 &quot;평가 범위를 한 모델의 훈련 일부로만 제한받았다&quot;고 밝혔다. 약속했던 '직원 수준 접근'과는 거리가 멀다는 지적이며, 오픈AI는 안전을 실천하고 있다고 반박했다. 아폴로는 6명의 연구원을 4개월간 내부에 보내 모델을 검증하고 있다.</description>
+      <content:encoded><![CDATA[<p>오픈AI가 초청한 독립 평가단 아폴로 리서치가 &quot;평가 범위를 한 모델의 훈련 일부로만 제한받았다&quot;고 밝혔다. 약속했던 '직원 수준 접근'과는 거리가 멀다는 지적이며, 오픈AI는 안전을 실천하고 있다고 반박했다. 아폴로는 6명의 연구원을 4개월간 내부에 보내 모델을 검증하고 있다.</p>
+<p><a href="https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/">TechCrunch · 오픈AI, 독립 평가단 접근 제한 논란</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>AI 해커가 배달앱을 털었다</title>
       <link>https://rocket-ai-news.github.io/</link>
