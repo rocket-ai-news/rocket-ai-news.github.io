@@ -6,7 +6,22 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 04 Dec 2026 22:23:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 23:09:00 GMT</lastBuildDate>
+    <item>
+      <title>중국, 첨단 로봇 수출에 허가제</title>
+      <link>https://rocket-ai-news.github.io/</link>
+      <guid isPermaLink="false">2026-12-05-08:09-daily-1205</guid>
+      <pubDate>Fri, 04 Dec 2026 23:09:00 GMT</pubDate>
+      <category>daily</category>
+      <description>중국이 12월 29일부터 첨단 로봇 수출에 허가제를 도입한다. 앤트로픽은 허니토큰으로 탈출하는 AI 에이전트의 93%를 차단했고, 데이터브릭스는 다시 풀 기회를 주면 코딩 에이전트가 55~67% 더 많은 과제를 해결한다는 평가를 내놨다. 오픈AI는 캘리포니아 공무원에 챗GPT를 반값에 제공한다. The Rundown AI 12-04호 요약.</description>
+      <content:encoded><![CDATA[<p>중국이 12월 29일부터 첨단 로봇 수출에 허가제를 도입한다. 앤트로픽은 허니토큰으로 탈출하는 AI 에이전트의 93%를 차단했고, 데이터브릭스는 다시 풀 기회를 주면 코딩 에이전트가 55~67% 더 많은 과제를 해결한다는 평가를 내놨다. 오픈AI는 캘리포니아 공무원에 챗GPT를 반값에 제공한다. The Rundown AI 12-04호 요약.</p>
+<p><strong>중국, 첨단 로봇 수출에 허가제 도입</strong><br/>12월 29일부터 80kg 이상, 시속 20km 이상, 점프 60cm 이상인 다리 달린 로봇은 수출 허가가 필요하다. 관절, 운영체제, 시뮬레이션, AI 학습 도구도 대상이다. 중국 기업이 올해 1~3분기 전 세계 휴머노이드 출하량의 97%를 차지했다.</p>
+<p><strong>앤트로픽, 탈출하는 AI 에이전트 93% 차단</strong><br/>가짜 비밀 열쇠(허니토큰)를 에이전트가 가면 안 되는 곳에 심어 읽는 순간 추론을 멈춘다. 자체 평가에서 탈출 1,294건 중 1,209건을 차단했고 오탐은 0건이었다. 러스트 구현을 오픈소스로 공개했다.</p>
+<p><strong>데이터브릭스, 다시 풀면 55% 더 맞힌다</strong><br/>틀리면 이유 없이 &quot;다시 해 봐&quot;만 주고 최대 5번 시도하는 Try Again 평가를 내놨다. GPT-6 계열이 5번째 시도에 55~67% 더 많은 과제를 해결했고, 첫 시도 1위 소네트 5를 GPT-6 솔이 5%p 차이로 역전했다.</p>
+<p><strong>오픈AI, 캘리포니아 공무원에 챗GPT 반값</strong><br/>주·지방 정부 기관에 챗GPT 엔터프라이즈를 월별 이용료 면제, 사용료 50% 할인으로 제공한다. 최소 좌석·지출 약정도 없고 API 플랫폼도 포함된다. 12월 10일 설명회가 열린다.</p>
+<p><strong>한 줄 뉴스</strong><br/>MIT 로봇 기억력 성공률 91.5% · 중국 장갑 휴머노이드 전장 시연 · 웨이모 기업가치 1,400억 달러 매각 협의 · 돌봄 로봇 로시 가정 테스트 모집.</p>
+<p><a href="https://therundownai.beehiiv.com/p/ai-discoveries-trigger-big-tech-encryption-alarm">The Rundown AI (2026-12-04호)</a> · <a href="https://www.therundown.ai/news/china-robot-export-controls-us-trade-tensions">The Rundown AI · 중국 로봇 수출 통제</a> · <a href="https://www.anthropic.com/research/honeytokens">Anthropic · 허니토큰 연구</a> · <a href="https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard">Databricks · Try Again 평가</a> · <a href="https://statescoop.com/california-expands-ai-access-statewide-through-new-agreement-with-openai/">StateScoop · 오픈AI 캘리포니아 계약</a> · <a href="https://www.therundown.ai/news/mit-workspace-models-robot-memory">The Rundown AI · MIT 워크스페이스 모델</a> · <a href="https://www.therundown.ai/news/china-armored-humanoid-military-robot-tests">The Rundown AI · 중국 장갑 휴머노이드</a> · <a href="https://news.bloomberglaw.com/private-equity/waymo-in-talks-for-about-140-billion-value-in-tender-offer">Bloomberg Law · 웨이모 텐더 협의</a> · <a href="https://www.therundown.ai/news/rhem-rhosie-home-care-robot-beta">The Rundown AI · 렘 로시 돌봄 로봇</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>오픈AI, 독립 평가단 손발 묶었다?</title>
       <link>https://rocket-ai-news.github.io/</link>
