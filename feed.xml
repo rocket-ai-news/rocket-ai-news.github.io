@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 04 Dec 2026 00:33:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 01:22:00 GMT</lastBuildDate>
+    <item>
+      <title>샌더스, AI 국가 비상사태 선언</title>
+      <link>https://rocket-ai-news.github.io/</link>
+      <guid isPermaLink="false">2026-12-04-10:22-deepdive-sanders-emergency</guid>
+      <pubDate>Fri, 04 Dec 2026 01:22:00 GMT</pubDate>
+      <category>deep</category>
+      <description>샌더스가 12월 2일 상원 연설에서 AI를 국가 비상사태로 선언하고 첨단 AI 일시 중단과 초지능 영구 금지를 요구했다. 힌튼의 멸종 확률 10-20%, 미국인 81%의 규제 강화 여론, 2027년 법안 재발의까지 10개 댓글로 풀었다.</description>
+      <content:encoded><![CDATA[<p>샌더스가 12월 2일 상원 연설에서 AI를 국가 비상사태로 선언하고 첨단 AI 일시 중단과 초지능 영구 금지를 요구했다. 힌튼의 멸종 확률 10-20%, 미국인 81%의 규제 강화 여론, 2027년 법안 재발의까지 10개 댓글로 풀었다.</p>
+<p><a href="https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/">Sen. Sanders · Prepared remarks</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>메타, 구글 TPU 빌린다?</title>
       <link>https://rocket-ai-news.github.io/</link>
