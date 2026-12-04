@@ -634,6 +634,43 @@
 
     var POSTS = [
     {
+      id: "flux31-open-models-1204", cat: "justin", time: "20:05", date: "2026-12-04",
+      ko: {
+        title: `이미지 1장 만드는 데 3초면 됩니다`,
+        summary: `블랙 포레스트 랩스가 FLUX 3.1 이미지를 공개했다. 1MP 이미지를 약 3초, 16MP를 15초 안에 만든다. 같은 날 알리바바 큐원 4, 구글 메드젬마 2, EU 프렐류드 9B까지 오픈 모델 4종이 쏟아졌다.`,
+        source: `BFL · 허깅페이스 · 구글`,
+        blocks: [
+          { label: `대표글`, text: `이미지 1장 만드는 데 3초면 됩니다\n\n📌 방금 들어온 소식\n• FLUX 3.1, 1MP 이미지 3초 만에 생성\n• 큐원 4 공개, 100만 토큰에 아파치 2.0\n• 구글 메드젬마 2, 의료 도구 호출 가능\n• EU 프렐류드 9B, 학습 데이터까지 공개\n\n출처: BFL·허깅페이스·구글\n\n오픈 모델 4종이 하루에 쏟아졌어요\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `FLUX 3.1은 블랙 포레스트 랩스의 새 이미지 모델입니다\n1MP 이미지를 약 3초, 16MP(4K)도 15초 안에 만듭니다\n마스크 편집, 색상 코드 지정, 이미지 속 글자 수정까지 됩니다\n패스트 0.015달러, 퀄리티 0.03달러로 장당 과금입니다\n\n큐원 4는 알리바바의 새 오픈 모델입니다\n텍스트·이미지·영상을 받아들이고 100만 토큰을 봅니다\n35B 중 토큰당 3.8B만 켜지는 MoE라 로컬에서도 돕니다\n아파치 2.0이라 상업 이용도 자유롭습니다` },
+          { label: `상세 댓글 2`, text: `메드젬마 2는 구글의 의료용 오픈 모델입니다\n환자 기록 조회, 임상 점수 계산 코드를 직접 짭니다\n26B 서버용과 폰에서 오프라인으로 도는 E4B 두 가지입니다\n전작은 1천만 번 넘게 다운로드됐습니다\n\n프렐류드 9B는 EU 컨소시엄의 첫 모델입니다\n가중치는 물론 학습 데이터·코드·로그까지 전부 공개했습니다\n10조 토큰을 1,024개 GPU로 학습한 9B 베이스 모델입니다\n아직 대화용 튜닝은 안 돼 연구용 기반입니다\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://bfl.ai/blog/flux-3-1\nhttps://huggingface.co/blog/qwen4\nhttps://blog.google/innovation-and-ai/technology/health/medgemma-2/` }
+        ],
+        sources: [
+          { label: `BFL · FLUX 3.1 Image 공개`, url: `https://bfl.ai/blog/flux-3-1` },
+          { label: `허깅페이스 · Qwen 4 공개`, url: `https://huggingface.co/blog/qwen4` },
+          { label: `구글 · MedGemma 2 공개`, url: `https://blog.google/innovation-and-ai/technology/health/medgemma-2/` },
+          { label: `OpenEuroLLM · Prelude 9B`, url: `https://huggingface.co/openeurollm/prelude-base` }
+        ]
+      },
+      en: {
+        title: `An image in 3 seconds flat`,
+        summary: `Black Forest Labs unveiled FLUX 3.1 Image, generating a 1MP image in about 3 seconds and 16MP in under 15. Alibaba's Qwen 4, Google's MedGemma 2 and the EU's Prelude 9B landed the same day, four open models in one day.`,
+        source: `BFL · Hugging Face · Google`,
+        blocks: [
+          { label: `Main post`, text: `An image in 3 seconds flat\n\n📌 Just in\n• FLUX 3.1 renders a 1MP image in 3 seconds\n• Qwen 4 goes open, 1M tokens, Apache 2.0\n• Google MedGemma 2 can call medical tools\n• EU Prelude 9B opens data, code and logs too\n\nSource: BFL · Hugging Face · Google\n\nFour open models landed in a single day\nFull breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `FLUX 3.1 is Black Forest Labs' new image model\nIt makes a 1MP image in about 3 seconds\n16MP, about 4K, lands in under 15 seconds\nMask editing, hex-code colors and in-image text edits included\nFast costs $0.015 per image, Quality $0.030\n\nQwen 4 is Alibaba's new open model\nIt takes text, image and video with a 1M-token window\nOnly 3.8B of its 35B parameters fire per token\nApache 2.0, so commercial use is free` },
+          { label: `Detail 2`, text: `MedGemma 2 is Google's open model for health AI\nIt queries patient records and writes code for clinical scores\n26B for servers, E4B runs offline on phones\nIts predecessor passed 10 million downloads\n\nPrelude 9B is the EU consortium's first model\nWeights, training data, code and logs are all public\nTrained on 10T tokens across 1,024 GPUs\nA base model for research, not a chatbot yet\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://bfl.ai/blog/flux-3-1\nhttps://huggingface.co/blog/qwen4\nhttps://blog.google/innovation-and-ai/technology/health/medgemma-2/` }
+        ],
+        sources: [
+          { label: `BFL · Introducing FLUX 3.1 Image`, url: `https://bfl.ai/blog/flux-3-1` },
+          { label: `Hugging Face · Welcome Qwen 4`, url: `https://huggingface.co/blog/qwen4` },
+          { label: `Google · Introducing MedGemma 2`, url: `https://blog.google/innovation-and-ai/technology/health/medgemma-2/` },
+          { label: `OpenEuroLLM · Prelude 9B`, url: `https://huggingface.co/openeurollm/prelude-base` }
+        ]
+      }
+    },
+    {
       id: "openai-revenue-1204", cat: "justin", time: "19:25", date: "2026-12-04",
       ko: {
         title: `오픈AI 매출, 내부 목표 20% 밑돌았다?`,
