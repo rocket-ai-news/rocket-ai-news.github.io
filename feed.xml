@@ -6,7 +6,21 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 04 Dec 2026 03:08:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:13:00 GMT</lastBuildDate>
+    <item>
+      <title>AWS가 꼽은 가장 야심찬 고객 5곳, 한국 기업이 들어갔다</title>
+      <link>https://rocket-ai-news.github.io/</link>
+      <guid isPermaLink="false">2026-12-04-16:13-korea-realworld-1204</guid>
+      <pubDate>Fri, 04 Dec 2026 07:13:00 GMT</pubDate>
+      <category>국내 AI 소식</category>
+      <description>리얼월드가 AWS 가장 야심찬 고객 5곳에 선정됐다. AWS 리인벤트 2026 기조연설에서 소개됐고, 5곳 가운데 피지컬 AI 기업은 리얼월드가 유일하다. NC AI 사운드 생성 AI의 게임 플랫폼 연동, 딥노이드 뉴립스 논문 3편 채택, 구름의 군 실무자 AI 교육까지 4건을 묶었다.</description>
+      <content:encoded><![CDATA[<p>리얼월드가 AWS 가장 야심찬 고객 5곳에 선정됐다. AWS 리인벤트 2026 기조연설에서 소개됐고, 5곳 가운데 피지컬 AI 기업은 리얼월드가 유일하다. NC AI 사운드 생성 AI의 게임 플랫폼 연동, 딥노이드 뉴립스 논문 3편 채택, 구름의 군 실무자 AI 교육까지 4건을 묶었다.</p>
+<p><strong>리얼월드, AWS 가장 야심찬 고객 5곳 선정</strong><br/>AWS 리인벤트 2026 기조연설에서 맷 가먼 AWS CEO가 소개, 5곳 가운데 피지컬 AI 기업은 유일, 로봇 파운데이션 모델 기업으로 설명, 로봇 카메라 영상을 480km 떨어진 데이터센터로 보내 추론하고 현장 로봇 손이 물류 작업 수행. (AI타임스)</p>
+<p><strong>NC AI 사운드 생성 AI, 게임 플랫폼에 연동</strong><br/>바르코 사운드가 게임 플랫폼 버스8 MCP의 기본 사운드 도구로 연동, 효과음 넣어달라고 하면 AI 에이전트가 바르코를 불러 생성, 별도 오디오 제작 도구 불필요, 12월 8~29일 크리스마스 게임잼. (AI타임스)</p>
+<p><strong>딥노이드, 뉴립스 논문 3편 채택</strong><br/>병리영상 생성 기술 STREAM 스포트라이트 선정, 지난해 1편에서 올해 3편으로, 합성 영상만으로 학습한 모델이 실제 데이터 학습 모델과 대등한 성능, GLINT·가상 염색 SheafStain 함께 채택. (AI타임스)</p>
+<p><strong>구름, 군 실무자 97명에 AI 교육</strong><br/>대부분 코딩 경험이 없었으나 5일 만에 웹서비스 97개 제작, 87개가 군 업무·생활 관련, 바이브 코딩 가능 응답 33.8%에서 94.1%로, AI 활용 자신감 45.6%에서 85.3%로. (AI타임스)</p>
+<p><a href="https://www.aitimes.com/news/articleView.html?idxno=218095">AI타임스 · 리얼월드 AWS 가장 야심찬 고객</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218101">AI타임스 · NC AI 바르코 버스8 연동</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218103">AI타임스 · 딥노이드 뉴립스 논문 3편</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218093">AI타임스 · 구름 군 실무자 AI 교육</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>자율 AI 해커가 퍼플렉시티를 2주간 노렸다</title>
       <link>https://rocket-ai-news.github.io/</link>
