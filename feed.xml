@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:13:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 10:25:00 GMT</lastBuildDate>
+    <item>
+      <title>오픈AI 매출, 내부 목표 20% 밑돌았다?</title>
+      <link>https://rocket-ai-news.github.io/</link>
+      <guid isPermaLink="false">2026-12-04-19:25-openai-revenue-1204</guid>
+      <pubDate>Fri, 04 Dec 2026 10:25:00 GMT</pubDate>
+      <category>방금 들어온 소식</category>
+      <description>월스트리트저널 보도에 따르면 오픈AI의 11월 말 연환산 매출은 약 500억 달러로 내부 4분기 목표보다 20% 가까이 낮았다. 9월 말과 같은 수치라 두 달째 제자리걸음이며, GPT-6.2의 부진한 출발이 원인으로 지목됐다. 보도 뒤 나스닥 선물은 2% 가까이 떨어졌다.</description>
+      <content:encoded><![CDATA[<p>월스트리트저널 보도에 따르면 오픈AI의 11월 말 연환산 매출은 약 500억 달러로 내부 4분기 목표보다 20% 가까이 낮았다. 9월 말과 같은 수치라 두 달째 제자리걸음이며, GPT-6.2의 부진한 출발이 원인으로 지목됐다. 보도 뒤 나스닥 선물은 2% 가까이 떨어졌다.</p>
+<p><a href="https://www.reuters.com/business/openai-trails-internal-fourth-quarter-revenue-targets-wsj-reports-2026-12-04/">Reuters · 오픈AI 4분기 매출 내부 목표 미달 (WSJ 보도)</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>AWS가 꼽은 가장 야심찬 고객 5곳, 한국 기업이 들어갔다</title>
       <link>https://rocket-ai-news.github.io/</link>
