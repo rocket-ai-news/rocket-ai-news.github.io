@@ -4,7 +4,8 @@ Rocket AI(Threads·Instagram `@_rocket_ai_`)가 매일 전하는 AI 뉴스를 �
 
 ## 구성
 
-- `index.html`: 사이트 전체. HTML, CSS, JavaScript, 기사 데이터가 한 파일에 들어 있어 빌드 과정이 없습니다.
+- `index.html`: 사이트 본체. HTML, CSS, JavaScript가 들어 있어 빌드 과정이 없습니다.
+- `posts-data.js`: 기사 데이터(POSTS 배열). index.html이 불러와서 씁니다.
 - `.nojekyll`: GitHub Pages가 Jekyll 처리를 건너뛰고 파일을 그대로 제공하도록 합니다.
 
 ## 기능
@@ -18,7 +19,7 @@ Rocket AI(Threads·Instagram `@_rocket_ai_`)가 매일 전하는 AI 뉴스를 �
 
 ## 업데이트 방법
 
-새 기사는 `index.html`의 `POSTS` 배열 맨 앞에 추가하고(최신순), 이 저장소에 커밋·푸시하면 GitHub Pages에 반영됩니다. 사이트 업데이트는 모두 이 저장소로 푸시합니다.
+새 기사는 `posts-data.js`의 `POSTS` 배열 맨 앞에 추가하고(최신순), 이 저장소에 커밋·푸시하면 GitHub Pages에 반영됩니다. 사이트 업데이트는 모두 이 저장소로 푸시합니다.
 
 기사 항목 형식:
 
@@ -33,8 +34,8 @@ Rocket AI(Threads·Instagram `@_rocket_ai_`)가 매일 전하는 AI 뉴스를 �
 푸시 전 확인:
 
 ```sh
-# 인라인 스크립트 문법 확인
-python3 -c "import re;s=open('index.html',encoding='utf8').read();open('/tmp/rai.js','w',encoding='utf8').write(re.findall(r'<script>(.*?)</script>',s,re.S)[-1])" && node --check /tmp/rai.js
+# 기사 데이터 문법 확인
+node --check posts-data.js
 ```
 
 ## GitHub Pages 설정
