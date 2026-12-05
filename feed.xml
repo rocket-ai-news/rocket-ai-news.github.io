@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 04 Dec 2026 23:09:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 00:27:00 GMT</lastBuildDate>
+    <item>
+      <title>엔비디아, 분기보고서 제출 기한 놓쳤다</title>
+      <link>https://rocket-ai-news.github.io/</link>
+      <guid isPermaLink="false">2026-12-05-09:27-nvidia-10q-1205</guid>
+      <pubDate>Sat, 05 Dec 2026 00:27:00 GMT</pubDate>
+      <category>속보</category>
+      <description>엔비디아가 12월 4일 장 마감 뒤 SEC에 지연 통지(NT 10-Q)를 내며 3분기 10-Q 제출 기한을 놓쳤다. 내부통제 &quot;중대한 결함&quot;을 스스로 인정했고, 기존 통제 유효 결론과 PwC 감사보고서는 &quot;더 이상 신뢰할 수 없다&quot;고 밝혔다. 주가는 7.81% 떨어져 시가총액 약 2,800억 달러가 증발했다. 2006년 9월 이후 처음 있는 분기보고서 지연이다.</description>
+      <content:encoded><![CDATA[<p>엔비디아가 12월 4일 장 마감 뒤 SEC에 지연 통지(NT 10-Q)를 내며 3분기 10-Q 제출 기한을 놓쳤다. 내부통제 &quot;중대한 결함&quot;을 스스로 인정했고, 기존 통제 유효 결론과 PwC 감사보고서는 &quot;더 이상 신뢰할 수 없다&quot;고 밝혔다. 주가는 7.81% 떨어져 시가총액 약 2,800억 달러가 증발했다. 2006년 9월 이후 처음 있는 분기보고서 지연이다.</p>
+<p><a href="https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/">Reuters · 엔비디아 10-Q 지연</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>중국, 첨단 로봇 수출에 허가제</title>
       <link>https://rocket-ai-news.github.io/</link>
