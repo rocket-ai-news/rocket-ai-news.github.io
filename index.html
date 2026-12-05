@@ -351,6 +351,10 @@
         color: var(--muted); font-size: 12.5px; font-weight: 500; white-space: nowrap;
       }
       .share-btn:hover { color: var(--ink); border-color: var(--ink); }
+      .share-box {
+        width: 100%; margin-top: 10px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 6px;
+        background: transparent; color: var(--ink); font: inherit; font-size: 13px;
+      }
 
       .section { margin-top: 44px; }
       .section > h3 {
@@ -597,7 +601,7 @@
         weekdaysShort: ["일", "월", "화", "수", "목", "금", "토"],
         dateLine: function (ds, t) { var p = parseD(ds); return p.y + "년 " + p.m + "월 " + p.d + "일 " + (t ? t + " KST" : "· 시각 미기록"); },
         detailLabel: function (t) { return t + " 상세 보기"; },
-        share: "공유", shareDone: "링크 복사됨",
+        share: "공유", shareDone: "링크 복사됨", shareBox: "공유 링크",
         originTime: function (ds, t) { var p = parseD(ds); return "원문 발행 " + p.m + "월 " + p.d + "일 " + t; },
         noTime: "시각 미기록", allDates: "전체 날짜", allDatesBtn: "전체 날짜 보기",
         search: "검색", searchPh: "헤드라인·본문 검색 (전체 날짜)", clear: "지우기",
@@ -624,7 +628,7 @@
         weekdaysShort: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
         dateLine: function (ds, t) { var p = parseD(ds); return MONTHS_EN[p.m - 1] + " " + p.d + ", " + p.y + " · " + (t ? t + " KST" : "time not recorded"); },
         detailLabel: function (t) { return "Read: " + t; },
-        share: "Share", shareDone: "Link copied",
+        share: "Share", shareDone: "Link copied", shareBox: "Share link",
         originTime: function (ds, t) { var p = parseD(ds); return "Originally published " + MONTHS_EN_SHORT[p.m - 1] + " " + p.d + ", " + t; },
         noTime: "Time n/a", allDates: "All dates", allDatesBtn: "View all dates",
         search: "Search", searchPh: "Search headlines and text (all dates)", clear: "Clear",
@@ -2760,7 +2764,8 @@
         '<span class="post-source">' + esc(d.source) + "</span>" + originTag(p) + koOnlyTag(p) + "</div>" +
         "<h2>" + esc(d.title) + "</h2>" +
         '<div class="detail-meta-row"><p class="detail-meta">' + esc(ui.dateLine(postDate(p), p.time)) + "</p>" +
-        '<button type="button" class="share-btn" id="shareBtn">' + esc(ui.share) + "</button></div></div>";
+        '<button type="button" class="share-btn" id="shareBtn">' + esc(ui.share) + "</button></div>" +
+        '<input type="text" class="share-box" id="shareBox" readonly hidden aria-label="' + esc(ui.shareBox) + '" /></div>';
 
       if (d.items && d.items.length) {
         html += '<section class="section"><h3>' + esc(ui.itemsHead) + '</h3><div class="body-block"><ul class="items-list">';
@@ -2789,10 +2794,28 @@
       detailArticle.innerHTML = html;
       var shareBtn = $("shareBtn");
       shareBtn.addEventListener("click", function () {
-        copyText("https://rocket-ai-news.github.io/posts/" + encodeURIComponent(p.id) + "/", function () {
-          shareBtn.textContent = ui.shareDone;
-          window.setTimeout(function () { shareBtn.textContent = ui.share; }, 1800);
-        });
+        var shareUrl = "https://rocket-ai-news.github.io/posts/" + encodeURIComponent(p.id) + "/";
+        function copyAndShow() {
+          copyText(shareUrl, function () {
+            shareBtn.textContent = ui.shareDone;
+            window.setTimeout(function () { shareBtn.textContent = ui.share; }, 1800);
+          });
+          var box = $("shareBox");
+          box.value = shareUrl;
+          box.hidden = false;
+          box.focus();
+          box.select();
+          window.clearTimeout(shareBoxTimer);
+          shareBoxTimer = window.setTimeout(function () { box.hidden = true; }, 6000);
+        }
+        if (navigator.share) {
+          /* 취소(AbortError)는 무시, 그 외 실패만 복사로 대체 */
+          navigator.share({ title: d.title, url: shareUrl }).catch(function (e) {
+            if (!e || e.name !== "AbortError") copyAndShow();
+          });
+        } else {
+          copyAndShow();
+        }
       });
 
       var idx = POSTS.indexOf(p);
@@ -2816,6 +2839,13 @@
           '<span class="rail-post-title">' + esc(L(x).title) + "</span></a></li>";
       }).join("");
     }
+
+    /* 공유 주소 칸: 몇 초 뒤 또는 칸·버튼 밖을 누르면 숨김 */
+    var shareBoxTimer = 0;
+    document.addEventListener("click", function (e) {
+      var box = $("shareBox");
+      if (box && !box.hidden && e.target !== box && e.target.id !== "shareBtn") box.hidden = true;
+    });
 
     /* 클립보드 복사: navigator.clipboard 우선, 안 되면 임시 textarea + execCommand 폴백 */
     function copyText(text, done) {

@@ -204,14 +204,19 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
 .share-btn:hover{color:var(--ink);border-color:var(--ink)}
 .share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.share-box{width:100%;margin-top:10px;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);font:inherit;font-size:13px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
 `.trim();
 
-// Share button: copies this page's own address (the canonical URL). The only script on the page;
+// Share button: opens the native share sheet (navigator.share) with this page's title and address
+// (the canonical URL); without it, copies the address and shows it in a selected read-only box.
+// The only script on the page;
 // it is allowed by its sha256 hash in the CSP, so the policy stays closed to anything else.
 const SHARE_JS = `(function () {
   var btn = document.getElementById("shareBtn");
+  var box = document.getElementById("shareBox");
   var url = document.querySelector('link[rel="canonical"]').href;
+  var timer = 0;
   function done() {
     btn.textContent = "링크 복사됨";
     setTimeout(function () { btn.textContent = "공유"; }, 1800);
@@ -230,9 +235,27 @@ const SHARE_JS = `(function () {
     document.body.removeChild(ta);
     if (ok) done();
   }
-  btn.addEventListener("click", function () {
+  function copyAndShow() {
     if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
     else fallback();
+    box.value = url;
+    box.hidden = false;
+    box.focus();
+    box.select();
+    clearTimeout(timer);
+    timer = setTimeout(function () { box.hidden = true; }, 6000);
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.share) {
+      navigator.share({ title: document.querySelector("h1").textContent, url: url }).catch(function (e) {
+        if (!e || e.name !== "AbortError") copyAndShow();
+      });
+    } else {
+      copyAndShow();
+    }
+  });
+  document.addEventListener("click", function (e) {
+    if (!box.hidden && e.target !== box && e.target !== btn) box.hidden = true;
   });
 })();`;
 const SHARE_JS_HASH = "sha256-" + createHash("sha256").update(SHARE_JS, "utf8").digest("base64");
@@ -282,6 +305,7 @@ ${CSS}
       <div class="post-head"><span class="cat-label${isBreaking ? " breaking" : ""}">${escHtml(cat)}</span><span>${escHtml(d.source)}</span>${originTag(p)}</div>
       <h1>${escHtml(d.title)}</h1>
       <div class="meta-row"><p class="meta"><time datetime="${escHtml(p.date)}${p.time ? "T" + escHtml(p.time) + "+09:00" : ""}">${escHtml(dateLine(p))}</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
+      <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
       <p class="summary">${escHtml(d.summary)}</p>
 ${blocks.join("\n")}
 ${sources.length ? `      <section class="sources">

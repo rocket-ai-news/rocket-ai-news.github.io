@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-N/aBihIsM+/4j8RdHmPQBSVryirgeKP5PsSkFcK9MYo='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>전화·카톡·TV로 쓰는 국민 AI, 15일 나온다 | Rocket AI 뉴스</title>
@@ -51,6 +51,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
 .share-btn:hover{color:var(--ink);border-color:var(--ink)}
 .share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.share-box{width:100%;margin-top:10px;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);font:inherit;font-size:13px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -61,6 +62,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
       <div class="post-head"><span class="cat-label">국내 소식</span><span>연합뉴스 · 머니투데이 · AI타임스 · 아시아경제</span></div>
       <h1>전화·카톡·TV로 쓰는 국민 AI, 15일 나온다</h1>
       <div class="meta-row"><p class="meta"><time datetime="2026-12-02T16:05+09:00">2026년 12월 2일 (수) 16:05 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
+      <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
       <p class="summary">과기정통부가 대국민 AI 서비스 &#39;모두의 AI&#39;를 15일 출시한다고 발표했다. SKT 에이닷올, 카카오 톡톡박사, KT 이음큐브 3사 동시 개시. 삼성·LG의 CES 2027 휴머노이드 대결, S2W 싱가포르 재계약, 국가 AI데이터센터 성과도 함께 전했다.</p>
       <section class="block"><p>📌 오늘의 국내 AI 소식
 • 모두의 AI 15일 출시, SKT·카카오·KT 3사 동시 개시
@@ -111,7 +113,9 @@ DRI는 자연어 질문에 스스로 자료를 모아 분석해요.
   </div>
   <script>(function () {
   var btn = document.getElementById("shareBtn");
+  var box = document.getElementById("shareBox");
   var url = document.querySelector('link[rel="canonical"]').href;
+  var timer = 0;
   function done() {
     btn.textContent = "링크 복사됨";
     setTimeout(function () { btn.textContent = "공유"; }, 1800);
@@ -130,9 +134,27 @@ DRI는 자연어 질문에 스스로 자료를 모아 분석해요.
     document.body.removeChild(ta);
     if (ok) done();
   }
-  btn.addEventListener("click", function () {
+  function copyAndShow() {
     if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
     else fallback();
+    box.value = url;
+    box.hidden = false;
+    box.focus();
+    box.select();
+    clearTimeout(timer);
+    timer = setTimeout(function () { box.hidden = true; }, 6000);
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.share) {
+      navigator.share({ title: document.querySelector("h1").textContent, url: url }).catch(function (e) {
+        if (!e || e.name !== "AbortError") copyAndShow();
+      });
+    } else {
+      copyAndShow();
+    }
+  });
+  document.addEventListener("click", function (e) {
+    if (!box.hidden && e.target !== box && e.target !== btn) box.hidden = true;
   });
 })();</script>
 </body>

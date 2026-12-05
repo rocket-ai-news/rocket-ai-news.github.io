@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-N/aBihIsM+/4j8RdHmPQBSVryirgeKP5PsSkFcK9MYo='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>딥엘 음성 번역, 기다림이 절반으로 줄었다 | Rocket AI 뉴스</title>
@@ -51,6 +51,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
 .share-btn:hover{color:var(--ink);border-color:var(--ink)}
 .share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.share-box{width:100%;margin-top:10px;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);font:inherit;font-size:13px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -61,6 +62,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
       <div class="post-head"><span class="cat-label breaking">속보</span><span>home.deepl.com</span></div>
       <h1>딥엘 음성 번역, 기다림이 절반으로 줄었다</h1>
       <div class="meta-row"><p class="meta"><time datetime="2026-11-27T12:23+09:00">2026년 11월 27일 (금) 12:23 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
+      <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
       <p class="summary">딥엘은 11월 26일 도쿄 첫 언뮤트 서밋에서 오레 v2 공개. 음성을 음성으로 직접 번역하는 종단간 모델로 받아쓰기·번역·음성 합성 3단계를 하나로 합쳤다. 자체 측정에서 번역 지연 중앙값이 전작 대비 50% 감소(10개 언어쌍 1분 실음성, 인간 검증 전사). 영어·독일어·프랑스어·스페인어·일본어·한국어 6개 언어, 딥엘 보이스 고객에 자동 적용. 딥엘 보이스 이용량은 2026년 3분기 전년 대비 8배 이상(총 음성 분 기준), 번역된 회의록 약 7배. 젯브레인스는 11월 25일 멜럼 2.1 인스트럭트 공개. 10월 멜럼 2.1 씽킹과 같은 아키텍처, 추론 과정을 뱉지 않고 바로 답을 내 과제당 생성 토큰 약 5,600개로 씽킹(약 1만 100개) 대비 45% 절감. SWE-벤치 검증 40.4%로 전작 멜럼 2 인스트럭트 20.2%의 두 배. 단, 전부 젯브레인스 자체 측정. 엔비디아는 11월 26일 허깅페이스 블로그에서 네모트론 3.5 파스(6억 3,100만 파라미터 문서 파서) 학습 데이터 공개. 합성 차트 998만 건, 합성 표 100만 건, 다국어 OCR 합성 790만 건, 합계 약 1,890만 건. 미세 조정 레시피(SFT 후 검증 가능 보상 강화학습) 공개, DFlash2 추측 디코딩으로 추론 최대 7.62배(동시성 1 기준, 초당 0.54→4.10페이지). 인도는 11월 26일 인도AI 미션 지원 차리오트-1 공개. 110억 파라미터 혼합 전문가, 토큰당 활성 40억 개, 107억·17억·7억 4,500만 파라미터 3종, 언어 모델 + 음성 합성 모델, 영어와 인도 언어 10개 지원. 인도에서 처음부터 직접 학습. 독립 벤치마크는 아직 미공개.</p>
       <section class="block"><h2>요약</h2><p>딥엘은 11월 26일 도쿄 첫 언뮤트 서밋에서 오레 v2 공개. 음성을 음성으로 직접 번역하는 종단간 모델로 받아쓰기·번역·음성 합성 3단계를 하나로 합쳤다. 자체 측정에서 번역 지연 중앙값이 전작 대비 50% 감소(10개 언어쌍 1분 실음성, 인간 검증 전사). 영어·독일어·프랑스어·스페인어·일본어·한국어 6개 언어, 딥엘 보이스 고객에 자동 적용. 딥엘 보이스 이용량은 2026년 3분기 전년 대비 8배 이상(총 음성 분 기준), 번역된 회의록 약 7배. 젯브레인스는 11월 25일 멜럼 2.1 인스트럭트 공개. 10월 멜럼 2.1 씽킹과 같은 아키텍처, 추론 과정을 뱉지 않고 바로 답을 내 과제당 생성 토큰 약 5,600개로 씽킹(약 1만 100개) 대비 45% 절감. SWE-벤치 검증 40.4%로 전작 멜럼 2 인스트럭트 20.2%의 두 배. 단, 전부 젯브레인스 자체 측정. 엔비디아는 11월 26일 허깅페이스 블로그에서 네모트론 3.5 파스(6억 3,100만 파라미터 문서 파서) 학습 데이터 공개. 합성 차트 998만 건, 합성 표 100만 건, 다국어 OCR 합성 790만 건, 합계 약 1,890만 건. 미세 조정 레시피(SFT 후 검증 가능 보상 강화학습) 공개, DFlash2 추측 디코딩으로 추론 최대 7.62배(동시성 1 기준, 초당 0.54→4.10페이지). 인도는 11월 26일 인도AI 미션 지원 차리오트-1 공개. 110억 파라미터 혼합 전문가, 토큰당 활성 40억 개, 107억·17억·7억 4,500만 파라미터 3종, 언어 모델 + 음성 합성 모델, 영어와 인도 언어 10개 지원. 인도에서 처음부터 직접 학습. 독립 벤치마크는 아직 미공개.</p></section>
       <section class="sources">
@@ -74,7 +76,9 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
   </div>
   <script>(function () {
   var btn = document.getElementById("shareBtn");
+  var box = document.getElementById("shareBox");
   var url = document.querySelector('link[rel="canonical"]').href;
+  var timer = 0;
   function done() {
     btn.textContent = "링크 복사됨";
     setTimeout(function () { btn.textContent = "공유"; }, 1800);
@@ -93,9 +97,27 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     document.body.removeChild(ta);
     if (ok) done();
   }
-  btn.addEventListener("click", function () {
+  function copyAndShow() {
     if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
     else fallback();
+    box.value = url;
+    box.hidden = false;
+    box.focus();
+    box.select();
+    clearTimeout(timer);
+    timer = setTimeout(function () { box.hidden = true; }, 6000);
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.share) {
+      navigator.share({ title: document.querySelector("h1").textContent, url: url }).catch(function (e) {
+        if (!e || e.name !== "AbortError") copyAndShow();
+      });
+    } else {
+      copyAndShow();
+    }
+  });
+  document.addEventListener("click", function (e) {
+    if (!box.hidden && e.target !== box && e.target !== btn) box.hidden = true;
   });
 })();</script>
 </body>

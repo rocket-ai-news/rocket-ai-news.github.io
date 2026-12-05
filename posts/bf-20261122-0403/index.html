@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-N/aBihIsM+/4j8RdHmPQBSVryirgeKP5PsSkFcK9MYo='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>인스팅트, 10억 달러 유치로 기업가치 100억 달러 | Rocket AI 뉴스</title>
@@ -51,6 +51,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
 .share-btn:hover{color:var(--ink);border-color:var(--ink)}
 .share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.share-box{width:100%;margin-top:10px;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);font:inherit;font-size:13px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -61,6 +62,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
       <div class="post-head"><span class="cat-label breaking">속보</span><span></span></div>
       <h1>인스팅트, 10억 달러 유치로 기업가치 100억 달러</h1>
       <div class="meta-row"><p class="meta"><time datetime="2026-11-22T04:03+09:00">2026년 11월 22일 (일) 04:03 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
+      <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
       <p class="summary">인스팅트는 9월 10억 달러를 유치해 기업가치 100억 달러가 됐고, 전용 이메일 주소로 계정 대행과 전화 발신을 시작했다(TechCrunch 11-21 문자 비서 정리). 투게더AI는 오픈 음성 모델 Qwen3 TTS 서빙을 시작했다(첫 오디오 97ms, 9개 목소리·10개 언어, 100만 자당 20달러). 메타 연구팀의 튜링스페이스 공간 퍼즐 벤치마크에서는 GPT-6 아스트라가 74.1%로 인간(94.1%)에 크게 뒤졌다.</p>
       <section class="block"><h2>요약</h2><p>인스팅트는 9월 10억 달러를 유치해 기업가치 100억 달러가 됐고, 전용 이메일 주소로 계정 대행과 전화 발신을 시작했다(TechCrunch 11-21 문자 비서 정리). 투게더AI는 오픈 음성 모델 Qwen3 TTS 서빙을 시작했다(첫 오디오 97ms, 9개 목소리·10개 언어, 100만 자당 20달러). 메타 연구팀의 튜링스페이스 공간 퍼즐 벤치마크에서는 GPT-6 아스트라가 74.1%로 인간(94.1%)에 크게 뒤졌다.</p></section>
 
@@ -69,7 +71,9 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
   </div>
   <script>(function () {
   var btn = document.getElementById("shareBtn");
+  var box = document.getElementById("shareBox");
   var url = document.querySelector('link[rel="canonical"]').href;
+  var timer = 0;
   function done() {
     btn.textContent = "링크 복사됨";
     setTimeout(function () { btn.textContent = "공유"; }, 1800);
@@ -88,9 +92,27 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     document.body.removeChild(ta);
     if (ok) done();
   }
-  btn.addEventListener("click", function () {
+  function copyAndShow() {
     if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
     else fallback();
+    box.value = url;
+    box.hidden = false;
+    box.focus();
+    box.select();
+    clearTimeout(timer);
+    timer = setTimeout(function () { box.hidden = true; }, 6000);
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.share) {
+      navigator.share({ title: document.querySelector("h1").textContent, url: url }).catch(function (e) {
+        if (!e || e.name !== "AbortError") copyAndShow();
+      });
+    } else {
+      copyAndShow();
+    }
+  });
+  document.addEventListener("click", function (e) {
+    if (!box.hidden && e.target !== box && e.target !== btn) box.hidden = true;
   });
 })();</script>
 </body>

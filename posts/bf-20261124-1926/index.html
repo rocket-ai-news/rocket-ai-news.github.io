@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-N/aBihIsM+/4j8RdHmPQBSVryirgeKP5PsSkFcK9MYo='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>OpenAI, 동네 가게 AI 코치에 월 8,000달러 | Rocket AI 뉴스</title>
@@ -51,6 +51,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
 .share-btn:hover{color:var(--ink);border-color:var(--ink)}
 .share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.share-box{width:100%;margin-top:10px;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);font:inherit;font-size:13px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -61,6 +62,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
       <div class="post-head"><span class="cat-label breaking">속보</span><span>OpenAI</span></div>
       <h1>OpenAI, 동네 가게 AI 코치에 월 8,000달러</h1>
       <div class="meta-row"><p class="meta"><time datetime="2026-11-24T19:26+09:00">2026년 11월 24일 (화) 19:26 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
+      <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
       <p class="summary">OpenAI가 11월 23일 오픈웍스(OpenWorks) 프로그램을 공개. 지역 AI 전문가를 오픈웍스 파트너로 뽑아 동네 소상공인과 한 팀으로 일하게 함. 파트너는 매달 며칠씩 가게를 직접 찾아가 돕고 월 1회 동네 워크숍을 열며, 월 최대 8,000달러 스티펜드와 도구·워크숍 지원을 받음. 가게는 도움 무료 + 챗GPT 비즈니스 3개월 무료. 미국 20개 도시 시범(뉴욕·LA·시카고·애틀랜타·파고·찰스턴·내슈빌 등). 대상은 독립 운영 식당·소매점·서비스업·제조업. 소프트웨어·SaaS 회사, 벤처 투자받은 회사, 사모펀드 소유 회사는 제외. 현장 사례: 파고 선물 가게 타이니 띵스는 재고 대시보드 구축(주인 추산 의뢰비 약 5만 달러), 사우스캐롤라이나 미소채소 농장 고스트 그로우는 식당 영업 메일 응답률 20%에서 75%로, 4개월 만에 신규 거래처 10곳, 파고 간판 가게는 가격 확인 몇 시간에서 15~20분으로 단축·주 2~5시간 절약. 단, 8,000달러는 상한선이라 전원 보장 아니고 OpenAI는 뽑는 인원·기간을 밝히지 않음(Decrypt·TechStartups 지적).</p>
       <section class="block"><h2>요약</h2><p>OpenAI가 11월 23일 오픈웍스(OpenWorks) 프로그램을 공개. 지역 AI 전문가를 오픈웍스 파트너로 뽑아 동네 소상공인과 한 팀으로 일하게 함. 파트너는 매달 며칠씩 가게를 직접 찾아가 돕고 월 1회 동네 워크숍을 열며, 월 최대 8,000달러 스티펜드와 도구·워크숍 지원을 받음. 가게는 도움 무료 + 챗GPT 비즈니스 3개월 무료. 미국 20개 도시 시범(뉴욕·LA·시카고·애틀랜타·파고·찰스턴·내슈빌 등). 대상은 독립 운영 식당·소매점·서비스업·제조업. 소프트웨어·SaaS 회사, 벤처 투자받은 회사, 사모펀드 소유 회사는 제외. 현장 사례: 파고 선물 가게 타이니 띵스는 재고 대시보드 구축(주인 추산 의뢰비 약 5만 달러), 사우스캐롤라이나 미소채소 농장 고스트 그로우는 식당 영업 메일 응답률 20%에서 75%로, 4개월 만에 신규 거래처 10곳, 파고 간판 가게는 가격 확인 몇 시간에서 15~20분으로 단축·주 2~5시간 절약. 단, 8,000달러는 상한선이라 전원 보장 아니고 OpenAI는 뽑는 인원·기간을 밝히지 않음(Decrypt·TechStartups 지적).</p></section>
       <section class="sources">
@@ -74,7 +76,9 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
   </div>
   <script>(function () {
   var btn = document.getElementById("shareBtn");
+  var box = document.getElementById("shareBox");
   var url = document.querySelector('link[rel="canonical"]').href;
+  var timer = 0;
   function done() {
     btn.textContent = "링크 복사됨";
     setTimeout(function () { btn.textContent = "공유"; }, 1800);
@@ -93,9 +97,27 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     document.body.removeChild(ta);
     if (ok) done();
   }
-  btn.addEventListener("click", function () {
+  function copyAndShow() {
     if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
     else fallback();
+    box.value = url;
+    box.hidden = false;
+    box.focus();
+    box.select();
+    clearTimeout(timer);
+    timer = setTimeout(function () { box.hidden = true; }, 6000);
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.share) {
+      navigator.share({ title: document.querySelector("h1").textContent, url: url }).catch(function (e) {
+        if (!e || e.name !== "AbortError") copyAndShow();
+      });
+    } else {
+      copyAndShow();
+    }
+  });
+  document.addEventListener("click", function (e) {
+    if (!box.hidden && e.target !== box && e.target !== btn) box.hidden = true;
   });
 })();</script>
 </body>

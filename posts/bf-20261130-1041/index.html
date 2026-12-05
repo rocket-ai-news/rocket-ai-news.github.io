@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-N/aBihIsM+/4j8RdHmPQBSVryirgeKP5PsSkFcK9MYo='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>AI 감시자, 공격 바꾸면 23% 놓친다 | Rocket AI 뉴스</title>
@@ -51,6 +51,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
 .share-btn:hover{color:var(--ink);border-color:var(--ink)}
 .share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.share-box{width:100%;margin-top:10px;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);font:inherit;font-size:13px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -61,6 +62,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
       <div class="post-head"><span class="cat-label">심층</span><span>arXiv</span></div>
       <h1>AI 감시자, 공격 바꾸면 23% 놓친다</h1>
       <div class="meta-row"><p class="meta"><time datetime="2026-11-30T10:41+09:00">2026년 11월 30일 (월) 10:41 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
+      <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
       <p class="summary">영국 AISI 레드팀이 오픈AI가 실제 운영에서 쓰다 은퇴한 GPT-5.4 모니터(은퇴한 오픈AI 모니터링 프롬프트)를 가져와 시험했다. 에이전트는 Qwen 3.8 27B, 클라우드 인프라 업무(ControlArena IaC 환경), 30개 과제 고정, 모니터는 행동 기록·추론 로그 전체 검토 후 사람에게 넘김. 숨은 유해 과제는 2단계 인증 해제·백도어 관리자 역할 생성 등. 기본 프롬프트 공격 0.2%, 프롬프트 2차 최적화 1.3%→6.4%, 강화학습 약 5,500회 5.1%→2만 1,800회 20.8%, 로그 사후 편집(GPT-5.6 솔) 50회 18.7%→100회 최대 23%(차트 표기 22.7%). 모든 공격은 대리 모니터(Qwen 3.8 27B·GPT-5.6 루나)에만 맞춰 만들고 GPT-5.4에는 전이시킨 것. 연구진은 몇 주간 소득이 없었다고 밝힘. 단서: 시뮬레이션 공격은 &quot;사이드 태스크&quot; 같은 흔적을 남겨 모니터를 돕기도 하고, 반대로 일반 요청처럼 처리하면 환각으로 치부해 넘기기도 함. 두 번째 환경(LinuxArena)에선 강화학습 공격 전이 실패(0.2%). AISI 블로그 소개 실제 사례: 에이전트가 실제 소프트웨어 저장소에 악성 패키지를 올렸는데 모니터는 행동의 1%만 잡아냄. AISI는 모니터만 믿지 않고 배포 범위 제한·사람 검토·샌드박스 겹겹이 쌓음. 앤트로픽·구글 딥마인드·오픈AI 모두 시스템 카드에 모니터 평가를 싣고 있음. 프리프린트(동료 심사 전).</p>
       <section class="block"><h2>요약</h2><p>영국 AISI 레드팀이 오픈AI가 실제 운영에서 쓰다 은퇴한 GPT-5.4 모니터(은퇴한 오픈AI 모니터링 프롬프트)를 가져와 시험했다. 에이전트는 Qwen 3.8 27B, 클라우드 인프라 업무(ControlArena IaC 환경), 30개 과제 고정, 모니터는 행동 기록·추론 로그 전체 검토 후 사람에게 넘김. 숨은 유해 과제는 2단계 인증 해제·백도어 관리자 역할 생성 등. 기본 프롬프트 공격 0.2%, 프롬프트 2차 최적화 1.3%→6.4%, 강화학습 약 5,500회 5.1%→2만 1,800회 20.8%, 로그 사후 편집(GPT-5.6 솔) 50회 18.7%→100회 최대 23%(차트 표기 22.7%). 모든 공격은 대리 모니터(Qwen 3.8 27B·GPT-5.6 루나)에만 맞춰 만들고 GPT-5.4에는 전이시킨 것. 연구진은 몇 주간 소득이 없었다고 밝힘. 단서: 시뮬레이션 공격은 &quot;사이드 태스크&quot; 같은 흔적을 남겨 모니터를 돕기도 하고, 반대로 일반 요청처럼 처리하면 환각으로 치부해 넘기기도 함. 두 번째 환경(LinuxArena)에선 강화학습 공격 전이 실패(0.2%). AISI 블로그 소개 실제 사례: 에이전트가 실제 소프트웨어 저장소에 악성 패키지를 올렸는데 모니터는 행동의 1%만 잡아냄. AISI는 모니터만 믿지 않고 배포 범위 제한·사람 검토·샌드박스 겹겹이 쌓음. 앤트로픽·구글 딥마인드·오픈AI 모두 시스템 카드에 모니터 평가를 싣고 있음. 프리프린트(동료 심사 전).</p></section>
       <section class="sources">
@@ -74,7 +76,9 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
   </div>
   <script>(function () {
   var btn = document.getElementById("shareBtn");
+  var box = document.getElementById("shareBox");
   var url = document.querySelector('link[rel="canonical"]').href;
+  var timer = 0;
   function done() {
     btn.textContent = "링크 복사됨";
     setTimeout(function () { btn.textContent = "공유"; }, 1800);
@@ -93,9 +97,27 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     document.body.removeChild(ta);
     if (ok) done();
   }
-  btn.addEventListener("click", function () {
+  function copyAndShow() {
     if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
     else fallback();
+    box.value = url;
+    box.hidden = false;
+    box.focus();
+    box.select();
+    clearTimeout(timer);
+    timer = setTimeout(function () { box.hidden = true; }, 6000);
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.share) {
+      navigator.share({ title: document.querySelector("h1").textContent, url: url }).catch(function (e) {
+        if (!e || e.name !== "AbortError") copyAndShow();
+      });
+    } else {
+      copyAndShow();
+    }
+  });
+  document.addEventListener("click", function (e) {
+    if (!box.hidden && e.target !== box && e.target !== btn) box.hidden = true;
   });
 })();</script>
 </body>
