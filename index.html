@@ -121,8 +121,6 @@
         font-size: 12px; color: var(--muted);
       }
       .header-controls { display: flex; align-items: center; gap: 20px; }
-      .cat-stats { flex: 1 1 auto; min-width: 0; margin: 0 20px 0 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
-      .cat-stats strong { color: var(--ink); font-weight: 700; }
       .seg { display: inline-flex; align-items: center; }
       .seg button {
         position: relative; min-height: 30px; padding: 0 8px; border: 0; background: transparent;
@@ -242,7 +240,6 @@
         text-align: left; color: var(--ink-2); font-size: 14px; font-weight: 500;
       }
       .cat-list li:last-child .cat-btn { border-bottom: 0; }
-      .cat-btn .n { color: var(--muted); font-size: 12.5px; font-weight: 500; font-variant-numeric: tabular-nums; }
       .cat-btn:hover { color: var(--ink); }
       .cat-btn[aria-pressed="true"] { color: var(--ink); font-weight: 700; }
       .cat-btn[aria-pressed="true"] .label { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
@@ -266,11 +263,10 @@
       /* category tabs (narrow screens; the rail lists categories on wide screens) */
       .filters {
         display: none; gap: 18px; margin-top: 10px; padding: 0;
-        overflow-x: auto; scrollbar-width: none; border-bottom: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
       }
-      .filters::-webkit-scrollbar { display: none; }
       .chip {
-        flex: 0 0 auto; min-height: 36px; padding: 0;
+        flex: 0 1 auto; min-width: 0; min-height: 36px; padding: 0;
         border: 0; border-bottom: 2px solid transparent; background: transparent;
         color: var(--muted); font-size: 13px; font-weight: 500; letter-spacing: -0.01em; white-space: nowrap;
       }
@@ -285,7 +281,6 @@
       }
       #archiveList > .day-section:first-child .day-head { margin-top: 28px; }
       .day-head h3 { font-size: 15px; font-weight: 700; letter-spacing: -0.015em; margin: 0; }
-      .day-head .day-count { color: var(--muted); font-size: 12.5px; font-weight: 500; white-space: nowrap; font-variant-numeric: tabular-nums; }
 
       /* story rows */
       .post-list { list-style: none; margin: 0; padding: 0; }
@@ -422,7 +417,6 @@
       @media (max-width: 600px) {
         .wrap { padding: 0 18px 48px; }
         .topbar { min-height: 32px; flex-wrap: wrap; }
-        .cat-stats { order: 1; flex: 1 1 100%; margin: 0; padding: 2px 0 6px; white-space: normal; font-size: 11.5px; line-height: 1.5; }
         .header-controls { flex: 1 1 100%; justify-content: space-between; gap: 12px; }
         .seg button { min-height: 30px; padding: 0 7px; font-size: 11.5px; }
         .nameplate { padding: 12px 0 10px; }
@@ -457,7 +451,6 @@
     <div class="wrap">
       <header class="masthead">
         <div class="topbar">
-          <p class="cat-stats" id="catStats"></p>
           <div class="header-controls">
             <div class="seg" role="group" aria-label="Language">
               <button type="button" id="langKo" aria-pressed="true" lang="ko">한국어</button>
@@ -571,9 +564,6 @@
       ko: {
         siteTitle: "Rocket AI 뉴스 🚀", tagline: "AI 정보를 로켓배송으로 전해요",
         month: "2026년 12월", day: "12월 2일 수요일", footerDate: "2026년 12월 2일",
-        countAll: function (n) { return "총 " + n + "건"; },
-        countCat: function (n, c) { return "총 " + n + "건 · " + c; },
-        dayCount: function (n) { return n + "건"; },
         empty: "해당 구분의 글이 없습니다.", back: "← 목록으로",
         itemsHead: "주요 항목", bodyHead: "전문", sourcesHead: "원문 출처",
         prev: "← 이전 글", next: "다음 글 →", all: "전체",
@@ -588,12 +578,9 @@
         noTime: "시각 미기록", allDates: "전체 날짜", allDatesBtn: "전체 날짜 보기",
         search: "검색", searchPh: "헤드라인·본문 검색 (전체 날짜)", clear: "지우기",
         searchTitle: function (q) { return "‘" + q + "’ 검색 결과"; },
-        searchCount: function (n) { return "전체 날짜에서 " + n + "건"; },
         searchEmpty: "검색 결과가 없습니다.", emptyFiltered: "해당 조건의 글이 없습니다.",
         updated: function (s) { return "최종 업데이트 <strong>" + s + "</strong>"; },
-        stats: function (n, a, b) { return "기사 <strong>" + n + "</strong>건 · " + a + " – " + b; },
-        catStatsTotal: function (n) { return "전체 <strong>" + n + "</strong>건"; },
-        catStatsLabel: "기사 통계",
+        stats: function (a, b) { return a + " ~ " + b; },
         railDate: "날짜", railCats: "구분", railSameDay: "같은 날 기사",
         calNote: function (n) { return "기사가 있는 날 " + n + "일"; },
         koOnly: "", skip: "본문으로 건너뛰기"
@@ -601,9 +588,6 @@
       en: {
         siteTitle: "Rocket AI News 🚀", tagline: "AI news, delivered at rocket speed",
         month: "December 2026", day: "Wednesday, December 2", footerDate: "December 2, 2026",
-        countAll: function (n) { return n + " stories"; },
-        countCat: function (n, c) { return n + " stories · " + c; },
-        dayCount: function (n) { return n + (n === 1 ? " story" : " stories"); },
         empty: "No stories in this category.", back: "← All stories",
         itemsHead: "In this story", bodyHead: "Full text", sourcesHead: "Sources",
         prev: "← Previous", next: "Next →", all: "All",
@@ -618,12 +602,9 @@
         noTime: "Time n/a", allDates: "All dates", allDatesBtn: "View all dates",
         search: "Search", searchPh: "Search headlines and text (all dates)", clear: "Clear",
         searchTitle: function (q) { return "Results for “" + q + "”"; },
-        searchCount: function (n) { return n + " stories across all dates"; },
         searchEmpty: "No matching stories.", emptyFiltered: "No stories match this view.",
         updated: function (s) { return "Last updated <strong>" + s + "</strong>"; },
-        stats: function (n, a, b) { return "<strong>" + n + "</strong> stories · " + a + " – " + b; },
-        catStatsTotal: function (n) { return "<strong>" + n + "</strong> total"; },
-        catStatsLabel: "Story stats",
+        stats: function (a, b) { return a + " to " + b; },
         railDate: "Date", railCats: "Sections", railSameDay: "Same day",
         calNote: function (n) { return n + " days with stories"; },
         koOnly: "Korean only", skip: "Skip to content"
@@ -639,6 +620,18 @@
       top5:     { ko: "주간 TOP 5", en: "Weekly Top 5" },
       tool:     { ko: "도구 소개", en: "Tool Pick" }
     };
+
+    /* 상단 탭 4개. cats에 든 cat만 해당 탭에 보이고, 국내 소식·도구 소개는 전체 탭에서만 보인다. */
+    var TABS = {
+      all:      { ko: "전체", en: "All", cats: null },
+      breaking: { ko: "속보", en: "Breaking", cats: ["breaking", "justin"] },
+      roundup:  { ko: "요약", en: "Roundup", cats: ["daily", "top5"] },
+      deep:     { ko: "심층", en: "Deep Dive", cats: ["deep"] }
+    };
+    function matchesFilter(p) {
+      var cats = TABS[activeFilter].cats;
+      return !cats || cats.indexOf(p.cat) >= 0;
+    }
 
     var POSTS = [
     {
@@ -2386,11 +2379,6 @@
       _dates = out;
       return out.slice();
     }
-    function countOn(ds) {
-      var n = 0;
-      POSTS.forEach(function (p) { if (postDate(p) === ds) n++; });
-      return n;
-    }
     function fmtDayHeading(ds) {
       var p = parseD(ds), ui = UI[lang];
       return lang === "ko" ? p.y + "년 " + p.m + "월 " + p.d + "일 " + ui.weekdays[p.wd] : ui.weekdays[p.wd] + ", " + MONTHS_EN[p.m - 1] + " " + p.d + ", " + p.y;
@@ -2421,19 +2409,11 @@
     function koOnlyTag(p) {
       return lang === "en" && p.koOnly ? '<span class="ko-only">' + esc(UI.en.koOnly) + "</span>" : "";
     }
-    function catCount(k) {
-      if (k === "all") return POSTS.length;
-      var n = 0;
-      POSTS.forEach(function (p) { if (p.cat === k) n++; });
-      return n;
-    }
-
-    /* Category filters: tabs (narrow screens) and rail list with counts (wide screens) stay in sync. */
+    /* Category filters: tabs (narrow screens) and rail list (wide screens) stay in sync. */
     function buildFilters() {
       filtersEl.innerHTML = "";
       catListEl.innerHTML = "";
-      var defs = [{ key: "all", label: UI[lang].all }];
-      Object.keys(CATS).forEach(function (k) { defs.push({ key: k, label: CATS[k][lang] }); });
+      var defs = Object.keys(TABS).map(function (k) { return { key: k, label: TABS[k][lang] }; });
       defs.forEach(function (f) {
         var pressed = f.key === activeFilter ? "true" : "false";
         var b = document.createElement("button");
@@ -2451,7 +2431,7 @@
         rb.className = "cat-btn";
         rb.setAttribute("data-key", f.key);
         rb.setAttribute("aria-pressed", pressed);
-        rb.innerHTML = '<span class="label">' + esc(f.label) + '</span><span class="n">' + catCount(f.key) + "</span>";
+        rb.innerHTML = '<span class="label">' + esc(f.label) + "</span>";
         rb.addEventListener("click", function () { setFilter(f.key); });
         li.appendChild(rb);
         catListEl.appendChild(li);
@@ -2468,27 +2448,6 @@
     function pad2(n) { return (n < 10 ? "0" : "") + n; }
     function dsOf(y, m, d) { return y + "-" + pad2(m) + "-" + pad2(d); }
 
-    /* 탑바 통계 줄: POSTS의 cat 값 기준으로 전체·구분별 건수를 매번 계산한다. CATS에 없는 cat도 키 그대로 표시. */
-    function catCounts() {
-      var counts = {};
-      POSTS.forEach(function (p) { counts[p.cat] = (counts[p.cat] || 0) + 1; });
-      return counts;
-    }
-    function buildCatStats() {
-      var ui = UI[lang];
-      var counts = catCounts();
-      var keys = Object.keys(CATS).filter(function (k) { return counts[k]; });
-      Object.keys(counts).forEach(function (k) { if (!CATS[k]) keys.push(k); });
-      var parts = [ui.catStatsTotal(POSTS.length)];
-      keys.forEach(function (k) {
-        var label = CATS[k] ? CATS[k][lang] : String(k);
-        parts.push(esc(label) + " <strong>" + counts[k] + "</strong>");
-      });
-      var el = $("catStats");
-      el.innerHTML = parts.join(" · ");
-      el.title = ui.catStatsLabel + ": " + el.textContent;
-    }
-
     /* 마스트헤드 메타: 기사 수와 기간, 날짜 버튼, 검색 라벨, 푸터의 최종 업데이트. 달력도 함께 갱신한다. */
     function buildMeta() {
       var ui = UI[lang];
@@ -2497,8 +2456,7 @@
       var shown = activeDate || latest;
       var latestTime = "";
       POSTS.forEach(function (p) { if (postDate(p) === latest && p.time && p.time > latestTime) latestTime = p.time; });
-      buildCatStats();
-      $("stats").innerHTML = ui.stats(POSTS.length, esc(fmtMonthDay(dates[dates.length - 1] || latest)), esc(fmtMonthDay(latest)));
+      $("stats").innerHTML = ui.stats(esc(fmtMonthDay(dates[dates.length - 1] || latest)), esc(fmtMonthDay(latest)));
       todayDateEl.textContent = activeDate ? fmtDayFull(shown) : ui.allDates;
       todayBtn.setAttribute("aria-label", ui.dateNav + ": " + (activeDate ? fmtDayFull(shown) : ui.allDates));
       calPop.setAttribute("aria-label", ui.calLabel);
@@ -2539,7 +2497,7 @@
         ds = dsOf(y, m, d);
         if (dates.indexOf(ds) >= 0) {
           html += '<button type="button" class="cal-day' + (ds === activeDate ? " sel" : "") + (ds === dates[0] ? " today" : "") + '" data-date="' + ds + '"' +
-            (ds === activeDate ? ' aria-current="date"' : "") + ' aria-label="' + esc(fmtDateLong(ds) + " · " + ui.dayCount(countOn(ds))) + '">' + d + "</button>";
+            (ds === activeDate ? ' aria-current="date"' : "") + ' aria-label="' + esc(fmtDateLong(ds)) + '">' + d + "</button>";
         } else {
           html += '<button type="button" class="cal-day" disabled tabindex="-1">' + d + "</button>";
         }
@@ -2655,7 +2613,7 @@
       var shownCount = 0;
       shownDates.forEach(function (ds) {
         var dayPosts = POSTS.filter(function (p) {
-          return postDate(p) === ds && (activeFilter === "all" || p.cat === activeFilter) && matchesSearch(p);
+          return postDate(p) === ds && matchesFilter(p) && matchesSearch(p);
         });
         if (!dayPosts.length) return;
         var sec = document.createElement("section");
@@ -2663,7 +2621,7 @@
         sec.id = "day-" + ds;
         var head = document.createElement("div");
         head.className = "day-head";
-        head.innerHTML = "<h3>" + esc(fmtDayHeading(ds)) + '</h3><span class="day-count">' + esc(ui.dayCount(dayPosts.length)) + "</span>";
+        head.innerHTML = "<h3>" + esc(fmtDayHeading(ds)) + "</h3>";
         sec.appendChild(head);
         var ul = document.createElement("ul");
         ul.className = "post-list";
@@ -2672,8 +2630,7 @@
         sec.appendChild(ul);
         archiveList.appendChild(sec);
       });
-      var base = activeFilter === "all" ? ui.countAll(shownCount) : ui.countCat(shownCount, CATS[activeFilter][lang]);
-      countLine.textContent = searching ? ui.searchCount(shownCount) + (activeFilter === "all" ? "" : " · " + CATS[activeFilter][lang]) : base;
+      countLine.textContent = activeFilter === "all" ? "" : TABS[activeFilter][lang];
       emptyMsg.textContent = searching ? ui.searchEmpty : (activeDate ? ui.emptyFiltered : ui.empty);
       emptyMsg.hidden = shownCount > 0;
     }
