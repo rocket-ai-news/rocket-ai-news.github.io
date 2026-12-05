@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "crypto-flaws-1206", cat: "justin", time: "03:23", date: "2026-12-06",
+      ko: {
+        title: `오픈AI·앤트로픽, 인터넷 암호 약점 발견 공식 확인`,
+        summary: `오픈AI와 앤트로픽 연구진이 미공개 모델을 테스트하다가 따로따로 인터넷 암호의 수학적 약점을 발견했다고 공동 성명으로 확인했다. 미 정부는 12월 2일 발표에서 이 발견을 언급했고, 양사는 양자내성 암호로의 전환을 2027년 상반기로 앞당기기로 했다. NIST 양자내성 표준에는 영향이 없고 당장 대중에게 위협이 되진 않는다고 밝혔다.`,
+        source: `Anthropic·OpenAI 공동 성명`,
+        blocks: [
+          { label: `대표글`, text: `오픈AI·앤트로픽, 인터넷 암호 약점 발견 공식 확인\n\n미공개 모델을 테스트하던 두 회사 연구진이 따로따로 인터넷을 지키는 암호의 수학적 약점을 찾았습니다.\n미 정부는 12월 2일 발표에서 이 발견을 언급했고, 양사는 양자내성 암호로의 전환을 2027년 상반기로 앞당기기로 했습니다.\n다만 NIST 양자내성 표준에는 영향이 없고, 당장 대중에게 위협이 되진 않는다고 밝혔습니다.\n\n출처: Anthropic·OpenAI 공동 성명\n\nAI가 암호를 깰 수 있다는 경고, 이제 두 거대 랩이 직접 확인했습니다.\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `무슨 일이 있었는지부터 정리하면 이렇습니다.\n두 회사 연구진은 각각 미공개 모델의 암호 능력을 테스트하다가 인터넷 암호의 수학적 약점을 발견했습니다.\n약점 자체는 원래부터 존재하던 것이라, AI가 새로 만든 구멍이 아니라는 게 양사의 설명입니다.\n발견 직후 미 정부에 보고했고, NSA는 12월 2일 발표에서 이 발견을 언급했습니다.\n다만 발견 방법과 정확한 시점은 공개하지 않고, 접근도 제한했다고 밝혔습니다.` },
+          { label: `상세 댓글 2`, text: `왜 중요한지, 그리고 앞으로는 어떻게 되는지 짚어보겠습니다.\n정부는 이미 양자내성 암호로의 전환을 서두르라고 촉구했고, 크롬은 2027년 3월 15일 이후 P-256 인증서 사이트에 경고를 띄우기로 했습니다.\n양사는 자체 시스템 전환을 당초 수년 뒤에서 2027년 상반기로 앞당기고, 핵심 시스템은 더 일찍 마친다고 밝혔습니다.\n양사는 "미국 랩만 연구하는 게 아니다"라며, 다른 연구실도 같은 발견을 할 수 있다고 경고했습니다.\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.anthropic.com/news/joint-statement-cryptography` }
+        ],
+        sources: [ { label: `Anthropic · 오픈AI·앤트로픽 암호 공동 성명`, url: `https://www.anthropic.com/news/joint-statement-cryptography` } ]
+      },
+      en: {
+        title: `OpenAI, Anthropic confirm internet cryptography flaws`,
+        summary: `OpenAI and Anthropic confirmed in a joint statement that their researchers separately found mathematical weaknesses in internet cryptography while testing unreleased models. The US government cited the findings on December 2, and both companies will switch to post-quantum cryptography by the first half of 2027. The findings do not affect NIST's post-quantum standards and pose no immediate threat to the public.`,
+        source: `Anthropic and OpenAI joint statement`,
+        blocks: [
+          { label: `Main post`, text: `OpenAI, Anthropic confirm internet cryptography flaws\n\nBoth labs found mathematical flaws in internet cryptography while testing unreleased models.\nThe US cited the findings on December 2. Both will switch to post-quantum cryptography by the first half of 2027.\nNo effect on NIST's post-quantum standards, no immediate threat to the public.\n\nSource: Anthropic and OpenAI joint statement\n\nThe encryption warning is confirmed by the two biggest labs.\nFull breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `Here is what happened.\nEach company's researchers were testing unreleased models' cryptographic abilities when they separately found the weaknesses.\nThe flaws are in the underlying math and have always existed. AI did not create a new hole, the companies said.\nThey reported the findings to the US government right away, and the NSA referred to them in its December 2 announcement.\nThey are not publishing their methods or exact timelines, and access to the findings is restricted.` },
+          { label: `Detail 2`, text: `Why it matters, and what comes next.\nThe government has already urged a faster move to post-quantum cryptography, and Chrome will warn on P-256 certificate sites from March 15, 2027.\nBoth companies are bringing their own migration forward from several years out to the first half of 2027, with critical systems finishing earlier.\n"American labs are not the only research labs," they warned, saying others could make the same discoveries.\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.anthropic.com/news/joint-statement-cryptography` }
+        ],
+        sources: [ { label: `Anthropic · Joint statement on recent advances in cryptography`, url: `https://www.anthropic.com/news/joint-statement-cryptography` } ]
+      }
+    },
+    {
       id: "tsmc-100b-flipflop-1205", cat: "justin", time: "20:09", date: "2026-12-05",
       ko: {
         title: `TSMC, 1천억 달러 추가 발표 하루 만에 번복`,
