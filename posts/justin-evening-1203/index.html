@@ -20,58 +20,96 @@
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" integrity="sha384-2nNKoOPayicGa+aRguOQuiZP+RqQ4G3jalfDeOgftkKD7zBM2gJXTwcFqCZltdv0" crossorigin="anonymous" />
   <style>
-:root{--bg:#fbfbf9;--ink:#15171a;--ink-2:#464a51;--muted:#6f747c;--faint:#b4b8be;--line:#e4e3df;--line-strong:#15171a;--accent:#b3261e;--font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif}
+:root{--bg:#fbfbf9;--ink:#15171a;--ink-2:#464a51;--muted:#6f747c;--faint:#b4b8be;--line:#e4e3df;--line-strong:#15171a;--accent:#b3261e;--page:1160px;--measure:700px;--font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif}
 @media (prefers-color-scheme:dark){:root{--bg:#121315;--ink:#ecebe8;--ink-2:#b8bbc0;--muted:#8f949b;--faint:#565a60;--line:#2a2c30;--line-strong:#ecebe8;--accent:#ff8b7e}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;background:var(--bg)}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
-.wrap{max-width:740px;margin:0 auto;padding:0 20px 64px}
-.top{padding:22px 0 14px;border-bottom:3px solid var(--line-strong)}
-.top a{color:var(--ink);font-size:20px;font-weight:800;letter-spacing:-.03em;text-decoration:none}
-.post-head{margin:24px 0 10px;font-size:12.5px;color:var(--muted)}
-.post-head>*+*::before{content:"·";margin:0 7px;color:var(--faint)}
-.cat-label{font-size:12px;font-weight:700;color:var(--ink)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;letter-spacing:-.005em;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+button{font:inherit;color:inherit;cursor:pointer}
+::selection{background:var(--ink);color:var(--bg)}
+[hidden]{display:none!important}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:var(--page);margin:0 auto;padding:0 40px 64px}
+.masthead{border-bottom:3px solid var(--line-strong)}
+.nameplate{padding:30px 0 20px;text-align:center}
+.site-name{margin:0;font-size:52px;font-weight:800;line-height:1.02;letter-spacing:-.05em;word-break:keep-all;overflow-wrap:anywhere}
+.site-name a{color:inherit;text-decoration:none}
+.tagline{margin:8px 0 0;color:var(--ink-2);font-size:15px;letter-spacing:-.01em}
+.back-btn{display:flex;align-items:center;width:fit-content;min-height:40px;padding:0;margin-top:24px;color:var(--muted);font-size:13px;font-weight:500;text-decoration:none}
+.back-btn:hover{color:var(--ink)}
+article,.home{max-width:var(--measure)}
+.detail-head{padding:18px 0 20px;border-bottom:1px solid var(--line-strong)}
+.post-head{display:block;margin-bottom:14px;line-height:1.5}
+.post-head>*+*::before{content:"·";margin:0 7px;color:var(--faint);font-weight:400}
+.cat-label{font-size:12px;font-weight:700;letter-spacing:.01em;color:var(--ink);white-space:nowrap}
 .cat-label.breaking{color:var(--accent)}
-h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0 0 12px;word-break:keep-all;overflow-wrap:anywhere}
-.meta{color:var(--muted);font-size:13px;margin:0;font-variant-numeric:tabular-nums}
-.summary{margin:16px 0 0;padding:0 0 20px;border-bottom:1px solid var(--line-strong);font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
-.block{padding:16px 0 18px;border-top:1px solid var(--line)}
-.summary+.block{border-top:0}
-.block h2{font-size:15px;font-weight:700;letter-spacing:-.015em;margin:0 0 8px}
-.block p{margin:0;white-space:pre-line;font-size:17px;line-height:1.85;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:anywhere}
-.sources{margin-top:24px}
-.sources h2{font-size:12px;font-weight:700;letter-spacing:.04em;margin:0;padding-bottom:10px;border-bottom:1px solid var(--line-strong)}
-.sources ul{list-style:none;margin:0;padding:4px 0 0}
-.sources li{padding:6px 0}
-.sources a{color:var(--ink);font-size:15px;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:5px}
-.sources a:hover{color:var(--accent)}
-.home{margin-top:40px;padding-top:16px;border-top:3px solid var(--line-strong);font-size:14px}
-.home a{color:var(--ink);font-weight:600}
-.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.post-source,.post-origin{font-size:12.5px;color:var(--muted)}
+h1{font-size:40px;font-weight:700;letter-spacing:-.042em;line-height:1.28;margin:0 0 18px;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+.detail-meta{color:var(--muted);font-size:13px;margin:0;font-variant-numeric:tabular-nums}
+.detail-meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font-size:12.5px;font-weight:500;white-space:nowrap}
 .share-btn:hover{color:var(--ink);border-color:var(--ink)}
-.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .share-box{width:100%;margin-top:10px;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);font:inherit;font-size:13px}
-@media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
+.detail-summary{margin:16px 0 0;font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.section{margin-top:32px}
+.detail-head+.section{margin-top:20px}
+.section.body-sec{margin-top:0}
+.detail-head+.body-sec>.body-block:first-child{border-top:0}
+.section>h2{font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--ink);margin:0;padding-bottom:10px}
+.body-block{padding:20px 0 22px;border-top:1px solid var(--line)}
+.section>h2+.body-block{border-top:0}
+.body-block .blk-label{font-size:14px;font-weight:700;color:var(--ink);letter-spacing:-.015em;margin:0 0 8px;line-height:1.6}
+.body-block p{margin:0;white-space:pre-line;font-size:17px;line-height:1.85;letter-spacing:-.012em;color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
+.items-list{margin:0;padding:0;list-style:none}
+.items-list li{margin:0;padding:14px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.75;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.items-list li:first-child{border-top:0;padding-top:0}
+.items-list li:last-child{padding-bottom:0}
+.items-list li strong{color:var(--ink);font-weight:700}
+.links-list{display:flex;flex-direction:column;padding-top:8px}
+.ext-link{display:inline-flex;align-items:center;width:fit-content;max-width:100%;min-height:40px;padding:4px 0;color:var(--ink);font-size:15px;font-weight:500;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--faint);text-decoration-thickness:1px;text-underline-offset:5px}
+.ext-link:hover{color:var(--accent);text-decoration-color:currentColor}
+.home{margin:56px 0 0;padding-top:18px;border-top:3px solid var(--line-strong);font-size:13px}
+.home a{color:var(--muted);font-weight:500;text-decoration:none}
+.home a:hover{color:var(--ink)}
+@media (max-width:1000px){.wrap{padding:0 28px 56px}.nameplate{padding:24px 0 16px}.site-name{font-size:42px}}
+@media (max-width:600px){.wrap{padding:0 18px 48px}.nameplate{padding:12px 0 10px}.site-name{font-size:26px;line-height:1.15;letter-spacing:-.04em}.tagline{font-size:12.5px;margin-top:2px;line-height:1.4}h1{font-size:28px}.detail-summary{font-size:16.5px}.body-block p{font-size:16.5px;line-height:1.8}.items-list li{font-size:15.5px}}
   </style>
 </head>
 <body>
   <div class="wrap">
-    <header class="top"><a href="../../">Rocket AI 뉴스 🚀</a></header>
+    <header class="masthead">
+      <div class="nameplate">
+        <p class="site-name"><a href="../../">Rocket AI 뉴스 🚀</a></p>
+        <p class="tagline">AI 정보를 로켓배송으로 전해요</p>
+      </div>
+    </header>
+    <a class="back-btn" href="../../">← 목록으로</a>
     <article>
-      <div class="post-head"><span class="cat-label breaking">속보</span><span>Ai2 · VentureBeat</span></div>
-      <h1>오픈 웹 에이전트가 클로드를 넘었다</h1>
-      <div class="meta-row"><p class="meta"><time datetime="2026-12-03T20:19+09:00">2026년 12월 3일 (목) 20:19 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
-      <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
-      <p class="summary">Ai2가 공개한 오픈 시각 웹 에이전트 MolmoWeb 2가 온라인 마인드투웹 75.3%로 클로드 오퍼스 4.6을 앞섰다. 커널의 6천만 달러 시리즈B, 아마존 디스커버리 랩스 최대 1억 달러, 구글 검색 즐겨찾기 통합까지 4건을 묶었다.</p>
-      <section class="block"><p>📌 방금 들어온 소식
+      <div class="detail-head">
+        <div class="post-head"><span class="cat-label breaking">속보</span><span class="post-source">Ai2 · VentureBeat</span></div>
+        <h1>오픈 웹 에이전트가 클로드를 넘었다</h1>
+        <div class="detail-meta-row"><p class="detail-meta"><time datetime="2026-12-03T20:19+09:00">2026년 12월 3일 20:19 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
+        <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
+        <p class="detail-summary">Ai2가 공개한 오픈 시각 웹 에이전트 MolmoWeb 2가 온라인 마인드투웹 75.3%로 클로드 오퍼스 4.6을 앞섰다. 커널의 6천만 달러 시리즈B, 아마존 디스커버리 랩스 최대 1억 달러, 구글 검색 즐겨찾기 통합까지 4건을 묶었다.</p>
+      </div>
+      <section class="section">
+        <h2>주요 항목</h2>
+        <div class="body-block"><ul class="items-list">
+            <li><strong>Ai2 몰모웹 2 공개, 클로드 제치고 웹 업무 75.3%</strong> · Qwen3.5 기반 오픈 시각 웹 에이전트 4B·9B·27B. 27B 온라인 마인드투웹 75.3%, 클로드 오퍼스 4.6 65.8%·GLM-5.3-플래시 70.7% 상회. 강화학습 64.8%→75.3%, 오디세이 완벽 수행 46.0% vs 클로드 44.5%, 가중치·데이터·코드 전부 공개. (Ai2 블로그)</li>
+            <li><strong>커널, 에이전트용 브라우저에 6천만 달러 유치</strong> · 라이트스피드 주도 시리즈B, 기업가치 6억 달러·누적 8천2백만 달러. 4천 개 회사가 에이전트를 인터넷에 붙이는 데 사용, 에이전트 신원·결제·관측 가능성 확충. (VentureBeat)</li>
+            <li><strong>아마존 디스커버리 랩스, AI 로봇 실험실에 최대 1억 달러</strong> · 라일라 사이언스 AI·로봇 실험실로 신소재 탐색. 첫 과제 데이터센터 냉각·저탄소 연료·포장 코팅·양자 결함, 2027년 하반기부터 다른 기업도 AWS에서 이용. (Amazon 보도자료)</li>
+            <li><strong>구글 검색 즐겨찾기 하나로 통합</strong> · 선호 매체+디스커버 팔로우 하나로, 톱 스토리·AI 오버뷰·AI 모드·디스커버 적용, 즐겨찾은 매체 파란 체크 표시, 서치 콘솔 AI 클릭/CTR 표시 추가. (Tech in Key)</li>
+        </ul></div>
+      </section>
+      <section class="section body-sec">
+          <div class="body-block"><p>📌 방금 들어온 소식
 • Ai2 몰모웹 2 공개, 클로드 제치고 웹 업무 75.3%
 • 커널, 에이전트용 브라우저에 6천만 달러 유치
 • 아마존, AI 로봇 실험실에 최대 1억 달러 투입
 • 구글 검색, 즐겨찾기 하나로 AI 답변까지 연결
 
-왜 오픈 모델이 유료 모델을 이겼는지</p></section>
-      <section class="block"><h2>몰모웹 2 + 커널</h2><p>Ai2가 몰모웹 2를 공개했다
+왜 오픈 모델이 유료 모델을 이겼는지</p></div>
+          <div class="body-block"><h3 class="blk-label">몰모웹 2 + 커널</h3><p>Ai2가 몰모웹 2를 공개했다
 화면을 보고 클릭·입력·스크롤하는 시각 웹 에이전트다
 4B·9B·27B 세 가지 크기로 나왔다
 27B는 온라인 마인드투웹에서 75.3%를 기록했다
@@ -82,8 +120,8 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 커널은 에이전트용 클라우드 브라우저 회사다
 라이트스피드 주도로 시리즈B 6천만 달러를 유치했다
 기업가치는 6억 달러, 누적 투자금은 8천2백만 달러다
-4천 개 회사가 에이전트를 인터넷에 붙이는 데 쓴다</p></section>
-      <section class="block"><h2>아마존 + 구글</h2><p>아마존은 디스커버리 랩스를 새로 열었다
+4천 개 회사가 에이전트를 인터넷에 붙이는 데 쓴다</p></div>
+          <div class="body-block"><h3 class="blk-label">아마존 + 구글</h3><p>아마존은 디스커버리 랩스를 새로 열었다
 라일라 사이언스의 AI·로봇 실험실로 신소재를 찾는다
 최대 1억 달러를 들인다
 데이터센터 냉각·저탄소 연료·포장 코팅·양자 결함이 첫 과제다
@@ -92,15 +130,16 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 구글은 검색 즐겨찾기를 하나로 합쳤다
 선호 매체와 디스커버 팔로우가 하나의 설정이 됐다
 톱 스토리·AI 오버뷰·AI 모드·디스커버에 함께 적용된다
-즐겨찾은 매체에는 파란 체크 표시가 뜬다</p></section>
-      <section class="sources">
+즐겨찾은 매체에는 파란 체크 표시가 뜬다</p></div>
+      </section>
+      <section class="section">
         <h2>원문 출처</h2>
-        <ul>
-          <li><a href="https://huggingface.co/blog/allenai/molmoweb2" rel="noopener noreferrer">Ai2 블로그 · MolmoWeb 2 ↗</a></li>
-          <li><a href="https://venturebeat.com/business/kernel-raises-60m-series-b-led-by-lightspeed-to-build-the-best-infrastructure-layer-for-ai-agents-to-use-the-internet" rel="noopener noreferrer">VentureBeat · KERNEL 시리즈B ↗</a></li>
-          <li><a href="https://press.aboutamazon.com/2026/12/amazon-launches-discovery-labs-to-find-new-materials-faster" rel="noopener noreferrer">Amazon 보도자료 · Discovery Labs ↗</a></li>
-          <li><a href="https://techinkey.com/google-search-favorites-launch-december-2026/" rel="noopener noreferrer">Tech in Key · 구글 검색 즐겨찾기 ↗</a></li>
-        </ul>
+        <div class="links-list">
+          <a class="ext-link" href="https://huggingface.co/blog/allenai/molmoweb2" rel="noopener noreferrer">Ai2 블로그 · MolmoWeb 2 ↗</a>
+          <a class="ext-link" href="https://venturebeat.com/business/kernel-raises-60m-series-b-led-by-lightspeed-to-build-the-best-infrastructure-layer-for-ai-agents-to-use-the-internet" rel="noopener noreferrer">VentureBeat · KERNEL 시리즈B ↗</a>
+          <a class="ext-link" href="https://press.aboutamazon.com/2026/12/amazon-launches-discovery-labs-to-find-new-materials-faster" rel="noopener noreferrer">Amazon 보도자료 · Discovery Labs ↗</a>
+          <a class="ext-link" href="https://techinkey.com/google-search-favorites-launch-december-2026/" rel="noopener noreferrer">Tech in Key · 구글 검색 즐겨찾기 ↗</a>
+        </div>
       </section>
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>

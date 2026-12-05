@@ -20,60 +20,99 @@
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" integrity="sha384-2nNKoOPayicGa+aRguOQuiZP+RqQ4G3jalfDeOgftkKD7zBM2gJXTwcFqCZltdv0" crossorigin="anonymous" />
   <style>
-:root{--bg:#fbfbf9;--ink:#15171a;--ink-2:#464a51;--muted:#6f747c;--faint:#b4b8be;--line:#e4e3df;--line-strong:#15171a;--accent:#b3261e;--font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif}
+:root{--bg:#fbfbf9;--ink:#15171a;--ink-2:#464a51;--muted:#6f747c;--faint:#b4b8be;--line:#e4e3df;--line-strong:#15171a;--accent:#b3261e;--page:1160px;--measure:700px;--font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif}
 @media (prefers-color-scheme:dark){:root{--bg:#121315;--ink:#ecebe8;--ink-2:#b8bbc0;--muted:#8f949b;--faint:#565a60;--line:#2a2c30;--line-strong:#ecebe8;--accent:#ff8b7e}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;background:var(--bg)}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
-.wrap{max-width:740px;margin:0 auto;padding:0 20px 64px}
-.top{padding:22px 0 14px;border-bottom:3px solid var(--line-strong)}
-.top a{color:var(--ink);font-size:20px;font-weight:800;letter-spacing:-.03em;text-decoration:none}
-.post-head{margin:24px 0 10px;font-size:12.5px;color:var(--muted)}
-.post-head>*+*::before{content:"·";margin:0 7px;color:var(--faint)}
-.cat-label{font-size:12px;font-weight:700;color:var(--ink)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;letter-spacing:-.005em;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+button{font:inherit;color:inherit;cursor:pointer}
+::selection{background:var(--ink);color:var(--bg)}
+[hidden]{display:none!important}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:var(--page);margin:0 auto;padding:0 40px 64px}
+.masthead{border-bottom:3px solid var(--line-strong)}
+.nameplate{padding:30px 0 20px;text-align:center}
+.site-name{margin:0;font-size:52px;font-weight:800;line-height:1.02;letter-spacing:-.05em;word-break:keep-all;overflow-wrap:anywhere}
+.site-name a{color:inherit;text-decoration:none}
+.tagline{margin:8px 0 0;color:var(--ink-2);font-size:15px;letter-spacing:-.01em}
+.back-btn{display:flex;align-items:center;width:fit-content;min-height:40px;padding:0;margin-top:24px;color:var(--muted);font-size:13px;font-weight:500;text-decoration:none}
+.back-btn:hover{color:var(--ink)}
+article,.home{max-width:var(--measure)}
+.detail-head{padding:18px 0 20px;border-bottom:1px solid var(--line-strong)}
+.post-head{display:block;margin-bottom:14px;line-height:1.5}
+.post-head>*+*::before{content:"·";margin:0 7px;color:var(--faint);font-weight:400}
+.cat-label{font-size:12px;font-weight:700;letter-spacing:.01em;color:var(--ink);white-space:nowrap}
 .cat-label.breaking{color:var(--accent)}
-h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0 0 12px;word-break:keep-all;overflow-wrap:anywhere}
-.meta{color:var(--muted);font-size:13px;margin:0;font-variant-numeric:tabular-nums}
-.summary{margin:16px 0 0;padding:0 0 20px;border-bottom:1px solid var(--line-strong);font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
-.block{padding:16px 0 18px;border-top:1px solid var(--line)}
-.summary+.block{border-top:0}
-.block h2{font-size:15px;font-weight:700;letter-spacing:-.015em;margin:0 0 8px}
-.block p{margin:0;white-space:pre-line;font-size:17px;line-height:1.85;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:anywhere}
-.sources{margin-top:24px}
-.sources h2{font-size:12px;font-weight:700;letter-spacing:.04em;margin:0;padding-bottom:10px;border-bottom:1px solid var(--line-strong)}
-.sources ul{list-style:none;margin:0;padding:4px 0 0}
-.sources li{padding:6px 0}
-.sources a{color:var(--ink);font-size:15px;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:5px}
-.sources a:hover{color:var(--accent)}
-.home{margin-top:40px;padding-top:16px;border-top:3px solid var(--line-strong);font-size:14px}
-.home a{color:var(--ink);font-weight:600}
-.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.post-source,.post-origin{font-size:12.5px;color:var(--muted)}
+h1{font-size:40px;font-weight:700;letter-spacing:-.042em;line-height:1.28;margin:0 0 18px;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+.detail-meta{color:var(--muted);font-size:13px;margin:0;font-variant-numeric:tabular-nums}
+.detail-meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font-size:12.5px;font-weight:500;white-space:nowrap}
 .share-btn:hover{color:var(--ink);border-color:var(--ink)}
-.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .share-box{width:100%;margin-top:10px;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);font:inherit;font-size:13px}
-@media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
+.detail-summary{margin:16px 0 0;font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.section{margin-top:32px}
+.detail-head+.section{margin-top:20px}
+.section.body-sec{margin-top:0}
+.detail-head+.body-sec>.body-block:first-child{border-top:0}
+.section>h2{font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--ink);margin:0;padding-bottom:10px}
+.body-block{padding:20px 0 22px;border-top:1px solid var(--line)}
+.section>h2+.body-block{border-top:0}
+.body-block .blk-label{font-size:14px;font-weight:700;color:var(--ink);letter-spacing:-.015em;margin:0 0 8px;line-height:1.6}
+.body-block p{margin:0;white-space:pre-line;font-size:17px;line-height:1.85;letter-spacing:-.012em;color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
+.items-list{margin:0;padding:0;list-style:none}
+.items-list li{margin:0;padding:14px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.75;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.items-list li:first-child{border-top:0;padding-top:0}
+.items-list li:last-child{padding-bottom:0}
+.items-list li strong{color:var(--ink);font-weight:700}
+.links-list{display:flex;flex-direction:column;padding-top:8px}
+.ext-link{display:inline-flex;align-items:center;width:fit-content;max-width:100%;min-height:40px;padding:4px 0;color:var(--ink);font-size:15px;font-weight:500;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--faint);text-decoration-thickness:1px;text-underline-offset:5px}
+.ext-link:hover{color:var(--accent);text-decoration-color:currentColor}
+.home{margin:56px 0 0;padding-top:18px;border-top:3px solid var(--line-strong);font-size:13px}
+.home a{color:var(--muted);font-weight:500;text-decoration:none}
+.home a:hover{color:var(--ink)}
+@media (max-width:1000px){.wrap{padding:0 28px 56px}.nameplate{padding:24px 0 16px}.site-name{font-size:42px}}
+@media (max-width:600px){.wrap{padding:0 18px 48px}.nameplate{padding:12px 0 10px}.site-name{font-size:26px;line-height:1.15;letter-spacing:-.04em}.tagline{font-size:12.5px;margin-top:2px;line-height:1.4}h1{font-size:28px}.detail-summary{font-size:16.5px}.body-block p{font-size:16.5px;line-height:1.8}.items-list li{font-size:15.5px}}
   </style>
 </head>
 <body>
   <div class="wrap">
-    <header class="top"><a href="../../">Rocket AI 뉴스 🚀</a></header>
+    <header class="masthead">
+      <div class="nameplate">
+        <p class="site-name"><a href="../../">Rocket AI 뉴스 🚀</a></p>
+        <p class="tagline">AI 정보를 로켓배송으로 전해요</p>
+      </div>
+    </header>
+    <a class="back-btn" href="../../">← 목록으로</a>
     <article>
-      <div class="post-head"><span class="cat-label">국내 소식</span><span>AI타임스</span></div>
-      <h1>AWS가 꼽은 가장 야심찬 고객 5곳, 한국 기업이 들어갔다</h1>
-      <div class="meta-row"><p class="meta"><time datetime="2026-12-04T16:13+09:00">2026년 12월 4일 (금) 16:13 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
-      <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
-      <p class="summary">리얼월드가 AWS 가장 야심찬 고객 5곳에 선정됐다. AWS 리인벤트 2026 기조연설에서 소개됐고, 5곳 가운데 피지컬 AI 기업은 리얼월드가 유일하다. NC AI 사운드 생성 AI의 게임 플랫폼 연동, 딥노이드 뉴립스 논문 3편 채택, 구름의 군 실무자 AI 교육까지 4건을 묶었다.</p>
-      <section class="block"><p>AWS가 꼽은 가장 야심찬 고객 5곳, 한국 기업이 들어갔다\n\n📌 오늘의 국내 AI 소식\n• 리얼월드, AWS 가장 야심찬 고객 5곳 선정\n• NC AI 사운드 생성 AI, 게임 플랫폼에 연동\n• 딥노이드, 뉴립스 논문 3편 채택\n• 구름, 군 실무자 97명에 AI 교육\n\n출처: AI타임스\n\n한국 피지컬 AI, 세계 무대에서 인정받은 이유가 궁금하지 않으세요?\n</p></section>
-      <section class="block"><h2>리얼월드 + NC AI</h2><p>리얼월드가 AWS 가장 야심찬 고객 5곳에 이름을 올렸다.\nAWS 최대 연례 행사 리인벤트 2026 기조연설에서 소개됐다.\n5곳 가운데 피지컬 AI 기업은 리얼월드가 유일하다.\n맷 가먼 AWS CEO가 직접 소개했다.\n기조연설에서는 류중희 대표 인터뷰와 물류 작업 데모도 공개됐다.\nAWS는 리얼월드를 로봇 파운데이션 모델 기업으로 설명했다.\n클라우드에서 로봇 손을 움직이는 제어도 시연했다.\n로봇 카메라 영상을 480km 떨어진 데이터센터로 보내 추론하고 현장 로봇이 물류 작업을 수행했다.\n\nNC AI 사운드 생성 AI 바르코가 게임 플랫폼 버스8에 연동됐다.\n버스8은 텍스트 프롬프트만으로 게임 제작부터 배포까지 돕는다.\n효과음 넣어달라고 하면 AI 에이전트가 바르코를 불러 만든다.\n별도 오디오 제작 도구가 필요 없다.\n바르코는 한 장면의 여러 소리를 트랙별로 나눠 만드는 게 특징이다.\n8일부터 29일까지 크리스마스 게임잼도 온라인으로 열린다.</p></section>
-      <section class="sources">
+      <div class="detail-head">
+        <div class="post-head"><span class="cat-label">국내 소식</span><span class="post-source">AI타임스</span></div>
+        <h1>AWS가 꼽은 가장 야심찬 고객 5곳, 한국 기업이 들어갔다</h1>
+        <div class="detail-meta-row"><p class="detail-meta"><time datetime="2026-12-04T16:13+09:00">2026년 12월 4일 16:13 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
+        <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
+        <p class="detail-summary">리얼월드가 AWS 가장 야심찬 고객 5곳에 선정됐다. AWS 리인벤트 2026 기조연설에서 소개됐고, 5곳 가운데 피지컬 AI 기업은 리얼월드가 유일하다. NC AI 사운드 생성 AI의 게임 플랫폼 연동, 딥노이드 뉴립스 논문 3편 채택, 구름의 군 실무자 AI 교육까지 4건을 묶었다.</p>
+      </div>
+      <section class="section">
+        <h2>주요 항목</h2>
+        <div class="body-block"><ul class="items-list">
+            <li><strong>리얼월드, AWS 가장 야심찬 고객 5곳 선정</strong> · AWS 리인벤트 2026 기조연설에서 맷 가먼 AWS CEO가 소개, 5곳 가운데 피지컬 AI 기업은 유일, 로봇 파운데이션 모델 기업으로 설명, 로봇 카메라 영상을 480km 떨어진 데이터센터로 보내 추론하고 현장 로봇 손이 물류 작업 수행. (AI타임스)</li>
+            <li><strong>NC AI 사운드 생성 AI, 게임 플랫폼에 연동</strong> · 바르코 사운드가 게임 플랫폼 버스8 MCP의 기본 사운드 도구로 연동, 효과음 넣어달라고 하면 AI 에이전트가 바르코를 불러 생성, 별도 오디오 제작 도구 불필요, 12월 8~29일 크리스마스 게임잼. (AI타임스)</li>
+            <li><strong>딥노이드, 뉴립스 논문 3편 채택</strong> · 병리영상 생성 기술 STREAM 스포트라이트 선정, 지난해 1편에서 올해 3편으로, 합성 영상만으로 학습한 모델이 실제 데이터 학습 모델과 대등한 성능, GLINT·가상 염색 SheafStain 함께 채택. (AI타임스)</li>
+            <li><strong>구름, 군 실무자 97명에 AI 교육</strong> · 대부분 코딩 경험이 없었으나 5일 만에 웹서비스 97개 제작, 87개가 군 업무·생활 관련, 바이브 코딩 가능 응답 33.8%에서 94.1%로, AI 활용 자신감 45.6%에서 85.3%로. (AI타임스)</li>
+        </ul></div>
+      </section>
+      <section class="section body-sec">
+          <div class="body-block"><p>AWS가 꼽은 가장 야심찬 고객 5곳, 한국 기업이 들어갔다\n\n📌 오늘의 국내 AI 소식\n• 리얼월드, AWS 가장 야심찬 고객 5곳 선정\n• NC AI 사운드 생성 AI, 게임 플랫폼에 연동\n• 딥노이드, 뉴립스 논문 3편 채택\n• 구름, 군 실무자 97명에 AI 교육\n\n출처: AI타임스\n\n한국 피지컬 AI, 세계 무대에서 인정받은 이유가 궁금하지 않으세요?\n</p></div>
+          <div class="body-block"><h3 class="blk-label">리얼월드 + NC AI</h3><p>리얼월드가 AWS 가장 야심찬 고객 5곳에 이름을 올렸다.\nAWS 최대 연례 행사 리인벤트 2026 기조연설에서 소개됐다.\n5곳 가운데 피지컬 AI 기업은 리얼월드가 유일하다.\n맷 가먼 AWS CEO가 직접 소개했다.\n기조연설에서는 류중희 대표 인터뷰와 물류 작업 데모도 공개됐다.\nAWS는 리얼월드를 로봇 파운데이션 모델 기업으로 설명했다.\n클라우드에서 로봇 손을 움직이는 제어도 시연했다.\n로봇 카메라 영상을 480km 떨어진 데이터센터로 보내 추론하고 현장 로봇이 물류 작업을 수행했다.\n\nNC AI 사운드 생성 AI 바르코가 게임 플랫폼 버스8에 연동됐다.\n버스8은 텍스트 프롬프트만으로 게임 제작부터 배포까지 돕는다.\n효과음 넣어달라고 하면 AI 에이전트가 바르코를 불러 만든다.\n별도 오디오 제작 도구가 필요 없다.\n바르코는 한 장면의 여러 소리를 트랙별로 나눠 만드는 게 특징이다.\n8일부터 29일까지 크리스마스 게임잼도 온라인으로 열린다.</p></div>
+      </section>
+      <section class="section">
         <h2>원문 출처</h2>
-        <ul>
-          <li><a href="https://www.aitimes.com/news/articleView.html?idxno=218095" rel="noopener noreferrer">AI타임스 · 리얼월드 AWS 가장 야심찬 고객 ↗</a></li>
-          <li><a href="https://www.aitimes.com/news/articleView.html?idxno=218101" rel="noopener noreferrer">AI타임스 · NC AI 바르코 버스8 연동 ↗</a></li>
-          <li><a href="https://www.aitimes.com/news/articleView.html?idxno=218103" rel="noopener noreferrer">AI타임스 · 딥노이드 뉴립스 논문 3편 ↗</a></li>
-          <li><a href="https://www.aitimes.com/news/articleView.html?idxno=218093" rel="noopener noreferrer">AI타임스 · 구름 군 실무자 AI 교육 ↗</a></li>
-        </ul>
+        <div class="links-list">
+          <a class="ext-link" href="https://www.aitimes.com/news/articleView.html?idxno=218095" rel="noopener noreferrer">AI타임스 · 리얼월드 AWS 가장 야심찬 고객 ↗</a>
+          <a class="ext-link" href="https://www.aitimes.com/news/articleView.html?idxno=218101" rel="noopener noreferrer">AI타임스 · NC AI 바르코 버스8 연동 ↗</a>
+          <a class="ext-link" href="https://www.aitimes.com/news/articleView.html?idxno=218103" rel="noopener noreferrer">AI타임스 · 딥노이드 뉴립스 논문 3편 ↗</a>
+          <a class="ext-link" href="https://www.aitimes.com/news/articleView.html?idxno=218093" rel="noopener noreferrer">AI타임스 · 구름 군 실무자 AI 교육 ↗</a>
+        </div>
       </section>
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>

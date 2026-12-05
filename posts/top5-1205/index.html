@@ -20,51 +20,80 @@
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" integrity="sha384-2nNKoOPayicGa+aRguOQuiZP+RqQ4G3jalfDeOgftkKD7zBM2gJXTwcFqCZltdv0" crossorigin="anonymous" />
   <style>
-:root{--bg:#fbfbf9;--ink:#15171a;--ink-2:#464a51;--muted:#6f747c;--faint:#b4b8be;--line:#e4e3df;--line-strong:#15171a;--accent:#b3261e;--font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif}
+:root{--bg:#fbfbf9;--ink:#15171a;--ink-2:#464a51;--muted:#6f747c;--faint:#b4b8be;--line:#e4e3df;--line-strong:#15171a;--accent:#b3261e;--page:1160px;--measure:700px;--font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif}
 @media (prefers-color-scheme:dark){:root{--bg:#121315;--ink:#ecebe8;--ink-2:#b8bbc0;--muted:#8f949b;--faint:#565a60;--line:#2a2c30;--line-strong:#ecebe8;--accent:#ff8b7e}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;background:var(--bg)}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
-.wrap{max-width:740px;margin:0 auto;padding:0 20px 64px}
-.top{padding:22px 0 14px;border-bottom:3px solid var(--line-strong)}
-.top a{color:var(--ink);font-size:20px;font-weight:800;letter-spacing:-.03em;text-decoration:none}
-.post-head{margin:24px 0 10px;font-size:12.5px;color:var(--muted)}
-.post-head>*+*::before{content:"·";margin:0 7px;color:var(--faint)}
-.cat-label{font-size:12px;font-weight:700;color:var(--ink)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;letter-spacing:-.005em;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+button{font:inherit;color:inherit;cursor:pointer}
+::selection{background:var(--ink);color:var(--bg)}
+[hidden]{display:none!important}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:var(--page);margin:0 auto;padding:0 40px 64px}
+.masthead{border-bottom:3px solid var(--line-strong)}
+.nameplate{padding:30px 0 20px;text-align:center}
+.site-name{margin:0;font-size:52px;font-weight:800;line-height:1.02;letter-spacing:-.05em;word-break:keep-all;overflow-wrap:anywhere}
+.site-name a{color:inherit;text-decoration:none}
+.tagline{margin:8px 0 0;color:var(--ink-2);font-size:15px;letter-spacing:-.01em}
+.back-btn{display:flex;align-items:center;width:fit-content;min-height:40px;padding:0;margin-top:24px;color:var(--muted);font-size:13px;font-weight:500;text-decoration:none}
+.back-btn:hover{color:var(--ink)}
+article,.home{max-width:var(--measure)}
+.detail-head{padding:18px 0 20px;border-bottom:1px solid var(--line-strong)}
+.post-head{display:block;margin-bottom:14px;line-height:1.5}
+.post-head>*+*::before{content:"·";margin:0 7px;color:var(--faint);font-weight:400}
+.cat-label{font-size:12px;font-weight:700;letter-spacing:.01em;color:var(--ink);white-space:nowrap}
 .cat-label.breaking{color:var(--accent)}
-h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0 0 12px;word-break:keep-all;overflow-wrap:anywhere}
-.meta{color:var(--muted);font-size:13px;margin:0;font-variant-numeric:tabular-nums}
-.summary{margin:16px 0 0;padding:0 0 20px;border-bottom:1px solid var(--line-strong);font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
-.block{padding:16px 0 18px;border-top:1px solid var(--line)}
-.summary+.block{border-top:0}
-.block h2{font-size:15px;font-weight:700;letter-spacing:-.015em;margin:0 0 8px}
-.block p{margin:0;white-space:pre-line;font-size:17px;line-height:1.85;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:anywhere}
-.sources{margin-top:24px}
-.sources h2{font-size:12px;font-weight:700;letter-spacing:.04em;margin:0;padding-bottom:10px;border-bottom:1px solid var(--line-strong)}
-.sources ul{list-style:none;margin:0;padding:4px 0 0}
-.sources li{padding:6px 0}
-.sources a{color:var(--ink);font-size:15px;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:5px}
-.sources a:hover{color:var(--accent)}
-.home{margin-top:40px;padding-top:16px;border-top:3px solid var(--line-strong);font-size:14px}
-.home a{color:var(--ink);font-weight:600}
-.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.post-source,.post-origin{font-size:12.5px;color:var(--muted)}
+h1{font-size:40px;font-weight:700;letter-spacing:-.042em;line-height:1.28;margin:0 0 18px;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+.detail-meta{color:var(--muted);font-size:13px;margin:0;font-variant-numeric:tabular-nums}
+.detail-meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font-size:12.5px;font-weight:500;white-space:nowrap}
 .share-btn:hover{color:var(--ink);border-color:var(--ink)}
-.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .share-box{width:100%;margin-top:10px;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);font:inherit;font-size:13px}
-@media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
+.detail-summary{margin:16px 0 0;font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.section{margin-top:32px}
+.detail-head+.section{margin-top:20px}
+.section.body-sec{margin-top:0}
+.detail-head+.body-sec>.body-block:first-child{border-top:0}
+.section>h2{font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--ink);margin:0;padding-bottom:10px}
+.body-block{padding:20px 0 22px;border-top:1px solid var(--line)}
+.section>h2+.body-block{border-top:0}
+.body-block .blk-label{font-size:14px;font-weight:700;color:var(--ink);letter-spacing:-.015em;margin:0 0 8px;line-height:1.6}
+.body-block p{margin:0;white-space:pre-line;font-size:17px;line-height:1.85;letter-spacing:-.012em;color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
+.items-list{margin:0;padding:0;list-style:none}
+.items-list li{margin:0;padding:14px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.75;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.items-list li:first-child{border-top:0;padding-top:0}
+.items-list li:last-child{padding-bottom:0}
+.items-list li strong{color:var(--ink);font-weight:700}
+.links-list{display:flex;flex-direction:column;padding-top:8px}
+.ext-link{display:inline-flex;align-items:center;width:fit-content;max-width:100%;min-height:40px;padding:4px 0;color:var(--ink);font-size:15px;font-weight:500;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--faint);text-decoration-thickness:1px;text-underline-offset:5px}
+.ext-link:hover{color:var(--accent);text-decoration-color:currentColor}
+.home{margin:56px 0 0;padding-top:18px;border-top:3px solid var(--line-strong);font-size:13px}
+.home a{color:var(--muted);font-weight:500;text-decoration:none}
+.home a:hover{color:var(--ink)}
+@media (max-width:1000px){.wrap{padding:0 28px 56px}.nameplate{padding:24px 0 16px}.site-name{font-size:42px}}
+@media (max-width:600px){.wrap{padding:0 18px 48px}.nameplate{padding:12px 0 10px}.site-name{font-size:26px;line-height:1.15;letter-spacing:-.04em}.tagline{font-size:12.5px;margin-top:2px;line-height:1.4}h1{font-size:28px}.detail-summary{font-size:16.5px}.body-block p{font-size:16.5px;line-height:1.8}.items-list li{font-size:15.5px}}
   </style>
 </head>
 <body>
   <div class="wrap">
-    <header class="top"><a href="../../">Rocket AI 뉴스 🚀</a></header>
+    <header class="masthead">
+      <div class="nameplate">
+        <p class="site-name"><a href="../../">Rocket AI 뉴스 🚀</a></p>
+        <p class="tagline">AI 정보를 로켓배송으로 전해요</p>
+      </div>
+    </header>
+    <a class="back-btn" href="../../">← 목록으로</a>
     <article>
-      <div class="post-head"><span class="cat-label">요약</span><span>Reuters·Bloomberg·Nasdaq 등</span></div>
-      <h1>이번 주 AI 뉴스 TOP 5 (1위 엔비디아, 10-Q 기한 놓침)</h1>
-      <div class="meta-row"><p class="meta"><time datetime="2026-12-05T19:01+09:00">2026년 12월 5일 (토) 19:01 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
-      <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
-      <p class="summary">1위 엔비디아의 10-Q 제출 기한 놓침(12-05 속보, 주가 7.81% 급락·시총 2,800억 달러 증발), 2위 삼성의 모덱서스 150억 달러 인수 추진(12-05 속보), 3위 앤트로픽의 나스닥100 편입 확정(12-04 속보)이다. 4위는 코그니션의 30억 달러 유치·기업가치 780억 달러(12-04 속보), 5위는 중국의 첨단 로봇 수출 허가제(12-05 심층 분석)이다.</p>
-      <section class="block"><p>시총 2,800억 달러가 하루 만에 날아간 한 주
+      <div class="detail-head">
+        <div class="post-head"><span class="cat-label">요약</span><span class="post-source">Reuters·Bloomberg·Nasdaq 등</span></div>
+        <h1>이번 주 AI 뉴스 TOP 5 (1위 엔비디아, 10-Q 기한 놓침)</h1>
+        <div class="detail-meta-row"><p class="detail-meta"><time datetime="2026-12-05T19:01+09:00">2026년 12월 5일 19:01 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
+        <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
+        <p class="detail-summary">1위 엔비디아의 10-Q 제출 기한 놓침(12-05 속보, 주가 7.81% 급락·시총 2,800억 달러 증발), 2위 삼성의 모덱서스 150억 달러 인수 추진(12-05 속보), 3위 앤트로픽의 나스닥100 편입 확정(12-04 속보)이다. 4위는 코그니션의 30억 달러 유치·기업가치 780억 달러(12-04 속보), 5위는 중국의 첨단 로봇 수출 허가제(12-05 심층 분석)이다.</p>
+      </div>
+      <section class="section body-sec">
+          <div class="body-block"><p>시총 2,800억 달러가 하루 만에 날아간 한 주
 
 🏆 이번 주 AI 뉴스 TOP 5
 1. 엔비디아, 10-Q 기한 놓치고 주가 8% 급락
@@ -73,8 +102,8 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 4. 코그니션, 30억 달러 유치에 780억 달러
 5. 중국, 첨단 로봇 수출에 허가제 도입
 
-왜 이 순서인지</p></section>
-      <section class="block"><h2>엔비디아</h2><p>1위. 엔비디아, 10-Q 제출 기한 놓침
+왜 이 순서인지</p></div>
+          <div class="body-block"><h3 class="blk-label">엔비디아</h3><p>1위. 엔비디아, 10-Q 제출 기한 놓침
 
 엔비디아가 12월 4일 장 마감 뒤 SEC에 10-Q 지연 통지를 냈어요.
 10월 25일 마감 3분기 보고서를 기한 안에 못 냈고, 내부통제 &#39;중대한 결함&#39;도 인정했어요.
@@ -82,8 +111,8 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 2006년 이후 처음 있는 일이라 시장의 충격이 컸어요.
 
 원글 👇
-https://www.threads.com/@_rocket_ai_/post/Dgi_cFlEh9Z</p></section>
-      <section class="block"><h2>삼성 모덱서스</h2><p>2위. 삼성, 모덱서스 150억 달러 인수 추진
+https://www.threads.com/@_rocket_ai_/post/Dgi_cFlEh9Z</p></div>
+          <div class="body-block"><h3 class="blk-label">삼성 모덱서스</h3><p>2위. 삼성, 모덱서스 150억 달러 인수 추진
 
 삼성전자가 미국 데이터센터 냉각업체 모덱서스 인수를 위한 최종 협상에 들어갔어요.
 블룸버그 보도에 따르면 전액 현금 약 150억 달러 규모로, 발표는 이르면 다음 주예요.
@@ -91,8 +120,8 @@ https://www.threads.com/@_rocket_ai_/post/Dgi_cFlEh9Z</p></section>
 성사되면 2017년 하만 80억 달러를 넘어 한국 기업 사상 최대 해외 인수예요.
 
 원글 👇
-https://www.threads.com/@_rocket_ai_/post/DgjOU0FH7BM</p></section>
-      <section class="block"><h2>앤트로픽</h2><p>3위. 앤트로픽, 나스닥100 편입 확정
+https://www.threads.com/@_rocket_ai_/post/DgjOU0FH7BM</p></div>
+          <div class="body-block"><h3 class="blk-label">앤트로픽</h3><p>3위. 앤트로픽, 나스닥100 편입 확정
 
 나스닥이 12월 3일 저녁 앤트로픽의 나스닥100 편입을 공식 발표했어요.
 12월 21일 장 시작부터 구성 종목이 되고, 순수 AI 기업으로는 처음이에요.
@@ -100,8 +129,8 @@ JP모건은 지수 추종 자금이 약 127억 달러어치를 사야 한다고 
 주가는 하루 9.3% 올라 사상 최고가 122.18달러를 찍었어요.
 
 원글 👇
-https://www.threads.com/@_rocket_ai_/post/DggoLtSG_Nl</p></section>
-      <section class="block"><h2>코그니션</h2><p>4위. 코그니션, 30억 달러 유치에 780억 달러
+https://www.threads.com/@_rocket_ai_/post/DggoLtSG_Nl</p></div>
+          <div class="body-block"><h3 class="blk-label">코그니션</h3><p>4위. 코그니션, 30억 달러 유치에 780억 달러
 
 코그니션이 12월 3일 30억 달러가 넘는 신규 자금 유치와 기업가치 780억 달러를 발표했어요.
 9월 20억 달러 유치 때 480억 달러였던 기업가치가 3개월 만에 크게 뛰었어요.
@@ -109,8 +138,8 @@ https://www.threads.com/@_rocket_ai_/post/DggoLtSG_Nl</p></section>
 같은 날 베이슨도 30억 달러를 유치해 하루에 30억 달러 라운드가 두 건 나왔어요.
 
 원글 👇
-https://www.threads.com/@_rocket_ai_/post/DggMo9tkt_C</p></section>
-      <section class="block"><h2>중국 로봇 수출 통제</h2><p>5위. 중국, 첨단 로봇 수출에 허가제
+https://www.threads.com/@_rocket_ai_/post/DggMo9tkt_C</p></div>
+          <div class="body-block"><h3 class="blk-label">중국 로봇 수출 통제</h3><p>5위. 중국, 첨단 로봇 수출에 허가제
 
 중국이 11월 30일 공고로 첨단 다리 로봇과 관련 부품·소프트웨어 수출에 허가제를 도입했어요.
 12월 29일부터 시행되고, 무게 80kg 이상 등 7개 기준 중 하나라도 걸리면 대상이에요.
@@ -118,16 +147,17 @@ https://www.threads.com/@_rocket_ai_/post/DggMo9tkt_C</p></section>
 미국의 7월 규제에 맞선 조치로, 미중 기술 패권 다툼이 로봇으로 번진 셈이에요.
 
 원글 👇
-https://www.threads.com/@_rocket_ai_/post/DgjEhK3EhBv</p></section>
-      <section class="sources">
+https://www.threads.com/@_rocket_ai_/post/DgjEhK3EhBv</p></div>
+      </section>
+      <section class="section">
         <h2>원문 출처</h2>
-        <ul>
-          <li><a href="https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/" rel="noopener noreferrer">Reuters · Nvidia likely to delay quarterly report ↗</a></li>
-          <li><a href="https://news.bloombergtax.com/tech-and-telecom-law/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions" rel="noopener noreferrer">Bloomberg · Samsung nears $15 billion deal for Modexus ↗</a></li>
-          <li><a href="https://www.globenewswire.com/news-release/2026/12/04/3415341/6948/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html" rel="noopener noreferrer">Nasdaq · Anthropic to join the Nasdaq-100 ↗</a></li>
-          <li><a href="https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/" rel="noopener noreferrer">Reuters · Cognition valued at $78 billion ↗</a></li>
-          <li><a href="https://apnews.com/article/china-robots-military-us-export-5c50feae62b29f1343907cf921716242" rel="noopener noreferrer">AP · China restricts advanced robot exports ↗</a></li>
-        </ul>
+        <div class="links-list">
+          <a class="ext-link" href="https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/" rel="noopener noreferrer">Reuters · Nvidia likely to delay quarterly report ↗</a>
+          <a class="ext-link" href="https://news.bloombergtax.com/tech-and-telecom-law/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions" rel="noopener noreferrer">Bloomberg · Samsung nears $15 billion deal for Modexus ↗</a>
+          <a class="ext-link" href="https://www.globenewswire.com/news-release/2026/12/04/3415341/6948/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html" rel="noopener noreferrer">Nasdaq · Anthropic to join the Nasdaq-100 ↗</a>
+          <a class="ext-link" href="https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/" rel="noopener noreferrer">Reuters · Cognition valued at $78 billion ↗</a>
+          <a class="ext-link" href="https://apnews.com/article/china-robots-military-us-export-5c50feae62b29f1343907cf921716242" rel="noopener noreferrer">AP · China restricts advanced robot exports ↗</a>
+        </div>
       </section>
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>

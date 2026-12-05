@@ -358,9 +358,16 @@
 
       .section { margin-top: 32px; }
       .detail-head + .section { margin-top: 20px; }
+      .detail-summary {
+        margin: 16px 0 0; font-size: 17.5px; line-height: 1.8; color: var(--ink-2);
+        word-break: keep-all; overflow-wrap: anywhere;
+      }
+      /* body: no heading, starts right after the rule below the date area */
+      .section.body-sec { margin-top: 0; }
+      .detail-head + .body-sec > .body-block:first-child { border-top: 0; }
       .section > h3 {
         font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: var(--ink);
-        margin: 0; padding-bottom: 10px; border-bottom: 1px solid var(--line-strong);
+        margin: 0; padding-bottom: 10px;
       }
       :lang(en) .section > h3 { text-transform: uppercase; font-size: 11px; letter-spacing: 0.08em; }
       .body-block { padding: 20px 0 22px; border-top: 1px solid var(--line); }
@@ -460,6 +467,7 @@
         .post-card.lead .post-title { font-size: 22px; }
         .post-card.lead .post-sum { font-size: 15.5px; }
         .detail-head h2 { font-size: 28px; }
+        .detail-summary { font-size: 16.5px; }
         .body-block p { font-size: 16.5px; line-height: 1.8; }
         .items-list li { font-size: 15.5px; }
         .prevnext { flex-direction: column; gap: 16px; }
@@ -592,7 +600,7 @@
         siteTitle: "Rocket AI 뉴스 🚀", tagline: "AI 정보를 로켓배송으로 전해요",
         month: "2026년 12월", day: "12월 2일 수요일", footerDate: "2026년 12월 2일",
         empty: "해당 구분의 글이 없습니다.", back: "← 목록으로",
-        itemsHead: "주요 항목", bodyHead: "전문", sourcesHead: "원문 출처",
+        itemsHead: "주요 항목", sourcesHead: "원문 출처",
         prev: "← 이전 글", next: "다음 글 →", all: "전체",
         am: "오전", pm: "오후",
         themeLabel: "테마", tAuto: "자동", tLight: "라이트", tDark: "다크",
@@ -619,7 +627,7 @@
         siteTitle: "Rocket AI News 🚀", tagline: "AI news, delivered at rocket speed",
         month: "December 2026", day: "Wednesday, December 2", footerDate: "December 2, 2026",
         empty: "No stories in this category.", back: "← All stories",
-        itemsHead: "In this story", bodyHead: "Full text", sourcesHead: "Sources",
+        itemsHead: "In this story", sourcesHead: "Sources",
         prev: "← Previous", next: "Next →", all: "All",
         am: "AM", pm: "PM",
         themeLabel: "Theme", tAuto: "Auto", tLight: "Light", tDark: "Dark",
@@ -2802,7 +2810,8 @@
         "<h2>" + esc(d.title) + "</h2>" +
         '<div class="detail-meta-row"><p class="detail-meta">' + esc(ui.dateLine(postDate(p), p.time)) + "</p>" +
         '<button type="button" class="share-btn" id="shareBtn">' + esc(ui.share) + "</button></div>" +
-        '<input type="text" class="share-box" id="shareBox" readonly hidden aria-label="' + esc(ui.shareBox) + '" /></div>';
+        '<input type="text" class="share-box" id="shareBox" readonly hidden aria-label="' + esc(ui.shareBox) + '" />' +
+        (d.summary ? '<p class="detail-summary">' + esc(d.summary) + "</p>" : "") + "</div>";
 
       if (d.items && d.items.length) {
         html += '<section class="section"><h3>' + esc(ui.itemsHead) + '</h3><div class="body-block"><ul class="items-list">';
@@ -2813,7 +2822,7 @@
       }
 
       var blocks = cleanBlocks(d);
-      if (blocks.length) html += '<section class="section"><h3>' + esc(ui.bodyHead) + "</h3>";
+      if (blocks.length) html += '<section class="section body-sec">';
       blocks.forEach(function (b) {
         var lm = /^(?:상세(?: 댓글 \d+[a-z]?)?|Detail(?: \d+[a-z]?)?|대표글|Main post|원문 댓글|Source|(?:심층 )?체인 \d+[a-z]?|(?:Deep dive|Chain) \d+[a-z]?)(?: · (.*))?$/.exec(b.label || "");
         var blkLabel = lm ? (lm[1] || "").trim() : (b.label || "");

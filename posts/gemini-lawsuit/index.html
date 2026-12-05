@@ -20,87 +20,117 @@
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" integrity="sha384-2nNKoOPayicGa+aRguOQuiZP+RqQ4G3jalfDeOgftkKD7zBM2gJXTwcFqCZltdv0" crossorigin="anonymous" />
   <style>
-:root{--bg:#fbfbf9;--ink:#15171a;--ink-2:#464a51;--muted:#6f747c;--faint:#b4b8be;--line:#e4e3df;--line-strong:#15171a;--accent:#b3261e;--font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif}
+:root{--bg:#fbfbf9;--ink:#15171a;--ink-2:#464a51;--muted:#6f747c;--faint:#b4b8be;--line:#e4e3df;--line-strong:#15171a;--accent:#b3261e;--page:1160px;--measure:700px;--font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif}
 @media (prefers-color-scheme:dark){:root{--bg:#121315;--ink:#ecebe8;--ink-2:#b8bbc0;--muted:#8f949b;--faint:#565a60;--line:#2a2c30;--line-strong:#ecebe8;--accent:#ff8b7e}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;background:var(--bg)}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
-.wrap{max-width:740px;margin:0 auto;padding:0 20px 64px}
-.top{padding:22px 0 14px;border-bottom:3px solid var(--line-strong)}
-.top a{color:var(--ink);font-size:20px;font-weight:800;letter-spacing:-.03em;text-decoration:none}
-.post-head{margin:24px 0 10px;font-size:12.5px;color:var(--muted)}
-.post-head>*+*::before{content:"·";margin:0 7px;color:var(--faint)}
-.cat-label{font-size:12px;font-weight:700;color:var(--ink)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;letter-spacing:-.005em;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+button{font:inherit;color:inherit;cursor:pointer}
+::selection{background:var(--ink);color:var(--bg)}
+[hidden]{display:none!important}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:var(--page);margin:0 auto;padding:0 40px 64px}
+.masthead{border-bottom:3px solid var(--line-strong)}
+.nameplate{padding:30px 0 20px;text-align:center}
+.site-name{margin:0;font-size:52px;font-weight:800;line-height:1.02;letter-spacing:-.05em;word-break:keep-all;overflow-wrap:anywhere}
+.site-name a{color:inherit;text-decoration:none}
+.tagline{margin:8px 0 0;color:var(--ink-2);font-size:15px;letter-spacing:-.01em}
+.back-btn{display:flex;align-items:center;width:fit-content;min-height:40px;padding:0;margin-top:24px;color:var(--muted);font-size:13px;font-weight:500;text-decoration:none}
+.back-btn:hover{color:var(--ink)}
+article,.home{max-width:var(--measure)}
+.detail-head{padding:18px 0 20px;border-bottom:1px solid var(--line-strong)}
+.post-head{display:block;margin-bottom:14px;line-height:1.5}
+.post-head>*+*::before{content:"·";margin:0 7px;color:var(--faint);font-weight:400}
+.cat-label{font-size:12px;font-weight:700;letter-spacing:.01em;color:var(--ink);white-space:nowrap}
 .cat-label.breaking{color:var(--accent)}
-h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0 0 12px;word-break:keep-all;overflow-wrap:anywhere}
-.meta{color:var(--muted);font-size:13px;margin:0;font-variant-numeric:tabular-nums}
-.summary{margin:16px 0 0;padding:0 0 20px;border-bottom:1px solid var(--line-strong);font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
-.block{padding:16px 0 18px;border-top:1px solid var(--line)}
-.summary+.block{border-top:0}
-.block h2{font-size:15px;font-weight:700;letter-spacing:-.015em;margin:0 0 8px}
-.block p{margin:0;white-space:pre-line;font-size:17px;line-height:1.85;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:anywhere}
-.sources{margin-top:24px}
-.sources h2{font-size:12px;font-weight:700;letter-spacing:.04em;margin:0;padding-bottom:10px;border-bottom:1px solid var(--line-strong)}
-.sources ul{list-style:none;margin:0;padding:4px 0 0}
-.sources li{padding:6px 0}
-.sources a{color:var(--ink);font-size:15px;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:5px}
-.sources a:hover{color:var(--accent)}
-.home{margin-top:40px;padding-top:16px;border-top:3px solid var(--line-strong);font-size:14px}
-.home a{color:var(--ink);font-weight:600}
-.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.post-source,.post-origin{font-size:12.5px;color:var(--muted)}
+h1{font-size:40px;font-weight:700;letter-spacing:-.042em;line-height:1.28;margin:0 0 18px;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+.detail-meta{color:var(--muted);font-size:13px;margin:0;font-variant-numeric:tabular-nums}
+.detail-meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font-size:12.5px;font-weight:500;white-space:nowrap}
 .share-btn:hover{color:var(--ink);border-color:var(--ink)}
-.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .share-box{width:100%;margin-top:10px;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);font:inherit;font-size:13px}
-@media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
+.detail-summary{margin:16px 0 0;font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.section{margin-top:32px}
+.detail-head+.section{margin-top:20px}
+.section.body-sec{margin-top:0}
+.detail-head+.body-sec>.body-block:first-child{border-top:0}
+.section>h2{font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--ink);margin:0;padding-bottom:10px}
+.body-block{padding:20px 0 22px;border-top:1px solid var(--line)}
+.section>h2+.body-block{border-top:0}
+.body-block .blk-label{font-size:14px;font-weight:700;color:var(--ink);letter-spacing:-.015em;margin:0 0 8px;line-height:1.6}
+.body-block p{margin:0;white-space:pre-line;font-size:17px;line-height:1.85;letter-spacing:-.012em;color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
+.items-list{margin:0;padding:0;list-style:none}
+.items-list li{margin:0;padding:14px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.75;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.items-list li:first-child{border-top:0;padding-top:0}
+.items-list li:last-child{padding-bottom:0}
+.items-list li strong{color:var(--ink);font-weight:700}
+.links-list{display:flex;flex-direction:column;padding-top:8px}
+.ext-link{display:inline-flex;align-items:center;width:fit-content;max-width:100%;min-height:40px;padding:4px 0;color:var(--ink);font-size:15px;font-weight:500;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--faint);text-decoration-thickness:1px;text-underline-offset:5px}
+.ext-link:hover{color:var(--accent);text-decoration-color:currentColor}
+.home{margin:56px 0 0;padding-top:18px;border-top:3px solid var(--line-strong);font-size:13px}
+.home a{color:var(--muted);font-weight:500;text-decoration:none}
+.home a:hover{color:var(--ink)}
+@media (max-width:1000px){.wrap{padding:0 28px 56px}.nameplate{padding:24px 0 16px}.site-name{font-size:42px}}
+@media (max-width:600px){.wrap{padding:0 18px 48px}.nameplate{padding:12px 0 10px}.site-name{font-size:26px;line-height:1.15;letter-spacing:-.04em}.tagline{font-size:12.5px;margin-top:2px;line-height:1.4}h1{font-size:28px}.detail-summary{font-size:16.5px}.body-block p{font-size:16.5px;line-height:1.8}.items-list li{font-size:15.5px}}
   </style>
 </head>
 <body>
   <div class="wrap">
-    <header class="top"><a href="../../">Rocket AI 뉴스 🚀</a></header>
+    <header class="masthead">
+      <div class="nameplate">
+        <p class="site-name"><a href="../../">Rocket AI 뉴스 🚀</a></p>
+        <p class="tagline">AI 정보를 로켓배송으로 전해요</p>
+      </div>
+    </header>
+    <a class="back-btn" href="../../">← 목록으로</a>
     <article>
-      <div class="post-head"><span class="cat-label breaking">속보</span><span>Reuters</span></div>
-      <h1>학부모들, 구글에 제미나이 교실 퇴출 소송</h1>
-      <div class="meta-row"><p class="meta"><time datetime="2026-12-02T18:04+09:00">2026년 12월 2일 (수) 18:04 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
-      <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
-      <p class="summary">미국 8개 주 학부모 8명이 자녀 11명을 대리해 구글·딥마인드·알파벳을 상대로 집단소송을 냈다. 금전 배상 없이 법원 명령으로 제미나이를 학교 제품에서 빼는 게 목표다. 미국 교실의 80%가 크롬북을 쓴다.</p>
-      <section class="block"><p>[속보] 학부모들, 구글에 제미나이 교실 퇴출 소송
+      <div class="detail-head">
+        <div class="post-head"><span class="cat-label breaking">속보</span><span class="post-source">Reuters</span></div>
+        <h1>학부모들, 구글에 제미나이 교실 퇴출 소송</h1>
+        <div class="detail-meta-row"><p class="detail-meta"><time datetime="2026-12-02T18:04+09:00">2026년 12월 2일 18:04 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
+        <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
+        <p class="detail-summary">미국 8개 주 학부모 8명이 자녀 11명을 대리해 구글·딥마인드·알파벳을 상대로 집단소송을 냈다. 금전 배상 없이 법원 명령으로 제미나이를 학교 제품에서 빼는 게 목표다. 미국 교실의 80%가 크롬북을 쓴다.</p>
+      </div>
+      <section class="section body-sec">
+          <div class="body-block"><p>[속보] 학부모들, 구글에 제미나이 교실 퇴출 소송
 
 미국 8개 주 학부모들이 구글을 상대로 제미나이 교실 퇴출을 요구하는 집단소송을 냈다.
 크롬북 학생 계정에서 제미나이를 빼거나, 부모가 직접 켜고 끌 수 있게 해달라는 요구다.
 
 미국 교실의 80%가 크롬북을 씁니다.
-교실 속 AI, 누가 통제해야 할까요?</p></section>
-      <section class="block"><h2>경위</h2><p>12월 1일, 미국 8개 주 학부모 8명이 자녀 11명을 대리해 집단소송을 냈다.
+교실 속 AI, 누가 통제해야 할까요?</p></div>
+          <div class="body-block"><h3 class="blk-label">경위</h3><p>12월 1일, 미국 8개 주 학부모 8명이 자녀 11명을 대리해 집단소송을 냈다.
 관할은 텍사스 동부지방법원 마셜지부, 피고는 구글과 딥마인드, 알파벳이다.
 소장은 146쪽, 사건번호 2:26-cv-01076.
 금전 배상은 요구하지 않는다.
-법원 명령으로 제미나이를 학교 제품에서 빼는 게 목표다.</p></section>
-      <section class="block"><h2>핵심 수치</h2><p>소장이 든 숫자는 이렇다.
+법원 명령으로 제미나이를 학교 제품에서 빼는 게 목표다.</p></div>
+          <div class="body-block"><h3 class="blk-label">핵심 수치</h3><p>소장이 든 숫자는 이렇다.
 미국 교실의 80%가 크롬북을 쓰고, 전 세계 1억5천만 명 넘는 학생이 구글 교육 제품을 쓴다.
 구글은 지난 8월 학부모와 학교에 알리지 않고 전 학교에 제미나이를 켰다.
 11월에는 학생 계정에서 기본 해제로 바꾸겠다고 발표했다.
-다만 검색을 유지하려면 AI 요약 같은 AI 기능을 받아들여야 한다.</p></section>
-      <section class="block"><h2>배경</h2><p>왜 소송까지 갔을까.
+다만 검색을 유지하려면 AI 요약 같은 AI 기능을 받아들여야 한다.</p></div>
+          <div class="body-block"><h3 class="blk-label">배경</h3><p>왜 소송까지 갔을까.
 소장은 제미나이가 사고력을 해치고 쉬운 부정행위 통로가 된다고 본다.
 구글은 그 피해를 알면서도 AI 경쟁 우위를 위해 밀어붙였다는 주장이다.
 지난달에는 학교 크롬북 제미나이로 자살 계획을 세운 여학생 부모가 별도 소송을 냈다.
-구글 대변인은 &quot;주장을 검토하겠다&quot;며 학교와 교사의 통제권을 강조했다.</p></section>
-      <section class="block"><h2>왜 중요한지</h2><p>이 소송이 큰 이유는 두 가지다.
+구글 대변인은 &quot;주장을 검토하겠다&quot;며 학교와 교사의 통제권을 강조했다.</p></div>
+          <div class="body-block"><h3 class="blk-label">왜 중요한지</h3><p>이 소송이 큰 이유는 두 가지다.
 의원 3명이 법무부와 FTC에 구글 조사도 요청했다.
 학교 AI 도입을 둘러싼 첫 대규모 법정 공방이다.
 판결에 따라 전미 K-12 교실의 AI 사용 방식이 바뀔 수 있다.
-교육용 AI 규제 논쟁의 분수령이 될 수 있다.</p></section>
-      <section class="block"><h2>전망</h2><p>앞으로 어떻게 될까.
+교육용 AI 규제 논쟁의 분수령이 될 수 있다.</p></div>
+          <div class="body-block"><h3 class="blk-label">전망</h3><p>앞으로 어떻게 될까.
 구글은 &quot;교실 학습 지원용이지 화면 시간 극대화 목적이 아니다&quot;라는 입장이다.
 법원 판단까지는 수개월이 걸릴 수 있다.
 학교들은 2027년 1월까지 AI 사용 여부를 결정해야 한다.
-그 시한과 맞물려 파장은 더 커질 수 있다.</p></section>
-      <section class="sources">
+그 시한과 맞물려 파장은 더 커질 수 있다.</p></div>
+      </section>
+      <section class="section">
         <h2>원문 출처</h2>
-        <ul>
-          <li><a href="https://www.reuters.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-2026-12-01/" rel="noopener noreferrer">Reuters ↗</a></li>
-        </ul>
+        <div class="links-list">
+          <a class="ext-link" href="https://www.reuters.com/business/parents-sue-google-bar-gemini-ai-tools-classrooms-2026-12-01/" rel="noopener noreferrer">Reuters ↗</a>
+        </div>
       </section>
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>

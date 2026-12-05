@@ -20,56 +20,86 @@
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" integrity="sha384-2nNKoOPayicGa+aRguOQuiZP+RqQ4G3jalfDeOgftkKD7zBM2gJXTwcFqCZltdv0" crossorigin="anonymous" />
   <style>
-:root{--bg:#fbfbf9;--ink:#15171a;--ink-2:#464a51;--muted:#6f747c;--faint:#b4b8be;--line:#e4e3df;--line-strong:#15171a;--accent:#b3261e;--font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif}
+:root{--bg:#fbfbf9;--ink:#15171a;--ink-2:#464a51;--muted:#6f747c;--faint:#b4b8be;--line:#e4e3df;--line-strong:#15171a;--accent:#b3261e;--page:1160px;--measure:700px;--font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif}
 @media (prefers-color-scheme:dark){:root{--bg:#121315;--ink:#ecebe8;--ink-2:#b8bbc0;--muted:#8f949b;--faint:#565a60;--line:#2a2c30;--line-strong:#ecebe8;--accent:#ff8b7e}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;background:var(--bg)}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
-.wrap{max-width:740px;margin:0 auto;padding:0 20px 64px}
-.top{padding:22px 0 14px;border-bottom:3px solid var(--line-strong)}
-.top a{color:var(--ink);font-size:20px;font-weight:800;letter-spacing:-.03em;text-decoration:none}
-.post-head{margin:24px 0 10px;font-size:12.5px;color:var(--muted)}
-.post-head>*+*::before{content:"·";margin:0 7px;color:var(--faint)}
-.cat-label{font-size:12px;font-weight:700;color:var(--ink)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;letter-spacing:-.005em;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+button{font:inherit;color:inherit;cursor:pointer}
+::selection{background:var(--ink);color:var(--bg)}
+[hidden]{display:none!important}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:var(--page);margin:0 auto;padding:0 40px 64px}
+.masthead{border-bottom:3px solid var(--line-strong)}
+.nameplate{padding:30px 0 20px;text-align:center}
+.site-name{margin:0;font-size:52px;font-weight:800;line-height:1.02;letter-spacing:-.05em;word-break:keep-all;overflow-wrap:anywhere}
+.site-name a{color:inherit;text-decoration:none}
+.tagline{margin:8px 0 0;color:var(--ink-2);font-size:15px;letter-spacing:-.01em}
+.back-btn{display:flex;align-items:center;width:fit-content;min-height:40px;padding:0;margin-top:24px;color:var(--muted);font-size:13px;font-weight:500;text-decoration:none}
+.back-btn:hover{color:var(--ink)}
+article,.home{max-width:var(--measure)}
+.detail-head{padding:18px 0 20px;border-bottom:1px solid var(--line-strong)}
+.post-head{display:block;margin-bottom:14px;line-height:1.5}
+.post-head>*+*::before{content:"·";margin:0 7px;color:var(--faint);font-weight:400}
+.cat-label{font-size:12px;font-weight:700;letter-spacing:.01em;color:var(--ink);white-space:nowrap}
 .cat-label.breaking{color:var(--accent)}
-h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0 0 12px;word-break:keep-all;overflow-wrap:anywhere}
-.meta{color:var(--muted);font-size:13px;margin:0;font-variant-numeric:tabular-nums}
-.summary{margin:16px 0 0;padding:0 0 20px;border-bottom:1px solid var(--line-strong);font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
-.block{padding:16px 0 18px;border-top:1px solid var(--line)}
-.summary+.block{border-top:0}
-.block h2{font-size:15px;font-weight:700;letter-spacing:-.015em;margin:0 0 8px}
-.block p{margin:0;white-space:pre-line;font-size:17px;line-height:1.85;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:anywhere}
-.sources{margin-top:24px}
-.sources h2{font-size:12px;font-weight:700;letter-spacing:.04em;margin:0;padding-bottom:10px;border-bottom:1px solid var(--line-strong)}
-.sources ul{list-style:none;margin:0;padding:4px 0 0}
-.sources li{padding:6px 0}
-.sources a{color:var(--ink);font-size:15px;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:5px}
-.sources a:hover{color:var(--accent)}
-.home{margin-top:40px;padding-top:16px;border-top:3px solid var(--line-strong);font-size:14px}
-.home a{color:var(--ink);font-weight:600}
-.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.post-source,.post-origin{font-size:12.5px;color:var(--muted)}
+h1{font-size:40px;font-weight:700;letter-spacing:-.042em;line-height:1.28;margin:0 0 18px;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+.detail-meta{color:var(--muted);font-size:13px;margin:0;font-variant-numeric:tabular-nums}
+.detail-meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font-size:12.5px;font-weight:500;white-space:nowrap}
 .share-btn:hover{color:var(--ink);border-color:var(--ink)}
-.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .share-box{width:100%;margin-top:10px;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);font:inherit;font-size:13px}
-@media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
+.detail-summary{margin:16px 0 0;font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.section{margin-top:32px}
+.detail-head+.section{margin-top:20px}
+.section.body-sec{margin-top:0}
+.detail-head+.body-sec>.body-block:first-child{border-top:0}
+.section>h2{font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--ink);margin:0;padding-bottom:10px}
+.body-block{padding:20px 0 22px;border-top:1px solid var(--line)}
+.section>h2+.body-block{border-top:0}
+.body-block .blk-label{font-size:14px;font-weight:700;color:var(--ink);letter-spacing:-.015em;margin:0 0 8px;line-height:1.6}
+.body-block p{margin:0;white-space:pre-line;font-size:17px;line-height:1.85;letter-spacing:-.012em;color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
+.items-list{margin:0;padding:0;list-style:none}
+.items-list li{margin:0;padding:14px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.75;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.items-list li:first-child{border-top:0;padding-top:0}
+.items-list li:last-child{padding-bottom:0}
+.items-list li strong{color:var(--ink);font-weight:700}
+.links-list{display:flex;flex-direction:column;padding-top:8px}
+.ext-link{display:inline-flex;align-items:center;width:fit-content;max-width:100%;min-height:40px;padding:4px 0;color:var(--ink);font-size:15px;font-weight:500;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--faint);text-decoration-thickness:1px;text-underline-offset:5px}
+.ext-link:hover{color:var(--accent);text-decoration-color:currentColor}
+.home{margin:56px 0 0;padding-top:18px;border-top:3px solid var(--line-strong);font-size:13px}
+.home a{color:var(--muted);font-weight:500;text-decoration:none}
+.home a:hover{color:var(--ink)}
+@media (max-width:1000px){.wrap{padding:0 28px 56px}.nameplate{padding:24px 0 16px}.site-name{font-size:42px}}
+@media (max-width:600px){.wrap{padding:0 18px 48px}.nameplate{padding:12px 0 10px}.site-name{font-size:26px;line-height:1.15;letter-spacing:-.04em}.tagline{font-size:12.5px;margin-top:2px;line-height:1.4}h1{font-size:28px}.detail-summary{font-size:16.5px}.body-block p{font-size:16.5px;line-height:1.8}.items-list li{font-size:15.5px}}
   </style>
 </head>
 <body>
   <div class="wrap">
-    <header class="top"><a href="../../">Rocket AI 뉴스 🚀</a></header>
+    <header class="masthead">
+      <div class="nameplate">
+        <p class="site-name"><a href="../../">Rocket AI 뉴스 🚀</a></p>
+        <p class="tagline">AI 정보를 로켓배송으로 전해요</p>
+      </div>
+    </header>
+    <a class="back-btn" href="../../">← 목록으로</a>
     <article>
-      <div class="post-head"><span class="cat-label breaking">속보</span><span>Reuters</span></div>
-      <h1>화웨이, 미 법정서 유죄 평결</h1>
-      <div class="meta-row"><p class="meta"><time datetime="2026-11-25T15:36+09:00">2026년 11월 25일 (수) 15:36 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
-      <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
-      <p class="summary">화요일 브루클린 연방 배심이 화웨이와 자회사 3곳에 12개 혐의 중 10개 유죄 평결. 은행 사기·전신 사기·이란 제재 위반·자금세탁 공모·기술 절취 공모 인정, 조직범죄(RICO) 공모와 사법방해 공모는 무죄. 재판 2개월 이상, 검찰 증인 60명 이상·변호인 15명. 사건은 2018년 기소로 시작, 2019년 화웨이 미 거래 블랙리스트 등재. 절취 내용: 시스코 라우터 소스코드(사내 &#39;ocsic&#39; 지칭), 퀸텔 안테나 기술, CNEX 회로기판 교수 경유, T-모바일 테스트 로봇 태피 부품 가방 반출 영상, HSBC·스탠다드차타드·BNP파리바에 이란 사업 속임. 선고 2027년 9월 14일, 벌금·몰수·배상 규모 결정, 벌금 수십억 달러 가능. 화웨이 항소 예고, 변호인 &quot;RICO 무죄는 정부 내러티브 부인&quot;. 로이터는 화웨이가 중국 AI 추진의 핵심 기업으로 떠올랐다고 짚음.</p>
-      <section class="block"><h2>요약</h2><p>화요일 브루클린 연방 배심이 화웨이와 자회사 3곳에 12개 혐의 중 10개 유죄 평결. 은행 사기·전신 사기·이란 제재 위반·자금세탁 공모·기술 절취 공모 인정, 조직범죄(RICO) 공모와 사법방해 공모는 무죄. 재판 2개월 이상, 검찰 증인 60명 이상·변호인 15명. 사건은 2018년 기소로 시작, 2019년 화웨이 미 거래 블랙리스트 등재. 절취 내용: 시스코 라우터 소스코드(사내 &#39;ocsic&#39; 지칭), 퀸텔 안테나 기술, CNEX 회로기판 교수 경유, T-모바일 테스트 로봇 태피 부품 가방 반출 영상, HSBC·스탠다드차타드·BNP파리바에 이란 사업 속임. 선고 2027년 9월 14일, 벌금·몰수·배상 규모 결정, 벌금 수십억 달러 가능. 화웨이 항소 예고, 변호인 &quot;RICO 무죄는 정부 내러티브 부인&quot;. 로이터는 화웨이가 중국 AI 추진의 핵심 기업으로 떠올랐다고 짚음.</p></section>
-      <section class="sources">
+      <div class="detail-head">
+        <div class="post-head"><span class="cat-label breaking">속보</span><span class="post-source">Reuters</span></div>
+        <h1>화웨이, 미 법정서 유죄 평결</h1>
+        <div class="detail-meta-row"><p class="detail-meta"><time datetime="2026-11-25T15:36+09:00">2026년 11월 25일 15:36 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
+        <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
+        <p class="detail-summary">화요일 브루클린 연방 배심이 화웨이와 자회사 3곳에 12개 혐의 중 10개 유죄 평결. 은행 사기·전신 사기·이란 제재 위반·자금세탁 공모·기술 절취 공모 인정, 조직범죄(RICO) 공모와 사법방해 공모는 무죄. 재판 2개월 이상, 검찰 증인 60명 이상·변호인 15명. 사건은 2018년 기소로 시작, 2019년 화웨이 미 거래 블랙리스트 등재. 절취 내용: 시스코 라우터 소스코드(사내 &#39;ocsic&#39; 지칭), 퀸텔 안테나 기술, CNEX 회로기판 교수 경유, T-모바일 테스트 로봇 태피 부품 가방 반출 영상, HSBC·스탠다드차타드·BNP파리바에 이란 사업 속임. 선고 2027년 9월 14일, 벌금·몰수·배상 규모 결정, 벌금 수십억 달러 가능. 화웨이 항소 예고, 변호인 &quot;RICO 무죄는 정부 내러티브 부인&quot;. 로이터는 화웨이가 중국 AI 추진의 핵심 기업으로 떠올랐다고 짚음.</p>
+      </div>
+      <section class="section body-sec">
+          <div class="body-block"><h3 class="blk-label">요약</h3><p>화요일 브루클린 연방 배심이 화웨이와 자회사 3곳에 12개 혐의 중 10개 유죄 평결. 은행 사기·전신 사기·이란 제재 위반·자금세탁 공모·기술 절취 공모 인정, 조직범죄(RICO) 공모와 사법방해 공모는 무죄. 재판 2개월 이상, 검찰 증인 60명 이상·변호인 15명. 사건은 2018년 기소로 시작, 2019년 화웨이 미 거래 블랙리스트 등재. 절취 내용: 시스코 라우터 소스코드(사내 &#39;ocsic&#39; 지칭), 퀸텔 안테나 기술, CNEX 회로기판 교수 경유, T-모바일 테스트 로봇 태피 부품 가방 반출 영상, HSBC·스탠다드차타드·BNP파리바에 이란 사업 속임. 선고 2027년 9월 14일, 벌금·몰수·배상 규모 결정, 벌금 수십억 달러 가능. 화웨이 항소 예고, 변호인 &quot;RICO 무죄는 정부 내러티브 부인&quot;. 로이터는 화웨이가 중국 AI 추진의 핵심 기업으로 떠올랐다고 짚음.</p></div>
+      </section>
+      <section class="section">
         <h2>원문 출처</h2>
-        <ul>
-          <li><a href="https://www.reuters.com/legal/litigation/chinas-huawei-convicted-us-criminal-trial-stemming-iran-business-2026-11-24/" rel="noopener noreferrer">Reuters ↗</a></li>
-        </ul>
+        <div class="links-list">
+          <a class="ext-link" href="https://www.reuters.com/legal/litigation/chinas-huawei-convicted-us-criminal-trial-stemming-iran-business-2026-11-24/" rel="noopener noreferrer">Reuters ↗</a>
+        </div>
       </section>
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>

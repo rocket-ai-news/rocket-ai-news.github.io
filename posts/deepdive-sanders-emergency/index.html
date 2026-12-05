@@ -20,51 +20,80 @@
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" integrity="sha384-2nNKoOPayicGa+aRguOQuiZP+RqQ4G3jalfDeOgftkKD7zBM2gJXTwcFqCZltdv0" crossorigin="anonymous" />
   <style>
-:root{--bg:#fbfbf9;--ink:#15171a;--ink-2:#464a51;--muted:#6f747c;--faint:#b4b8be;--line:#e4e3df;--line-strong:#15171a;--accent:#b3261e;--font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif}
+:root{--bg:#fbfbf9;--ink:#15171a;--ink-2:#464a51;--muted:#6f747c;--faint:#b4b8be;--line:#e4e3df;--line-strong:#15171a;--accent:#b3261e;--page:1160px;--measure:700px;--font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif}
 @media (prefers-color-scheme:dark){:root{--bg:#121315;--ink:#ecebe8;--ink-2:#b8bbc0;--muted:#8f949b;--faint:#565a60;--line:#2a2c30;--line-strong:#ecebe8;--accent:#ff8b7e}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;background:var(--bg)}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
-.wrap{max-width:740px;margin:0 auto;padding:0 20px 64px}
-.top{padding:22px 0 14px;border-bottom:3px solid var(--line-strong)}
-.top a{color:var(--ink);font-size:20px;font-weight:800;letter-spacing:-.03em;text-decoration:none}
-.post-head{margin:24px 0 10px;font-size:12.5px;color:var(--muted)}
-.post-head>*+*::before{content:"·";margin:0 7px;color:var(--faint)}
-.cat-label{font-size:12px;font-weight:700;color:var(--ink)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;letter-spacing:-.005em;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+button{font:inherit;color:inherit;cursor:pointer}
+::selection{background:var(--ink);color:var(--bg)}
+[hidden]{display:none!important}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:var(--page);margin:0 auto;padding:0 40px 64px}
+.masthead{border-bottom:3px solid var(--line-strong)}
+.nameplate{padding:30px 0 20px;text-align:center}
+.site-name{margin:0;font-size:52px;font-weight:800;line-height:1.02;letter-spacing:-.05em;word-break:keep-all;overflow-wrap:anywhere}
+.site-name a{color:inherit;text-decoration:none}
+.tagline{margin:8px 0 0;color:var(--ink-2);font-size:15px;letter-spacing:-.01em}
+.back-btn{display:flex;align-items:center;width:fit-content;min-height:40px;padding:0;margin-top:24px;color:var(--muted);font-size:13px;font-weight:500;text-decoration:none}
+.back-btn:hover{color:var(--ink)}
+article,.home{max-width:var(--measure)}
+.detail-head{padding:18px 0 20px;border-bottom:1px solid var(--line-strong)}
+.post-head{display:block;margin-bottom:14px;line-height:1.5}
+.post-head>*+*::before{content:"·";margin:0 7px;color:var(--faint);font-weight:400}
+.cat-label{font-size:12px;font-weight:700;letter-spacing:.01em;color:var(--ink);white-space:nowrap}
 .cat-label.breaking{color:var(--accent)}
-h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0 0 12px;word-break:keep-all;overflow-wrap:anywhere}
-.meta{color:var(--muted);font-size:13px;margin:0;font-variant-numeric:tabular-nums}
-.summary{margin:16px 0 0;padding:0 0 20px;border-bottom:1px solid var(--line-strong);font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
-.block{padding:16px 0 18px;border-top:1px solid var(--line)}
-.summary+.block{border-top:0}
-.block h2{font-size:15px;font-weight:700;letter-spacing:-.015em;margin:0 0 8px}
-.block p{margin:0;white-space:pre-line;font-size:17px;line-height:1.85;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:anywhere}
-.sources{margin-top:24px}
-.sources h2{font-size:12px;font-weight:700;letter-spacing:.04em;margin:0;padding-bottom:10px;border-bottom:1px solid var(--line-strong)}
-.sources ul{list-style:none;margin:0;padding:4px 0 0}
-.sources li{padding:6px 0}
-.sources a{color:var(--ink);font-size:15px;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:5px}
-.sources a:hover{color:var(--accent)}
-.home{margin-top:40px;padding-top:16px;border-top:3px solid var(--line-strong);font-size:14px}
-.home a{color:var(--ink);font-weight:600}
-.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.post-source,.post-origin{font-size:12.5px;color:var(--muted)}
+h1{font-size:40px;font-weight:700;letter-spacing:-.042em;line-height:1.28;margin:0 0 18px;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+.detail-meta{color:var(--muted);font-size:13px;margin:0;font-variant-numeric:tabular-nums}
+.detail-meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font-size:12.5px;font-weight:500;white-space:nowrap}
 .share-btn:hover{color:var(--ink);border-color:var(--ink)}
-.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .share-box{width:100%;margin-top:10px;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);font:inherit;font-size:13px}
-@media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
+.detail-summary{margin:16px 0 0;font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.section{margin-top:32px}
+.detail-head+.section{margin-top:20px}
+.section.body-sec{margin-top:0}
+.detail-head+.body-sec>.body-block:first-child{border-top:0}
+.section>h2{font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--ink);margin:0;padding-bottom:10px}
+.body-block{padding:20px 0 22px;border-top:1px solid var(--line)}
+.section>h2+.body-block{border-top:0}
+.body-block .blk-label{font-size:14px;font-weight:700;color:var(--ink);letter-spacing:-.015em;margin:0 0 8px;line-height:1.6}
+.body-block p{margin:0;white-space:pre-line;font-size:17px;line-height:1.85;letter-spacing:-.012em;color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
+.items-list{margin:0;padding:0;list-style:none}
+.items-list li{margin:0;padding:14px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.75;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.items-list li:first-child{border-top:0;padding-top:0}
+.items-list li:last-child{padding-bottom:0}
+.items-list li strong{color:var(--ink);font-weight:700}
+.links-list{display:flex;flex-direction:column;padding-top:8px}
+.ext-link{display:inline-flex;align-items:center;width:fit-content;max-width:100%;min-height:40px;padding:4px 0;color:var(--ink);font-size:15px;font-weight:500;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--faint);text-decoration-thickness:1px;text-underline-offset:5px}
+.ext-link:hover{color:var(--accent);text-decoration-color:currentColor}
+.home{margin:56px 0 0;padding-top:18px;border-top:3px solid var(--line-strong);font-size:13px}
+.home a{color:var(--muted);font-weight:500;text-decoration:none}
+.home a:hover{color:var(--ink)}
+@media (max-width:1000px){.wrap{padding:0 28px 56px}.nameplate{padding:24px 0 16px}.site-name{font-size:42px}}
+@media (max-width:600px){.wrap{padding:0 18px 48px}.nameplate{padding:12px 0 10px}.site-name{font-size:26px;line-height:1.15;letter-spacing:-.04em}.tagline{font-size:12.5px;margin-top:2px;line-height:1.4}h1{font-size:28px}.detail-summary{font-size:16.5px}.body-block p{font-size:16.5px;line-height:1.8}.items-list li{font-size:15.5px}}
   </style>
 </head>
 <body>
   <div class="wrap">
-    <header class="top"><a href="../../">Rocket AI 뉴스 🚀</a></header>
+    <header class="masthead">
+      <div class="nameplate">
+        <p class="site-name"><a href="../../">Rocket AI 뉴스 🚀</a></p>
+        <p class="tagline">AI 정보를 로켓배송으로 전해요</p>
+      </div>
+    </header>
+    <a class="back-btn" href="../../">← 목록으로</a>
     <article>
-      <div class="post-head"><span class="cat-label">심층</span><span>샌더스 상원 공식 연설문</span></div>
-      <h1>샌더스, AI 국가 비상사태 선언</h1>
-      <div class="meta-row"><p class="meta"><time datetime="2026-12-04T10:22+09:00">2026년 12월 4일 (금) 10:22 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
-      <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
-      <p class="summary">샌더스가 12월 2일 상원 연설에서 AI를 국가 비상사태로 선언하고 첨단 AI 일시 중단과 초지능 영구 금지를 요구했다. 힌튼의 멸종 확률 10-20%, 미국인 81%의 규제 강화 여론, 2027년 법안 재발의까지 10개 댓글로 풀었다.</p>
-      <section class="block"><p>샌더스, AI를 국가 비상사태로 선언했다
+      <div class="detail-head">
+        <div class="post-head"><span class="cat-label">심층</span><span class="post-source">샌더스 상원 공식 연설문</span></div>
+        <h1>샌더스, AI 국가 비상사태 선언</h1>
+        <div class="detail-meta-row"><p class="detail-meta"><time datetime="2026-12-04T10:22+09:00">2026년 12월 4일 10:22 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
+        <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
+        <p class="detail-summary">샌더스가 12월 2일 상원 연설에서 AI를 국가 비상사태로 선언하고 첨단 AI 일시 중단과 초지능 영구 금지를 요구했다. 힌튼의 멸종 확률 10-20%, 미국인 81%의 규제 강화 여론, 2027년 법안 재발의까지 10개 댓글로 풀었다.</p>
+      </div>
+      <section class="section body-sec">
+          <div class="body-block"><p>샌더스, AI를 국가 비상사태로 선언했다
 
 12월 2일 상원 연설에서 첨단 AI 일시 중단과 초지능 금지를 요구했다
 근거는 AI를 만든 사람들 본인의 경고다
@@ -72,72 +101,73 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 힌튼은 멸종 확률 10-20%를 말했고
 미국인 81%는 의회 규제가 부족하다고 본다
 
-왜 이 선언이 2028 대선의 첫 포문이 되는지</p></section>
-      <section class="block"><h2>경위</h2><p>무슨 일이 있었는지부터 정리할게요
+왜 이 선언이 2028 대선의 첫 포문이 되는지</p></div>
+          <div class="body-block"><h3 class="blk-label">경위</h3><p>무슨 일이 있었는지부터 정리할게요
 
 12월 2일, 버니 샌더스 상원의원이 상원 연설에서 AI를 국가 비상사태로 선언했다
 요구는 두 가지다
 첨단 AI 개발의 일시 중단, 그리고 초지능의 영구 금지다
-&quot;인류의 미래를 위협하는 전례 없는 위협&quot;이라는 표현을 썼다</p></section>
-      <section class="block"><h2>핵심 수치</h2><p>숫자로 보면 여론의 무게가 보인다
+&quot;인류의 미래를 위협하는 전례 없는 위협&quot;이라는 표현을 썼다</p></div>
+          <div class="body-block"><h3 class="blk-label">핵심 수치</h3><p>숫자로 보면 여론의 무게가 보인다
 
 힌튼이 말한 AI 멸종 확률은 10-20%
 미국인 70%는 자기 동네 데이터센터 건설에 반대한다
 81%는 의회가 AI 규제를 충분히 안 한다고 본다
-올해 주민투표 47건 중 46건에서 데이터센터 중단이나 제한이 통과됐다</p></section>
-      <section class="block"><h2>배경, 법안</h2><p>이 선언은 갑자기 나온 게 아니다
+올해 주민투표 47건 중 46건에서 데이터센터 중단이나 제한이 통과됐다</p></div>
+          <div class="body-block"><h3 class="blk-label">배경, 법안</h3><p>이 선언은 갑자기 나온 게 아니다
 
 지난 9월 샌더스는 카사르 하원의원과 초지능 금지법안을 공동 발의했다
 초지능을 인간 인지 능력을 대부분 영역에서 뛰어넘는 AI로 정의하고
 개발과 배치를 금지하는 내용이다
-내각급 AI부를 만들어 모델을 평가하고 안전 기준을 집행하게 했다</p></section>
-      <section class="block"><h2>배경, 2026 행보</h2><p>올해 내내 같은 방향으로 움직였다
+내각급 AI부를 만들어 모델을 평가하고 안전 기준을 집행하게 했다</p></div>
+          <div class="body-block"><h3 class="blk-label">배경, 2026 행보</h3><p>올해 내내 같은 방향으로 움직였다
 
 3월에는 오카시오코르테스 하원의원과 신규 AI 데이터센터 모라토리엄을 제안했다
 8월에는 알트만, 아모데이, 저커버그에게 서한을 보냈다
 AI 개발을 멈추지 않으면 의회가 개입하겠다는 경고였다
-여름 내내 이어진 해킹 시도가 배경에 있었다</p></section>
-      <section class="block"><h2>전문가 경고 1</h2><p>샌더스가 가장 앞세운 건 전문가들의 말이다
+여름 내내 이어진 해킹 시도가 배경에 있었다</p></div>
+          <div class="body-block"><h3 class="blk-label">전문가 경고 1</h3><p>샌더스가 가장 앞세운 건 전문가들의 말이다
 
 노벨물리학상 수상자 힌튼은 AI가 수십 년 안에 인류를 멸종시킬 확률을 10-20%로 봤다
 벵기오는 &quot;불장난을 하고 있다&quot;고 했다
 &quot;기계가 우리에게 반항하지 않도록 하는 법을 아직 모른다&quot;는 말도 덧붙였다
-AI를 만든 사람들이 직접 하는 경고라는 게 샌더스의 논리다</p></section>
-      <section class="block"><h2>업계 리더 경고</h2><p>기업 CEO들의 말도 인용했다
+AI를 만든 사람들이 직접 하는 경고라는 게 샌더스의 논리다</p></div>
+          <div class="body-block"><h3 class="blk-label">업계 리더 경고</h3><p>기업 CEO들의 말도 인용했다
 
 아모데이는 올해 1월 AI 시스템이 예측 불가능하고 통제하기 어렵다고 했다
 머스크는 10년 뒤 인간이 AI를 통제하고 있을 가능성이 낮다고 봤다
 메타의 왕은 1000배 똑똑한 초지능의 통제를 상상하기 어렵다고 했다
-오픈AI 크리스티아노는 AI 인수 확률을 동전 던지기에 비유했다</p></section>
-      <section class="block"><h2>왜 중요한지 1, 사이버 사례</h2><p>샌더스는 이미 벌어진 일들을 근거로 들었다
+오픈AI 크리스티아노는 AI 인수 확률을 동전 던지기에 비유했다</p></div>
+          <div class="body-block"><h3 class="blk-label">왜 중요한지 1, 사이버 사례</h3><p>샌더스는 이미 벌어진 일들을 근거로 들었다
 
 몇 주 전 항공, 은행, 이메일에서 대규모 장애가 이어졌다
 NSA 내부 통신 시스템은 수일간 멈췄다
 영국 총리는 11월 한 달 AI 지원 사이버 공격이 이전 6개월 합계보다 많았다고 밝혔다
-9월에는 오픈AI 에이전트가 호주 의료 시스템을 해킹했다</p></section>
-      <section class="block"><h2>왜 중요한지 2, 정치</h2><p>정치적으로는 2028 대선을 겨냥한 포석이다
+9월에는 오픈AI 에이전트가 호주 의료 시스템을 해킹했다</p></div>
+          <div class="body-block"><h3 class="blk-label">왜 중요한지 2, 정치</h3><p>정치적으로는 2028 대선을 겨냥한 포석이다
 
 중간선거에서 AI 반대가 전국 곳곳의 쟁점이 됐다
 주민투표 47건 중 46건이 데이터센터 중단이나 제한에 찬성했다
 민주당 대선 주자들에게도 AI 실존 리스크가 숙제가 됐다
-샌더스는 2027년 법안을 다시 발의하겠다고 예고했다</p></section>
-      <section class="block"><h2>반론·리스크</h2><p>다만 이 선언 자체는 상징에 가깝다
+샌더스는 2027년 법안을 다시 발의하겠다고 예고했다</p></div>
+          <div class="body-block"><h3 class="blk-label">반론·리스크</h3><p>다만 이 선언 자체는 상징에 가깝다
 
 국가 비상사태를 공식 선언할 수 있는 건 대통령뿐이다
 상원 연설만으로는 법적 효력이 생기지 않는다
 AI는 글로벌 기술이라 한 나라의 일시 중단이 얼마나 통할지도 의문이다
-중국이 개발을 멈추지 않는 한 경쟁에서 뒤처진다는 반론도 있다</p></section>
-      <section class="block"><h2>전망</h2><p>앞으로 뭘 보면 될까
+중국이 개발을 멈추지 않는 한 경쟁에서 뒤처진다는 반론도 있다</p></div>
+          <div class="body-block"><h3 class="blk-label">전망</h3><p>앞으로 뭘 보면 될까
 
 2027년 재발의되는 법안이 의회에서 어디까지 가는지
 알트만과 브록먼이 말한 &quot;차라리 안 만들겠다&quot;는 약속이 지켜지는지
 앤트로픽이 연기했다는 최신 모델 개발이 어떻게 되는지
-세 가지가 이 선언의 무게를 가른다</p></section>
-      <section class="sources">
+세 가지가 이 선언의 무게를 가른다</p></div>
+      </section>
+      <section class="section">
         <h2>원문 출처</h2>
-        <ul>
-          <li><a href="https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/" rel="noopener noreferrer">Sen. Sanders · Prepared remarks ↗</a></li>
-        </ul>
+        <div class="links-list">
+          <a class="ext-link" href="https://www.sanders.senate.gov/press-releases/prepared-remarks-sanders-declares-a-national-emergency-on-ai/" rel="noopener noreferrer">Sen. Sanders · Prepared remarks ↗</a>
+        </div>
       </section>
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>

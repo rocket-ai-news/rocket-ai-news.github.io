@@ -20,51 +20,89 @@
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" integrity="sha384-2nNKoOPayicGa+aRguOQuiZP+RqQ4G3jalfDeOgftkKD7zBM2gJXTwcFqCZltdv0" crossorigin="anonymous" />
   <style>
-:root{--bg:#fbfbf9;--ink:#15171a;--ink-2:#464a51;--muted:#6f747c;--faint:#b4b8be;--line:#e4e3df;--line-strong:#15171a;--accent:#b3261e;--font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif}
+:root{--bg:#fbfbf9;--ink:#15171a;--ink-2:#464a51;--muted:#6f747c;--faint:#b4b8be;--line:#e4e3df;--line-strong:#15171a;--accent:#b3261e;--page:1160px;--measure:700px;--font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif}
 @media (prefers-color-scheme:dark){:root{--bg:#121315;--ink:#ecebe8;--ink-2:#b8bbc0;--muted:#8f949b;--faint:#565a60;--line:#2a2c30;--line-strong:#ecebe8;--accent:#ff8b7e}}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;background:var(--bg)}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
-.wrap{max-width:740px;margin:0 auto;padding:0 20px 64px}
-.top{padding:22px 0 14px;border-bottom:3px solid var(--line-strong)}
-.top a{color:var(--ink);font-size:20px;font-weight:800;letter-spacing:-.03em;text-decoration:none}
-.post-head{margin:24px 0 10px;font-size:12.5px;color:var(--muted)}
-.post-head>*+*::before{content:"·";margin:0 7px;color:var(--faint)}
-.cat-label{font-size:12px;font-weight:700;color:var(--ink)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;letter-spacing:-.005em;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+button{font:inherit;color:inherit;cursor:pointer}
+::selection{background:var(--ink);color:var(--bg)}
+[hidden]{display:none!important}
+button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:var(--page);margin:0 auto;padding:0 40px 64px}
+.masthead{border-bottom:3px solid var(--line-strong)}
+.nameplate{padding:30px 0 20px;text-align:center}
+.site-name{margin:0;font-size:52px;font-weight:800;line-height:1.02;letter-spacing:-.05em;word-break:keep-all;overflow-wrap:anywhere}
+.site-name a{color:inherit;text-decoration:none}
+.tagline{margin:8px 0 0;color:var(--ink-2);font-size:15px;letter-spacing:-.01em}
+.back-btn{display:flex;align-items:center;width:fit-content;min-height:40px;padding:0;margin-top:24px;color:var(--muted);font-size:13px;font-weight:500;text-decoration:none}
+.back-btn:hover{color:var(--ink)}
+article,.home{max-width:var(--measure)}
+.detail-head{padding:18px 0 20px;border-bottom:1px solid var(--line-strong)}
+.post-head{display:block;margin-bottom:14px;line-height:1.5}
+.post-head>*+*::before{content:"·";margin:0 7px;color:var(--faint);font-weight:400}
+.cat-label{font-size:12px;font-weight:700;letter-spacing:.01em;color:var(--ink);white-space:nowrap}
 .cat-label.breaking{color:var(--accent)}
-h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0 0 12px;word-break:keep-all;overflow-wrap:anywhere}
-.meta{color:var(--muted);font-size:13px;margin:0;font-variant-numeric:tabular-nums}
-.summary{margin:16px 0 0;padding:0 0 20px;border-bottom:1px solid var(--line-strong);font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
-.block{padding:16px 0 18px;border-top:1px solid var(--line)}
-.summary+.block{border-top:0}
-.block h2{font-size:15px;font-weight:700;letter-spacing:-.015em;margin:0 0 8px}
-.block p{margin:0;white-space:pre-line;font-size:17px;line-height:1.85;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:anywhere}
-.sources{margin-top:24px}
-.sources h2{font-size:12px;font-weight:700;letter-spacing:.04em;margin:0;padding-bottom:10px;border-bottom:1px solid var(--line-strong)}
-.sources ul{list-style:none;margin:0;padding:4px 0 0}
-.sources li{padding:6px 0}
-.sources a{color:var(--ink);font-size:15px;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:5px}
-.sources a:hover{color:var(--accent)}
-.home{margin-top:40px;padding-top:16px;border-top:3px solid var(--line-strong);font-size:14px}
-.home a{color:var(--ink);font-weight:600}
-.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.post-source,.post-origin{font-size:12.5px;color:var(--muted)}
+h1{font-size:40px;font-weight:700;letter-spacing:-.042em;line-height:1.28;margin:0 0 18px;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
+.detail-meta{color:var(--muted);font-size:13px;margin:0;font-variant-numeric:tabular-nums}
+.detail-meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font-size:12.5px;font-weight:500;white-space:nowrap}
 .share-btn:hover{color:var(--ink);border-color:var(--ink)}
-.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 .share-box{width:100%;margin-top:10px;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);font:inherit;font-size:13px}
-@media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
+.detail-summary{margin:16px 0 0;font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.section{margin-top:32px}
+.detail-head+.section{margin-top:20px}
+.section.body-sec{margin-top:0}
+.detail-head+.body-sec>.body-block:first-child{border-top:0}
+.section>h2{font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--ink);margin:0;padding-bottom:10px}
+.body-block{padding:20px 0 22px;border-top:1px solid var(--line)}
+.section>h2+.body-block{border-top:0}
+.body-block .blk-label{font-size:14px;font-weight:700;color:var(--ink);letter-spacing:-.015em;margin:0 0 8px;line-height:1.6}
+.body-block p{margin:0;white-space:pre-line;font-size:17px;line-height:1.85;letter-spacing:-.012em;color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
+.items-list{margin:0;padding:0;list-style:none}
+.items-list li{margin:0;padding:14px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.75;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.items-list li:first-child{border-top:0;padding-top:0}
+.items-list li:last-child{padding-bottom:0}
+.items-list li strong{color:var(--ink);font-weight:700}
+.links-list{display:flex;flex-direction:column;padding-top:8px}
+.ext-link{display:inline-flex;align-items:center;width:fit-content;max-width:100%;min-height:40px;padding:4px 0;color:var(--ink);font-size:15px;font-weight:500;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--faint);text-decoration-thickness:1px;text-underline-offset:5px}
+.ext-link:hover{color:var(--accent);text-decoration-color:currentColor}
+.home{margin:56px 0 0;padding-top:18px;border-top:3px solid var(--line-strong);font-size:13px}
+.home a{color:var(--muted);font-weight:500;text-decoration:none}
+.home a:hover{color:var(--ink)}
+@media (max-width:1000px){.wrap{padding:0 28px 56px}.nameplate{padding:24px 0 16px}.site-name{font-size:42px}}
+@media (max-width:600px){.wrap{padding:0 18px 48px}.nameplate{padding:12px 0 10px}.site-name{font-size:26px;line-height:1.15;letter-spacing:-.04em}.tagline{font-size:12.5px;margin-top:2px;line-height:1.4}h1{font-size:28px}.detail-summary{font-size:16.5px}.body-block p{font-size:16.5px;line-height:1.8}.items-list li{font-size:15.5px}}
   </style>
 </head>
 <body>
   <div class="wrap">
-    <header class="top"><a href="../../">Rocket AI 뉴스 🚀</a></header>
+    <header class="masthead">
+      <div class="nameplate">
+        <p class="site-name"><a href="../../">Rocket AI 뉴스 🚀</a></p>
+        <p class="tagline">AI 정보를 로켓배송으로 전해요</p>
+      </div>
+    </header>
+    <a class="back-btn" href="../../">← 목록으로</a>
     <article>
-      <div class="post-head"><span class="cat-label breaking">속보</span><span>TechCrunch</span></div>
-      <h1>클로드, 기업 데이터센터로 간다</h1>
-      <div class="meta-row"><p class="meta"><time datetime="2026-12-03T04:23+09:00">2026년 12월 3일 (목) 04:23 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
-      <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
-      <p class="summary">AWS와 앤트로픽이 클로드 온프레미스를 처음 내놨다. 기업 자기 데이터센터에서 클로드를 돌릴 수 있게 됐다. 닷츠 플러스 확대, 인스타그램 AI 표시 단속, 오라 7,500만 달러 유치까지 4건을 묶었다.</p>
-      <section class="block"><p>클로드, 이제 기업 데이터센터 안에서 돈다
+      <div class="detail-head">
+        <div class="post-head"><span class="cat-label breaking">속보</span><span class="post-source">TechCrunch</span></div>
+        <h1>클로드, 기업 데이터센터로 간다</h1>
+        <div class="detail-meta-row"><p class="detail-meta"><time datetime="2026-12-03T04:23+09:00">2026년 12월 3일 04:23 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
+        <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
+        <p class="detail-summary">AWS와 앤트로픽이 클로드 온프레미스를 처음 내놨다. 기업 자기 데이터센터에서 클로드를 돌릴 수 있게 됐다. 닷츠 플러스 확대, 인스타그램 AI 표시 단속, 오라 7,500만 달러 유치까지 4건을 묶었다.</p>
+      </div>
+      <section class="section">
+        <h2>주요 항목</h2>
+        <div class="body-block"><ul class="items-list">
+            <li><strong>AWS·앤트로픽, 클로드 온프레미스 첫 제공</strong> · 기업 자기 데이터센터에서 구동·AI 팩토리·베드록 경유, 니트로 v7 격리로 프롬프트·출력·업로드 파일을 아마존·앤트로픽도 볼 수 없음, 클로드 매니지드 에이전트도 함께 발표. (TechCrunch)</li>
+            <li><strong>오픈AI 닷츠, 월 20달러 플러스 요금제로 확대</strong> · 유럽·영국·스위스 포함, 가상 컴퓨터·플러그인 1만 개 이상, 미국 플러스는 월렛 결제·1Password 연동·활동 보기. (TechCrunch)</li>
+            <li><strong>인스타그램, 실사 AI 콘텐츠 표시 단속 강화</strong> · 표시 없으면 추천 제외·반복 시 프로필 추천 제외, 게시 전 AI 신호 사전 알림, &quot;카메라로 촬영&quot; 라벨 신설. (TechCrunch)</li>
+            <li><strong>오라, 에이전트용 웹 인프라에 7,500만 달러 유치</strong> · 시드 2,500만 달러(세쿼이아·인덱스) + 시리즈A 5,000만 달러(베서머), 기업가치 4억3,500만 달러, 구글·앤트로픽·오픈AI와 협력. (TechCrunch)</li>
+        </ul></div>
+      </section>
+      <section class="section body-sec">
+          <div class="body-block"><p>클로드, 이제 기업 데이터센터 안에서 돈다
 
 📌 방금 들어온 소식
 • AWS, 클로드 온프레미스 첫 제공·자사 DC에서 구동
@@ -72,8 +110,8 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 • 인스타, AI 표시 없는 실사 콘텐츠 추천 제외
 • 오라, 에이전트용 웹 인프라에 7,500만 달러 유치
 
-온프레미스 클로드의 조건이 흥미롭습니다</p></section>
-      <section class="block"><h2>클로드 온프레미스 + 닷츠</h2><p>AWS와 앤트로픽이 클로드 온프레미스를 내놨다
+온프레미스 클로드의 조건이 흥미롭습니다</p></div>
+          <div class="body-block"><h3 class="blk-label">클로드 온프레미스 + 닷츠</h3><p>AWS와 앤트로픽이 클로드 온프레미스를 내놨다
 기업 자기 데이터센터에서 클로드를 돌리는 첫 사례다
 AI 팩토리와 베드록으로 제공된다
 새 칩 니트로 v7이 워크로드를 격리해 프롬프트와 출력, 업로드 파일을 아마존도 앤트로픽도 볼 수 없게 한다
@@ -82,8 +120,8 @@ AI 팩토리와 베드록으로 제공된다
 
 오픈AI는 상시 에이전트 닷츠를 플러스 요금제로 넓혔다
 월 20달러 플러스에서 쓸 수 있고 유럽·영국·스위스도 포함된다
-닷츠는 가상 컴퓨터에서 일을 대신 처리하고 플러그인 1만 개 넘게 연결된다</p></section>
-      <section class="block"><h2>인스타그램 + 오라</h2><p>인스타그램은 실사처럼 보이는 AI 콘텐츠 단속을 강화했다
+닷츠는 가상 컴퓨터에서 일을 대신 처리하고 플러그인 1만 개 넘게 연결된다</p></div>
+          <div class="body-block"><h3 class="blk-label">인스타그램 + 오라</h3><p>인스타그램은 실사처럼 보이는 AI 콘텐츠 단속을 강화했다
 AI 표시가 없으면 추천에서 빠진다
 반복하면 프로필 자체가 추천 대상에서 제외된다
 게시 전에 파일의 AI 신호를 알려주는 알림도 시작한다
@@ -91,15 +129,16 @@ AI 표시가 없으면 추천에서 빠진다
 오라는 에이전트가 웹을 쓸 수 있게 만드는 인프라에 7,500만 달러를 유치했다
 시드 2,500만 달러는 세쿼이아·인덱스, 시리즈A 5,000만 달러는 베서머가 주도했다
 기업가치는 4억3,500만 달러, 구글·앤트로픽·오픈AI와 협력 중이다
-에이전트 방문이 5년 안에 사람보다 1,000배 많아질 거라는 게 오라의 전망이다</p></section>
-      <section class="sources">
+에이전트 방문이 5년 안에 사람보다 1,000배 많아질 거라는 게 오라의 전망이다</p></div>
+      </section>
+      <section class="section">
         <h2>원문 출처</h2>
-        <ul>
-          <li><a href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/" rel="noopener noreferrer">TechCrunch · 클로드 온프레미스 ↗</a></li>
-          <li><a href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/" rel="noopener noreferrer">TechCrunch · 닷츠 플러스 확대 ↗</a></li>
-          <li><a href="https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/" rel="noopener noreferrer">TechCrunch · 인스타그램 AI 표시 단속 ↗</a></li>
-          <li><a href="https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/" rel="noopener noreferrer">TechCrunch · 오라 7,500만 달러 유치 ↗</a></li>
-        </ul>
+        <div class="links-list">
+          <a class="ext-link" href="https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/" rel="noopener noreferrer">TechCrunch · 클로드 온프레미스 ↗</a>
+          <a class="ext-link" href="https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/" rel="noopener noreferrer">TechCrunch · 닷츠 플러스 확대 ↗</a>
+          <a class="ext-link" href="https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/" rel="noopener noreferrer">TechCrunch · 인스타그램 AI 표시 단속 ↗</a>
+          <a class="ext-link" href="https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/" rel="noopener noreferrer">TechCrunch · 오라 7,500만 달러 유치 ↗</a>
+        </div>
       </section>
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
