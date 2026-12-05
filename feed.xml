@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 05 Dec 2026 11:09:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 18:23:00 GMT</lastBuildDate>
+    <item>
+      <title>오픈AI·앤트로픽, 인터넷 암호 약점 발견 공식 확인</title>
+      <link>https://rocket-ai-news.github.io/posts/crypto-flaws-1206/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/crypto-flaws-1206/</guid>
+      <pubDate>Sat, 05 Dec 2026 18:23:00 GMT</pubDate>
+      <category>속보</category>
+      <description>오픈AI와 앤트로픽 연구진이 미공개 모델을 테스트하다가 따로따로 인터넷 암호의 수학적 약점을 발견했다고 공동 성명으로 확인했다. 미 정부는 12월 2일 발표에서 이 발견을 언급했고, 양사는 양자내성 암호로의 전환을 2027년 상반기로 앞당기기로 했다. NIST 양자내성 표준에는 영향이 없고 당장 대중에게 위협이 되진 않는다고 밝혔다.</description>
+      <content:encoded><![CDATA[<p>오픈AI와 앤트로픽 연구진이 미공개 모델을 테스트하다가 따로따로 인터넷 암호의 수학적 약점을 발견했다고 공동 성명으로 확인했다. 미 정부는 12월 2일 발표에서 이 발견을 언급했고, 양사는 양자내성 암호로의 전환을 2027년 상반기로 앞당기기로 했다. NIST 양자내성 표준에는 영향이 없고 당장 대중에게 위협이 되진 않는다고 밝혔다.</p>
+<p><a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic · 오픈AI·앤트로픽 암호 공동 성명</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>TSMC, 1천억 달러 추가 발표 하루 만에 번복</title>
       <link>https://rocket-ai-news.github.io/posts/tsmc-100b-flipflop-1205/</link>
