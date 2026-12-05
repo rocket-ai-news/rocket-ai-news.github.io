@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 05 Dec 2026 02:37:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 03:06:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 해킹 도구가 CIA·FBI를 뚫었다?</title>
+      <link>https://rocket-ai-news.github.io/</link>
+      <guid isPermaLink="false">2026-12-05-12:06-artex-cia-fbi-1205</guid>
+      <pubDate>Sat, 05 Dec 2026 03:06:00 GMT</pubDate>
+      <category>방금 들어온 소식</category>
+      <description>NYT 보도에 따르면 미 당국은 중국 연계 해커가 AI 해킹 도구 ARTEX로 CIA·FBI·농무부 시스템에 침입했다고 본다. 피해 규모는 아직 확인되지 않았고 중국은 부인했다. 오픈AI 기후 민원, 구글 필로우포트, 바이브코딩 광고 소식도 함께 묶었다.</description>
+      <content:encoded><![CDATA[<p>NYT 보도에 따르면 미 당국은 중국 연계 해커가 AI 해킹 도구 ARTEX로 CIA·FBI·농무부 시스템에 침입했다고 본다. 피해 규모는 아직 확인되지 않았고 중국은 부인했다. 오픈AI 기후 민원, 구글 필로우포트, 바이브코딩 광고 소식도 함께 묶었다.</p>
+<p><a href="https://www.reuters.com/legal/government/chinese-linked-hackers-said-have-hacked-several-us-agencies-nyt-reports-2026-12-04/">Reuters · Chinese-linked hackers said to have hacked several US agencies, NYT reports</a> · <a href="https://www.clientearth.org/latest/press-office/leading-ai-company-openai-faces-legal-action-over-climate-impact">ClientEarth · Leading AI company OpenAI faces legal action over climate impact</a> · <a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/">Google · Create 2D and 3D games with Google Labs' Pillowfort</a> · <a href="https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/">TechCrunch · Vibe-coding startups look to advertising for growth, but spam risks loom</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>삼성, 모덱서스 150억 달러 인수 추진</title>
       <link>https://rocket-ai-news.github.io/</link>
