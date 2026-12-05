@@ -1,5 +1,44 @@
     var POSTS = [
     {
+      id: "f5-zenity-1206", cat: "justin", time: "04:08", date: "2026-12-06",
+      ko: {
+        title: `AI 에이전트 지키는 회사를 7억 달러에 샀다`,
+        summary: `F5가 12월 3일 AI 에이전트 보안 업체 제니티를 약 7억 달러에 인수한다고 발표했다. 세일즈포스는 12월 2일 실적에서 에이전트포스 매출 수치를 빼고 사용량 지표로 바꿨고, 주가는 시간외 거래에서 10% 넘게 빠졌다. 캐릭터AI 파산 경매는 2,470만 달러에 낙찰됐고, 42개 주 법무장관이 2,100만 계정 대화 기록 매각 중단을 요구했다. AWS는 애서나를 덕DB 기반으로 다시 만들었다.`,
+        source: `F5·FinanceInTime·Superframeworks·GeekWire`,
+        blocks: [
+          { label: `대표글`, text: `AI 에이전트 지키는 회사를 7억 달러에 샀다\n\n📌 방금 들어온 소식\n• F5, AI 에이전트 보안 제니티 7억 달러 인수\n• 세일즈포스, 에이전트포스 매출 공개 중단\n• 캐릭터AI 경매 낙찰, 2,100만 계정 대화 매각 논란\n• AWS, 애서나를 덕DB 기반으로 재구축\n\n출처: F5·세일즈포스·슈퍼프레임웍스\n\n에이전트가 일하는 시대, 보안이 돈이 됩니다\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `F5는 12월 3일 제니티 인수를 발표했습니다\n약 7억 달러에 사들여 AI 에이전트 보안으로 영역을 넓힙니다\n제니티는 에이전트의 의도를 읽어 잘못된 행동을 막는 회사입니다\n포춘 500대 기업이 쓰고, 직원 230명 넘게 F5로 합류합니다\n2027년 2분기 종결 예정, 현금과 5억 달러 대출로 조달합니다\n\n세일즈포스는 12월 2일 실적에서 에이전트포스 매출을 빼버렸습니다\n8월만 해도 연 매출 15억 달러를 넘겼다던 수치입니다\n대신 분기 에이전트 작업량 72억 건을 내세웠습니다\n주가는 시간외 거래에서 10% 넘게 빠졌습니다\n매출 대신 사용량만 보이면 AI 성장 검증이 어려워집니다` },
+          { label: `상세 댓글 2`, text: `캐릭터AI 경매는 12월 1일 2,470만 달러에 낙찰됐습니다\n낙찰자는 설립 하루 만에 등장한 스미크스 앤 팽스입니다\n배후는 뉴욕 투자사 옥타브 어드바이저스로 밝혀졌습니다\n42개 주 법무장관이 2,100만 계정 대화 기록 매각 중단을 요구했습니다\n미성년 210만 명 기록도 포함돼 12월 7일 심리가 열립니다\n\nAWS는 애서나를 덕DB 기반으로 다시 만들었습니다\n12월 1일 리인벤트에서 공개한 프리뷰 버전입니다\n쿼리는 최대 2배 빨라지고 100GB 이상은 비용이 절반까지 줍니다\n에이전트가 가장 자주 고르는 도구가 덕DB라는 게 이유입니다\n2027년에는 EMR과 레드시프트에도 덕DB를 얹습니다\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity\nhttps://financeintime.com/news/2026/12/03/salesforce-stops-publishing-agentforce-revenue-as-it-guides-to-slower-growth\nhttps://superframeworks.com/articles/character-ai-user-data-sale-founder-privacy-policy` }
+        ],
+        sources: [
+          { label: `F5 · F5 to acquire AI agent security leader Zenity`, url: `https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity` },
+          { label: `FinanceInTime · Salesforce stops publishing Agentforce revenue`, url: `https://financeintime.com/news/2026/12/03/salesforce-stops-publishing-agentforce-revenue-as-it-guides-to-slower-growth` },
+          { label: `Superframeworks · Character.AI user data sale`, url: `https://superframeworks.com/articles/character-ai-user-data-sale-founder-privacy-policy` },
+          { label: `GeekWire · Amazon's DuckDB bet takes shape`, url: `https://www.geekwire.com/2026/amazons-duckdb-bet-takes-shape-as-aws-rebuilds-athena-data-service-around-the-popular-database/` }
+        ]
+      },
+      en: {
+        title: `F5 is buying an AI agent security firm for $700M`,
+        summary: `F5 said on Dec 3 it will buy AI agent security firm Zenity for about $700M. Salesforce dropped the Agentforce revenue figure from its Dec 2 earnings and reported usage instead, and its stock fell more than 10% after hours. Character.AI's bankruptcy auction closed at $24.7M while 42 state attorneys general moved to block the sale of 21M accounts' chat records. AWS rebuilt Athena on DuckDB.`,
+        source: `F5 · FinanceInTime · Superframeworks · GeekWire`,
+        blocks: [
+          { label: `Main post`, text: `F5 is buying an AI agent security firm for $700M\n\n📌 Just in\n• F5 to buy AI agent security firm Zenity for $700M\n• Salesforce drops Agentforce revenue disclosure\n• Character.AI auction winner revealed amid data fight\n• AWS rebuilds Athena on DuckDB\n\nSource: F5 · Salesforce · Superframeworks\n\nAgents are doing the work now, and security is the bill\nFull breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `F5 announced the Zenity deal on Dec 3\nIt pays about $700M to add AI agent security\nZenity reads each agent's intent and blocks wrong actions\nIt is trusted by Fortune 500 firms and brings 230+ staff\nThe deal should close in F5's fiscal Q2 2027\nF5 will fund it with cash and a loan of up to $500M` },
+          { label: `Detail 2`, text: `Salesforce dropped Agentforce revenue from its Dec 2 report\nIn August it had topped $1.5B in annual recurring revenue\nInstead it reported 7.2B agent work units for the quarter\nThe stock fell more than 10% in after-hours trading\nUsage counts without dollars make AI growth hard to verify` },
+          { label: `Detail 3`, text: `Character.AI's auction closed Dec 1 at $24.7M\nThe winner is Smirks and Pangs, formed a day before bidding\nIts backer is New York firm Octave Advisors\n42 state attorneys general want the sale of 21M accounts' chats blocked\n2.1M belong to minors, and a hearing is set for Dec 7` },
+          { label: `Detail 4`, text: `AWS rebuilt Athena on DuckDB at re:Invent on Dec 1\nThe preview runs queries up to 2x faster\nCosts fall by up to half on queries over 100GB\nAWS says agents pick DuckDB more than any other tool\nEMR and Redshift get the same engine in 2027\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity\nhttps://financeintime.com/news/2026/12/03/salesforce-stops-publishing-agentforce-revenue-as-it-guides-to-slower-growth\nhttps://superframeworks.com/articles/character-ai-user-data-sale-founder-privacy-policy` }
+        ],
+        sources: [
+          { label: `F5 · F5 to acquire AI agent security leader Zenity`, url: `https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity` },
+          { label: `FinanceInTime · Salesforce stops publishing Agentforce revenue`, url: `https://financeintime.com/news/2026/12/03/salesforce-stops-publishing-agentforce-revenue-as-it-guides-to-slower-growth` },
+          { label: `Superframeworks · Character.AI user data sale`, url: `https://superframeworks.com/articles/character-ai-user-data-sale-founder-privacy-policy` },
+          { label: `GeekWire · Amazon's DuckDB bet takes shape`, url: `https://www.geekwire.com/2026/amazons-duckdb-bet-takes-shape-as-aws-rebuilds-athena-data-service-around-the-popular-database/` }
+        ]
+      }
+    },
+    {
       id: "crypto-flaws-1206", cat: "justin", time: "03:23", date: "2026-12-06",
       ko: {
         title: `오픈AI·앤트로픽, 인터넷 암호 약점 발견 공식 확인`,
