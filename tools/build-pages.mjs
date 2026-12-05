@@ -1,16 +1,16 @@
-// Build static per-article pages (posts/<id>/index.html), sitemap.xml and robots.txt
-// from the POSTS array in posts-data.js. Pages read without JavaScript (only the share button needs it).
+// Build per-article pages (posts/<id>/index.html), sitemap.xml and robots.txt from the POSTS array
+// in posts-data.js. Each page is the full app (index.html shell) with the article's meta tags,
+// window.INITIAL_POST set to its id, and the article body pre-rendered inside #detailArticle,
+// the container the app's renderDetail() replaces on boot (so the body is shown exactly once).
 // Run from anywhere: node tools/build-pages.mjs
-import { writeFileSync, mkdirSync, rmSync, renameSync, existsSync } from "node:fs";
+import { readFileSync, writeFileSync, mkdirSync, rmSync, renameSync, existsSync } from "node:fs";
 import { join } from "node:path";
-import { createHash } from "node:crypto";
 import { root, loadPosts, catName } from "./posts-data.mjs";
 
 const POSTS = loadPosts();
+const SHELL = readFileSync(join(root, "index.html"), "utf8");
 
 const SITE = "https://rocket-ai-news.github.io/";
-const OG_IMAGE = SITE + "assets/og.png";
-const PRETENDARD = `<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" integrity="sha384-2nNKoOPayicGa+aRguOQuiZP+RqQ4G3jalfDeOgftkKD7zBM2gJXTwcFqCZltdv0" crossorigin="anonymous" />`;
 
 const escHtml = (s) =>
   String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
@@ -58,7 +58,7 @@ function dateLine(p) {
   return `${y}년 ${m}월 ${d}일 ` + (p.time ? `${p.time} KST` : "· 시각 미기록");
 }
 
-// Optional origin_time 'YYYY-MM-DD HH:mm' (KST): same text as originTag in index.html.
+// Optional origin_time 'YYYY-MM-DD HH:mm' (KST): same markup as originTag in index.html.
 function originTag(p) {
   if (!p.origin_time) return "";
   const [ds, t] = p.origin_time.split(" ");
@@ -66,196 +66,69 @@ function originTag(p) {
   return `<time class="post-origin" datetime="${ds}T${t}+09:00">원문 발행 ${m}월 ${d}일 ${t}</time>`;
 }
 
-// Values copied from the detail view CSS in index.html (masthead nameplate, .detail-head, .section,
-// .body-block, .items-list, .ext-link, .back-btn, .prevnext rule); keep the two in sync.
-const CSS = `
-:root{--bg:#fbfbf9;--ink:#15171a;--ink-2:#464a51;--muted:#6f747c;--faint:#b4b8be;--line:#e4e3df;--line-strong:#15171a;--accent:#b3261e;--page:1160px;--measure:700px;--font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif}
-@media (prefers-color-scheme:dark){:root{--bg:#121315;--ink:#ecebe8;--ink-2:#b8bbc0;--muted:#8f949b;--faint:#565a60;--line:#2a2c30;--line-strong:#ecebe8;--accent:#ff8b7e}}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;background:var(--bg)}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;letter-spacing:-.005em;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
-button{font:inherit;color:inherit;cursor:pointer}
-::selection{background:var(--ink);color:var(--bg)}
-[hidden]{display:none!important}
-button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.wrap{max-width:var(--page);margin:0 auto;padding:0 40px 64px}
-.masthead{border-bottom:3px solid var(--line-strong)}
-.nameplate{padding:30px 0 20px;text-align:center}
-.site-name{margin:0;font-size:52px;font-weight:800;line-height:1.02;letter-spacing:-.05em;word-break:keep-all;overflow-wrap:anywhere}
-.site-name a{color:inherit;text-decoration:none}
-.tagline{margin:8px 0 0;color:var(--ink-2);font-size:15px;letter-spacing:-.01em}
-.back-btn{display:flex;align-items:center;width:fit-content;min-height:40px;padding:0;margin-top:24px;color:var(--muted);font-size:13px;font-weight:500;text-decoration:none}
-.back-btn:hover{color:var(--ink)}
-article,.home{max-width:var(--measure)}
-.detail-head{padding:18px 0 20px;border-bottom:1px solid var(--line-strong)}
-.post-head{display:block;margin-bottom:14px;line-height:1.5}
-.post-head>*+*::before{content:"·";margin:0 7px;color:var(--faint);font-weight:400}
-.cat-label{font-size:12px;font-weight:700;letter-spacing:.01em;color:var(--ink);white-space:nowrap}
-.cat-label.breaking{color:var(--accent)}
-.post-source,.post-origin{font-size:12.5px;color:var(--muted)}
-h1{font-size:40px;font-weight:700;letter-spacing:-.042em;line-height:1.28;margin:0 0 18px;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
-.detail-meta{color:var(--muted);font-size:13px;margin:0;font-variant-numeric:tabular-nums}
-.detail-meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font-size:12.5px;font-weight:500;white-space:nowrap}
-.share-btn:hover{color:var(--ink);border-color:var(--ink)}
-.share-box{width:100%;margin-top:10px;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);font:inherit;font-size:13px}
-.detail-summary{margin:16px 0 0;font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
-.section{margin-top:32px}
-.detail-head+.section{margin-top:20px}
-.section.body-sec{margin-top:0}
-.detail-head+.body-sec>.body-block:first-child{border-top:0}
-.section>h2{font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--ink);margin:0;padding-bottom:10px}
-.body-block{padding:20px 0 22px;border-top:1px solid var(--line)}
-.section>h2+.body-block{border-top:0}
-.body-block .blk-label{font-size:14px;font-weight:700;color:var(--ink);letter-spacing:-.015em;margin:0 0 8px;line-height:1.6}
-.body-block p{margin:0;white-space:pre-line;font-size:17px;line-height:1.85;letter-spacing:-.012em;color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
-.items-list{margin:0;padding:0;list-style:none}
-.items-list li{margin:0;padding:14px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.75;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
-.items-list li:first-child{border-top:0;padding-top:0}
-.items-list li:last-child{padding-bottom:0}
-.items-list li strong{color:var(--ink);font-weight:700}
-.links-list{display:flex;flex-direction:column;padding-top:8px}
-.ext-link{display:inline-flex;align-items:center;width:fit-content;max-width:100%;min-height:40px;padding:4px 0;color:var(--ink);font-size:15px;font-weight:500;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--faint);text-decoration-thickness:1px;text-underline-offset:5px}
-.ext-link:hover{color:var(--accent);text-decoration-color:currentColor}
-.home{margin:56px 0 0;padding-top:18px;border-top:3px solid var(--line-strong);font-size:13px}
-.home a{color:var(--muted);font-weight:500;text-decoration:none}
-.home a:hover{color:var(--ink)}
-@media (max-width:1000px){.wrap{padding:0 28px 56px}.nameplate{padding:24px 0 16px}.site-name{font-size:42px}}
-@media (max-width:600px){.wrap{padding:0 18px 48px}.nameplate{padding:12px 0 10px}.site-name{font-size:26px;line-height:1.15;letter-spacing:-.04em}.tagline{font-size:12.5px;margin-top:2px;line-height:1.4}h1{font-size:28px}.detail-summary{font-size:16.5px}.body-block p{font-size:16.5px;line-height:1.8}.items-list li{font-size:15.5px}}
-`.trim();
+// Korean detail markup: same structure as renderDetail() in index.html (keep the two in sync).
+// The app replaces it with its own render (current language, live share button) on boot.
+function detailHtml(p) {
+  const d = p.ko;
+  const isBreaking = p.cat === "breaking" || p.cat === "justin";
+  let html = `<div class="detail-head"><div class="post-head"><span class="cat-label${isBreaking ? " breaking" : ""}">${escHtml(catName(p))}</span>` +
+    (d.source ? `<span class="post-source">${escHtml(d.source)}</span>` : "") + originTag(p) + "</div>" +
+    `<h2>${escHtml(d.title)}</h2>` +
+    `<div class="detail-meta-row"><p class="detail-meta">${escHtml(dateLine(p))}</p>` +
+    `<button type="button" class="share-btn" id="shareBtn">공유</button></div>` +
+    `<input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />` +
+    (d.summary ? `<p class="detail-summary">${escHtml(d.summary)}</p>` : "") + "</div>";
+  if (d.items && d.items.length) {
+    html += `<section class="section"><h3>주요 항목</h3><div class="body-block"><ul class="items-list">` +
+      d.items.map((it) => `<li><strong>${escHtml(it.head)}</strong> · ${escHtml(it.text)}</li>`).join("") +
+      "</ul></div></section>";
+  }
+  const blocks = cleanBlocks(d);
+  if (blocks.length) {
+    html += `<section class="section body-sec">` + blocks.map((b) => {
+      const h = blockHeading(b.label);
+      return `<div class="body-block">${h ? `<div class="blk-label">${escHtml(h)}</div>` : ""}<p>${escHtml(b.text)}</p></div>`;
+    }).join("") + "</section>";
+  }
+  if (d.sources && d.sources.length) {
+    html += `<section class="section"><h3>원문 출처</h3><div class="links-list">` +
+      d.sources.map((s) => `<a class="ext-link" href="${escHtml(safeUrl(s.url))}" target="_blank" rel="noopener noreferrer">${escHtml(s.label)} ↗</a>`).join("") +
+      "</div></section>";
+  }
+  return html;
+}
 
-// Share button: opens the native share sheet (navigator.share) with this page's title and address
-// (the canonical URL); without it, copies the address and shows it in a selected read-only box.
-// The only script on the page;
-// it is allowed by its sha256 hash in the CSP, so the policy stays closed to anything else.
-const SHARE_JS = `(function () {
-  var btn = document.getElementById("shareBtn");
-  var box = document.getElementById("shareBox");
-  var url = document.querySelector('link[rel="canonical"]').href;
-  var timer = 0;
-  function done() {
-    btn.textContent = "링크 복사됨";
-    setTimeout(function () { btn.textContent = "공유"; }, 1800);
-  }
-  function fallback() {
-    var ta = document.createElement("textarea");
-    ta.value = url;
-    ta.setAttribute("readonly", "");
-    ta.style.position = "fixed";
-    ta.style.top = "0";
-    ta.style.opacity = "0";
-    document.body.appendChild(ta);
-    ta.select();
-    var ok = false;
-    try { ok = document.execCommand("copy"); } catch (e) {}
-    document.body.removeChild(ta);
-    if (ok) done();
-  }
-  function copyAndShow() {
-    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
-    else fallback();
-    box.value = url;
-    box.hidden = false;
-    box.focus();
-    box.select();
-    clearTimeout(timer);
-    timer = setTimeout(function () { box.hidden = true; }, 6000);
-  }
-  btn.addEventListener("click", function () {
-    if (navigator.share) {
-      navigator.share({ title: document.querySelector("h1").textContent, url: url }).catch(function (e) {
-        if (!e || e.name !== "AbortError") copyAndShow();
-      });
-    } else {
-      copyAndShow();
-    }
-  });
-  document.addEventListener("click", function (e) {
-    if (!box.hidden && e.target !== box && e.target !== btn) box.hidden = true;
-  });
-})();`;
-const SHARE_JS_HASH = "sha256-" + createHash("sha256").update(SHARE_JS, "utf8").digest("base64");
+// Replace exactly one occurrence of `find` (string or regex) in the shell; fail if the shell changed shape.
+function swap(html, find, repl) {
+  const n = typeof find === "string" ? html.split(find).length - 1 : (html.match(new RegExp(find.source, "g")) || []).length;
+  if (n !== 1) throw new Error(`index.html shell: expected 1 match for ${find}, found ${n}`);
+  return html.replace(find, () => repl);
+}
 
 function page(p) {
   const d = p.ko;
   const url = `${SITE}posts/${p.id}/`;
-  const title = `${d.title} | Rocket AI 뉴스`;
-  const cat = catName(p);
-  const isBreaking = p.cat === "breaking" || p.cat === "justin";
-  const blocks = cleanBlocks(d).map((b) => {
-    const h = blockHeading(b.label);
-    return `          <div class="body-block">${h ? `<h3 class="blk-label">${escHtml(h)}</h3>` : ""}<p>${escHtml(b.text)}</p></div>`;
-  });
-  const items = (d.items || []).map(
-    (it) => `            <li><strong>${escHtml(it.head)}</strong> · ${escHtml(it.text)}</li>`
-  );
-  const sources = (d.sources || []).map(
-    (s) => `          <a class="ext-link" href="${escHtml(safeUrl(s.url))}" rel="noopener noreferrer">${escHtml(s.label)} ↗</a>`
-  );
-  return `<!doctype html>
-<html lang="ko">
-<head>
-  <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src '${SHARE_JS_HASH}'; base-uri 'none'; form-action 'none'" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="color-scheme" content="light dark" />
-  <title>${escHtml(title)}</title>
-  <meta name="description" content="${escHtml(d.summary)}" />
-  <link rel="canonical" href="${escHtml(url)}" />
-  <meta property="og:type" content="article" />
-  <meta property="og:site_name" content="Rocket AI 뉴스" />
-  <meta property="og:title" content="${escHtml(d.title)}" />
-  <meta property="og:description" content="${escHtml(d.summary)}" />
-  <meta property="og:url" content="${escHtml(url)}" />
-  <meta property="og:image" content="${OG_IMAGE}" />
-  <meta property="og:locale" content="ko_KR" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <link rel="alternate" type="application/rss+xml" title="Rocket AI 뉴스" href="../../feed.xml" />
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-  ${PRETENDARD}
-  <style>
-${CSS}
-  </style>
-</head>
-<body>
-  <div class="wrap">
-    <header class="masthead">
-      <div class="nameplate">
-        <p class="site-name"><a href="../../">Rocket AI 뉴스 🚀</a></p>
-        <p class="tagline">AI 정보를 로켓배송으로 전해요</p>
-      </div>
-    </header>
-    <a class="back-btn" href="../../">← 목록으로</a>
-    <article>
-      <div class="detail-head">
-        <div class="post-head"><span class="cat-label${isBreaking ? " breaking" : ""}">${escHtml(cat)}</span>${d.source ? `<span class="post-source">${escHtml(d.source)}</span>` : ""}${originTag(p)}</div>
-        <h1>${escHtml(d.title)}</h1>
-        <div class="detail-meta-row"><p class="detail-meta"><time datetime="${escHtml(p.date)}${p.time ? "T" + escHtml(p.time) + "+09:00" : ""}">${escHtml(dateLine(p))}</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
-        <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
-${d.summary ? `        <p class="detail-summary">${escHtml(d.summary)}</p>
-` : ""}      </div>
-${items.length ? `      <section class="section">
-        <h2>주요 항목</h2>
-        <div class="body-block"><ul class="items-list">
-${items.join("\n")}
-        </ul></div>
-      </section>
-` : ""}${blocks.length ? `      <section class="section body-sec">
-${blocks.join("\n")}
-      </section>
-` : ""}${sources.length ? `      <section class="section">
-        <h2>원문 출처</h2>
-        <div class="links-list">
-${sources.join("\n")}
-        </div>
-      </section>
-` : ""}    </article>
-    <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
-  </div>
-  <script>${SHARE_JS}</script>
-</body>
-</html>
-`;
+  const title = `${d.title} · Rocket AI 뉴스 🚀`; // same as document.title set by route() in index.html
+  const desc = d.summary || d.title;
+  let h = SHELL;
+  h = swap(h, /<title>[^<]*<\/title>/, `<title>${escHtml(title)}</title>`);
+  h = swap(h, /<meta name="description" content="[^"]*" \/>/, `<meta name="description" content="${escHtml(desc)}" />\n    <link rel="canonical" href="${escHtml(url)}" />`);
+  h = swap(h, /<meta property="og:type" content="[^"]*" \/>/, `<meta property="og:type" content="article" />\n    <meta property="og:site_name" content="Rocket AI 뉴스" />\n    <meta property="og:url" content="${escHtml(url)}" />`);
+  h = swap(h, /<meta property="og:title" content="[^"]*" \/>/, `<meta property="og:title" content="${escHtml(d.title)}" />`);
+  h = swap(h, /<meta property="og:description" content="[^"]*" \/>/, `<meta property="og:description" content="${escHtml(desc)}" />`);
+  h = swap(h, /<meta name="twitter:title" content="[^"]*" \/>/, `<meta name="twitter:title" content="${escHtml(d.title)}" />`);
+  h = swap(h, /<meta name="twitter:description" content="[^"]*" \/>/, `<meta name="twitter:description" content="${escHtml(desc)}" />`);
+  // Relative paths would resolve under /posts/<id>/: make the data script absolute.
+  h = swap(h, `<script src="posts-data.js"></script>`, `<script>window.INITIAL_POST = ${JSON.stringify(p.id)};</script>\n    <script src="/posts-data.js"></script>`);
+  // Start in the detail view with the pre-rendered article.
+  h = swap(h, `<body data-view="list">`, `<body data-view="detail">`);
+  h = swap(h, `<div id="listView">`, `<div id="listView" hidden>`);
+  h = swap(h, `<div id="detailView" hidden>`, `<div id="detailView">`);
+  h = swap(h, `<button class="back-btn" id="backBtn" type="button"></button>`, `<button class="back-btn" id="backBtn" type="button">← 목록으로</button>`);
+  h = swap(h, `<article id="detailArticle"></article>`, `<article id="detailArticle">${detailHtml(p)}</article>`);
+  const rel = /\s(?:src|href)="(?!https?:|\/|#|data:|mailto:|')[^"]*"/.exec(h); // ' = JS string in the app script
+  if (rel) throw new Error(`relative path left in page shell: ${rel[0].trim()}`);
+  return h;
 }
 
 // Validate all data before touching posts/ (ids become directory names).

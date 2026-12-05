@@ -1,151 +1,1348 @@
 <!doctype html>
 <html lang="ko">
-<head>
-  <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-N/aBihIsM+/4j8RdHmPQBSVryirgeKP5PsSkFcK9MYo='; base-uri 'none'; form-action 'none'" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="color-scheme" content="light dark" />
-  <title>KT, GPU 한 장으로 도는 AI 모델 내놨다 | Rocket AI 뉴스</title>
-  <meta name="description" content="KT가 30일 자체 AI 모델 믿:음 K 3.0 프로를 공개했다. 전체 1200억 개 매개변수 중 추론 시 약 120억 개만 활성화하는 구조로 엔비디아 B200 GPU 한 장으로 구동할 수 있고, 경쟁 모델의 2분의 1에서 6분의 1 수준의 매개변수 규모로도 주요 벤치마크에서 대등하거나 우수한 결과를 내 연산 자원을 최대 80% 줄일 수 있다고 밝혔다. 아티피셜 애널리시스 AAII v5 중 HLE-Diamond·Terminal-Bench 4.0·AutomationBench-AA 3개 영역에서 엔비디아 동급 모델을 앞섰고, HMMT 26·GPQA-다이아몬드·IFBench에서는 딥시크 4.1 플래시와 비슷한 수준이다. 토큰팩토리와 오픈라우터에 프리뷰 버전이 적용돼 있고 연내 기술 보고서와 정식 버전을 공개한다. 네이버클라우드는 해군 해양정보단, 한남대 국가 MDA 연구센터와 해양영역인식(MDA) 및 AX 추진 MOU를 체결했다. 해군 해양정보단은 해양·기상·지형·영상·음향 등 9개 정보체계를 운용 중이며, 네이버클라우드는 현장 배치 엔지니어(FDE)를 투입해 실증 과제를 공동 수행하고 익수자 표류 경로 예측·수색 함정 추천 기술을 검증한다. 국토부는 AI·스마트도시 혁신인재 육성사업 참여대학으로 부산대, 서울시립대, 성균관대, KAIST 4곳을 선정했다. 2028년까지 3년간 교과목을 개발하고 국내외 인턴십과 산학협력을 연계하며, 서울시립대는 에이전틱 AI 도시 플랫폼 결합 교육을 내세웠다. 보이스루는 크리에이터 채널 운영을 대신하는 AI 매니저 포스트림 AI 에이전트를 출시했다. 영상 게시부터 인스타그램 댓글 답장, 숏폼 클립 제작, 성과 리포트, 다음 콘텐츠 제안까지 수행하고 유튜브·인스타그램·틱톡·X·블루스카이·스레드 6개 플랫폼을 지원하며 최대 10개 채널까지 연결할 수 있다. 공식 API로 연결해 계정 비밀번호를 수집하지 않는다." />
-  <link rel="canonical" href="https://rocket-ai-news.github.io/posts/bf-20261130-1617/" />
-  <meta property="og:type" content="article" />
-  <meta property="og:site_name" content="Rocket AI 뉴스" />
-  <meta property="og:title" content="KT, GPU 한 장으로 도는 AI 모델 내놨다" />
-  <meta property="og:description" content="KT가 30일 자체 AI 모델 믿:음 K 3.0 프로를 공개했다. 전체 1200억 개 매개변수 중 추론 시 약 120억 개만 활성화하는 구조로 엔비디아 B200 GPU 한 장으로 구동할 수 있고, 경쟁 모델의 2분의 1에서 6분의 1 수준의 매개변수 규모로도 주요 벤치마크에서 대등하거나 우수한 결과를 내 연산 자원을 최대 80% 줄일 수 있다고 밝혔다. 아티피셜 애널리시스 AAII v5 중 HLE-Diamond·Terminal-Bench 4.0·AutomationBench-AA 3개 영역에서 엔비디아 동급 모델을 앞섰고, HMMT 26·GPQA-다이아몬드·IFBench에서는 딥시크 4.1 플래시와 비슷한 수준이다. 토큰팩토리와 오픈라우터에 프리뷰 버전이 적용돼 있고 연내 기술 보고서와 정식 버전을 공개한다. 네이버클라우드는 해군 해양정보단, 한남대 국가 MDA 연구센터와 해양영역인식(MDA) 및 AX 추진 MOU를 체결했다. 해군 해양정보단은 해양·기상·지형·영상·음향 등 9개 정보체계를 운용 중이며, 네이버클라우드는 현장 배치 엔지니어(FDE)를 투입해 실증 과제를 공동 수행하고 익수자 표류 경로 예측·수색 함정 추천 기술을 검증한다. 국토부는 AI·스마트도시 혁신인재 육성사업 참여대학으로 부산대, 서울시립대, 성균관대, KAIST 4곳을 선정했다. 2028년까지 3년간 교과목을 개발하고 국내외 인턴십과 산학협력을 연계하며, 서울시립대는 에이전틱 AI 도시 플랫폼 결합 교육을 내세웠다. 보이스루는 크리에이터 채널 운영을 대신하는 AI 매니저 포스트림 AI 에이전트를 출시했다. 영상 게시부터 인스타그램 댓글 답장, 숏폼 클립 제작, 성과 리포트, 다음 콘텐츠 제안까지 수행하고 유튜브·인스타그램·틱톡·X·블루스카이·스레드 6개 플랫폼을 지원하며 최대 10개 채널까지 연결할 수 있다. 공식 API로 연결해 계정 비밀번호를 수집하지 않는다." />
-  <meta property="og:url" content="https://rocket-ai-news.github.io/posts/bf-20261130-1617/" />
-  <meta property="og:image" content="https://rocket-ai-news.github.io/assets/og.png" />
-  <meta property="og:locale" content="ko_KR" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <link rel="alternate" type="application/rss+xml" title="Rocket AI 뉴스" href="../../feed.xml" />
-  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" integrity="sha384-2nNKoOPayicGa+aRguOQuiZP+RqQ4G3jalfDeOgftkKD7zBM2gJXTwcFqCZltdv0" crossorigin="anonymous" />
-  <style>
-:root{--bg:#fbfbf9;--ink:#15171a;--ink-2:#464a51;--muted:#6f747c;--faint:#b4b8be;--line:#e4e3df;--line-strong:#15171a;--accent:#b3261e;--page:1160px;--measure:700px;--font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif}
-@media (prefers-color-scheme:dark){:root{--bg:#121315;--ink:#ecebe8;--ink-2:#b8bbc0;--muted:#8f949b;--faint:#565a60;--line:#2a2c30;--line-strong:#ecebe8;--accent:#ff8b7e}}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;background:var(--bg)}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;letter-spacing:-.005em;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
-button{font:inherit;color:inherit;cursor:pointer}
-::selection{background:var(--ink);color:var(--bg)}
-[hidden]{display:none!important}
-button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-.wrap{max-width:var(--page);margin:0 auto;padding:0 40px 64px}
-.masthead{border-bottom:3px solid var(--line-strong)}
-.nameplate{padding:30px 0 20px;text-align:center}
-.site-name{margin:0;font-size:52px;font-weight:800;line-height:1.02;letter-spacing:-.05em;word-break:keep-all;overflow-wrap:anywhere}
-.site-name a{color:inherit;text-decoration:none}
-.tagline{margin:8px 0 0;color:var(--ink-2);font-size:15px;letter-spacing:-.01em}
-.back-btn{display:flex;align-items:center;width:fit-content;min-height:40px;padding:0;margin-top:24px;color:var(--muted);font-size:13px;font-weight:500;text-decoration:none}
-.back-btn:hover{color:var(--ink)}
-article,.home{max-width:var(--measure)}
-.detail-head{padding:18px 0 20px;border-bottom:1px solid var(--line-strong)}
-.post-head{display:block;margin-bottom:14px;line-height:1.5}
-.post-head>*+*::before{content:"·";margin:0 7px;color:var(--faint);font-weight:400}
-.cat-label{font-size:12px;font-weight:700;letter-spacing:.01em;color:var(--ink);white-space:nowrap}
-.cat-label.breaking{color:var(--accent)}
-.post-source,.post-origin{font-size:12.5px;color:var(--muted)}
-h1{font-size:40px;font-weight:700;letter-spacing:-.042em;line-height:1.28;margin:0 0 18px;text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
-.detail-meta{color:var(--muted);font-size:13px;margin:0;font-variant-numeric:tabular-nums}
-.detail-meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
-.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font-size:12.5px;font-weight:500;white-space:nowrap}
-.share-btn:hover{color:var(--ink);border-color:var(--ink)}
-.share-box{width:100%;margin-top:10px;padding:7px 10px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);font:inherit;font-size:13px}
-.detail-summary{margin:16px 0 0;font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
-.section{margin-top:32px}
-.detail-head+.section{margin-top:20px}
-.section.body-sec{margin-top:0}
-.detail-head+.body-sec>.body-block:first-child{border-top:0}
-.section>h2{font-size:12px;font-weight:700;letter-spacing:.04em;color:var(--ink);margin:0;padding-bottom:10px}
-.body-block{padding:20px 0 22px;border-top:1px solid var(--line)}
-.section>h2+.body-block{border-top:0}
-.body-block .blk-label{font-size:14px;font-weight:700;color:var(--ink);letter-spacing:-.015em;margin:0 0 8px;line-height:1.6}
-.body-block p{margin:0;white-space:pre-line;font-size:17px;line-height:1.85;letter-spacing:-.012em;color:var(--ink);word-break:keep-all;overflow-wrap:anywhere}
-.items-list{margin:0;padding:0;list-style:none}
-.items-list li{margin:0;padding:14px 0;border-top:1px solid var(--line);font-size:16px;line-height:1.75;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
-.items-list li:first-child{border-top:0;padding-top:0}
-.items-list li:last-child{padding-bottom:0}
-.items-list li strong{color:var(--ink);font-weight:700}
-.links-list{display:flex;flex-direction:column;padding-top:8px}
-.ext-link{display:inline-flex;align-items:center;width:fit-content;max-width:100%;min-height:40px;padding:4px 0;color:var(--ink);font-size:15px;font-weight:500;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--faint);text-decoration-thickness:1px;text-underline-offset:5px}
-.ext-link:hover{color:var(--accent);text-decoration-color:currentColor}
-.home{margin:56px 0 0;padding-top:18px;border-top:3px solid var(--line-strong);font-size:13px}
-.home a{color:var(--muted);font-weight:500;text-decoration:none}
-.home a:hover{color:var(--ink)}
-@media (max-width:1000px){.wrap{padding:0 28px 56px}.nameplate{padding:24px 0 16px}.site-name{font-size:42px}}
-@media (max-width:600px){.wrap{padding:0 18px 48px}.nameplate{padding:12px 0 10px}.site-name{font-size:26px;line-height:1.15;letter-spacing:-.04em}.tagline{font-size:12.5px;margin-top:2px;line-height:1.4}h1{font-size:28px}.detail-summary{font-size:16.5px}.body-block p{font-size:16.5px;line-height:1.8}.items-list li{font-size:15.5px}}
-  </style>
-</head>
-<body>
-  <div class="wrap">
-    <header class="masthead">
-      <div class="nameplate">
-        <p class="site-name"><a href="../../">Rocket AI 뉴스 🚀</a></p>
-        <p class="tagline">AI 정보를 로켓배송으로 전해요</p>
-      </div>
-    </header>
-    <a class="back-btn" href="../../">← 목록으로</a>
-    <article>
-      <div class="detail-head">
-        <div class="post-head"><span class="cat-label">국내 소식</span><span class="post-source">AI타임스</span></div>
-        <h1>KT, GPU 한 장으로 도는 AI 모델 내놨다</h1>
-        <div class="detail-meta-row"><p class="detail-meta"><time datetime="2026-11-30T16:17+09:00">2026년 11월 30일 16:17 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
-        <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
-        <p class="detail-summary">KT가 30일 자체 AI 모델 믿:음 K 3.0 프로를 공개했다. 전체 1200억 개 매개변수 중 추론 시 약 120억 개만 활성화하는 구조로 엔비디아 B200 GPU 한 장으로 구동할 수 있고, 경쟁 모델의 2분의 1에서 6분의 1 수준의 매개변수 규모로도 주요 벤치마크에서 대등하거나 우수한 결과를 내 연산 자원을 최대 80% 줄일 수 있다고 밝혔다. 아티피셜 애널리시스 AAII v5 중 HLE-Diamond·Terminal-Bench 4.0·AutomationBench-AA 3개 영역에서 엔비디아 동급 모델을 앞섰고, HMMT 26·GPQA-다이아몬드·IFBench에서는 딥시크 4.1 플래시와 비슷한 수준이다. 토큰팩토리와 오픈라우터에 프리뷰 버전이 적용돼 있고 연내 기술 보고서와 정식 버전을 공개한다. 네이버클라우드는 해군 해양정보단, 한남대 국가 MDA 연구센터와 해양영역인식(MDA) 및 AX 추진 MOU를 체결했다. 해군 해양정보단은 해양·기상·지형·영상·음향 등 9개 정보체계를 운용 중이며, 네이버클라우드는 현장 배치 엔지니어(FDE)를 투입해 실증 과제를 공동 수행하고 익수자 표류 경로 예측·수색 함정 추천 기술을 검증한다. 국토부는 AI·스마트도시 혁신인재 육성사업 참여대학으로 부산대, 서울시립대, 성균관대, KAIST 4곳을 선정했다. 2028년까지 3년간 교과목을 개발하고 국내외 인턴십과 산학협력을 연계하며, 서울시립대는 에이전틱 AI 도시 플랫폼 결합 교육을 내세웠다. 보이스루는 크리에이터 채널 운영을 대신하는 AI 매니저 포스트림 AI 에이전트를 출시했다. 영상 게시부터 인스타그램 댓글 답장, 숏폼 클립 제작, 성과 리포트, 다음 콘텐츠 제안까지 수행하고 유튜브·인스타그램·틱톡·X·블루스카이·스레드 6개 플랫폼을 지원하며 최대 10개 채널까지 연결할 수 있다. 공식 API로 연결해 계정 비밀번호를 수집하지 않는다.</p>
-      </div>
-      <section class="section">
-        <h2>원문 출처</h2>
-        <div class="links-list">
-          <a class="ext-link" href="https://www.aitimes.com/news/articleView.html?idxno=217929" rel="noopener noreferrer">AI타임스 ↗</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net; object-src 'none'; base-uri 'none'" />
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-9M1K3DCC0J"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-9M1K3DCC0J');
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fbfbf9" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#121315" media="(prefers-color-scheme: dark)" />
+    <link rel="alternate" type="application/rss+xml" title="Rocket AI 뉴스" href="/feed.xml" />
+    <title>KT, GPU 한 장으로 도는 AI 모델 내놨다 · Rocket AI 뉴스 🚀</title>
+    <meta name="description" content="KT가 30일 자체 AI 모델 믿:음 K 3.0 프로를 공개했다. 전체 1200억 개 매개변수 중 추론 시 약 120억 개만 활성화하는 구조로 엔비디아 B200 GPU 한 장으로 구동할 수 있고, 경쟁 모델의 2분의 1에서 6분의 1 수준의 매개변수 규모로도 주요 벤치마크에서 대등하거나 우수한 결과를 내 연산 자원을 최대 80% 줄일 수 있다고 밝혔다. 아티피셜 애널리시스 AAII v5 중 HLE-Diamond·Terminal-Bench 4.0·AutomationBench-AA 3개 영역에서 엔비디아 동급 모델을 앞섰고, HMMT 26·GPQA-다이아몬드·IFBench에서는 딥시크 4.1 플래시와 비슷한 수준이다. 토큰팩토리와 오픈라우터에 프리뷰 버전이 적용돼 있고 연내 기술 보고서와 정식 버전을 공개한다. 네이버클라우드는 해군 해양정보단, 한남대 국가 MDA 연구센터와 해양영역인식(MDA) 및 AX 추진 MOU를 체결했다. 해군 해양정보단은 해양·기상·지형·영상·음향 등 9개 정보체계를 운용 중이며, 네이버클라우드는 현장 배치 엔지니어(FDE)를 투입해 실증 과제를 공동 수행하고 익수자 표류 경로 예측·수색 함정 추천 기술을 검증한다. 국토부는 AI·스마트도시 혁신인재 육성사업 참여대학으로 부산대, 서울시립대, 성균관대, KAIST 4곳을 선정했다. 2028년까지 3년간 교과목을 개발하고 국내외 인턴십과 산학협력을 연계하며, 서울시립대는 에이전틱 AI 도시 플랫폼 결합 교육을 내세웠다. 보이스루는 크리에이터 채널 운영을 대신하는 AI 매니저 포스트림 AI 에이전트를 출시했다. 영상 게시부터 인스타그램 댓글 답장, 숏폼 클립 제작, 성과 리포트, 다음 콘텐츠 제안까지 수행하고 유튜브·인스타그램·틱톡·X·블루스카이·스레드 6개 플랫폼을 지원하며 최대 10개 채널까지 연결할 수 있다. 공식 API로 연결해 계정 비밀번호를 수집하지 않는다." />
+    <link rel="canonical" href="https://rocket-ai-news.github.io/posts/bf-20261130-1617/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Rocket AI 뉴스" />
+    <meta property="og:url" content="https://rocket-ai-news.github.io/posts/bf-20261130-1617/" />
+    <meta property="og:title" content="KT, GPU 한 장으로 도는 AI 모델 내놨다" />
+    <meta property="og:description" content="KT가 30일 자체 AI 모델 믿:음 K 3.0 프로를 공개했다. 전체 1200억 개 매개변수 중 추론 시 약 120억 개만 활성화하는 구조로 엔비디아 B200 GPU 한 장으로 구동할 수 있고, 경쟁 모델의 2분의 1에서 6분의 1 수준의 매개변수 규모로도 주요 벤치마크에서 대등하거나 우수한 결과를 내 연산 자원을 최대 80% 줄일 수 있다고 밝혔다. 아티피셜 애널리시스 AAII v5 중 HLE-Diamond·Terminal-Bench 4.0·AutomationBench-AA 3개 영역에서 엔비디아 동급 모델을 앞섰고, HMMT 26·GPQA-다이아몬드·IFBench에서는 딥시크 4.1 플래시와 비슷한 수준이다. 토큰팩토리와 오픈라우터에 프리뷰 버전이 적용돼 있고 연내 기술 보고서와 정식 버전을 공개한다. 네이버클라우드는 해군 해양정보단, 한남대 국가 MDA 연구센터와 해양영역인식(MDA) 및 AX 추진 MOU를 체결했다. 해군 해양정보단은 해양·기상·지형·영상·음향 등 9개 정보체계를 운용 중이며, 네이버클라우드는 현장 배치 엔지니어(FDE)를 투입해 실증 과제를 공동 수행하고 익수자 표류 경로 예측·수색 함정 추천 기술을 검증한다. 국토부는 AI·스마트도시 혁신인재 육성사업 참여대학으로 부산대, 서울시립대, 성균관대, KAIST 4곳을 선정했다. 2028년까지 3년간 교과목을 개발하고 국내외 인턴십과 산학협력을 연계하며, 서울시립대는 에이전틱 AI 도시 플랫폼 결합 교육을 내세웠다. 보이스루는 크리에이터 채널 운영을 대신하는 AI 매니저 포스트림 AI 에이전트를 출시했다. 영상 게시부터 인스타그램 댓글 답장, 숏폼 클립 제작, 성과 리포트, 다음 콘텐츠 제안까지 수행하고 유튜브·인스타그램·틱톡·X·블루스카이·스레드 6개 플랫폼을 지원하며 최대 10개 채널까지 연결할 수 있다. 공식 API로 연결해 계정 비밀번호를 수집하지 않는다." />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:image" content="https://rocket-ai-news.github.io/assets/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="KT, GPU 한 장으로 도는 AI 모델 내놨다" />
+    <meta name="twitter:description" content="KT가 30일 자체 AI 모델 믿:음 K 3.0 프로를 공개했다. 전체 1200억 개 매개변수 중 추론 시 약 120억 개만 활성화하는 구조로 엔비디아 B200 GPU 한 장으로 구동할 수 있고, 경쟁 모델의 2분의 1에서 6분의 1 수준의 매개변수 규모로도 주요 벤치마크에서 대등하거나 우수한 결과를 내 연산 자원을 최대 80% 줄일 수 있다고 밝혔다. 아티피셜 애널리시스 AAII v5 중 HLE-Diamond·Terminal-Bench 4.0·AutomationBench-AA 3개 영역에서 엔비디아 동급 모델을 앞섰고, HMMT 26·GPQA-다이아몬드·IFBench에서는 딥시크 4.1 플래시와 비슷한 수준이다. 토큰팩토리와 오픈라우터에 프리뷰 버전이 적용돼 있고 연내 기술 보고서와 정식 버전을 공개한다. 네이버클라우드는 해군 해양정보단, 한남대 국가 MDA 연구센터와 해양영역인식(MDA) 및 AX 추진 MOU를 체결했다. 해군 해양정보단은 해양·기상·지형·영상·음향 등 9개 정보체계를 운용 중이며, 네이버클라우드는 현장 배치 엔지니어(FDE)를 투입해 실증 과제를 공동 수행하고 익수자 표류 경로 예측·수색 함정 추천 기술을 검증한다. 국토부는 AI·스마트도시 혁신인재 육성사업 참여대학으로 부산대, 서울시립대, 성균관대, KAIST 4곳을 선정했다. 2028년까지 3년간 교과목을 개발하고 국내외 인턴십과 산학협력을 연계하며, 서울시립대는 에이전틱 AI 도시 플랫폼 결합 교육을 내세웠다. 보이스루는 크리에이터 채널 운영을 대신하는 AI 매니저 포스트림 AI 에이전트를 출시했다. 영상 게시부터 인스타그램 댓글 답장, 숏폼 클립 제작, 성과 리포트, 다음 콘텐츠 제안까지 수행하고 유튜브·인스타그램·틱톡·X·블루스카이·스레드 6개 플랫폼을 지원하며 최대 10개 채널까지 연결할 수 있다. 공식 API로 연결해 계정 비밀번호를 수집하지 않는다." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2315171a'/%3E%3Cpath d='M9 7h8.5a6 6 0 0 1 1.6 11.8L24 25h-4.6l-4.3-5.9H13V25H9zm4 3.6v4.9h4.3a2.45 2.45 0 0 0 0-4.9z' fill='%23fbfbf9'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" integrity="sha384-2nNKoOPayicGa+aRguOQuiZP+RqQ4G3jalfDeOgftkKD7zBM2gJXTwcFqCZltdv0" crossorigin="anonymous" />
+    <script>
+      /* Apply the saved theme and language before first paint (no flash). */
+      (function () {
+        try {
+          var t = localStorage.getItem("rocketai.theme");
+          if (t === "light" || t === "dark") { document.documentElement.setAttribute("data-theme", t); document.documentElement.style.colorScheme = t; }
+          if (localStorage.getItem("rocketai.lang") === "en") document.documentElement.lang = "en";
+        } catch (e) {}
+      })();
+    </script>
+    <style>
+      /* =========================================================
+         Rocket AI News: design tokens
+         Paper-white page, near-black ink, one red accent used
+         only for breaking news, focus and the latest date.
+         ========================================================= */
+      :root {
+        --bg: #fbfbf9;
+        --ink: #15171a;
+        --ink-2: #464a51;
+        --muted: #6f747c;
+        --faint: #b4b8be;
+        --line: #e4e3df;
+        --line-strong: #15171a;
+        --accent: #b3261e;
+        --select: #15171a;
+        --select-ink: #fbfbf9;
+        --hover: rgba(21, 23, 26, 0.04);
+
+        --page: 1160px;
+        --measure: 700px;
+        --rail: 280px;
+        --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", "Malgun Gothic", sans-serif;
+      }
+      :root[data-theme="dark"] {
+        --bg: #121315;
+        --ink: #ecebe8;
+        --ink-2: #b8bbc0;
+        --muted: #8f949b;
+        --faint: #565a60;
+        --line: #2a2c30;
+        --line-strong: #ecebe8;
+        --accent: #ff8b7e;
+        --select: #ecebe8;
+        --select-ink: #121315;
+        --hover: rgba(236, 235, 232, 0.06);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root:not([data-theme]) {
+          --bg: #121315;
+          --ink: #ecebe8;
+          --ink-2: #b8bbc0;
+          --muted: #8f949b;
+          --faint: #565a60;
+          --line: #2a2c30;
+          --line-strong: #ecebe8;
+          --accent: #ff8b7e;
+          --select: #ecebe8;
+          --select-ink: #121315;
+          --hover: rgba(236, 235, 232, 0.06);
+        }
+      }
+
+      /* ---------- base ---------- */
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; background: var(--bg); }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: var(--font);
+        font-size: 16px;
+        line-height: 1.6;
+        letter-spacing: -0.005em;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+      body:lang(en) { letter-spacing: 0; }
+      button { font: inherit; color: inherit; cursor: pointer; }
+      a { color: var(--accent); }
+      ::selection { background: var(--ink); color: var(--bg); }
+      [hidden] { display: none !important; }
+      .wrap { max-width: var(--page); margin: 0 auto; padding: 0 40px 64px; }
+      .skip-link { position: absolute; left: 12px; top: -60px; z-index: 50; padding: 8px 12px; background: var(--select); color: var(--select-ink); font-size: 13px; font-weight: 700; text-decoration: none; }
+      .skip-link:focus { top: 12px; }
+
+      /* Korean headlines break between words, not inside them */
+      .post-title, .detail-head h2, .pn-title, .list-head h2, .nameplate h1, .rail-post-title { word-break: keep-all; overflow-wrap: anywhere; }
+
+      /* one focus style everywhere */
+      button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+      .post-card:focus-visible { outline-offset: 0; }
+      main:focus { outline: none; }
+
+      /* section labels used in the rail */
+      .kicker { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: var(--ink); }
+      :lang(en) .kicker { text-transform: uppercase; font-size: 11px; letter-spacing: 0.09em; }
+
+      /* ---------- masthead ---------- */
+      .topbar {
+        display: flex; align-items: center; justify-content: flex-end;
+        min-height: 36px; padding: 2px 0; border-bottom: 1px solid var(--line);
+        font-size: 12px; color: var(--muted);
+      }
+      .header-controls { display: flex; align-items: center; gap: 20px; }
+      .seg { display: inline-flex; align-items: center; }
+      .seg button {
+        position: relative; min-height: 30px; padding: 0 8px; border: 0; background: transparent;
+        color: var(--muted); font-size: 12px; font-weight: 500; letter-spacing: 0; white-space: nowrap;
+      }
+      .seg button + button::before {
+        content: ""; position: absolute; left: 0; top: 50%; height: 10px; margin-top: -5px; border-left: 1px solid var(--line);
+      }
+      .seg button:first-child { padding-left: 0; }
+      .seg button:last-child { padding-right: 0; }
+      .seg button:hover { color: var(--ink); }
+      .seg button[aria-pressed="true"] { color: var(--ink); font-weight: 700; }
+      .rss-link { display: inline-flex; align-items: center; gap: 4px; min-height: 30px; padding: 0 2px; color: var(--muted); font-size: 12px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+      .rss-link:hover { color: var(--ink); }
+      .rss-link svg { width: 13px; height: 13px; fill: #ee802f; }
+
+      .nameplate { padding: 30px 0 20px; text-align: center; }
+      .nameplate h1 { margin: 0; font-size: 52px; font-weight: 800; line-height: 1.02; letter-spacing: -0.05em; }
+      :lang(en) .nameplate h1 { letter-spacing: -0.04em; }
+      .nameplate h1 a { color: inherit; text-decoration: none; }
+      .tagline { margin: 8px 0 0; color: var(--ink-2); font-size: 15px; letter-spacing: -0.01em; }
+
+      /* meta row: framed by a heavy rule above and a fine rule below */
+      .meta-row {
+        display: flex; align-items: center; justify-content: space-between; gap: 0 24px; flex-wrap: wrap;
+        border-top: 3px solid var(--line-strong); border-bottom: 1px solid var(--line-strong);
+        min-height: 46px;
+      }
+      .meta-left { display: flex; align-items: center; gap: 16px; min-width: 0; flex-wrap: wrap; }
+      .stats { margin: 0; font-size: 13px; color: var(--ink-2); font-variant-numeric: tabular-nums; white-space: nowrap; }
+      .stats strong { color: var(--ink); font-weight: 700; }
+
+      .search-row { display: flex; align-items: center; gap: 12px; flex: 0 1 340px; min-width: 0; margin: 0; }
+      /* search toggle: shown only on narrow screens, where the field collapses into one slim line */
+      .search-toggle {
+        display: none; align-items: center; gap: 6px; min-height: 36px; padding: 0; margin-left: auto;
+        border: 0; background: transparent; color: var(--muted); font-size: 12.5px; font-weight: 500; white-space: nowrap;
+      }
+      .search-toggle svg { width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: square; }
+      .search-toggle:hover, .search-toggle[aria-expanded="true"] { color: var(--ink); }
+      .search-row label { flex: 0 0 auto; font-size: 12px; font-weight: 700; color: var(--ink); letter-spacing: 0.02em; white-space: nowrap; }
+      :lang(en) .search-row label { text-transform: uppercase; font-size: 11px; letter-spacing: 0.08em; }
+      .search-field { flex: 1 1 auto; min-width: 0; display: flex; align-items: center; gap: 8px; border-bottom: 1px solid var(--line); }
+      .search-field:focus-within { border-bottom-color: var(--accent); }
+      .search-input {
+        flex: 1 1 auto; min-width: 0; font: inherit; font-size: 14.5px; color: var(--ink);
+        background: transparent; border: 0; border-radius: 0; min-height: 36px; padding: 0;
+        -webkit-appearance: none; appearance: none;
+      }
+      .search-input::-webkit-search-cancel-button { display: none; }
+      .search-input::placeholder { color: var(--muted); opacity: 1; }
+      .search-input:focus { outline: none; }
+
+      .text-btn {
+        min-height: 32px; padding: 0; border: 0; background: transparent; color: var(--muted);
+        font-size: 12.5px; font-weight: 500; text-decoration: underline; text-underline-offset: 4px;
+        text-decoration-thickness: 1px; white-space: nowrap;
+      }
+      .text-btn:hover { color: var(--ink); }
+
+      /* date button (narrow screens; on wide screens the rail calendar replaces it) */
+      .date-picker { position: relative; display: flex; align-items: center; gap: 14px; }
+      .today-btn {
+        display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0;
+        border: 0; border-radius: 0; background: transparent; color: var(--ink);
+        font-size: 13px; font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums;
+      }
+      .today-btn svg { display: block; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: square; }
+      .today-cal { width: 13px; height: 13px; color: var(--muted); }
+      .today-caret { width: 9px; height: 9px; color: var(--muted); transition: transform .15s ease; }
+      .today-btn:hover #todayDate { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+      .today-btn[aria-expanded="true"] .today-caret { transform: rotate(180deg); color: var(--ink); }
+      .cal-pop {
+        position: absolute; top: calc(100% + 8px); left: 0; z-index: 30;
+        width: 300px; max-width: calc(100vw - 36px);
+        background: var(--bg); border: 1px solid var(--line-strong); padding: 14px 16px 8px;
+      }
+
+      /* ---------- calendar (shared by popover and rail) ---------- */
+      .cal-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+      .cal-title { font-size: 15px; font-weight: 700; letter-spacing: -0.015em; font-variant-numeric: tabular-nums; }
+      .cal-nav { width: 32px; height: 32px; border: 0; background: transparent; color: var(--ink); font-size: 20px; line-height: 1; padding: 0; }
+      .cal-nav:hover:not(:disabled) { color: var(--accent); }
+      .cal-nav:disabled { color: var(--faint); cursor: default; }
+      .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 2px 0; }
+      .cal-wd {
+        text-align: center; font-size: 11px; font-weight: 600; color: var(--muted); letter-spacing: 0.02em;
+        padding: 0 0 8px; margin-bottom: 4px; border-bottom: 1px solid var(--line);
+      }
+      .cal-day {
+        height: 34px; padding: 0; border: 0; background: transparent; color: var(--faint);
+        font-size: 13px; font-weight: 400; font-variant-numeric: tabular-nums;
+      }
+      .cal-day:disabled { cursor: default; }
+      .cal-day[data-date] { color: var(--ink); font-weight: 600; }
+      .cal-day[data-date]:hover:not(.sel) { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+      .cal-day.today:not(.sel) { color: var(--accent); font-weight: 700; }
+      .cal-day.sel { background: var(--select); color: var(--select-ink); font-weight: 700; }
+      .cal-foot {
+        display: flex; justify-content: space-between; align-items: center; gap: 12px;
+        margin-top: 8px; padding-top: 4px; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted);
+      }
+
+      /* ---------- page grid: main column + rail ---------- */
+      .layout { display: grid; grid-template-columns: minmax(0, 1fr) var(--rail); align-items: start; }
+      .main { min-width: 0; padding-right: 48px; }
+      .rail {
+        position: sticky; top: 0; max-height: 100vh; overflow-y: auto; scrollbar-width: thin;
+        border-left: 1px solid var(--line); padding: 40px 0 40px 32px;
+      }
+      .rail-section + .rail-section { margin-top: 44px; }
+      .rail-section > .kicker { padding-bottom: 10px; margin-bottom: 10px; border-bottom: 1px solid var(--line-strong); }
+      .cat-list { list-style: none; margin: 0; padding: 0; }
+      .cat-btn {
+        display: flex; align-items: baseline; justify-content: space-between; gap: 12px; width: 100%;
+        min-height: 38px; padding: 7px 0; border: 0; border-bottom: 1px solid var(--line); background: transparent;
+        text-align: left; color: var(--ink-2); font-size: 14px; font-weight: 500;
+      }
+      .cat-list li:last-child .cat-btn { border-bottom: 0; }
+      .cat-btn:hover { color: var(--ink); }
+      .cat-btn[aria-pressed="true"] { color: var(--ink); font-weight: 700; }
+      .cat-btn[aria-pressed="true"] .label { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+      .rail-posts { list-style: none; margin: 0; padding: 0; }
+      .rail-posts a { display: block; padding: 11px 0; border-bottom: 1px solid var(--line); color: inherit; text-decoration: none; }
+      .rail-posts li:first-child a { padding-top: 2px; }
+      .rail-posts li:last-child a { border-bottom: 0; }
+      .rail-posts a[aria-current="page"] .rail-post-title { color: var(--muted); }
+      .rail-post-time { display: block; font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+      .rail-post-title { display: block; margin-top: 2px; font-size: 14px; font-weight: 600; line-height: 1.45; letter-spacing: -0.015em; }
+      :lang(en) .rail-post-title { letter-spacing: -0.005em; }
+      .rail-posts a:hover .rail-post-title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+
+      /* ---------- list view ---------- */
+      .list-head { display: flex; align-items: baseline; justify-content: space-between; gap: 6px 20px; flex-wrap: wrap; margin: 40px 0 0; }
+      .list-head[hidden] { display: none; }
+      .list-head h2 { font-size: 30px; font-weight: 700; letter-spacing: -0.035em; line-height: 1.25; margin: 0; }
+      :lang(en) .list-head h2 { letter-spacing: -0.025em; }
+      .count-line { color: var(--muted); font-size: 13px; margin: 0; font-variant-numeric: tabular-nums; }
+
+      /* category tabs (narrow screens; the rail lists categories on wide screens) */
+      .filters {
+        display: none; gap: 18px; margin-top: 10px; padding: 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .chip {
+        flex: 0 1 auto; min-width: 0; min-height: 36px; padding: 0;
+        border: 0; border-bottom: 2px solid transparent; background: transparent;
+        color: var(--muted); font-size: 13px; font-weight: 500; letter-spacing: -0.01em; white-space: nowrap;
+      }
+      .chip:hover { color: var(--ink); }
+      .chip[aria-pressed="true"] { color: var(--ink); font-weight: 700; border-bottom-color: var(--line-strong); }
+
+      /* day headers */
+      .day-head {
+        display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+        margin: 44px 0 0; padding-bottom: 10px; border-bottom: 1px solid var(--line-strong);
+        scroll-margin-top: 16px;
+      }
+      #archiveList > .day-section:first-child .day-head { margin-top: 28px; }
+      .day-head h3 { font-size: 15px; font-weight: 700; letter-spacing: -0.015em; margin: 0; }
+
+      /* story rows */
+      .post-list { list-style: none; margin: 0; padding: 0; }
+      .post-card {
+        display: grid; grid-template-columns: 72px minmax(0, 1fr); column-gap: 24px;
+        width: 100%; text-align: left; background: transparent; border: 0; border-bottom: 1px solid var(--line);
+        padding: 24px 0 26px; color: inherit;
+      }
+      .post-list li:last-child .post-card { border-bottom: 0; }
+      .post-time { padding-top: 1px; }
+      .post-time .hhmm { display: block; font-size: 14px; font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; letter-spacing: 0; line-height: 1.4; }
+      .post-time .ampm { display: block; font-size: 11px; color: var(--muted); font-weight: 500; margin-top: 2px; letter-spacing: 0.01em; }
+      .post-main { min-width: 0; max-width: var(--measure); }
+      .post-head { display: block; margin-bottom: 8px; line-height: 1.5; }
+      .post-head > * + *::before { content: "·"; margin: 0 7px; color: var(--faint); font-weight: 400; }
+      .cat-label { font-size: 12px; font-weight: 700; letter-spacing: 0.01em; color: var(--ink); white-space: nowrap; }
+      :lang(en) .cat-label { text-transform: uppercase; font-size: 11px; letter-spacing: 0.06em; }
+      .cat-label.breaking { color: var(--accent); }
+      .post-source, .post-origin, .ko-only { font-size: 12.5px; color: var(--muted); }
+      .post-date { font-size: 12.5px; color: var(--ink-2); font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
+      .post-title { display: block; font-size: 19px; font-weight: 700; letter-spacing: -0.025em; line-height: 1.42; margin: 0; text-wrap: pretty; }
+      :lang(en) .post-title { letter-spacing: -0.012em; line-height: 1.36; }
+      .post-sum {
+        display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+        margin: 7px 0 0; font-size: 15px; line-height: 1.65; color: var(--ink-2); letter-spacing: -0.01em;
+        word-break: keep-all; overflow-wrap: anywhere;
+      }
+      :lang(en) .post-sum { letter-spacing: 0; line-height: 1.6; }
+      .post-card:hover .post-title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+
+      /* lead story: the first story of the current view */
+      .post-card.lead { padding: 28px 0 32px; }
+      .post-card.lead .post-title { font-size: 28px; line-height: 1.32; letter-spacing: -0.035em; text-wrap: balance; }
+      :lang(en) .post-card.lead .post-title { letter-spacing: -0.022em; line-height: 1.25; }
+      .post-card.lead .post-sum { -webkit-line-clamp: 4; margin-top: 12px; font-size: 16.5px; line-height: 1.75; }
+
+      .empty { padding: 56px 0; text-align: center; color: var(--muted); font-size: 15px; }
+
+      /* ---------- detail view ---------- */
+      .back-btn {
+        display: block; width: fit-content; min-height: 40px; padding: 0; margin-top: 24px; border: 0; background: transparent;
+        color: var(--muted); font-size: 13px; font-weight: 500; text-align: left;
+      }
+      .back-btn:hover { color: var(--ink); }
+      #detailArticle, .prevnext { max-width: var(--measure); }
+      .detail-head { padding: 18px 0 20px; border-bottom: 1px solid var(--line-strong); }
+      .detail-head .post-head { margin-bottom: 14px; }
+      .detail-head h2 { font-size: 40px; font-weight: 700; letter-spacing: -0.042em; line-height: 1.28; margin: 0 0 18px; text-wrap: balance; }
+      :lang(en) .detail-head h2 { letter-spacing: -0.024em; line-height: 1.2; }
+      .detail-meta { color: var(--muted); font-size: 13px; margin: 0; font-variant-numeric: tabular-nums; }
+      .detail-meta-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+      .share-btn {
+        min-height: 30px; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px; background: transparent;
+        color: var(--muted); font-size: 12.5px; font-weight: 500; white-space: nowrap;
+      }
+      .share-btn:hover { color: var(--ink); border-color: var(--ink); }
+      .share-box {
+        width: 100%; margin-top: 10px; padding: 7px 10px; border: 1px solid var(--line); border-radius: 6px;
+        background: transparent; color: var(--ink); font: inherit; font-size: 13px;
+      }
+
+      .section { margin-top: 32px; }
+      .detail-head + .section { margin-top: 20px; }
+      .detail-summary {
+        margin: 16px 0 0; font-size: 17.5px; line-height: 1.8; color: var(--ink-2);
+        word-break: keep-all; overflow-wrap: anywhere;
+      }
+      /* body: no heading, starts right after the rule below the date area */
+      .section.body-sec { margin-top: 0; }
+      .detail-head + .body-sec > .body-block:first-child { border-top: 0; }
+      .section > h3 {
+        font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: var(--ink);
+        margin: 0; padding-bottom: 10px;
+      }
+      :lang(en) .section > h3 { text-transform: uppercase; font-size: 11px; letter-spacing: 0.08em; }
+      .body-block { padding: 20px 0 22px; border-top: 1px solid var(--line); }
+      .section > h3 + .body-block { border-top: 0; }
+      .body-block .blk-label { font-size: 14px; font-weight: 700; color: var(--ink); letter-spacing: -0.015em; margin-bottom: 8px; }
+      .body-block p {
+        margin: 0; white-space: pre-line; font-size: 17px; line-height: 1.85; letter-spacing: -0.012em;
+        color: var(--ink); word-break: keep-all; overflow-wrap: anywhere;
+      }
+      :lang(en) .body-block p { letter-spacing: 0; line-height: 1.72; }
+      .items-list { margin: 0; padding: 0; list-style: none; }
+      .items-list li {
+        margin: 0; padding: 14px 0; border-top: 1px solid var(--line);
+        font-size: 16px; line-height: 1.75; color: var(--ink-2); word-break: keep-all; overflow-wrap: anywhere;
+      }
+      .items-list li:first-child { border-top: 0; padding-top: 0; }
+      .items-list li:last-child { padding-bottom: 0; }
+      .items-list li strong { color: var(--ink); font-weight: 700; }
+      .links-list { display: flex; flex-direction: column; padding-top: 8px; }
+      .ext-link {
+        display: inline-flex; align-items: center; width: fit-content; max-width: 100%; min-height: 40px; padding: 4px 0;
+        color: var(--ink); font-size: 15px; font-weight: 500; overflow-wrap: anywhere;
+        text-decoration: underline; text-decoration-color: var(--faint); text-decoration-thickness: 1px; text-underline-offset: 5px;
+      }
+      .ext-link:hover { color: var(--accent); text-decoration-color: currentColor; }
+
+      .prevnext { display: flex; gap: 32px; margin-top: 56px; border-top: 3px solid var(--line-strong); padding-top: 18px; }
+      .prevnext a { flex: 1 1 0; min-width: 0; text-decoration: none; color: inherit; padding: 4px 0; }
+      .prevnext .pn-label { display: block; font-size: 12px; color: var(--muted); font-weight: 500; font-variant-numeric: tabular-nums; }
+      .prevnext .pn-title {
+        font-size: 15.5px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.45; margin-top: 6px;
+        display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+      }
+      :lang(en) .prevnext .pn-title { letter-spacing: -0.01em; }
+      .prevnext a:hover .pn-title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+      .prevnext a.next { text-align: right; }
+      .prevnext a:only-child { flex: 0 1 50%; }
+      .prevnext a.next:only-child { margin-left: auto; }
+
+      /* ---------- footer ---------- */
+      footer.page {
+        margin-top: 80px; padding-top: 16px; border-top: 3px solid var(--line-strong);
+        color: var(--muted); font-size: 12.5px; display: flex; justify-content: space-between; align-items: baseline; gap: 8px 24px; flex-wrap: wrap;
+        font-variant-numeric: tabular-nums;
+      }
+      footer.page .brand { color: var(--ink); font-weight: 700; letter-spacing: -0.01em; }
+      .updated { font-size: 12px; color: var(--muted); }
+      .updated strong { font-weight: 500; color: var(--muted); }
+      .ga-notice { flex-basis: 100%; font-size: 12px; color: var(--muted); }
+      footer.page a { color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--faint); text-underline-offset: 4px; }
+      footer.page a:hover { color: var(--accent); }
+
+      /* ---------- view-dependent rail content ---------- */
+      body[data-view="list"] .rail-detail-only { display: none; }
+      body[data-view="detail"] .rail-list-only { display: none; }
+
+      /* ---------- medium and small screens ---------- */
+      @media (min-width: 1001px) {
+        .meta-row .date-picker { display: none; }
+      }
+      @media (max-width: 1000px) {
+        .wrap { padding: 0 28px 56px; }
+        .layout { display: block; }
+        .main { padding-right: 0; }
+        .rail { position: static; max-height: none; overflow: visible; border-left: 0; padding: 0; }
+        .rail .rail-cal, .rail .rail-cats { display: none; }
+        body[data-view="list"] .rail { display: none; }
+        body[data-view="detail"] .rail { margin-top: 56px; max-width: var(--measure); }
+        .filters { display: flex; }
+        .nameplate { padding: 24px 0 16px; }
+        .nameplate h1 { font-size: 42px; }
+        .meta-row { min-height: 0; padding: 2px 0; }
+        .stats { display: none; }
+        .search-toggle { display: inline-flex; }
+        .search-row { display: none; flex: 1 1 100%; padding: 0 0 8px; }
+        .meta-row.search-open .search-row { display: flex; }
+        .search-row label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+        .search-input { min-height: 34px; font-size: 16px; }
+      }
+      @media (max-width: 600px) {
+        .wrap { padding: 0 18px 48px; }
+        .topbar { min-height: 32px; flex-wrap: wrap; }
+        .header-controls { flex: 1 1 100%; justify-content: space-between; gap: 12px; }
+        .seg button { min-height: 30px; padding: 0 7px; font-size: 11.5px; }
+        .nameplate { padding: 12px 0 10px; }
+        .nameplate h1 { font-size: 26px; line-height: 1.15; letter-spacing: -0.04em; }
+        .tagline { font-size: 12.5px; margin-top: 2px; line-height: 1.4; }
+        .meta-left { gap: 12px; }
+        .list-head { margin-top: 14px; }
+        .list-head h2 { font-size: 19px; }
+        .filters { gap: 16px; margin-top: 6px; }
+        .chip { min-height: 34px; font-size: 12.5px; }
+        .post-card { grid-template-columns: 50px minmax(0, 1fr); column-gap: 14px; padding: 20px 0 22px; }
+        .post-time .hhmm { font-size: 13px; }
+        .post-title { font-size: 17px; }
+        .post-sum { font-size: 14.5px; }
+        .post-card.lead .post-title { font-size: 22px; }
+        .post-card.lead .post-sum { font-size: 15.5px; }
+        .detail-head h2 { font-size: 28px; }
+        .detail-summary { font-size: 16.5px; }
+        .body-block p { font-size: 16.5px; line-height: 1.8; }
+        .items-list li { font-size: 15.5px; }
+        .prevnext { flex-direction: column; gap: 16px; }
+        .prevnext a:only-child { flex: 1 1 auto; }
+        .prevnext a.next { text-align: left; }
+        footer.page { margin-top: 56px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * { transition: none !important; }
+      }
+    </style>
+  </head>
+  <body data-view="detail">
+    <a class="skip-link" href="#main" id="skipLink">본문으로 건너뛰기</a>
+    <div class="wrap">
+      <header class="masthead">
+        <div class="topbar">
+          <div class="header-controls">
+            <div class="seg" role="group" aria-label="Language">
+              <button type="button" id="langKo" aria-pressed="true" lang="ko">한국어</button>
+              <button type="button" id="langEn" aria-pressed="false" lang="en">English</button>
+            </div>
+            <div class="seg" role="group" id="themeToggle" aria-label="테마">
+              <button type="button" id="themeAuto" aria-pressed="true">자동</button>
+              <button type="button" id="themeLight" aria-pressed="false">라이트</button>
+              <button type="button" id="themeDark" aria-pressed="false">다크</button>
+            </div>
+            <a class="rss-link" href="/feed.xml" title="RSS로 구독하기" aria-label="RSS로 구독하기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.44v2.83c7.03 0 12.73 5.7 12.73 12.73h2.83c0-8.59-6.97-15.56-15.56-15.56zm0 5.66v2.83c3.9 0 7.07 3.17 7.07 7.07h2.83c0-5.47-4.43-9.9-9.9-9.9zM6.18 15.64a2.18 2.18 0 1 0 0 4.36 2.18 2.18 0 0 0 0-4.36z"/></svg><span>RSS</span></a>
+          </div>
         </div>
-      </section>
-    </article>
-    <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
-  </div>
-  <script>(function () {
-  var btn = document.getElementById("shareBtn");
-  var box = document.getElementById("shareBox");
-  var url = document.querySelector('link[rel="canonical"]').href;
-  var timer = 0;
-  function done() {
-    btn.textContent = "링크 복사됨";
-    setTimeout(function () { btn.textContent = "공유"; }, 1800);
-  }
-  function fallback() {
-    var ta = document.createElement("textarea");
-    ta.value = url;
-    ta.setAttribute("readonly", "");
-    ta.style.position = "fixed";
-    ta.style.top = "0";
-    ta.style.opacity = "0";
-    document.body.appendChild(ta);
-    ta.select();
-    var ok = false;
-    try { ok = document.execCommand("copy"); } catch (e) {}
-    document.body.removeChild(ta);
-    if (ok) done();
-  }
-  function copyAndShow() {
-    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
-    else fallback();
-    box.value = url;
-    box.hidden = false;
-    box.focus();
-    box.select();
-    clearTimeout(timer);
-    timer = setTimeout(function () { box.hidden = true; }, 6000);
-  }
-  btn.addEventListener("click", function () {
-    if (navigator.share) {
-      navigator.share({ title: document.querySelector("h1").textContent, url: url }).catch(function (e) {
-        if (!e || e.name !== "AbortError") copyAndShow();
-      });
-    } else {
-      copyAndShow();
+        <div class="nameplate">
+          <h1><a href="/" id="siteTitle">Rocket AI 뉴스 🚀</a></h1>
+          <p class="tagline" id="siteTagline">AI 정보를 로켓배송으로 전해요</p>
+        </div>
+        <div class="meta-row" id="metaRow">
+          <div class="meta-left">
+            <div class="date-picker">
+              <button type="button" class="today-btn" id="todayBtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="calPop">
+                <svg class="today-cal" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><rect x="1.75" y="2.75" width="10.5" height="9.5"/><path d="M1.75 5.75h10.5M4.75 1v3M9.25 1v3"/></svg><span id="todayDate"></span><svg class="today-caret" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><path d="M2 3.75l3 3 3-3"/></svg>
+              </button>
+              <button type="button" class="text-btn" id="dateReset" hidden></button>
+              <div class="cal-pop" id="calPop" hidden role="dialog" aria-label="날짜 선택">
+                <div class="cal-head">
+                  <button type="button" class="cal-nav" id="calPrev" aria-label="이전 달">‹</button>
+                  <span class="cal-title" id="calTitle"></span>
+                  <button type="button" class="cal-nav" id="calNext" aria-label="다음 달">›</button>
+                </div>
+                <div class="cal-grid" id="calGrid"></div>
+                <div class="cal-foot">
+                  <span></span>
+                  <button type="button" class="text-btn" id="calAllBtn"></button>
+                </div>
+              </div>
+            </div>
+            <p class="stats" id="stats"></p>
+          </div>
+          <button type="button" class="search-toggle" id="searchToggle" aria-expanded="false" aria-controls="searchForm">
+            <svg viewBox="0 0 14 14" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="4.25"/><path d="M9.2 9.2l3.3 3.3"/></svg><span id="searchToggleLabel">검색</span>
+          </button>
+          <form class="search-row" id="searchForm" role="search" onsubmit="return false;">
+            <label for="searchInput" id="searchLabel">검색</label>
+            <span class="search-field">
+              <input type="search" class="search-input" id="searchInput" autocomplete="off" enterkeyhint="search" placeholder="헤드라인·본문 검색" />
+              <button type="button" class="text-btn" id="searchClear" hidden>지우기</button>
+            </span>
+          </form>
+        </div>
+      </header>
+
+      <div class="layout">
+        <main class="main" id="main" tabindex="-1">
+          <!-- ======== 목록 뷰 ======== -->
+          <div id="listView" hidden>
+            <div class="list-head" id="listHead">
+              <h2 id="monthTitle"></h2>
+              <p class="count-line" id="countLine" aria-live="polite"></p>
+            </div>
+            <nav class="filters" id="filters" aria-label="Category"></nav>
+            <div id="archiveList"></div>
+            <p class="empty" id="emptyMsg" hidden></p>
+          </div>
+
+          <!-- ======== 상세 뷰 ======== -->
+          <div id="detailView">
+            <button class="back-btn" id="backBtn" type="button">← 목록으로</button>
+            <article id="detailArticle"><div class="detail-head"><div class="post-head"><span class="cat-label">국내 소식</span><span class="post-source">AI타임스</span></div><h2>KT, GPU 한 장으로 도는 AI 모델 내놨다</h2><div class="detail-meta-row"><p class="detail-meta">2026년 11월 30일 16:17 KST</p><button type="button" class="share-btn" id="shareBtn">공유</button></div><input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" /><p class="detail-summary">KT가 30일 자체 AI 모델 믿:음 K 3.0 프로를 공개했다. 전체 1200억 개 매개변수 중 추론 시 약 120억 개만 활성화하는 구조로 엔비디아 B200 GPU 한 장으로 구동할 수 있고, 경쟁 모델의 2분의 1에서 6분의 1 수준의 매개변수 규모로도 주요 벤치마크에서 대등하거나 우수한 결과를 내 연산 자원을 최대 80% 줄일 수 있다고 밝혔다. 아티피셜 애널리시스 AAII v5 중 HLE-Diamond·Terminal-Bench 4.0·AutomationBench-AA 3개 영역에서 엔비디아 동급 모델을 앞섰고, HMMT 26·GPQA-다이아몬드·IFBench에서는 딥시크 4.1 플래시와 비슷한 수준이다. 토큰팩토리와 오픈라우터에 프리뷰 버전이 적용돼 있고 연내 기술 보고서와 정식 버전을 공개한다. 네이버클라우드는 해군 해양정보단, 한남대 국가 MDA 연구센터와 해양영역인식(MDA) 및 AX 추진 MOU를 체결했다. 해군 해양정보단은 해양·기상·지형·영상·음향 등 9개 정보체계를 운용 중이며, 네이버클라우드는 현장 배치 엔지니어(FDE)를 투입해 실증 과제를 공동 수행하고 익수자 표류 경로 예측·수색 함정 추천 기술을 검증한다. 국토부는 AI·스마트도시 혁신인재 육성사업 참여대학으로 부산대, 서울시립대, 성균관대, KAIST 4곳을 선정했다. 2028년까지 3년간 교과목을 개발하고 국내외 인턴십과 산학협력을 연계하며, 서울시립대는 에이전틱 AI 도시 플랫폼 결합 교육을 내세웠다. 보이스루는 크리에이터 채널 운영을 대신하는 AI 매니저 포스트림 AI 에이전트를 출시했다. 영상 게시부터 인스타그램 댓글 답장, 숏폼 클립 제작, 성과 리포트, 다음 콘텐츠 제안까지 수행하고 유튜브·인스타그램·틱톡·X·블루스카이·스레드 6개 플랫폼을 지원하며 최대 10개 채널까지 연결할 수 있다. 공식 API로 연결해 계정 비밀번호를 수집하지 않는다.</p></div><section class="section"><h3>원문 출처</h3><div class="links-list"><a class="ext-link" href="https://www.aitimes.com/news/articleView.html?idxno=217929" target="_blank" rel="noopener noreferrer">AI타임스 ↗</a></div></section></article>
+            <nav class="prevnext" id="prevNext"></nav>
+          </div>
+        </main>
+
+        <aside class="rail" id="rail">
+          <section class="rail-section rail-cal" aria-labelledby="railCalHead">
+            <h2 class="kicker" id="railCalHead"></h2>
+            <div class="cal-head">
+              <button type="button" class="cal-nav" id="sideCalPrev" aria-label="이전 달">‹</button>
+              <span class="cal-title" id="sideCalTitle"></span>
+              <button type="button" class="cal-nav" id="sideCalNext" aria-label="다음 달">›</button>
+            </div>
+            <div class="cal-grid" id="sideCalGrid"></div>
+            <div class="cal-foot">
+              <span id="sideCalNote"></span>
+              <button type="button" class="text-btn" id="sideCalAll"></button>
+            </div>
+          </section>
+          <section class="rail-section rail-cats rail-list-only" aria-labelledby="railCatHead">
+            <h2 class="kicker" id="railCatHead"></h2>
+            <ul class="cat-list" id="catList"></ul>
+          </section>
+          <section class="rail-section rail-detail-only" aria-labelledby="railSameDayHead">
+            <h2 class="kicker" id="railSameDayHead"></h2>
+            <ul class="rail-posts" id="sameDayList"></ul>
+          </section>
+        </aside>
+      </div>
+
+      <footer class="page">
+        <span class="brand">Rocket AI</span>
+        <span class="updated" id="footerDate"></span>
+        <span class="ga-notice" id="footerGa"></span>
+      </footer>
+    </div>
+
+    <noscript><p class="wrap empty">이 페이지는 JavaScript가 필요합니다. / This page requires JavaScript.</p></noscript>
+
+    <script>window.INITIAL_POST = "bf-20261130-1617";</script>
+    <script src="/posts-data.js"></script>
+    <script>
+    "use strict";
+
+    var UI = {
+      ko: {
+        siteTitle: "Rocket AI 뉴스 🚀", tagline: "AI 정보를 로켓배송으로 전해요",
+        month: "2026년 12월", day: "12월 2일 수요일", footerDate: "2026년 12월 2일",
+        empty: "해당 구분의 글이 없습니다.", back: "← 목록으로",
+        itemsHead: "주요 항목", sourcesHead: "원문 출처",
+        prev: "← 이전 글", next: "다음 글 →", all: "전체",
+        am: "오전", pm: "오후",
+        themeLabel: "테마", tAuto: "자동", tLight: "라이트", tDark: "다크",
+        dateNav: "날짜 바로가기",
+        calPrev: "이전 달", calNext: "다음 달", calLabel: "날짜 선택 달력",
+        weekdays: ["일요일", "월요일", "화요일", "수요일", "목요일", "금요일", "토요일"],
+        weekdaysShort: ["일", "월", "화", "수", "목", "금", "토"],
+        dateLine: function (ds, t) { var p = parseD(ds); return p.y + "년 " + p.m + "월 " + p.d + "일 " + (t ? t + " KST" : "· 시각 미기록"); },
+        detailLabel: function (t) { return t + " 상세 보기"; },
+        share: "공유", shareDone: "링크 복사됨", shareBox: "공유 링크",
+        originTime: function (ds, t) { var p = parseD(ds); return "원문 발행 " + p.m + "월 " + p.d + "일 " + t; },
+        noTime: "시각 미기록", allDates: "전체 날짜", allDatesBtn: "전체 날짜 보기",
+        search: "검색", searchPh: "헤드라인·본문 검색 (전체 날짜)", clear: "지우기",
+        searchTitle: function (q) { return "‘" + q + "’ 검색 결과"; },
+        searchEmpty: "검색 결과가 없습니다.", emptyFiltered: "해당 조건의 글이 없습니다.",
+        updated: function (s) { return "최종 업데이트 <strong>" + s + "</strong>"; },
+        stats: function (a, b) { return a + " ~ " + b; },
+        railDate: "날짜", railCats: "구분", railSameDay: "같은 날 기사",
+        calNote: function (n) { return "기사가 있는 날 " + n + "일"; },
+        koOnly: "", skip: "본문으로 건너뛰기",
+        gaNotice: "이 사이트는 방문 통계 분석을 위해 Google Analytics를 사용합니다."
+      },
+      en: {
+        siteTitle: "Rocket AI News 🚀", tagline: "AI news, delivered at rocket speed",
+        month: "December 2026", day: "Wednesday, December 2", footerDate: "December 2, 2026",
+        empty: "No stories in this category.", back: "← All stories",
+        itemsHead: "In this story", sourcesHead: "Sources",
+        prev: "← Previous", next: "Next →", all: "All",
+        am: "AM", pm: "PM",
+        themeLabel: "Theme", tAuto: "Auto", tLight: "Light", tDark: "Dark",
+        dateNav: "Jump to date",
+        calPrev: "Previous month", calNext: "Next month", calLabel: "Date picker calendar",
+        weekdays: ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        weekdaysShort: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+        dateLine: function (ds, t) { var p = parseD(ds); return MONTHS_EN[p.m - 1] + " " + p.d + ", " + p.y + " · " + (t ? t + " KST" : "time not recorded"); },
+        detailLabel: function (t) { return "Read: " + t; },
+        share: "Share", shareDone: "Link copied", shareBox: "Share link",
+        originTime: function (ds, t) { var p = parseD(ds); return "Originally published " + MONTHS_EN_SHORT[p.m - 1] + " " + p.d + ", " + t; },
+        noTime: "Time n/a", allDates: "All dates", allDatesBtn: "View all dates",
+        search: "Search", searchPh: "Search headlines and text (all dates)", clear: "Clear",
+        searchTitle: function (q) { return "Results for “" + q + "”"; },
+        searchEmpty: "No matching stories.", emptyFiltered: "No stories match this view.",
+        updated: function (s) { return "Last updated <strong>" + s + "</strong>"; },
+        stats: function (a, b) { return a + " to " + b; },
+        railDate: "Date", railCats: "Sections", railSameDay: "Same day",
+        calNote: function (n) { return n + " days with stories"; },
+        koOnly: "Korean only", skip: "Skip to content",
+        gaNotice: "This site uses Google Analytics to understand visitor statistics."
+      }
+    };
+
+    var CATS = {
+      breaking: { ko: "속보", en: "Breaking" },
+      korea:    { ko: "국내 소식", en: "Korea" },
+      daily:    { ko: "오전 요약", en: "Morning Roundup" },
+      deep:     { ko: "심층 분석", en: "Deep Dive" },
+      justin:   { ko: "방금 들어온 소식", en: "Just In" },
+      top5:     { ko: "주간 TOP 5", en: "Weekly Top 5" },
+      tool:     { ko: "도구 소개", en: "Tool Pick" }
+    };
+
+    /* 상단 탭 4개. cats에 든 cat만 해당 탭에 보이고, 국내 소식·도구 소개는 전체 탭에서만 보인다. */
+    var TABS = {
+      all:      { ko: "전체", en: "All", cats: null },
+      breaking: { ko: "속보", en: "Breaking", cats: ["breaking", "justin"] },
+      roundup:  { ko: "요약", en: "Roundup", cats: ["daily", "top5"] },
+      deep:     { ko: "심층", en: "Deep Dive", cats: ["deep"] }
+    };
+    function matchesFilter(p) {
+      var cats = TABS[activeFilter].cats;
+      return !cats || cats.indexOf(p.cat) >= 0;
     }
-  });
-  document.addEventListener("click", function (e) {
-    if (!box.hidden && e.target !== box && e.target !== btn) box.hidden = true;
-  });
-})();</script>
+
+    /* ===== 렌더링 ===== */
+    var lang = "ko";
+    var theme = "auto";
+    var activeFilter = "all";
+    var activeDate = null;
+    var searchQuery = "";
+    var listScrollY = 0;
+    var MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+    var MONTHS_EN_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    var DEFAULT_DATE = "2026-12-04";
+    function $(id) { return document.getElementById(id); }
+    var listView = $("listView");
+    var detailView = $("detailView");
+    var archiveList = $("archiveList");
+    var countLine = $("countLine");
+    var emptyMsg = $("emptyMsg");
+    var filtersEl = $("filters");
+    var catListEl = $("catList");
+    var todayBtn = $("todayBtn");
+    var todayDateEl = $("todayDate");
+    var dateReset = $("dateReset");
+    var calPop = $("calPop");
+    var calAllBtn = $("calAllBtn");
+    var sideCalAll = $("sideCalAll");
+    var calCursor = null;
+    var detailArticle = $("detailArticle");
+    var prevNext = $("prevNext");
+    var searchInput = $("searchInput");
+    var searchClear = $("searchClear");
+    var searchToggle = $("searchToggle");
+    var metaRow = $("metaRow");
+    var searchOpen = false;
+
+    /* 좁은 화면: 검색창은 접혀 있다가 토글을 누르면 한 줄로 펼쳐진다. 넓은 화면에서는 항상 보인다(CSS). */
+    function setSearchOpen(open, focus) {
+      searchOpen = !!open;
+      metaRow.classList.toggle("search-open", searchOpen);
+      searchToggle.setAttribute("aria-expanded", searchOpen ? "true" : "false");
+      if (searchOpen && focus) searchInput.focus();
+    }
+
+    /* Two calendars share one month cursor: the popover (narrow screens) and the rail (wide screens). */
+    var CALS = [
+      { title: $("calTitle"), grid: $("calGrid"), prev: $("calPrev"), next: $("calNext"), popover: true },
+      { title: $("sideCalTitle"), grid: $("sideCalGrid"), prev: $("sideCalPrev"), next: $("sideCalNext"), popover: false }
+    ];
+
+    function store(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+    function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+
+    function parseD(ds) {
+      var a = String(ds || DEFAULT_DATE).split("-");
+      var y = parseInt(a[0], 10), m = parseInt(a[1], 10), d = parseInt(a[2], 10);
+      return { y: y, m: m, d: d, wd: new Date(y, m - 1, d).getDay() };
+    }
+    function postDate(p) { return p.date || DEFAULT_DATE; }
+    var _dates = null;
+    function allDates() {
+      if (_dates) return _dates.slice();
+      var seen = {}, out = [];
+      POSTS.forEach(function (p) { var ds = postDate(p); if (!seen[ds]) { seen[ds] = true; out.push(ds); } });
+      out.sort(); out.reverse();
+      _dates = out;
+      return out.slice();
+    }
+    function fmtDayHeading(ds) {
+      var p = parseD(ds), ui = UI[lang];
+      return lang === "ko" ? p.y + "년 " + p.m + "월 " + p.d + "일 " + ui.weekdays[p.wd] : ui.weekdays[p.wd] + ", " + MONTHS_EN[p.m - 1] + " " + p.d + ", " + p.y;
+    }
+    function fmtDayFull(ds) {
+      var p = parseD(ds), ui = UI[lang];
+      return lang === "ko" ? p.m + "월 " + p.d + "일 " + ui.weekdays[p.wd] : ui.weekdays[p.wd] + ", " + MONTHS_EN[p.m - 1] + " " + p.d;
+    }
+    function fmtDayShort(ds) {
+      var p = parseD(ds), ui = UI[lang];
+      return lang === "ko" ? p.m + "월 " + p.d + "일 (" + ui.weekdaysShort[p.wd] + ")" : MONTHS_EN_SHORT[p.m - 1] + " " + p.d + " (" + ui.weekdaysShort[p.wd] + ")";
+    }
+    function fmtDateLong(ds) { var p = parseD(ds); return lang === "ko" ? p.y + "년 " + p.m + "월 " + p.d + "일" : MONTHS_EN[p.m - 1] + " " + p.d + ", " + p.y; }
+    function fmtMonthDay(ds) { var p = parseD(ds); return lang === "ko" ? p.m + "월 " + p.d + "일" : MONTHS_EN_SHORT[p.m - 1] + " " + p.d; }
+
+    function esc(s) {
+      return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    }
+    function safeUrl(u) {
+      var s = String(u == null ? "" : u).trim();
+      return /^https?:/i.test(s) ? s : "#";
+    }
+    function L(p) { return p[lang]; }
+    function ampm(time) {
+      var h = parseInt(time.split(":")[0], 10);
+      return h < 12 ? UI[lang].am : UI[lang].pm;
+    }
+    /* 배지 표시명: 탭에 속한 cat은 탭 그룹명(속보·요약·심층), 탭이 없는 국내 소식·도구 소개는 원래 이름. */
+    function catGroup(cat) {
+      for (var k in TABS) { if (TABS[k].cats && TABS[k].cats.indexOf(cat) >= 0) return k; }
+      return null;
+    }
+    function catName(cat) {
+      var g = catGroup(cat);
+      if (g) return TABS[g][lang];
+      return CATS[cat] ? CATS[cat][lang] : String(cat == null ? "" : cat); /* 모르는 cat은 값 그대로 표시 */
+    }
+    function badge(cat) {
+      return '<span class="cat-label' + (catGroup(cat) === "breaking" ? " breaking" : "") + '">' + esc(catName(cat)) + "</span>";
+    }
+
+    /* 상세 본문 정리(렌더 시점 전용, POSTS 데이터는 그대로 둔다). tools/build-pages.mjs와 같은 규칙. */
+    var TAIL_RE = /[ \t,]*(?:(?:자세한 내용은\s*)?댓글에\s*(?:이어서\s*)?풀어드릴게요|(?:(?:full breakdown|deep dive)\s+)?in the replies)\s*👇/gi;
+    var DROP_LINE_RE = /^(?:출처|Source)\s*:|로켓AI, AI 정보를 로켓배송으로 전해요 🚀|Rocket AI, delivering AI news at rocket speed 🚀|매일 AI 소식 받고 싶으면 팔로우 해주세요|Follow for daily AI news|원글 👇|Original post 👇|^https:\/\/www\.threads\.com\/@_rocket_ai_\/post\/\S+$/i;
+    /* '요약'/'Summary' 블록은 소제목으로 쓰지 않고, 본문이 summary와 같으면(공백 정규화 후) 그리지 않는다. */
+    var SUMMARY_LABEL = /^(?:요약|Summary)(?: \(Korean only\))?$/;
+    function normWs(s) { return String(s || "").replace(/\s+/g, " ").trim(); }
+    function cleanText(text, title) {
+      var lines = String(text || "").split("\n").map(function (ln) { return ln.replace(TAIL_RE, "").replace(/\s+$/, ""); });
+      lines = lines.filter(function (ln) { return !DROP_LINE_RE.test(ln.trim()); });
+      var out = lines.join("\n").replace(/\n{3,}/g, "\n\n").trim();
+      if (title != null) {
+        var nl = out.indexOf("\n");
+        var first = nl < 0 ? out : out.slice(0, nl);
+        if (first.trim() === String(title).trim()) out = (nl < 0 ? "" : out.slice(nl + 1)).trim();
+      }
+      return out;
+    }
+    function cleanBlocks(d) {
+      var hasSources = !!(d.sources && d.sources.length);
+      var out = [];
+      (d.blocks || []).forEach(function (b) {
+        var label = b.label || "";
+        if (hasSources && (label === "원문 댓글" || label === "Source")) return;
+        if (SUMMARY_LABEL.test(label) && normWs(b.text) === normWs(d.summary)) return;
+        var text = cleanText(b.text, /^(?:대표글|Main post)(?: · |$)/.test(label) ? d.title : null);
+        if (text) out.push({ label: label, text: text });
+      });
+      return out;
+    }
+    /* 출처가 비어 있으면 span 자체를 그리지 않는다(구분점 '·'만 남지 않게). 정적 페이지와 같은 동작. */
+    function sourceTag(d) {
+      return d.source ? '<span class="post-source">' + esc(d.source) + "</span>" : "";
+    }
+    function koOnlyTag(p) {
+      return lang === "en" && p.koOnly ? '<span class="ko-only">' + esc(UI.en.koOnly) + "</span>" : "";
+    }
+    /* Category filters: tabs (narrow screens) and rail list (wide screens) stay in sync. */
+    function buildFilters() {
+      filtersEl.innerHTML = "";
+      catListEl.innerHTML = "";
+      var defs = Object.keys(TABS).map(function (k) { return { key: k, label: TABS[k][lang] }; });
+      defs.forEach(function (f) {
+        var pressed = f.key === activeFilter ? "true" : "false";
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "chip";
+        b.textContent = f.label;
+        b.setAttribute("data-key", f.key);
+        b.setAttribute("aria-pressed", pressed);
+        b.addEventListener("click", function () { setFilter(f.key); });
+        filtersEl.appendChild(b);
+
+        var li = document.createElement("li");
+        var rb = document.createElement("button");
+        rb.type = "button";
+        rb.className = "cat-btn";
+        rb.setAttribute("data-key", f.key);
+        rb.setAttribute("aria-pressed", pressed);
+        rb.innerHTML = '<span class="label">' + esc(f.label) + "</span>";
+        rb.addEventListener("click", function () { setFilter(f.key); });
+        li.appendChild(rb);
+        catListEl.appendChild(li);
+      });
+    }
+    function setFilter(key) {
+      activeFilter = key;
+      Array.prototype.forEach.call(document.querySelectorAll(".chip, .cat-btn"), function (el) {
+        el.setAttribute("aria-pressed", el.getAttribute("data-key") === key ? "true" : "false");
+      });
+      renderList();
+    }
+
+    function pad2(n) { return (n < 10 ? "0" : "") + n; }
+    function dsOf(y, m, d) { return y + "-" + pad2(m) + "-" + pad2(d); }
+
+    /* 마스트헤드 메타: 기사 수와 기간, 날짜 버튼, 검색 라벨, 푸터의 최종 업데이트. 달력도 함께 갱신한다. */
+    function buildMeta() {
+      var ui = UI[lang];
+      var dates = allDates();
+      var latest = dates[0] || DEFAULT_DATE;
+      var shown = activeDate || latest;
+      var latestTime = "";
+      POSTS.forEach(function (p) { if (postDate(p) === latest && p.time && p.time > latestTime) latestTime = p.time; });
+      $("stats").innerHTML = ui.stats(esc(fmtMonthDay(dates[dates.length - 1] || latest)), esc(fmtMonthDay(latest)));
+      todayDateEl.textContent = activeDate ? fmtDayFull(shown) : ui.allDates;
+      todayBtn.setAttribute("aria-label", ui.dateNav + ": " + (activeDate ? fmtDayFull(shown) : ui.allDates));
+      calPop.setAttribute("aria-label", ui.calLabel);
+      dateReset.textContent = ui.allDatesBtn;
+      dateReset.hidden = !activeDate;
+      calAllBtn.textContent = ui.allDatesBtn;
+      sideCalAll.textContent = ui.allDatesBtn;
+      sideCalAll.hidden = !activeDate;
+      $("sideCalNote").textContent = activeDate ? "" : ui.calNote(dates.length);
+      $("railCalHead").textContent = ui.railDate;
+      $("railCatHead").textContent = ui.railCats;
+      $("railSameDayHead").textContent = ui.railSameDay;
+      $("searchLabel").textContent = ui.search;
+      searchInput.placeholder = ui.searchPh;
+      searchClear.textContent = ui.clear;
+      searchClear.hidden = !searchQuery;
+      $("searchToggleLabel").textContent = ui.search;
+      setSearchOpen(searchOpen || !!searchQuery, false);
+      $("footerGa").textContent = ui.gaNotice;
+      $("footerDate").innerHTML = ui.updated(esc(fmtDateLong(latest) + (latestTime ? " " + latestTime + " KST" : "")));
+      renderCalendar();
+    }
+
+    /* 월 달력: 글이 있는 날짜만 버튼으로 활성화한다. */
+    function renderCalendar() {
+      var ui = UI[lang];
+      var dates = allDates();
+      if (!dates.length) return;
+      if (!calCursor) { var p0 = parseD(activeDate || dates[0]); calCursor = { y: p0.y, m: p0.m }; }
+      var y = calCursor.y, m = calCursor.m;
+      var fp = parseD(dates[dates.length - 1]), lp = parseD(dates[0]);
+      var html = "";
+      ui.weekdaysShort.forEach(function (w) { html += '<span class="cal-wd" aria-hidden="true">' + esc(w) + "</span>"; });
+      var startWd = new Date(y, m - 1, 1).getDay();
+      var daysIn = new Date(y, m, 0).getDate();
+      var i, d, ds;
+      for (i = 0; i < startWd; i++) html += "<span></span>";
+      for (d = 1; d <= daysIn; d++) {
+        ds = dsOf(y, m, d);
+        if (dates.indexOf(ds) >= 0) {
+          html += '<button type="button" class="cal-day' + (ds === activeDate ? " sel" : "") + (ds === dates[0] ? " today" : "") + '" data-date="' + ds + '"' +
+            (ds === activeDate ? ' aria-current="date"' : "") + ' aria-label="' + esc(fmtDateLong(ds)) + '">' + d + "</button>";
+        } else {
+          html += '<button type="button" class="cal-day" disabled tabindex="-1">' + d + "</button>";
+        }
+      }
+      CALS.forEach(function (c) {
+        c.title.textContent = lang === "ko" ? y + "년 " + m + "월" : MONTHS_EN[m - 1] + " " + y;
+        c.prev.disabled = y < fp.y || (y === fp.y && m <= fp.m);
+        c.next.disabled = y > lp.y || (y === lp.y && m >= lp.m);
+        c.prev.setAttribute("aria-label", ui.calPrev);
+        c.next.setAttribute("aria-label", ui.calNext);
+        c.grid.innerHTML = html;
+        Array.prototype.forEach.call(c.grid.querySelectorAll(".cal-day[data-date]"), function (b) {
+          b.addEventListener("click", function () {
+            var ds2 = b.getAttribute("data-date");
+            if (c.popover) closeCal();
+            jumpToDate(ds2 === activeDate && !c.popover ? null : ds2);
+          });
+        });
+      });
+    }
+
+    function openCal() {
+      var base = parseD(activeDate || (allDates()[0] || DEFAULT_DATE));
+      calCursor = { y: base.y, m: base.m };
+      renderCalendar();
+      calPop.hidden = false;
+      todayBtn.setAttribute("aria-expanded", "true");
+      var first = calPop.querySelector(".cal-day.sel, .cal-day.today, .cal-day[data-date]");
+      if (first) first.focus();
+    }
+    function closeCal() {
+      calPop.hidden = true;
+      todayBtn.setAttribute("aria-expanded", "false");
+    }
+    function shiftCal(delta) {
+      calCursor.m += delta;
+      if (calCursor.m < 1) { calCursor.m = 12; calCursor.y--; }
+      if (calCursor.m > 12) { calCursor.m = 1; calCursor.y++; }
+      renderCalendar();
+    }
+
+    /* 날짜 선택 = 그 날짜의 글만 보여 주는 뷰. 검색어는 비우고, 상세 화면이면 목록으로 돌아간다. */
+    function jumpToDate(ds) {
+      activeDate = ds || null;
+      searchQuery = "";
+      searchInput.value = "";
+      if (ds) { var p = parseD(ds); calCursor = { y: p.y, m: p.m }; }
+      renderList();
+      if (isDetail()) { listScrollY = 0; goList(); }
+      else scrollToList();
+    }
+    function showAllDates() { jumpToDate(null); }
+    function isDetail() { return !detailView.hidden; }
+    function scrollToList() {
+      var top = $("main");
+      var r = top.getBoundingClientRect();
+      if (r.top < 0) top.scrollIntoView({ block: "start" });
+    }
+
+    function postText(p) {
+      var parts = [];
+      ["ko", "en"].forEach(function (k) {
+        var d = p[k]; if (!d) return;
+        parts.push(d.title, d.summary, d.source || "");
+        (d.blocks || []).forEach(function (b) { parts.push(b.text); });
+        (d.items || []).forEach(function (it) { parts.push(it.head, it.text); });
+      });
+      return parts.join("\n").toLowerCase();
+    }
+    function matchesSearch(p) {
+      if (!searchQuery) return true;
+      if (!p._text) p._text = postText(p);
+      return searchQuery.toLowerCase().split(/\s+/).every(function (t) { return !t || p._text.indexOf(t) >= 0; });
+    }
+
+    function makeCard(p, ui, withDate, lead) {
+      var d = L(p);
+      var li = document.createElement("li");
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "post-card" + (lead ? " lead" : "");
+      btn.setAttribute("aria-label", ui.detailLabel(d.title));
+      var timeHtml = p.time
+        ? '<span class="hhmm">' + esc(p.time) + '</span><span class="ampm">' + ampm(p.time) + " KST</span>"
+        : '<span class="hhmm">–</span><span class="ampm">' + esc(ui.noTime) + "</span>";
+      btn.innerHTML =
+        '<span class="post-time">' + timeHtml + "</span>" +
+        '<span class="post-main">' +
+          '<span class="post-head">' + (withDate ? '<span class="post-date">' + esc(fmtDayShort(postDate(p))) + "</span>" : "") +
+            badge(p.cat) + sourceTag(d) + koOnlyTag(p) + "</span>" +
+          '<span class="post-title">' + esc(d.title) + "</span>" +
+          '<span class="post-sum">' + esc(d.summary) + "</span>" +
+        "</span>";
+      btn.addEventListener("click", function () { listScrollY = window.scrollY; navigate(postPath(p)); });
+      li.appendChild(btn);
+      return li;
+    }
+
+    function renderList() {
+      var ui = UI[lang];
+      var dates = allDates();
+      if (activeDate && dates.indexOf(activeDate) < 0) activeDate = null;
+      var searching = !!searchQuery;
+      var shownDates = searching || !activeDate ? dates : [activeDate];
+      var titleEl = $("monthTitle");
+      // 기본 전체 목록에서는 제목/총건수 행을 숨김. 검색·날짜 선택 시에만 표시.
+      $("listHead").hidden = !searching && !activeDate;
+      if (searching) titleEl.textContent = ui.searchTitle(searchQuery);
+      else if (activeDate) titleEl.textContent = fmtDateLong(activeDate) + " " + ui.weekdays[parseD(activeDate).wd];
+      else titleEl.textContent = "";
+      buildMeta();
+      archiveList.innerHTML = "";
+      var shownCount = 0;
+      shownDates.forEach(function (ds) {
+        var dayPosts = POSTS.filter(function (p) {
+          return postDate(p) === ds && matchesFilter(p) && matchesSearch(p);
+        });
+        if (!dayPosts.length) return;
+        var sec = document.createElement("section");
+        sec.className = "day-section";
+        sec.id = "day-" + ds;
+        var head = document.createElement("div");
+        head.className = "day-head";
+        head.innerHTML = "<h3>" + esc(fmtDayHeading(ds)) + "</h3>";
+        sec.appendChild(head);
+        var ul = document.createElement("ul");
+        ul.className = "post-list";
+        dayPosts.forEach(function (p, i) { ul.appendChild(makeCard(p, ui, searching, !searching && shownCount === 0 && i === 0)); });
+        shownCount += dayPosts.length;
+        sec.appendChild(ul);
+        archiveList.appendChild(sec);
+      });
+      countLine.textContent = activeFilter === "all" ? "" : TABS[activeFilter][lang];
+      emptyMsg.textContent = searching ? ui.searchEmpty : (activeDate ? ui.emptyFiltered : ui.empty);
+      emptyMsg.hidden = shownCount > 0;
+    }
+
+    /* origin_time: 선택 필드, 'YYYY-MM-DD HH:mm' (KST 원문 발행 시각). 형식이 맞을 때만 표시한다. */
+    function originTag(p) {
+      var m = /^(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2})$/.exec(p.origin_time || "");
+      if (!m) return "";
+      return '<time class="post-origin" datetime="' + m[1] + "T" + m[2] + '+09:00">' + esc(UI[lang].originTime(m[1], m[2])) + "</time>";
+    }
+
+    function renderDetail(p) {
+      var ui = UI[lang];
+      var d = L(p);
+      var html = "";
+      html += '<div class="detail-head"><div class="post-head">' + badge(p.cat) +
+        sourceTag(d) + originTag(p) + koOnlyTag(p) + "</div>" +
+        "<h2>" + esc(d.title) + "</h2>" +
+        '<div class="detail-meta-row"><p class="detail-meta">' + esc(ui.dateLine(postDate(p), p.time)) + "</p>" +
+        '<button type="button" class="share-btn" id="shareBtn">' + esc(ui.share) + "</button></div>" +
+        '<input type="text" class="share-box" id="shareBox" readonly hidden aria-label="' + esc(ui.shareBox) + '" />' +
+        (d.summary ? '<p class="detail-summary">' + esc(d.summary) + "</p>" : "") + "</div>";
+
+      if (d.items && d.items.length) {
+        html += '<section class="section"><h3>' + esc(ui.itemsHead) + '</h3><div class="body-block"><ul class="items-list">';
+        d.items.forEach(function (it) {
+          html += "<li><strong>" + esc(it.head) + "</strong> · " + esc(it.text) + "</li>";
+        });
+        html += "</ul></div></section>";
+      }
+
+      var blocks = cleanBlocks(d);
+      if (blocks.length) html += '<section class="section body-sec">';
+      blocks.forEach(function (b) {
+        var lm = /^(?:요약|Summary(?: \(Korean only\))?|상세(?: 댓글 \d+[a-z]?)?|Detail(?: \d+[a-z]?)?|대표글|Main post|원문 댓글|Source|(?:심층 )?체인 \d+[a-z]?|(?:Deep dive|Chain) \d+[a-z]?)(?: · (.*))?$/.exec(b.label || "");
+        var blkLabel = lm ? (lm[1] || "").trim() : (b.label || "");
+        html += '<div class="body-block">' + (blkLabel ? '<div class="blk-label">' + esc(blkLabel) + "</div>" : "") + "<p>" + esc(b.text) + "</p></div>";
+      });
+      if (blocks.length) html += "</section>";
+
+      if (d.sources && d.sources.length) {
+        html += '<section class="section"><h3>' + esc(ui.sourcesHead) + '</h3><div class="links-list">';
+        d.sources.forEach(function (s) {
+          html += '<a class="ext-link" href="' + esc(safeUrl(s.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(s.label) + " ↗</a>";
+        });
+        html += "</div></section>";
+      }
+      detailArticle.innerHTML = html;
+      var shareBtn = $("shareBtn");
+      shareBtn.addEventListener("click", function () {
+        var shareUrl = "https://rocket-ai-news.github.io/posts/" + encodeURIComponent(p.id) + "/";
+        function copyAndShow() {
+          copyText(shareUrl, function () {
+            shareBtn.textContent = ui.shareDone;
+            window.setTimeout(function () { shareBtn.textContent = ui.share; }, 1800);
+          });
+          var box = $("shareBox");
+          box.value = shareUrl;
+          box.hidden = false;
+          box.focus();
+          box.select();
+          window.clearTimeout(shareBoxTimer);
+          shareBoxTimer = window.setTimeout(function () { box.hidden = true; }, 6000);
+        }
+        if (navigator.share) {
+          /* 취소(AbortError)는 무시, 그 외 실패만 복사로 대체 */
+          navigator.share({ title: d.title, url: shareUrl }).catch(function (e) {
+            if (!e || e.name !== "AbortError") copyAndShow();
+          });
+        } else {
+          copyAndShow();
+        }
+      });
+
+      var idx = POSTS.indexOf(p);
+      var pn = "";
+      if (idx < POSTS.length - 1) {
+        var prev = POSTS[idx + 1];
+        pn += '<a href="' + esc(postPath(prev)) + '"><span class="pn-label">' + esc(ui.prev) + " · " + esc(pnWhen(prev)) + '</span><span class="pn-title">' + esc(L(prev).title) + "</span></a>";
+      }
+      if (idx > 0) {
+        var next = POSTS[idx - 1];
+        pn += '<a class="next" href="' + esc(postPath(next)) + '"><span class="pn-label">' + esc(pnWhen(next)) + " · " + esc(ui.next) + '</span><span class="pn-title">' + esc(L(next).title) + "</span></a>";
+      }
+      prevNext.innerHTML = pn;
+
+      /* rail: other stories published the same day */
+      var same = POSTS.filter(function (x) { return postDate(x) === postDate(p); });
+      $("railSameDayHead").textContent = ui.railSameDay + " · " + fmtMonthDay(postDate(p));
+      $("sameDayList").innerHTML = same.map(function (x) {
+        return '<li><a href="' + esc(postPath(x)) + '"' + (x === p ? ' aria-current="page"' : "") + '>' +
+          '<span class="rail-post-time">' + esc((x.time ? x.time + " · " : "") + catName(x.cat)) + "</span>" +
+          '<span class="rail-post-title">' + esc(L(x).title) + "</span></a></li>";
+      }).join("");
+    }
+
+    /* 공유 주소 칸: 몇 초 뒤 또는 칸·버튼 밖을 누르면 숨김 */
+    var shareBoxTimer = 0;
+    document.addEventListener("click", function (e) {
+      var box = $("shareBox");
+      if (box && !box.hidden && e.target !== box && e.target.id !== "shareBtn") box.hidden = true;
+    });
+
+    /* 클립보드 복사: navigator.clipboard 우선, 안 되면 임시 textarea + execCommand 폴백 */
+    function copyText(text, done) {
+      function fallback() {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.top = "0";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = false;
+        try { ok = document.execCommand("copy"); } catch (e) {}
+        document.body.removeChild(ta);
+        if (ok) done();
+      }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else {
+        fallback();
+      }
+    }
+
+    function pnWhen(x) { return fmtDayShort(postDate(x)) + (x.time ? " " + x.time : ""); }
+
+    function applyTheme() {
+      var ui = UI[lang];
+      var root = document.documentElement;
+      if (theme === "auto") {
+        root.removeAttribute("data-theme");
+        root.style.colorScheme = "";
+      } else {
+        root.setAttribute("data-theme", theme);
+        root.style.colorScheme = theme;
+      }
+      $("themeToggle").setAttribute("aria-label", ui.themeLabel);
+      var auto = $("themeAuto"), light = $("themeLight"), dark = $("themeDark");
+      auto.textContent = ui.tAuto;
+      light.textContent = ui.tLight;
+      dark.textContent = ui.tDark;
+      auto.setAttribute("aria-pressed", theme === "auto" ? "true" : "false");
+      light.setAttribute("aria-pressed", theme === "light" ? "true" : "false");
+      dark.setAttribute("aria-pressed", theme === "dark" ? "true" : "false");
+    }
+    function setTheme(t) { if (theme !== t) { theme = t; store("rocketai.theme", t); applyTheme(); } }
+
+    function applyLang() {
+      var ui = UI[lang];
+      document.documentElement.lang = lang === "ko" ? "ko" : "en";
+      $("siteTitle").textContent = ui.siteTitle;
+      $("siteTagline").textContent = ui.tagline;
+      $("skipLink").textContent = ui.skip;
+      $("langKo").setAttribute("aria-pressed", lang === "ko" ? "true" : "false");
+      $("langEn").setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+      $("backBtn").textContent = ui.back;
+      applyTheme();
+      buildFilters();
+      renderList();
+      route(false);
+    }
+    function setLang(l) { if (lang !== l) { lang = l; store("rocketai.lang", l); applyLang(); } }
+
+    /* 라우팅: 상세 = /posts/<id>/ (tools/build-pages.mjs가 만든 실제 파일: 같은 앱 셸 + 미리 그린 본문 + window.INITIAL_POST),
+       목록 = /. History API 사용. 옛 /post/<id>/ 주소도 같은 글로 인식하고 /posts/<id>/로 바꾼다. */
+    function postPath(p) { return "/posts/" + encodeURIComponent(p.id) + "/"; }
+    function findPost(id) {
+      for (var i = 0; i < POSTS.length; i++) if (POSTS[i].id === id) return POSTS[i];
+      return null;
+    }
+    function postFromPath(path) {
+      var m = /^\/posts?\/([^\/?#]+)\/?$/.exec(path || "");
+      if (!m) return null;
+      try { return findPost(decodeURIComponent(m[1])); } catch (e) { return null; }
+    }
+    /* 상세로 갈 때 state.listBack에 목록까지 거슬러 갈 칸 수를 적는다(목록→상세 1, 상세→상세 +1, 직접 접속한 상세 뒤는 없음). */
+    function navigate(path) {
+      if (location.pathname + location.search + location.hash !== path) {
+        var fromDetail = !!postFromPath(location.pathname);
+        var n = history.state && history.state.listBack;
+        var st = !postFromPath(path) ? null : !fromDetail ? { listBack: 1 } : n ? { listBack: n + 1 } : null;
+        history.pushState(st, "", path);
+      }
+      route(true);
+    }
+    function goList() { navigate("/"); }
+    /* 옛 해시 주소(#/post/<id>, #/)를 실제 주소로 교체. 처리했으면 true */
+    function fixLegacyHash() {
+      var h = location.hash;
+      if (h !== "#/" && !/^#\/post\//.test(h)) return false;
+      var m = /^#\/post\/(.+)$/.exec(h), p = null;
+      if (m) { try { p = findPost(decodeURIComponent(m[1])); } catch (e) {} }
+      history.replaceState(null, "", p ? postPath(p) : "/");
+      return true;
+    }
+    /* 404.html이 sessionStorage에 남긴 원래 경로를 복원 */
+    function restoreRedirect() {
+      var saved = null;
+      try { saved = sessionStorage.getItem("rocketai.redirect"); sessionStorage.removeItem("rocketai.redirect"); } catch (e) {}
+      if (!saved) return;
+      var p = postFromPath(saved.split(/[?#]/)[0]);
+      if (p) history.replaceState(null, "", postPath(p));
+    }
+    /* 시작 주소 정리: 옛 /post/<id>/, /posts/<id>/index.html 등은 /posts/<id>/로 교체.
+       주소로 글을 못 찾으면 기사 페이지가 심어 둔 window.INITIAL_POST를 쓴다. */
+    function fixStartPath() {
+      var p = postFromPath(location.pathname);
+      if (!p && window.INITIAL_POST) p = findPost(String(window.INITIAL_POST));
+      if (p && location.pathname !== postPath(p)) history.replaceState(null, "", postPath(p) + location.search + location.hash);
+    }
+    var shownId = null;
+
+    function route(scroll) {
+      var p = postFromPath(location.pathname);
+      if (p) {
+        shownId = p.id;
+        renderDetail(p);
+        listView.hidden = true;
+        detailView.hidden = false;
+        document.body.setAttribute("data-view", "detail");
+        if (scroll !== false) window.scrollTo(0, 0);
+        document.title = L(p).title + " · " + UI[lang].siteTitle;
+        return;
+      }
+      shownId = null;
+      var wasDetail = listView.hidden;
+      detailView.hidden = true;
+      listView.hidden = false;
+      document.body.setAttribute("data-view", "list");
+      document.title = UI[lang].siteTitle;
+      if (wasDetail && scroll !== false) window.scrollTo(0, listScrollY);
+    }
+
+    window.addEventListener("popstate", function () {
+      var p = postFromPath(location.pathname);
+      if ((p ? p.id : null) === shownId) return; /* 같은 화면 안의 #앵커 이동 등은 무시 */
+      route(true);
+    });
+    window.addEventListener("hashchange", function () { if (fixLegacyHash()) route(true); });
+    /* 앱 안의 / 와 /posts/<id>/ (옛 /post/<id>/ 포함) 링크는 새로고침 없이 처리 (수정키·새 탭 클릭은 브라우저에 맡김) */
+    document.addEventListener("click", function (e) {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      var a = e.target.closest ? e.target.closest("a[href]") : null;
+      if (!a || (a.target && a.target !== "_self") || a.origin !== location.origin) return;
+      if (a.pathname === "/" && !a.hash) { e.preventDefault(); goList(); return; }
+      var p = postFromPath(a.pathname);
+      if (p && !a.hash) { e.preventDefault(); navigate(postPath(p)); }
+    });
+    /* 목록으로: 앱 안에서 들어왔으면 히스토리를 되돌리고, 직접 접속한 경우만 / 로 이동 */
+    $("backBtn").addEventListener("click", function () {
+      var n = history.state && history.state.listBack;
+      if (n > 0) history.go(-n); else goList();
+    });
+    $("langKo").addEventListener("click", function () { setLang("ko"); });
+    $("langEn").addEventListener("click", function () { setLang("en"); });
+    $("themeAuto").addEventListener("click", function () { setTheme("auto"); });
+    $("themeLight").addEventListener("click", function () { setTheme("light"); });
+    $("themeDark").addEventListener("click", function () { setTheme("dark"); });
+    todayBtn.addEventListener("click", function (e) { e.stopPropagation(); if (calPop.hidden) openCal(); else closeCal(); });
+    calPop.addEventListener("click", function (e) { e.stopPropagation(); });
+    document.addEventListener("click", function () { if (!calPop.hidden) closeCal(); });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !calPop.hidden) { closeCal(); todayBtn.focus(); } });
+    CALS.forEach(function (c) {
+      c.prev.addEventListener("click", function () { shiftCal(-1); });
+      c.next.addEventListener("click", function () { shiftCal(1); });
+    });
+    calAllBtn.addEventListener("click", function () { closeCal(); showAllDates(); });
+    sideCalAll.addEventListener("click", function () { showAllDates(); });
+    dateReset.addEventListener("click", function () { showAllDates(); });
+    var searchTimer = null;
+    searchInput.addEventListener("input", function () {
+      window.clearTimeout(searchTimer);
+      searchTimer = window.setTimeout(function () {
+        searchQuery = searchInput.value.trim();
+        if (searchQuery) activeDate = null;
+        renderList();
+        if (searchQuery && isDetail()) { listScrollY = 0; goList(); }
+      }, 150);
+    });
+    searchInput.addEventListener("keydown", function (e) { if (e.key === "Escape" && searchInput.value) { e.preventDefault(); showAllDates(); } });
+    searchClear.addEventListener("click", function () { showAllDates(); searchInput.focus(); });
+    searchToggle.addEventListener("click", function () {
+      if (!searchOpen) { setSearchOpen(true, true); return; }
+      setSearchOpen(false);
+      if (searchQuery || searchInput.value) showAllDates();
+      searchToggle.focus();
+    });
+
+    /* restore saved preferences, then render */
+    (function () {
+      var t = load("rocketai.theme"), l = load("rocketai.lang");
+      if (t === "light" || t === "dark" || t === "auto") theme = t;
+      if (l === "ko" || l === "en") lang = l;
+    })();
+    if (!fixLegacyHash()) restoreRedirect();
+    fixStartPath();
+    applyLang();
+</script>
 </body>
 </html>

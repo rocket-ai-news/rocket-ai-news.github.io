@@ -1205,9 +1205,9 @@
     }
     function setLang(l) { if (lang !== l) { lang = l; store("rocketai.lang", l); applyLang(); } }
 
-    /* 라우팅: 상세 = /post/<id>/ (파일이 없는 주소라 새로고침 시 404.html 복원을 거쳐 앱으로 돌아옴), 목록 = /. History API 사용.
-       옛 /posts/<id>/ (정적 페이지 주소)도 같은 글로 인식한다. 공유 주소는 정적 페이지 /posts/<id>/ 그대로. */
-    function postPath(p) { return "/post/" + encodeURIComponent(p.id) + "/"; }
+    /* 라우팅: 상세 = /posts/<id>/ (tools/build-pages.mjs가 만든 실제 파일: 같은 앱 셸 + 미리 그린 본문 + window.INITIAL_POST),
+       목록 = /. History API 사용. 옛 /post/<id>/ 주소도 같은 글로 인식하고 /posts/<id>/로 바꾼다. */
+    function postPath(p) { return "/posts/" + encodeURIComponent(p.id) + "/"; }
     function findPost(id) {
       for (var i = 0; i < POSTS.length; i++) if (POSTS[i].id === id) return POSTS[i];
       return null;
@@ -1245,6 +1245,13 @@
       var p = postFromPath(saved.split(/[?#]/)[0]);
       if (p) history.replaceState(null, "", postPath(p));
     }
+    /* 시작 주소 정리: 옛 /post/<id>/, /posts/<id>/index.html 등은 /posts/<id>/로 교체.
+       주소로 글을 못 찾으면 기사 페이지가 심어 둔 window.INITIAL_POST를 쓴다. */
+    function fixStartPath() {
+      var p = postFromPath(location.pathname);
+      if (!p && window.INITIAL_POST) p = findPost(String(window.INITIAL_POST));
+      if (p && location.pathname !== postPath(p)) history.replaceState(null, "", postPath(p) + location.search + location.hash);
+    }
     var shownId = null;
 
     function route(scroll) {
@@ -1274,7 +1281,7 @@
       route(true);
     });
     window.addEventListener("hashchange", function () { if (fixLegacyHash()) route(true); });
-    /* 앱 안의 / 와 /post/<id>/ (옛 /posts/<id>/ 포함) 링크는 새로고침 없이 처리 (수정키·새 탭 클릭은 브라우저에 맡김) */
+    /* 앱 안의 / 와 /posts/<id>/ (옛 /post/<id>/ 포함) 링크는 새로고침 없이 처리 (수정키·새 탭 클릭은 브라우저에 맡김) */
     document.addEventListener("click", function (e) {
       if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
       var a = e.target.closest ? e.target.closest("a[href]") : null;
@@ -1330,6 +1337,7 @@
       if (l === "ko" || l === "en") lang = l;
     })();
     if (!fixLegacyHash()) restoreRedirect();
+    fixStartPath();
     applyLang();
 </script>
 </body>
