@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 05 Dec 2026 10:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 11:09:00 GMT</lastBuildDate>
+    <item>
+      <title>TSMC, 1천억 달러 추가 발표 하루 만에 번복</title>
+      <link>https://rocket-ai-news.github.io/</link>
+      <guid isPermaLink="false">2026-12-05-20:09-tsmc-100b-flipflop-1205</guid>
+      <pubDate>Sat, 05 Dec 2026 11:09:00 GMT</pubDate>
+      <category>방금 들어온 소식</category>
+      <description>TSMC 웨이 회장이 12월 4일 애리조나 5공장 착공식에서 1천억 달러 추가 투자를 발표했지만, 하루 만에 TSMC가 로이터에 정정했다. 1천억 달러는 7월 실적 발표 때 이미 밝힌 기존 총액 2천650억 달러 안에 든 돈이며, 공식 투자액은 그대로 2천650억 달러다. 앤트로픽은 클로드의 사전학습 손실 곡선을 처음 공개했고, 아마존은 어린이용 AI 장난감 판매에 사전 승인제를 도입했다. 구글은 제미나이 4 라이브를 내놨다.</description>
+      <content:encoded><![CDATA[<p>TSMC 웨이 회장이 12월 4일 애리조나 5공장 착공식에서 1천억 달러 추가 투자를 발표했지만, 하루 만에 TSMC가 로이터에 정정했다. 1천억 달러는 7월 실적 발표 때 이미 밝힌 기존 총액 2천650억 달러 안에 든 돈이며, 공식 투자액은 그대로 2천650억 달러다. 앤트로픽은 클로드의 사전학습 손실 곡선을 처음 공개했고, 아마존은 어린이용 AI 장난감 판매에 사전 승인제를 도입했다. 구글은 제미나이 4 라이브를 내놨다.</p>
+<p><a href="https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/">로이터 · TSMC, 애리조나 투자 증액 아니라고 정정</a> · <a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">앤트로픽 · 손실 곡선으로 본 AI 속도 조절</a> · <a href="https://hothardware.com/news/amazon-purges-ai-chatbot-toys-that-told-kids-where-to-find-knives-and-matches">더 버지 · 아마존, AI 장난감 판매 제한 (HotHardware 전재)</a> · <a href="https://www.techrepublic.com/article/news-google-gemini-4-live-live-translate/">테크리퍼블릭 · 제미나이 4 라이브</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>이번 주 AI 뉴스 TOP 5 (1위 엔비디아, 10-Q 기한 놓침)</title>
       <link>https://rocket-ai-news.github.io/</link>
