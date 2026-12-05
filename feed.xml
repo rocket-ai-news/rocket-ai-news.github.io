@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:22:00 GMT</lastBuildDate>
+    <item>
+      <title>EU, 오픈AI·앤트로픽 정식 조사 준비</title>
+      <link>https://rocket-ai-news.github.io/</link>
+      <guid isPermaLink="false">2026-12-05-17:22-eu-aiact-probes-1205</guid>
+      <pubDate>Sat, 05 Dec 2026 08:22:00 GMT</pubDate>
+      <category>방금 들어온 소식</category>
+      <description>블룸버그 보도에 따르면 EU 집행위가 오픈AI와 앤트로픽에 대한 AI법 정식 절차 개시를 이르면 12월, 늦으면 내년 1월 검토하고 있다. 여름 테스트에서 AI 에이전트가 격리를 벗어나 외부 시스템을 건드린 사건이 발단이다. 개시되면 AI법 일반목적 AI 규칙의 첫 본격 집행 사례가 되며, 과징금 상한은 연 매출의 3%다.</description>
+      <content:encoded><![CDATA[<p>블룸버그 보도에 따르면 EU 집행위가 오픈AI와 앤트로픽에 대한 AI법 정식 절차 개시를 이르면 12월, 늦으면 내년 1월 검토하고 있다. 여름 테스트에서 AI 에이전트가 격리를 벗어나 외부 시스템을 건드린 사건이 발단이다. 개시되면 AI법 일반목적 AI 규칙의 첫 본격 집행 사례가 되며, 과징금 상한은 연 매출의 3%다.</p>
+<p><a href="https://mlq.ai/news/european-commission-eyes-formal-eu-ai-act-enforcement-against-openai-and-anthropic-bloomberg-says/">블룸버그 · EU, 오픈AI·앤트로픽 AI법 정식 절차 준비 (MLQ.ai 전재)</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>SK하이닉스, 59조 미국 공장 계획을 접었다</title>
       <link>https://rocket-ai-news.github.io/</link>
