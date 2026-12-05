@@ -1,0 +1,43 @@
+    {
+      id: "top5-1205", cat: "top5", time: "19:01", date: "2026-12-05",
+      ko: {
+        title: `이번 주 AI 뉴스 TOP 5 (1위 엔비디아, 10-Q 기한 놓침)`,
+        summary: `1위 엔비디아의 10-Q 제출 기한 놓침(12-05 속보, 주가 7.81% 급락·시총 2,800억 달러 증발), 2위 삼성의 모덱서스 150억 달러 인수 추진(12-05 속보), 3위 앤트로픽의 나스닥100 편입 확정(12-04 속보)이다. 4위는 코그니션의 30억 달러 유치·기업가치 780억 달러(12-04 속보), 5위는 중국의 첨단 로봇 수출 허가제(12-05 심층 분석)이다.`,
+        source: `Reuters·Bloomberg·Nasdaq 등`,
+        blocks: [
+          { label: `대표글`, text: `시총 2,800억 달러가 하루 만에 날아간 한 주\n\n🏆 이번 주 AI 뉴스 TOP 5\n1. 엔비디아, 10-Q 기한 놓치고 주가 8% 급락\n2. 삼성, 모덱서스 150억 달러 인수 추진\n3. 앤트로픽, 나스닥100 편입 확정\n4. 코그니션, 30억 달러 유치에 780억 달러\n5. 중국, 첨단 로봇 수출에 허가제 도입\n\n왜 이 순서인지, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1 · 엔비디아`, text: `1위. 엔비디아, 10-Q 제출 기한 놓침\n\n엔비디아가 12월 4일 장 마감 뒤 SEC에 10-Q 지연 통지를 냈어요.\n10월 25일 마감 3분기 보고서를 기한 안에 못 냈고, 내부통제 '중대한 결함'도 인정했어요.\n주가는 7.81% 떨어져 시총 약 2,800억 달러가 증발했어요.\n2006년 이후 처음 있는 일이라 시장의 충격이 컸어요.\n\n원글 👇\nhttps://www.threads.com/@_rocket_ai_/post/Dgi_cFlEh9Z` },
+          { label: `상세 댓글 2 · 삼성 모덱서스`, text: `2위. 삼성, 모덱서스 150억 달러 인수 추진\n\n삼성전자가 미국 데이터센터 냉각업체 모덱서스 인수를 위한 최종 협상에 들어갔어요.\n블룸버그 보도에 따르면 전액 현금 약 150억 달러 규모로, 발표는 이르면 다음 주예요.\n소식 직후 모덱서스 주가는 시간외 거래에서 66% 폭등했어요.\n성사되면 2017년 하만 80억 달러를 넘어 한국 기업 사상 최대 해외 인수예요.\n\n원글 👇\nhttps://www.threads.com/@_rocket_ai_/post/DgjOU0FH7BM` },
+          { label: `상세 댓글 3 · 앤트로픽`, text: `3위. 앤트로픽, 나스닥100 편입 확정\n\n나스닥이 12월 3일 저녁 앤트로픽의 나스닥100 편입을 공식 발표했어요.\n12월 21일 장 시작부터 구성 종목이 되고, 순수 AI 기업으로는 처음이에요.\nJP모건은 지수 추종 자금이 약 127억 달러어치를 사야 한다고 추산했어요.\n주가는 하루 9.3% 올라 사상 최고가 122.18달러를 찍었어요.\n\n원글 👇\nhttps://www.threads.com/@_rocket_ai_/post/DggoLtSG_Nl` },
+          { label: `상세 댓글 4 · 코그니션`, text: `4위. 코그니션, 30억 달러 유치에 780억 달러\n\n코그니션이 12월 3일 30억 달러가 넘는 신규 자금 유치와 기업가치 780억 달러를 발표했어요.\n9월 20억 달러 유치 때 480억 달러였던 기업가치가 3개월 만에 크게 뛰었어요.\n매출 연환산은 9억 달러에서 14억 달러를 넘겼고, 데빈을 쓰는 고객도 넓어졌어요.\n같은 날 베이슨도 30억 달러를 유치해 하루에 30억 달러 라운드가 두 건 나왔어요.\n\n원글 👇\nhttps://www.threads.com/@_rocket_ai_/post/DggMo9tkt_C` },
+          { label: `상세 댓글 5 · 중국 로봇 수출 통제`, text: `5위. 중국, 첨단 로봇 수출에 허가제\n\n중국이 11월 30일 공고로 첨단 다리 로봇과 관련 부품·소프트웨어 수출에 허가제를 도입했어요.\n12월 29일부터 시행되고, 무게 80kg 이상 등 7개 기준 중 하나라도 걸리면 대상이에요.\n중국 기업은 올해 1~3분기 전 세계 휴머노이드 출하량의 약 97%를 차지했어요.\n미국의 7월 규제에 맞선 조치로, 미중 기술 패권 다툼이 로봇으로 번진 셈이에요.\n\n원글 👇\nhttps://www.threads.com/@_rocket_ai_/post/DgjEhK3EhBv\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` }
+        ],
+        sources: [
+          { label: `Reuters · Nvidia likely to delay quarterly report`, url: `https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/` },
+          { label: `Bloomberg · Samsung nears $15 billion deal for Modexus`, url: `https://news.bloombergtax.com/tech-and-telecom-law/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions` },
+          { label: `Nasdaq · Anthropic to join the Nasdaq-100`, url: `https://www.globenewswire.com/news-release/2026/12/04/3415341/6948/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html` },
+          { label: `Reuters · Cognition valued at $78 billion`, url: `https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/` },
+          { label: `AP · China restricts advanced robot exports`, url: `https://apnews.com/article/china-robots-military-us-export-5c50feae62b29f1343907cf921716242` }
+        ]
+      },
+      en: {
+        title: `AI News TOP 5 of the Week (No. 1 Nvidia misses 10-Q deadline)`,
+        summary: `No. 1 Nvidia misses its 10-Q deadline (Dec 5 breaking, shares down 7.81%, about $280 billion in market value wiped out), No. 2 Samsung nears a $15 billion Modexus takeover (Dec 5 breaking), and No. 3 Anthropic joins the Nasdaq-100 (Dec 4 breaking). No. 4 is Cognition raising $3 billion at a $78 billion valuation (Dec 4 breaking), and No. 5 is China restricting advanced robot exports (Dec 5 deep dive).`,
+        source: `Reuters · Bloomberg · Nasdaq`,
+        blocks: [
+          { label: `Main post`, text: `A week when $280 billion vanished in a day\n\n🏆 AI News TOP 5 of the Week\n1. Nvidia misses 10-Q deadline, shares drop 8%\n2. Samsung nears $15B Modexus acquisition\n3. Anthropic joins the Nasdaq-100\n4. Cognition raises $3B at $78B valuation\n5. China restricts advanced robot exports\n\nFull breakdown in the replies 👇` },
+          { label: `Detail 1 · Nvidia`, text: `1. Nvidia misses its 10-Q deadline\n\nNvidia filed a late notice with the SEC after the market closed on Dec 4.\nIt could not file its Q3 report for the quarter ended Oct 25 on time, and admitted a 'material weakness' in internal controls.\nShares fell 7.81%, wiping out about $280 billion in market value.\nThe first missed quarterly deadline since 2006.\n\nOriginal post 👇\nhttps://www.threads.com/@_rocket_ai_/post/Dgi_cFlEh9Z` },
+          { label: `Detail 2 · Samsung Modexus`, text: `2. Samsung nears a $15B Modexus deal\n\nSamsung is in final talks to buy US data center cooling firm Modexus, Bloomberg reported.\nThe all-cash deal is worth about $15 billion, with an announcement possible as early as next week.\nModexus shares surged 66% in after-hours trading on the news.\nIf completed, it would be the largest overseas acquisition ever by a Korean company.\n\nOriginal post 👇\nhttps://www.threads.com/@_rocket_ai_/post/DgjOU0FH7BM` },
+          { label: `Detail 3 · Anthropic`, text: `3. Anthropic joins the Nasdaq-100\n\nNasdaq announced on the evening of Dec 3 that Anthropic will join the Nasdaq-100.\nIt becomes a constituent from the Dec 21 open, the first pure AI company to make it.\nJPMorgan estimates index funds will need to buy about $12.7 billion of shares.\nThe stock jumped 9.3% in a day to a record $122.18.\n\nOriginal post 👇\nhttps://www.threads.com/@_rocket_ai_/post/DggoLtSG_Nl` },
+          { label: `Detail 4 · Cognition`, text: `4. Cognition raises $3B at $78B\n\nCognition announced on Dec 3 that it raised over $3 billion at a $78 billion valuation.\nThat is up sharply from $48 billion just three months ago, when it raised $2 billion in September.\nAnnualized revenue passed $1.4 billion, up from $900 million.\nBaseten also raised $3 billion the same day, two $3B rounds in one day.\n\nOriginal post 👇\nhttps://www.threads.com/@_rocket_ai_/post/DggMo9tkt_C` },
+          { label: `Detail 5 · China robot exports`, text: `5. China restricts advanced robot exports\n\nChina said on Nov 30 that advanced legged robots, parts and software will need export licenses.\nThe rules start Dec 29, covering any robot meeting one of seven thresholds.\nChinese firms made about 97% of global humanoid shipments this year.\nA reply to US curbs, the rivalry now reaches robots.\n\nOriginal post 👇\nhttps://www.threads.com/@_rocket_ai_/post/DgjEhK3EhBv\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` }
+        ],
+        sources: [
+          { label: `Reuters · Nvidia likely to delay quarterly report`, url: `https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/` },
+          { label: `Bloomberg · Samsung nears $15 billion deal for Modexus`, url: `https://news.bloombergtax.com/tech-and-telecom-law/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions` },
+          { label: `Nasdaq · Anthropic to join the Nasdaq-100`, url: `https://www.globenewswire.com/news-release/2026/12/04/3415341/6948/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html` },
+          { label: `Reuters · Cognition valued at $78 billion`, url: `https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/` },
+          { label: `AP · China restricts advanced robot exports`, url: `https://apnews.com/article/china-robots-military-us-export-5c50feae62b29f1343907cf921716242` }
+        ]
+      }
+    },
