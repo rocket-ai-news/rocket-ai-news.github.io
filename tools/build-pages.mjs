@@ -125,7 +125,7 @@ const CAT_NAME = {
 };
 
 // Body cleanup: same rules as cleanText/cleanBlocks in index.html (keep the two in sync).
-const TAIL_RE = /[ \t,]*(?:댓글에 이어서 풀어드릴게요|Full breakdown in the replies|Deep dive in the replies) 👇/gi;
+const TAIL_RE = /[ \t,]*(?:(?:자세한 내용은\s*)?댓글에\s*(?:이어서\s*)?풀어드릴게요|(?:(?:full breakdown|deep dive)\s+)?in the replies)\s*👇/gi;
 const DROP_LINE_RE = /^(?:출처|Source)\s*:|로켓AI, AI 정보를 로켓배송으로 전해요 🚀|Rocket AI, delivering AI news at rocket speed 🚀|매일 AI 소식 받고 싶으면 팔로우 해주세요|Follow for daily AI news/i;
 function cleanText(text, title) {
   let lines = String(text || "").split("\n").map((ln) => ln.replace(TAIL_RE, "").replace(/\s+$/, ""));
