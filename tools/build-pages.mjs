@@ -181,24 +181,24 @@ body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font
 .wrap{max-width:740px;margin:0 auto;padding:0 20px 64px}
 .top{padding:22px 0 14px;border-bottom:3px solid var(--line-strong)}
 .top a{color:var(--ink);font-size:20px;font-weight:800;letter-spacing:-.03em;text-decoration:none}
-.post-head{margin:28px 0 12px;font-size:12.5px;color:var(--muted)}
+.post-head{margin:24px 0 10px;font-size:12.5px;color:var(--muted)}
 .post-head>*+*::before{content:"·";margin:0 7px;color:var(--faint)}
 .cat-label{font-size:12px;font-weight:700;color:var(--ink)}
 .cat-label.breaking{color:var(--accent)}
-h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0 0 14px;word-break:keep-all;overflow-wrap:anywhere}
+h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0 0 12px;word-break:keep-all;overflow-wrap:anywhere}
 .meta{color:var(--muted);font-size:13px;margin:0;font-variant-numeric:tabular-nums}
-.summary{margin:22px 0 0;padding:0 0 28px;border-bottom:1px solid var(--line-strong);font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
-.block{padding:20px 0 22px;border-top:1px solid var(--line)}
+.summary{margin:16px 0 0;padding:0 0 20px;border-bottom:1px solid var(--line-strong);font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.block{padding:16px 0 18px;border-top:1px solid var(--line)}
 .summary+.block{border-top:0}
 .block h2{font-size:15px;font-weight:700;letter-spacing:-.015em;margin:0 0 8px}
 .block p{margin:0;white-space:pre-line;font-size:17px;line-height:1.85;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:anywhere}
-.sources{margin-top:36px}
+.sources{margin-top:24px}
 .sources h2{font-size:12px;font-weight:700;letter-spacing:.04em;margin:0;padding-bottom:10px;border-bottom:1px solid var(--line-strong)}
-.sources ul{list-style:none;margin:0;padding:8px 0 0}
+.sources ul{list-style:none;margin:0;padding:4px 0 0}
 .sources li{padding:6px 0}
 .sources a{color:var(--ink);font-size:15px;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:5px}
 .sources a:hover{color:var(--accent)}
-.home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
+.home{margin-top:40px;padding-top:16px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
 .meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
@@ -302,12 +302,12 @@ ${CSS}
   <div class="wrap">
     <header class="top"><a href="../../">Rocket AI 뉴스 🚀</a></header>
     <article>
-      <div class="post-head"><span class="cat-label${isBreaking ? " breaking" : ""}">${escHtml(cat)}</span><span>${escHtml(d.source)}</span>${originTag(p)}</div>
+      <div class="post-head"><span class="cat-label${isBreaking ? " breaking" : ""}">${escHtml(cat)}</span>${d.source ? `<span>${escHtml(d.source)}</span>` : ""}${originTag(p)}</div>
       <h1>${escHtml(d.title)}</h1>
       <div class="meta-row"><p class="meta"><time datetime="${escHtml(p.date)}${p.time ? "T" + escHtml(p.time) + "+09:00" : ""}">${escHtml(dateLine(p))}</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />
-      <p class="summary">${escHtml(d.summary)}</p>
-${blocks.join("\n")}
+${d.summary ? `      <p class="summary">${escHtml(d.summary)}</p>
+` : ""}${blocks.join("\n")}
 ${sources.length ? `      <section class="sources">
         <h2>원문 출처</h2>
         <ul>
