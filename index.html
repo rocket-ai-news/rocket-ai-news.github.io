@@ -121,6 +121,8 @@
         font-size: 12px; color: var(--muted);
       }
       .header-controls { display: flex; align-items: center; gap: 20px; }
+      .cat-stats { flex: 1 1 auto; min-width: 0; margin: 0 20px 0 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; }
+      .cat-stats strong { color: var(--ink); font-weight: 700; }
       .seg { display: inline-flex; align-items: center; }
       .seg button {
         position: relative; min-height: 30px; padding: 0 8px; border: 0; background: transparent;
@@ -419,7 +421,8 @@
       }
       @media (max-width: 600px) {
         .wrap { padding: 0 18px 48px; }
-        .topbar { min-height: 32px; }
+        .topbar { min-height: 32px; flex-wrap: wrap; }
+        .cat-stats { order: 1; flex: 1 1 100%; margin: 0; padding: 2px 0 6px; white-space: normal; font-size: 11.5px; line-height: 1.5; }
         .header-controls { flex: 1 1 100%; justify-content: space-between; gap: 12px; }
         .seg button { min-height: 30px; padding: 0 7px; font-size: 11.5px; }
         .nameplate { padding: 12px 0 10px; }
@@ -454,6 +457,7 @@
     <div class="wrap">
       <header class="masthead">
         <div class="topbar">
+          <p class="cat-stats" id="catStats"></p>
           <div class="header-controls">
             <div class="seg" role="group" aria-label="Language">
               <button type="button" id="langKo" aria-pressed="true" lang="ko">한국어</button>
@@ -588,6 +592,8 @@
         searchEmpty: "검색 결과가 없습니다.", emptyFiltered: "해당 조건의 글이 없습니다.",
         updated: function (s) { return "최종 업데이트 <strong>" + s + "</strong>"; },
         stats: function (n, a, b) { return "기사 <strong>" + n + "</strong>건 · " + a + " – " + b; },
+        catStatsTotal: function (n) { return "전체 <strong>" + n + "</strong>건"; },
+        catStatsLabel: "기사 통계",
         railDate: "날짜", railCats: "구분", railSameDay: "같은 날 기사",
         calNote: function (n) { return "기사가 있는 날 " + n + "일"; },
         koOnly: "", skip: "본문으로 건너뛰기"
@@ -616,6 +622,8 @@
         searchEmpty: "No matching stories.", emptyFiltered: "No stories match this view.",
         updated: function (s) { return "Last updated <strong>" + s + "</strong>"; },
         stats: function (n, a, b) { return "<strong>" + n + "</strong> stories · " + a + " – " + b; },
+        catStatsTotal: function (n) { return "<strong>" + n + "</strong> total"; },
+        catStatsLabel: "Story stats",
         railDate: "Date", railCats: "Sections", railSameDay: "Same day",
         calNote: function (n) { return n + " days with stories"; },
         koOnly: "Korean only", skip: "Skip to content"
@@ -2460,6 +2468,27 @@
     function pad2(n) { return (n < 10 ? "0" : "") + n; }
     function dsOf(y, m, d) { return y + "-" + pad2(m) + "-" + pad2(d); }
 
+    /* 탑바 통계 줄: POSTS의 cat 값 기준으로 전체·구분별 건수를 매번 계산한다. CATS에 없는 cat도 키 그대로 표시. */
+    function catCounts() {
+      var counts = {};
+      POSTS.forEach(function (p) { counts[p.cat] = (counts[p.cat] || 0) + 1; });
+      return counts;
+    }
+    function buildCatStats() {
+      var ui = UI[lang];
+      var counts = catCounts();
+      var keys = Object.keys(CATS).filter(function (k) { return counts[k]; });
+      Object.keys(counts).forEach(function (k) { if (!CATS[k]) keys.push(k); });
+      var parts = [ui.catStatsTotal(POSTS.length)];
+      keys.forEach(function (k) {
+        var label = CATS[k] ? CATS[k][lang] : String(k);
+        parts.push(esc(label) + " <strong>" + counts[k] + "</strong>");
+      });
+      var el = $("catStats");
+      el.innerHTML = parts.join(" · ");
+      el.title = ui.catStatsLabel + ": " + el.textContent;
+    }
+
     /* 마스트헤드 메타: 기사 수와 기간, 날짜 버튼, 검색 라벨, 푸터의 최종 업데이트. 달력도 함께 갱신한다. */
     function buildMeta() {
       var ui = UI[lang];
@@ -2468,6 +2497,7 @@
       var shown = activeDate || latest;
       var latestTime = "";
       POSTS.forEach(function (p) { if (postDate(p) === latest && p.time && p.time > latestTime) latestTime = p.time; });
+      buildCatStats();
       $("stats").innerHTML = ui.stats(POSTS.length, esc(fmtMonthDay(dates[dates.length - 1] || latest)), esc(fmtMonthDay(latest)));
       todayDateEl.textContent = activeDate ? fmtDayFull(shown) : ui.allDates;
       todayBtn.setAttribute("aria-label", ui.dateNav + ": " + (activeDate ? fmtDayFull(shown) : ui.allDates));
