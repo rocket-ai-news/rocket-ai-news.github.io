@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 05 Dec 2026 08:22:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:01:00 GMT</lastBuildDate>
+    <item>
+      <title>이번 주 AI 뉴스 TOP 5 (1위 엔비디아, 10-Q 기한 놓침)</title>
+      <link>https://rocket-ai-news.github.io/</link>
+      <guid isPermaLink="false">2026-12-05-19:01-top5-1205</guid>
+      <pubDate>Sat, 05 Dec 2026 10:01:00 GMT</pubDate>
+      <category>주간 TOP 5</category>
+      <description>1위 엔비디아의 10-Q 제출 기한 놓침(12-05 속보, 주가 7.81% 급락·시총 2,800억 달러 증발), 2위 삼성의 모덱서스 150억 달러 인수 추진(12-05 속보), 3위 앤트로픽의 나스닥100 편입 확정(12-04 속보)이다. 4위는 코그니션의 30억 달러 유치·기업가치 780억 달러(12-04 속보), 5위는 중국의 첨단 로봇 수출 허가제(12-05 심층 분석)이다.</description>
+      <content:encoded><![CDATA[<p>1위 엔비디아의 10-Q 제출 기한 놓침(12-05 속보, 주가 7.81% 급락·시총 2,800억 달러 증발), 2위 삼성의 모덱서스 150억 달러 인수 추진(12-05 속보), 3위 앤트로픽의 나스닥100 편입 확정(12-04 속보)이다. 4위는 코그니션의 30억 달러 유치·기업가치 780억 달러(12-04 속보), 5위는 중국의 첨단 로봇 수출 허가제(12-05 심층 분석)이다.</p>
+<p><a href="https://www.reuters.com/world/china/nvidia-likely-delay-its-quarterly-financial-report-semafor-reports-2026-12-04/">Reuters · Nvidia likely to delay quarterly report</a> · <a href="https://news.bloombergtax.com/tech-and-telecom-law/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions">Bloomberg · Samsung nears $15 billion deal for Modexus</a> · <a href="https://www.globenewswire.com/news-release/2026/12/04/3415341/6948/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html">Nasdaq · Anthropic to join the Nasdaq-100</a> · <a href="https://www.reuters.com/business/ai-startup-cognition-valued-78-billion-3-billion-funding-round-2026-12-03/">Reuters · Cognition valued at $78 billion</a> · <a href="https://apnews.com/article/china-robots-military-us-export-5c50feae62b29f1343907cf921716242">AP · China restricts advanced robot exports</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>EU, 오픈AI·앤트로픽 정식 조사 준비</title>
       <link>https://rocket-ai-news.github.io/</link>
