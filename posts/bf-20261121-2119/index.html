@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>유엔, 킬러로봇 규제 협상 개시 | Rocket AI 뉴스</title>
@@ -47,6 +47,10 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .sources a:hover{color:var(--accent)}
 .home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.share-btn:hover{color:var(--ink);border-color:var(--ink)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -56,7 +60,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     <article>
       <div class="post-head"><span class="cat-label breaking">속보</span><span>Reuters</span></div>
       <h1>유엔, 킬러로봇 규제 협상 개시</h1>
-      <p class="meta"><time datetime="2026-11-21T21:19+09:00">2026년 11월 21일 (토) 21:19 KST</time></p>
+      <div class="meta-row"><p class="meta"><time datetime="2026-11-21T21:19+09:00">2026년 11월 21일 (토) 21:19 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <p class="summary">Reuters 2026-11-21 보도. 특정재래식무기금지협약(CCW) 당사국 회의가 월요일부터 금요일까지 제네바에서 열렸고 토요일 새벽 4시(0300 GMT)를 넘어 종료, 128개 당사국이 2년 안에 자율살상무기(LAWS) 새 규칙을 마련하기로 합의. 약 100개국이 법적 구속력이 있는 규칙을 요구했으나 미국·러시아·이스라엘 등 주요 무기 생산국이 반대해 구속력 여부를 열어둔 절충안. 러시아의 절차 이견으로 일부 공식 회의 취소. 유엔 사무총장·교황·적십자도 구속력 있는 규칙 촉구, Stop Killer Robots 등 인권 단체는 실망.</p>
       <section class="block"><h2>요약</h2><p>Reuters 2026-11-21 보도. 특정재래식무기금지협약(CCW) 당사국 회의가 월요일부터 금요일까지 제네바에서 열렸고 토요일 새벽 4시(0300 GMT)를 넘어 종료, 128개 당사국이 2년 안에 자율살상무기(LAWS) 새 규칙을 마련하기로 합의. 약 100개국이 법적 구속력이 있는 규칙을 요구했으나 미국·러시아·이스라엘 등 주요 무기 생산국이 반대해 구속력 여부를 열어둔 절충안. 러시아의 절차 이견으로 일부 공식 회의 취소. 유엔 사무총장·교황·적십자도 구속력 있는 규칙 촉구, Stop Killer Robots 등 인권 단체는 실망.</p></section>
       <section class="sources">
@@ -68,5 +72,31 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
   </div>
+  <script>(function () {
+  var btn = document.getElementById("shareBtn");
+  var url = document.querySelector('link[rel="canonical"]').href;
+  function done() {
+    btn.textContent = "링크 복사됨";
+    setTimeout(function () { btn.textContent = "공유"; }, 1800);
+  }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    if (ok) done();
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  });
+})();</script>
 </body>
 </html>

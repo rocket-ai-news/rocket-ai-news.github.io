@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>앤트로픽, 상장 3거래일 만에 공모가 붕괴 | Rocket AI 뉴스</title>
@@ -47,6 +47,10 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .sources a:hover{color:var(--accent)}
 .home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.share-btn:hover{color:var(--ink);border-color:var(--ink)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -56,7 +60,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     <article>
       <div class="post-head"><span class="cat-label breaking">속보</span><span>Reuters</span></div>
       <h1>앤트로픽, 상장 3거래일 만에 공모가 붕괴</h1>
-      <p class="meta"><time datetime="2026-11-24T21:51+09:00">2026년 11월 24일 (화) 21:51 KST</time></p>
+      <div class="meta-row"><p class="meta"><time datetime="2026-11-24T21:51+09:00">2026년 11월 24일 (화) 21:51 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <p class="summary">화요일 장전 거래에서 앤트로픽 주가가 6.5% 하락한 82달러에 거래돼 공모가 83달러를 밑돌았다. 상장 후 처음이다. 상장 첫날(11-19) 시초가 111.50달러(+34%), 완전 희석 시가총액은 한때 2조 달러를 넘겼다. IPO 조달액 935억 달러로 역대 최대, 스페이스X 857억 달러 기록 경신. 월요일 종가 87.64달러(-1.43%), 엔비디아 30% 급등 랠리에도 동참하지 못했다. 아모데이 CEO는 Form 4(월요일 제출)로 3,378,378주를 주당 83달러에 매각해 2억 8,040만 달러를 받았다. 단, 이 매각은 공모 설명서에 이미 예고된 것으로 인수단에 판 것이며 시장 매도가 아니다. 7명 공동창업자 동일 수량 매각, 합계 약 19억 6천만 달러. 매각 후 아모데이 직접 보유 2억 280만 주+RSU, 신탁 경유 3,590만 주, 월요일 종가 기준 보유 가치 약 209억 달러. MSCI는 11월 30일 종가 기준으로 글로벌 표준 지수에 편입 예정, 인트로픽 추산 패시브 자금이 연말까지 공모 물량의 최대 30% 매수 가능. 배경: S&amp;P500·다우 지난주 조정 국면 진입 확인, 엔비디아 전주 2008년 이후 최대 주간 낙폭. 비교: 스페이스X는 공모가 하회에 약 한 달, 페이스북(2012)은 상장 둘째 날 하회.</p>
       <section class="block"><h2>요약</h2><p>화요일 장전 거래에서 앤트로픽 주가가 6.5% 하락한 82달러에 거래돼 공모가 83달러를 밑돌았다. 상장 후 처음이다. 상장 첫날(11-19) 시초가 111.50달러(+34%), 완전 희석 시가총액은 한때 2조 달러를 넘겼다. IPO 조달액 935억 달러로 역대 최대, 스페이스X 857억 달러 기록 경신. 월요일 종가 87.64달러(-1.43%), 엔비디아 30% 급등 랠리에도 동참하지 못했다. 아모데이 CEO는 Form 4(월요일 제출)로 3,378,378주를 주당 83달러에 매각해 2억 8,040만 달러를 받았다. 단, 이 매각은 공모 설명서에 이미 예고된 것으로 인수단에 판 것이며 시장 매도가 아니다. 7명 공동창업자 동일 수량 매각, 합계 약 19억 6천만 달러. 매각 후 아모데이 직접 보유 2억 280만 주+RSU, 신탁 경유 3,590만 주, 월요일 종가 기준 보유 가치 약 209억 달러. MSCI는 11월 30일 종가 기준으로 글로벌 표준 지수에 편입 예정, 인트로픽 추산 패시브 자금이 연말까지 공모 물량의 최대 30% 매수 가능. 배경: S&amp;P500·다우 지난주 조정 국면 진입 확인, 엔비디아 전주 2008년 이후 최대 주간 낙폭. 비교: 스페이스X는 공모가 하회에 약 한 달, 페이스북(2012)은 상장 둘째 날 하회.</p></section>
       <section class="sources">
@@ -68,5 +72,31 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
   </div>
+  <script>(function () {
+  var btn = document.getElementById("shareBtn");
+  var url = document.querySelector('link[rel="canonical"]').href;
+  function done() {
+    btn.textContent = "링크 복사됨";
+    setTimeout(function () { btn.textContent = "공유"; }, 1800);
+  }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    if (ok) done();
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  });
+})();</script>
 </body>
 </html>

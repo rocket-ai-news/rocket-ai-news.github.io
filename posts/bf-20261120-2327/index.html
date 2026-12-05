@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>AMD, 블랙리스트 중국 업체에 펌웨어 유출 의혹 | Rocket AI 뉴스</title>
@@ -47,6 +47,10 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .sources a:hover{color:var(--accent)}
 .home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.share-btn:hover{color:var(--ink);border-color:var(--ink)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -56,7 +60,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     <article>
       <div class="post-head"><span class="cat-label breaking">속보</span><span>Reuters</span></div>
       <h1>AMD, 블랙리스트 중국 업체에 펌웨어 유출 의혹</h1>
-      <p class="meta"><time datetime="2026-11-20T23:27+09:00">2026년 11월 20일 (금) 23:27 KST</time></p>
+      <div class="meta-row"><p class="meta"><time datetime="2026-11-20T23:27+09:00">2026년 11월 20일 (금) 23:27 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <p class="summary">Reuters 2026-11-19 보도. 숏셀러 헌터브룩 미디어 보고서 &quot;AMD has its own China problem&quot; (11-19 공개). IEIT(미 상무부 Entity List, 2025년 3월 지정)가 블랙리스트 이후 AMD 펌웨어 신버전 6개 이상을 서버 업데이트에 반영, 최신은 10-19 업데이트(7월 AMD 펌웨어 포함). Maginfra·Kaytus·Aivres 3곳도 거의 동일한 펌웨어 판매. 2025년 라이선스 수입 6,700만 달러가 2019년 블랙리스트된 중국 칩 벤처 2곳과 연결됐다는 주장도 포함. 보고서 공개 후 AMD 주가 목요일 8% 급락. AMD는 &quot;자사 사업 왜곡, 수출 통제 준수&quot;라며 부인. 헌터브룩 캐피털은 AMD 숏 포지션 보유 중(이해충돌). 로이터는 보고서 독립 검증 못 함.</p>
       <section class="block"><h2>요약</h2><p>Reuters 2026-11-19 보도. 숏셀러 헌터브룩 미디어 보고서 &quot;AMD has its own China problem&quot; (11-19 공개). IEIT(미 상무부 Entity List, 2025년 3월 지정)가 블랙리스트 이후 AMD 펌웨어 신버전 6개 이상을 서버 업데이트에 반영, 최신은 10-19 업데이트(7월 AMD 펌웨어 포함). Maginfra·Kaytus·Aivres 3곳도 거의 동일한 펌웨어 판매. 2025년 라이선스 수입 6,700만 달러가 2019년 블랙리스트된 중국 칩 벤처 2곳과 연결됐다는 주장도 포함. 보고서 공개 후 AMD 주가 목요일 8% 급락. AMD는 &quot;자사 사업 왜곡, 수출 통제 준수&quot;라며 부인. 헌터브룩 캐피털은 AMD 숏 포지션 보유 중(이해충돌). 로이터는 보고서 독립 검증 못 함.</p></section>
       <section class="sources">
@@ -68,5 +72,31 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
   </div>
+  <script>(function () {
+  var btn = document.getElementById("shareBtn");
+  var url = document.querySelector('link[rel="canonical"]').href;
+  function done() {
+    btn.textContent = "링크 복사됨";
+    setTimeout(function () { btn.textContent = "공유"; }, 1800);
+  }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    if (ok) done();
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  });
+})();</script>
 </body>
 </html>

@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>중국, 첨단 로봇 수출에 허가제 | Rocket AI 뉴스</title>
@@ -47,6 +47,10 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .sources a:hover{color:var(--accent)}
 .home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.share-btn:hover{color:var(--ink);border-color:var(--ink)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -56,7 +60,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     <article>
       <div class="post-head"><span class="cat-label">심층</span><span>AP</span></div>
       <h1>중국, 첨단 로봇 수출에 허가제</h1>
-      <p class="meta"><time datetime="2026-12-05T10:12+09:00">2026년 12월 5일 (토) 10:12 KST</time></p>
+      <div class="meta-row"><p class="meta"><time datetime="2026-12-05T10:12+09:00">2026년 12월 5일 (토) 10:12 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <p class="summary">중국이 11월 30일 첨단 다리 로봇 수출 허가제를 발표하고 12월 29일부터 시행한다. 7개 기술 기준에 관절·소프트웨어·기술 10개 분야까지 묶였고, 전 세계 휴머노이드 출하량의 97%를 쥔 중국의 카드다. 유니트리 주가 8% 급락, 미국의 7월 FCC 조치에 대한 맞대응까지 9개 댓글로 풀었다.</p>
       <section class="block"><p>중국이 세계 로봇의 97%를 쥐고 허가제를 꺼냈다
 
@@ -149,5 +153,31 @@ UBTech는 &quot;직접적인 영향은 없다&quot;고 밝혔지만
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
   </div>
+  <script>(function () {
+  var btn = document.getElementById("shareBtn");
+  var url = document.querySelector('link[rel="canonical"]').href;
+  function done() {
+    btn.textContent = "링크 복사됨";
+    setTimeout(function () { btn.textContent = "공유"; }, 1800);
+  }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    if (ok) done();
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  });
+})();</script>
 </body>
 </html>

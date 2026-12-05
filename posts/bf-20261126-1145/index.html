@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>S&amp;P, 엔비디아 신용등급 하향 검토 착수 | Rocket AI 뉴스</title>
@@ -47,6 +47,10 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .sources a:hover{color:var(--accent)}
 .home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.share-btn:hover{color:var(--ink);border-color:var(--ink)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -56,7 +60,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     <article>
       <div class="post-head"><span class="cat-label breaking">속보</span><span>Reuters</span></div>
       <h1>S&amp;P, 엔비디아 신용등급 하향 검토 착수</h1>
-      <p class="meta"><time datetime="2026-11-26T11:45+09:00">2026년 11월 26일 (목) 11:45 KST</time></p>
+      <div class="meta-row"><p class="meta"><time datetime="2026-11-26T11:45+09:00">2026년 11월 26일 (목) 11:45 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <p class="summary">S&amp;P 글로벌 레이팅스가 11월 25일(현지시간) 엔비디아 신용등급 AA를 &#39;크레딧워치 네거티브&#39;에 올렸다. 90일 안에 한 단계(AA-) 하향 가능성이 크다는 신호. 황젠슨 CEO의 사임 뒤 복귀가 이사회의 임원 행동강령 감독 문제를 해소하지 못했다고 지적, 장기 재임 이사 독립성·승계 계획 부재·황 CEO 의존도 문제 삼음. 엔비디아 주가는 수요일 3.9% 떨어진 149.30달러 마감, 장중 한때 9.1% 하락, 10월 고점 243.37달러 대비 시가총액 2조 3천억 달러 감소. 무디스도 지난주 전망을 &#39;긍정적&#39;에서 &#39;안정적&#39;으로 낮췄다. 단, 아직 하향 확정은 아니고 90일 검토 단계이며 하향돼도 AA-로 투자등급은 유지된다는 단서 명시. 미 당국이 황 CEO 불륜에 중국 개입 증거가 없다고 의회에 전했다는 WSJ 보도(밴스 부통령 &quot;황 CEO 수사 대상 아니라는 확약&quot;, 법무부 공식 수사 미개시)도 체인 3 단서로 포함.</p>
       <section class="block"><h2>요약</h2><p>S&amp;P 글로벌 레이팅스가 11월 25일(현지시간) 엔비디아 신용등급 AA를 &#39;크레딧워치 네거티브&#39;에 올렸다. 90일 안에 한 단계(AA-) 하향 가능성이 크다는 신호. 황젠슨 CEO의 사임 뒤 복귀가 이사회의 임원 행동강령 감독 문제를 해소하지 못했다고 지적, 장기 재임 이사 독립성·승계 계획 부재·황 CEO 의존도 문제 삼음. 엔비디아 주가는 수요일 3.9% 떨어진 149.30달러 마감, 장중 한때 9.1% 하락, 10월 고점 243.37달러 대비 시가총액 2조 3천억 달러 감소. 무디스도 지난주 전망을 &#39;긍정적&#39;에서 &#39;안정적&#39;으로 낮췄다. 단, 아직 하향 확정은 아니고 90일 검토 단계이며 하향돼도 AA-로 투자등급은 유지된다는 단서 명시. 미 당국이 황 CEO 불륜에 중국 개입 증거가 없다고 의회에 전했다는 WSJ 보도(밴스 부통령 &quot;황 CEO 수사 대상 아니라는 확약&quot;, 법무부 공식 수사 미개시)도 체인 3 단서로 포함.</p></section>
       <section class="sources">
@@ -68,5 +72,31 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
   </div>
+  <script>(function () {
+  var btn = document.getElementById("shareBtn");
+  var url = document.querySelector('link[rel="canonical"]').href;
+  function done() {
+    btn.textContent = "링크 복사됨";
+    setTimeout(function () { btn.textContent = "공유"; }, 1800);
+  }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    if (ok) done();
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  });
+})();</script>
 </body>
 </html>

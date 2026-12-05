@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>AI 해킹에 개인정보 유출 신고, 1년 새 2배로 뛰었다 | Rocket AI 뉴스</title>
@@ -47,6 +47,10 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .sources a:hover{color:var(--accent)}
 .home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.share-btn:hover{color:var(--ink);border-color:var(--ink)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -56,7 +60,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     <article>
       <div class="post-head"><span class="cat-label">국내 소식</span><span>AI타임스</span></div>
       <h1>AI 해킹에 개인정보 유출 신고, 1년 새 2배로 뛰었다</h1>
-      <p class="meta"><time datetime="2026-11-27T16:19+09:00">2026년 11월 27일 (금) 16:19 KST</time></p>
+      <div class="meta-row"><p class="meta"><time datetime="2026-11-27T16:19+09:00">2026년 11월 27일 (금) 16:19 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <p class="summary">개인정보위는 27일 AI 기반 해킹 확산에 맞선 긴급대응 및 점검지원 체계 가동 발표. 올해 10월까지 유출 신고 1,019건으로 작년 전체 447건의 2배 초과. 민간 748건, 공공 271건. AI 해킹은 공격 과정 자동화·고도화로 빠르고 대규모 공격 가능, 비전문가도 시도 가능해 진입장벽 낮아짐. 12월부터 석달간 부처·지자체 긴급점검, 예방 가능 사고 엄정 처분·투자 기업 과징금 감경. 디지털데일리 백브리핑: 경찰청 10월 분석 기준 AI 도구 해킹 효율 약 16배(해커 1명 1년 30곳 vs AI 도구 44일 60건), 12월 중 범정부 개인정보 보호 강화 대책 발표 목표. 모두의 AI는 정부 전 국민 AI 비서로 12월 출시, SKT 에이닷올(8월 출원)·KT 이음큐브·카카오 톡톡박사(11월 19일 상표 출원), 정부 B200 GPU 512장 지원, 피클은 KTX 예약·정부24 민원 이미 지원해 기능 중복 예상, 개발기간 4개월로 촉박해 완성도는 내년 과제. 삼성은 DS부문 로보틱스팀 신설(글로벌 제조&amp;인프라총괄 산하, 팀장 이석원 부사장), M&amp;A 전담 조직·AI·로봇 투자 담당자 발탁, 미국 억대 연봉 인재 확보 추진, CES 2027 휴머노이드 공개 앞두고 전사 역량 강화 가시화, 27일 오전 제닉스·코스모로보틱스 등 로봇주 상한가. 래블업 AI:GO 2.0은 언어·비전·이미지·음성 로컬 모델을 하나의 앱에서 구동, 실행형 에이전트 코워크(허가 폴더 파일 직접 읽기·수정), 스쿼드 지원, 결제·전송·삭제 민감 동작 매번 승인, 코드 실행은 MS MXC 기반 OS 샌드박스 기본 통합.</p>
       <section class="block"><h2>요약</h2><p>개인정보위는 27일 AI 기반 해킹 확산에 맞선 긴급대응 및 점검지원 체계 가동 발표. 올해 10월까지 유출 신고 1,019건으로 작년 전체 447건의 2배 초과. 민간 748건, 공공 271건. AI 해킹은 공격 과정 자동화·고도화로 빠르고 대규모 공격 가능, 비전문가도 시도 가능해 진입장벽 낮아짐. 12월부터 석달간 부처·지자체 긴급점검, 예방 가능 사고 엄정 처분·투자 기업 과징금 감경. 디지털데일리 백브리핑: 경찰청 10월 분석 기준 AI 도구 해킹 효율 약 16배(해커 1명 1년 30곳 vs AI 도구 44일 60건), 12월 중 범정부 개인정보 보호 강화 대책 발표 목표. 모두의 AI는 정부 전 국민 AI 비서로 12월 출시, SKT 에이닷올(8월 출원)·KT 이음큐브·카카오 톡톡박사(11월 19일 상표 출원), 정부 B200 GPU 512장 지원, 피클은 KTX 예약·정부24 민원 이미 지원해 기능 중복 예상, 개발기간 4개월로 촉박해 완성도는 내년 과제. 삼성은 DS부문 로보틱스팀 신설(글로벌 제조&amp;인프라총괄 산하, 팀장 이석원 부사장), M&amp;A 전담 조직·AI·로봇 투자 담당자 발탁, 미국 억대 연봉 인재 확보 추진, CES 2027 휴머노이드 공개 앞두고 전사 역량 강화 가시화, 27일 오전 제닉스·코스모로보틱스 등 로봇주 상한가. 래블업 AI:GO 2.0은 언어·비전·이미지·음성 로컬 모델을 하나의 앱에서 구동, 실행형 에이전트 코워크(허가 폴더 파일 직접 읽기·수정), 스쿼드 지원, 결제·전송·삭제 민감 동작 매번 승인, 코드 실행은 MS MXC 기반 OS 샌드박스 기본 통합.</p></section>
       <section class="sources">
@@ -68,5 +72,31 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
   </div>
+  <script>(function () {
+  var btn = document.getElementById("shareBtn");
+  var url = document.querySelector('link[rel="canonical"]').href;
+  function done() {
+    btn.textContent = "링크 복사됨";
+    setTimeout(function () { btn.textContent = "공유"; }, 1800);
+  }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    if (ok) done();
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  });
+})();</script>
 </body>
 </html>

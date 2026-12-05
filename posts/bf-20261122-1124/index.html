@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>크라우드스트라이크, 제트스케일러 인수 협상 중 | Rocket AI 뉴스</title>
@@ -47,6 +47,10 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .sources a:hover{color:var(--accent)}
 .home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.share-btn:hover{color:var(--ink);border-color:var(--ink)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -56,7 +60,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     <article>
       <div class="post-head"><span class="cat-label breaking">속보</span><span>Reuters (CNA)</span></div>
       <h1>크라우드스트라이크, 제트스케일러 인수 협상 중</h1>
-      <p class="meta"><time datetime="2026-11-22T11:24+09:00">2026년 11월 22일 (일) 11:24 KST</time></p>
+      <div class="meta-row"><p class="meta"><time datetime="2026-11-22T11:24+09:00">2026년 11월 22일 (일) 11:24 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <p class="summary">Bloomberg 2026-11-20 최초 보도, Reuters 별도 소식통 2곳으로 확인. 크라우드스트라이크가 제트스케일러 인수를 논의 중이나 협상 진행 중이고 거래 성사 미확정, 양사 공식 입장 없음. 제트스케일러 시가총액 약 320억 달러, 보도 후 시간외 주가 +17%, 크라우드스트라이크 -8%. 성사 시 세계 최대급 순수 사이버보안 업체 탄생, 크라우드스트라이크 단말 보안(팔콘)과 제트스케일러 클라우드 네트워크 보안·제로 트러스트 결합으로 팔로알토네트웍스와 정면 경쟁. 2026년 보안 통합 흐름: 구글 위즈 320억 달러, 팔로알토 사이버아크 211억 달러. 제트스케일러 최대주주 창업자 제이 차우드리 CEO 동의가 관건.</p>
       <section class="block"><h2>요약</h2><p>Bloomberg 2026-11-20 최초 보도, Reuters 별도 소식통 2곳으로 확인. 크라우드스트라이크가 제트스케일러 인수를 논의 중이나 협상 진행 중이고 거래 성사 미확정, 양사 공식 입장 없음. 제트스케일러 시가총액 약 320억 달러, 보도 후 시간외 주가 +17%, 크라우드스트라이크 -8%. 성사 시 세계 최대급 순수 사이버보안 업체 탄생, 크라우드스트라이크 단말 보안(팔콘)과 제트스케일러 클라우드 네트워크 보안·제로 트러스트 결합으로 팔로알토네트웍스와 정면 경쟁. 2026년 보안 통합 흐름: 구글 위즈 320억 달러, 팔로알토 사이버아크 211억 달러. 제트스케일러 최대주주 창업자 제이 차우드리 CEO 동의가 관건.</p></section>
       <section class="sources">
@@ -68,5 +72,31 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
   </div>
+  <script>(function () {
+  var btn = document.getElementById("shareBtn");
+  var url = document.querySelector('link[rel="canonical"]').href;
+  function done() {
+    btn.textContent = "링크 복사됨";
+    setTimeout(function () { btn.textContent = "공유"; }, 1800);
+  }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    if (ok) done();
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  });
+})();</script>
 </body>
 </html>

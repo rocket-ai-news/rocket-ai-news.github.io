@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>클로드, PR 검토부터 승인까지 맡는다 | Rocket AI 뉴스</title>
@@ -47,6 +47,10 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .sources a:hover{color:var(--accent)}
 .home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.share-btn:hover{color:var(--ink);border-color:var(--ink)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -56,7 +60,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     <article>
       <div class="post-head"><span class="cat-label breaking">속보</span><span>claude.com</span></div>
       <h1>클로드, PR 검토부터 승인까지 맡는다</h1>
-      <p class="meta"><time datetime="2026-11-24T11:38+09:00">2026년 11월 24일 (화) 11:38 KST</time></p>
+      <div class="meta-row"><p class="meta"><time datetime="2026-11-24T11:38+09:00">2026년 11월 24일 (화) 11:38 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <p class="summary">앤트로픽이 11월 23일 클로드 십을 베타로 출시. PR 검토·수정·승인을 맡는 에이전트 묶음으로, 코드 리뷰(정식 출시済)와 신규 베타 2종 PR 스튜어드·클로드 어프루벌로 구성. 코드 리뷰가 여러 각도에서 검토해 문제점을 찾고, PR 스튜어드가 실패한 CI 검사·머지 충돌·리뷰 지적을 직접 고치며, 클로드 어프루벌이 팀이 쓴 정책 파일(.claude/approvals.yml)에 따라 일상 변경은 스스로 승인하고 위험한 건 사람에게 넘김. 클로드 코드에서 새 /ship 명령으로 실행. 클로드 코드 팀 내부 결과: 코드 리뷰 도입 후 6~9월 합쳐진 PR 2배 이상 증가, 되돌린 PR 비율 40% 이상 감소 (앤트로픽 자체 팀 내부 결과라 단서 명시). 클로드 팀·엔터프라이즈 요금제, 깃허브 저장소 대상. 토큰 사용량만큼 과금, 지출 한도 설정 가능. 제로 데이터 리텐션·HIPAA·고객 관리 암호화 키 환경에서는 사용 불가. 적격 엔터프라이즈 조직은 2027년 1월 15일까지 최소 1만 달러 크레딧 청구 가능.</p>
       <section class="block"><h2>요약</h2><p>앤트로픽이 11월 23일 클로드 십을 베타로 출시. PR 검토·수정·승인을 맡는 에이전트 묶음으로, 코드 리뷰(정식 출시済)와 신규 베타 2종 PR 스튜어드·클로드 어프루벌로 구성. 코드 리뷰가 여러 각도에서 검토해 문제점을 찾고, PR 스튜어드가 실패한 CI 검사·머지 충돌·리뷰 지적을 직접 고치며, 클로드 어프루벌이 팀이 쓴 정책 파일(.claude/approvals.yml)에 따라 일상 변경은 스스로 승인하고 위험한 건 사람에게 넘김. 클로드 코드에서 새 /ship 명령으로 실행. 클로드 코드 팀 내부 결과: 코드 리뷰 도입 후 6~9월 합쳐진 PR 2배 이상 증가, 되돌린 PR 비율 40% 이상 감소 (앤트로픽 자체 팀 내부 결과라 단서 명시). 클로드 팀·엔터프라이즈 요금제, 깃허브 저장소 대상. 토큰 사용량만큼 과금, 지출 한도 설정 가능. 제로 데이터 리텐션·HIPAA·고객 관리 암호화 키 환경에서는 사용 불가. 적격 엔터프라이즈 조직은 2027년 1월 15일까지 최소 1만 달러 크레딧 청구 가능.</p></section>
       <section class="sources">
@@ -68,5 +72,31 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
   </div>
+  <script>(function () {
+  var btn = document.getElementById("shareBtn");
+  var url = document.querySelector('link[rel="canonical"]').href;
+  function done() {
+    btn.textContent = "링크 복사됨";
+    setTimeout(function () { btn.textContent = "공유"; }, 1800);
+  }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    if (ok) done();
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  });
+})();</script>
 </body>
 </html>

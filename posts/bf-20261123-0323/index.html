@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>ChatGPT, 3시간 반 멈췄다 | Rocket AI 뉴스</title>
@@ -47,6 +47,10 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .sources a:hover{color:var(--accent)}
 .home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.share-btn:hover{color:var(--ink);border-color:var(--ink)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -56,7 +60,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     <article>
       <div class="post-head"><span class="cat-label breaking">속보</span><span>OpenAI Status</span></div>
       <h1>ChatGPT, 3시간 반 멈췄다</h1>
-      <p class="meta"><time datetime="2026-11-23T03:23+09:00">2026년 11월 23일 (월) 03:23 KST</time></p>
+      <div class="meta-row"><p class="meta"><time datetime="2026-11-23T03:23+09:00">2026년 11월 23일 (월) 03:23 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <p class="summary">OpenAI 상태 페이지 사후 분석(11-21 공개). 11월 21일 토요일 오후 1시 48분~5시 21분(미국 태평양 시간, 한국 시간 22일 오전 6시 48분~10시 21분), 211분 동안 ChatGPT와 API 요청 실패율이 최대 75%까지 치솟음. 유료·무료 모두 동일. 원인은 Primary API 서비스(전체 스택 사용자 인증·서비스 간 인증 담당)가 쓰는 PostgresDB 서비스 정기 점검 중 읽기 복제본 2개가 동시에 고장 난 것. 복제본은 하중 구조라 인증이 막히자 전체가 멈춤. ChatGPT 로그인·대화·검색·파일 업로드·음성 모드, API 채팅 완성·미세조정·임베딩·이미지·배치·오디오·모더레이션·실시간·파일 엔드포인트 영향. 복구는 기존 복제본 되살리기와 다른 지역 교체 모두 실패 후 같은 지역에 새 복제본 2개 투입. 후속 조치: 비슷한 점검 잠정 중단, 연결 churn 설정 조정, 복제본 트래픽 전환 기능 플래그, 사전 점검 절차·대기 용량 확보 약속.</p>
       <section class="block"><h2>요약</h2><p>OpenAI 상태 페이지 사후 분석(11-21 공개). 11월 21일 토요일 오후 1시 48분~5시 21분(미국 태평양 시간, 한국 시간 22일 오전 6시 48분~10시 21분), 211분 동안 ChatGPT와 API 요청 실패율이 최대 75%까지 치솟음. 유료·무료 모두 동일. 원인은 Primary API 서비스(전체 스택 사용자 인증·서비스 간 인증 담당)가 쓰는 PostgresDB 서비스 정기 점검 중 읽기 복제본 2개가 동시에 고장 난 것. 복제본은 하중 구조라 인증이 막히자 전체가 멈춤. ChatGPT 로그인·대화·검색·파일 업로드·음성 모드, API 채팅 완성·미세조정·임베딩·이미지·배치·오디오·모더레이션·실시간·파일 엔드포인트 영향. 복구는 기존 복제본 되살리기와 다른 지역 교체 모두 실패 후 같은 지역에 새 복제본 2개 투입. 후속 조치: 비슷한 점검 잠정 중단, 연결 churn 설정 조정, 복제본 트래픽 전환 기능 플래그, 사전 점검 절차·대기 용량 확보 약속.</p></section>
       <section class="sources">
@@ -68,5 +72,31 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
   </div>
+  <script>(function () {
+  var btn = document.getElementById("shareBtn");
+  var url = document.querySelector('link[rel="canonical"]').href;
+  function done() {
+    btn.textContent = "링크 복사됨";
+    setTimeout(function () { btn.textContent = "공유"; }, 1800);
+  }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    if (ok) done();
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  });
+})();</script>
 </body>
 </html>

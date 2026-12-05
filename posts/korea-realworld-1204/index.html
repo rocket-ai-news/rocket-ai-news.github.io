@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>AWS가 꼽은 가장 야심찬 고객 5곳, 한국 기업이 들어갔다 | Rocket AI 뉴스</title>
@@ -47,6 +47,10 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .sources a:hover{color:var(--accent)}
 .home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.share-btn:hover{color:var(--ink);border-color:var(--ink)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -56,7 +60,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     <article>
       <div class="post-head"><span class="cat-label">국내 소식</span><span>AI타임스</span></div>
       <h1>AWS가 꼽은 가장 야심찬 고객 5곳, 한국 기업이 들어갔다</h1>
-      <p class="meta"><time datetime="2026-12-04T16:13+09:00">2026년 12월 4일 (금) 16:13 KST</time></p>
+      <div class="meta-row"><p class="meta"><time datetime="2026-12-04T16:13+09:00">2026년 12월 4일 (금) 16:13 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <p class="summary">리얼월드가 AWS 가장 야심찬 고객 5곳에 선정됐다. AWS 리인벤트 2026 기조연설에서 소개됐고, 5곳 가운데 피지컬 AI 기업은 리얼월드가 유일하다. NC AI 사운드 생성 AI의 게임 플랫폼 연동, 딥노이드 뉴립스 논문 3편 채택, 구름의 군 실무자 AI 교육까지 4건을 묶었다.</p>
       <section class="block"><p>AWS가 꼽은 가장 야심찬 고객 5곳, 한국 기업이 들어갔다\n\n📌 오늘의 국내 AI 소식\n• 리얼월드, AWS 가장 야심찬 고객 5곳 선정\n• NC AI 사운드 생성 AI, 게임 플랫폼에 연동\n• 딥노이드, 뉴립스 논문 3편 채택\n• 구름, 군 실무자 97명에 AI 교육\n\n출처: AI타임스\n\n한국 피지컬 AI, 세계 무대에서 인정받은 이유가 궁금하지 않으세요?\n</p></section>
       <section class="block"><h2>리얼월드 + NC AI</h2><p>리얼월드가 AWS 가장 야심찬 고객 5곳에 이름을 올렸다.\nAWS 최대 연례 행사 리인벤트 2026 기조연설에서 소개됐다.\n5곳 가운데 피지컬 AI 기업은 리얼월드가 유일하다.\n맷 가먼 AWS CEO가 직접 소개했다.\n기조연설에서는 류중희 대표 인터뷰와 물류 작업 데모도 공개됐다.\nAWS는 리얼월드를 로봇 파운데이션 모델 기업으로 설명했다.\n클라우드에서 로봇 손을 움직이는 제어도 시연했다.\n로봇 카메라 영상을 480km 떨어진 데이터센터로 보내 추론하고 현장 로봇이 물류 작업을 수행했다.\n\nNC AI 사운드 생성 AI 바르코가 게임 플랫폼 버스8에 연동됐다.\n버스8은 텍스트 프롬프트만으로 게임 제작부터 배포까지 돕는다.\n효과음 넣어달라고 하면 AI 에이전트가 바르코를 불러 만든다.\n별도 오디오 제작 도구가 필요 없다.\n바르코는 한 장면의 여러 소리를 트랙별로 나눠 만드는 게 특징이다.\n8일부터 29일까지 크리스마스 게임잼도 온라인으로 열린다.</p></section>
@@ -72,5 +76,31 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
   </div>
+  <script>(function () {
+  var btn = document.getElementById("shareBtn");
+  var url = document.querySelector('link[rel="canonical"]').href;
+  function done() {
+    btn.textContent = "링크 복사됨";
+    setTimeout(function () { btn.textContent = "공유"; }, 1800);
+  }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    if (ok) done();
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  });
+})();</script>
 </body>
 </html>

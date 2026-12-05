@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>리벨리온, SKT에 국산 AI칩 서버 40대 공급 | Rocket AI 뉴스</title>
@@ -47,6 +47,10 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .sources a:hover{color:var(--accent)}
 .home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.share-btn:hover{color:var(--ink);border-color:var(--ink)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -56,7 +60,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     <article>
       <div class="post-head"><span class="cat-label">국내 소식</span><span>hankyung.com</span></div>
       <h1>리벨리온, SKT에 국산 AI칩 서버 40대 공급</h1>
-      <p class="meta"><time datetime="2026-11-24T16:06+09:00">2026년 11월 24일 (화) 16:06 KST</time></p>
+      <div class="meta-row"><p class="meta"><time datetime="2026-11-24T16:06+09:00">2026년 11월 24일 (화) 16:06 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <p class="summary">리벨리온은 SK텔레콤과 차세대 NPU 리벨-100 탑재 서버 40여 대 공급 계약(200억 원대, 지난해 매출 약 320억 원). SKT는 서버를 자사 AI 데이터센터에 바로 투입해 상용 AI 서비스에 사용. 리벨-100은 국내 NPU 중 유일하게 HBM3E 장착, 4개 이어 붙여 큰 모델 처리. 금융사·공공기관 공급으로 실전 검증 마침. LGU+는 데이터독 비츠 AI로 익시오 이상 징후 탐지·원인 파악, 8월부터 3개월 검증, 개발·운영 전반으로 AI 활용 확대. 삼성전자는 2027 정기 임원인사 131명 승진(지난해 161명보다 30명 감소), DS 70명(53%)·DX 61명, HBM4 개발·세계 최초 양산 공급 이끈 하경수 그룹장 부사장 승진, 휴머노이드 구동부·피지컬AI랩 인재 발탁. 신세계라이브쇼핑은 쇼핑 성향·관심 정보 분석해 최적 상품 1개 제안하는 AI 원픽 출시, 가격·평점·소재·색상·사이즈 한눈에 비교, 패션 먼저 전 품목 확대 계획.</p>
       <section class="block"><h2>요약</h2><p>리벨리온은 SK텔레콤과 차세대 NPU 리벨-100 탑재 서버 40여 대 공급 계약(200억 원대, 지난해 매출 약 320억 원). SKT는 서버를 자사 AI 데이터센터에 바로 투입해 상용 AI 서비스에 사용. 리벨-100은 국내 NPU 중 유일하게 HBM3E 장착, 4개 이어 붙여 큰 모델 처리. 금융사·공공기관 공급으로 실전 검증 마침. LGU+는 데이터독 비츠 AI로 익시오 이상 징후 탐지·원인 파악, 8월부터 3개월 검증, 개발·운영 전반으로 AI 활용 확대. 삼성전자는 2027 정기 임원인사 131명 승진(지난해 161명보다 30명 감소), DS 70명(53%)·DX 61명, HBM4 개발·세계 최초 양산 공급 이끈 하경수 그룹장 부사장 승진, 휴머노이드 구동부·피지컬AI랩 인재 발탁. 신세계라이브쇼핑은 쇼핑 성향·관심 정보 분석해 최적 상품 1개 제안하는 AI 원픽 출시, 가격·평점·소재·색상·사이즈 한눈에 비교, 패션 먼저 전 품목 확대 계획.</p></section>
       <section class="sources">
@@ -68,5 +72,31 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
   </div>
+  <script>(function () {
+  var btn = document.getElementById("shareBtn");
+  var url = document.querySelector('link[rel="canonical"]').href;
+  function done() {
+    btn.textContent = "링크 복사됨";
+    setTimeout(function () { btn.textContent = "공유"; }, 1800);
+  }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    if (ok) done();
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  });
+})();</script>
 </body>
 </html>

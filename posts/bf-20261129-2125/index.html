@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>삼성, 첫 휴머노이드 로봇 공개한다 | Rocket AI 뉴스</title>
@@ -47,6 +47,10 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .sources a:hover{color:var(--accent)}
 .home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.share-btn:hover{color:var(--ink);border-color:var(--ink)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -56,7 +60,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     <article>
       <div class="post-head"><span class="cat-label breaking">속보</span><span>Reuters</span></div>
       <h1>삼성, 첫 휴머노이드 로봇 공개한다</h1>
-      <p class="meta"><time datetime="2026-11-29T21:25+09:00">2026년 11월 29일 (일) 21:25 KST</time></p>
+      <div class="meta-row"><p class="meta"><time datetime="2026-11-29T21:25+09:00">2026년 11월 29일 (일) 21:25 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <p class="summary">삼성이 지난주 이사회에 첫 자체 개발 휴머노이드 시제품을 공개했고 내년 1월 CES 라스베이거스에서 일반에 처음 선보일 계획이다 (로이터, 익명 소식통). 11월 26일 목요일 서울 로봇 연구 허브 시연에 노태문 공동 CEO 참석, 전신 제어와 팔·손으로 물건을 집고 다루는 능력 중심. 7월 RX(Robotics eXperience) 신설, 노태문 공동 CEO 직속. 손 조작이 핵심 과제로, 공장주는 99% 성공률에도 웃을 것이고 라인 투입에는 99.99%가 필요하다는 RX 랩장 크리스 하우저 9월 발언. 장기 목표는 집안일·노인 보조 소비자 로봇, 3월 발표로 2030년까지 AI 기반 공장 전환·제조 공정에 휴머노이드 투입 계획, 구미에 휴머노이드 생산 라인 건설 계획. 경쟁은 유니트리·테슬라·현대 보스턴 다이내믹스. 삼성은 공식 확인 없이 논평 거부.</p>
       <section class="block"><h2>요약</h2><p>삼성이 지난주 이사회에 첫 자체 개발 휴머노이드 시제품을 공개했고 내년 1월 CES 라스베이거스에서 일반에 처음 선보일 계획이다 (로이터, 익명 소식통). 11월 26일 목요일 서울 로봇 연구 허브 시연에 노태문 공동 CEO 참석, 전신 제어와 팔·손으로 물건을 집고 다루는 능력 중심. 7월 RX(Robotics eXperience) 신설, 노태문 공동 CEO 직속. 손 조작이 핵심 과제로, 공장주는 99% 성공률에도 웃을 것이고 라인 투입에는 99.99%가 필요하다는 RX 랩장 크리스 하우저 9월 발언. 장기 목표는 집안일·노인 보조 소비자 로봇, 3월 발표로 2030년까지 AI 기반 공장 전환·제조 공정에 휴머노이드 투입 계획, 구미에 휴머노이드 생산 라인 건설 계획. 경쟁은 유니트리·테슬라·현대 보스턴 다이내믹스. 삼성은 공식 확인 없이 논평 거부.</p></section>
       <section class="sources">
@@ -68,5 +72,31 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
   </div>
+  <script>(function () {
+  var btn = document.getElementById("shareBtn");
+  var url = document.querySelector('link[rel="canonical"]').href;
+  function done() {
+    btn.textContent = "링크 복사됨";
+    setTimeout(function () { btn.textContent = "공유"; }, 1800);
+  }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    if (ok) done();
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  });
+})();</script>
 </body>
 </html>

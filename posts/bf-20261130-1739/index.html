@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>스페이스X·테슬라 합병 임박… 역대 최대 규모 | Rocket AI 뉴스</title>
@@ -47,6 +47,10 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .sources a:hover{color:var(--accent)}
 .home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.share-btn:hover{color:var(--ink);border-color:var(--ink)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -56,7 +60,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     <article>
       <div class="post-head"><span class="cat-label breaking">속보</span><span>WSJ</span></div>
       <h1>스페이스X·테슬라 합병 임박… 역대 최대 규모</h1>
-      <p class="meta"><time datetime="2026-11-30T17:39+09:00">2026년 11월 30일 (월) 17:39 KST</time></p>
+      <div class="meta-row"><p class="meta"><time datetime="2026-11-30T17:39+09:00">2026년 11월 30일 (월) 17:39 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <p class="summary">WSJ 보도에 따르면 스페이스X와 테슬라가 전액 주식 합병 협상의 막바지에 접어들었다. 연내 또는 연초에 합의에 이를 수 있으나 협상이 더 길어질 가능성도 있다. 스페이스X 기업가치 약 1조 8천억 달러, 테슬라 약 1조 6천억 달러로 합치면 약 3조 4천억 달러, 성사 시 사상 최대 기업 결합이다. 머스크는 AI 모델·칩 설계·데이터센터·소비자 제품 AI 협업을 목적으로 꼽았다. 머스크는 지난 10월 양사가 특별위원회를 꾸렸다고 밝혔고, 이해충돌로 협상에서 빠졌다. 스페이스X 쪽 위원회는 로엘로프 보타·랜디 글레인, 테슬라 쪽은 로빈 덴홈 의장 등 3명이며, 자문은 테슬라 쪽 에버코어, 스페이스X 쪽 골드만삭스·모건스탠리가 맡았다. 테슬라 주주 지지를 얻으려면 20% 이상 프리미엄이 필요할 전망이고 합병안은 테슬라 주식 과반 찬성을 얻어야 하며, 일부 협상 당사자는 12월 3일 목요일 테슬라 연례 주주총회 전 합의를 바랐다. EU·중국 등 각국 규제 심사도 관문이다. 올해 2월 스페이스X는 xAI를 인수해 1조 2천5백억 달러 회사가 됐고 6월 상장했다. Bloomberg·FT가 합병 논의를 earlier 보도했으나 WSJ의 &quot;합병 임박, 연내 합의 가능&quot;은 신규 전개다.</p>
       <section class="block"><h2>요약</h2><p>WSJ 보도에 따르면 스페이스X와 테슬라가 전액 주식 합병 협상의 막바지에 접어들었다. 연내 또는 연초에 합의에 이를 수 있으나 협상이 더 길어질 가능성도 있다. 스페이스X 기업가치 약 1조 8천억 달러, 테슬라 약 1조 6천억 달러로 합치면 약 3조 4천억 달러, 성사 시 사상 최대 기업 결합이다. 머스크는 AI 모델·칩 설계·데이터센터·소비자 제품 AI 협업을 목적으로 꼽았다. 머스크는 지난 10월 양사가 특별위원회를 꾸렸다고 밝혔고, 이해충돌로 협상에서 빠졌다. 스페이스X 쪽 위원회는 로엘로프 보타·랜디 글레인, 테슬라 쪽은 로빈 덴홈 의장 등 3명이며, 자문은 테슬라 쪽 에버코어, 스페이스X 쪽 골드만삭스·모건스탠리가 맡았다. 테슬라 주주 지지를 얻으려면 20% 이상 프리미엄이 필요할 전망이고 합병안은 테슬라 주식 과반 찬성을 얻어야 하며, 일부 협상 당사자는 12월 3일 목요일 테슬라 연례 주주총회 전 합의를 바랐다. EU·중국 등 각국 규제 심사도 관문이다. 올해 2월 스페이스X는 xAI를 인수해 1조 2천5백억 달러 회사가 됐고 6월 상장했다. Bloomberg·FT가 합병 논의를 earlier 보도했으나 WSJ의 &quot;합병 임박, 연내 합의 가능&quot;은 신규 전개다.</p></section>
       <section class="sources">
@@ -68,5 +72,31 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
   </div>
+  <script>(function () {
+  var btn = document.getElementById("shareBtn");
+  var url = document.querySelector('link[rel="canonical"]').href;
+  function done() {
+    btn.textContent = "링크 복사됨";
+    setTimeout(function () { btn.textContent = "공유"; }, 1800);
+  }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    if (ok) done();
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  });
+})();</script>
 </body>
 </html>

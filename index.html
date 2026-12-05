@@ -345,6 +345,12 @@
       .detail-head h2 { font-size: 40px; font-weight: 700; letter-spacing: -0.042em; line-height: 1.28; margin: 0 0 18px; text-wrap: balance; }
       :lang(en) .detail-head h2 { letter-spacing: -0.024em; line-height: 1.2; }
       .detail-meta { color: var(--muted); font-size: 13px; margin: 0; font-variant-numeric: tabular-nums; }
+      .detail-meta-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+      .share-btn {
+        min-height: 30px; padding: 0 12px; border: 1px solid var(--line); border-radius: 999px; background: transparent;
+        color: var(--muted); font-size: 12.5px; font-weight: 500; white-space: nowrap;
+      }
+      .share-btn:hover { color: var(--ink); border-color: var(--ink); }
 
       .section { margin-top: 44px; }
       .section > h3 {
@@ -591,6 +597,7 @@
         weekdaysShort: ["일", "월", "화", "수", "목", "금", "토"],
         dateLine: function (ds, t) { var p = parseD(ds); return p.y + "년 " + p.m + "월 " + p.d + "일 " + (t ? t + " KST" : "· 시각 미기록"); },
         detailLabel: function (t) { return t + " 상세 보기"; },
+        share: "공유", shareDone: "링크 복사됨",
         originTime: function (ds, t) { var p = parseD(ds); return "원문 발행 " + p.m + "월 " + p.d + "일 " + t; },
         noTime: "시각 미기록", allDates: "전체 날짜", allDatesBtn: "전체 날짜 보기",
         search: "검색", searchPh: "헤드라인·본문 검색 (전체 날짜)", clear: "지우기",
@@ -617,6 +624,7 @@
         weekdaysShort: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
         dateLine: function (ds, t) { var p = parseD(ds); return MONTHS_EN[p.m - 1] + " " + p.d + ", " + p.y + " · " + (t ? t + " KST" : "time not recorded"); },
         detailLabel: function (t) { return "Read: " + t; },
+        share: "Share", shareDone: "Link copied",
         originTime: function (ds, t) { var p = parseD(ds); return "Originally published " + MONTHS_EN_SHORT[p.m - 1] + " " + p.d + ", " + t; },
         noTime: "Time n/a", allDates: "All dates", allDatesBtn: "View all dates",
         search: "Search", searchPh: "Search headlines and text (all dates)", clear: "Clear",
@@ -2751,7 +2759,8 @@
       html += '<div class="detail-head"><div class="post-head">' + badge(p.cat) +
         '<span class="post-source">' + esc(d.source) + "</span>" + originTag(p) + koOnlyTag(p) + "</div>" +
         "<h2>" + esc(d.title) + "</h2>" +
-        '<p class="detail-meta">' + esc(ui.dateLine(postDate(p), p.time)) + "</p></div>";
+        '<div class="detail-meta-row"><p class="detail-meta">' + esc(ui.dateLine(postDate(p), p.time)) + "</p>" +
+        '<button type="button" class="share-btn" id="shareBtn">' + esc(ui.share) + "</button></div></div>";
 
       if (d.items && d.items.length) {
         html += '<section class="section"><h3>' + esc(ui.itemsHead) + '</h3><div class="body-block"><ul class="items-list">';
@@ -2778,6 +2787,13 @@
         html += "</div></section>";
       }
       detailArticle.innerHTML = html;
+      var shareBtn = $("shareBtn");
+      shareBtn.addEventListener("click", function () {
+        copyText("https://rocket-ai-news.github.io/posts/" + encodeURIComponent(p.id) + "/", function () {
+          shareBtn.textContent = ui.shareDone;
+          window.setTimeout(function () { shareBtn.textContent = ui.share; }, 1800);
+        });
+      });
 
       var idx = POSTS.indexOf(p);
       var pn = "";
@@ -2799,6 +2815,29 @@
           '<span class="rail-post-time">' + esc((x.time ? x.time + " · " : "") + catName(x.cat)) + "</span>" +
           '<span class="rail-post-title">' + esc(L(x).title) + "</span></a></li>";
       }).join("");
+    }
+
+    /* 클립보드 복사: navigator.clipboard 우선, 안 되면 임시 textarea + execCommand 폴백 */
+    function copyText(text, done) {
+      function fallback() {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.top = "0";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = false;
+        try { ok = document.execCommand("copy"); } catch (e) {}
+        document.body.removeChild(ta);
+        if (ok) done();
+      }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else {
+        fallback();
+      }
     }
 
     function pnWhen(x) { return fmtDayShort(postDate(x)) + (x.time ? " " + x.time : ""); }

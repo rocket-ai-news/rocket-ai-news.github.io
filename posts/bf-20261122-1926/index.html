@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>오픈라우터, 프롬프트 유출 확인하고 공급업체 3곳 퇴출 | Rocket AI 뉴스</title>
@@ -47,6 +47,10 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .sources a:hover{color:var(--accent)}
 .home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.share-btn:hover{color:var(--ink);border-color:var(--ink)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -56,12 +60,38 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     <article>
       <div class="post-head"><span class="cat-label breaking">속보</span><span></span></div>
       <h1>오픈라우터, 프롬프트 유출 확인하고 공급업체 3곳 퇴출</h1>
-      <p class="meta"><time datetime="2026-11-22T19:26+09:00">2026년 11월 22일 (일) 19:26 KST</time></p>
+      <div class="meta-row"><p class="meta"><time datetime="2026-11-22T19:26+09:00">2026년 11월 22일 (일) 19:26 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <p class="summary">OpenRouter가 11-22 공지로 공급업체 3곳을 퇴출하고 엔드포인트 125곳의 무보존 자격을 박탈했으며 피해 고객에게 통지했다. OpenRouter 자체는 침해되지 않았다. Dragos 연구는 7~11월 가짜 비밀을 심은 프롬프트 약 200만 개로 호스팅 업체 3곳 해킹(가장 이른 침입은 7월 중순)을 확인했고, 10월 말 AWS 키 수백 개가 도난됐다.</p>
       <section class="block"><h2>요약</h2><p>OpenRouter가 11-22 공지로 공급업체 3곳을 퇴출하고 엔드포인트 125곳의 무보존 자격을 박탈했으며 피해 고객에게 통지했다. OpenRouter 자체는 침해되지 않았다. Dragos 연구는 7~11월 가짜 비밀을 심은 프롬프트 약 200만 개로 호스팅 업체 3곳 해킹(가장 이른 침입은 7월 중순)을 확인했고, 10월 말 AWS 키 수백 개가 도난됐다.</p></section>
 
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
   </div>
+  <script>(function () {
+  var btn = document.getElementById("shareBtn");
+  var url = document.querySelector('link[rel="canonical"]').href;
+  function done() {
+    btn.textContent = "링크 복사됨";
+    setTimeout(function () { btn.textContent = "공유"; }, 1800);
+  }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    if (ok) done();
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  });
+})();</script>
 </body>
 </html>

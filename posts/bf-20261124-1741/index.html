@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>메타 AI 수장, 초지능이 온다고 경고 | Rocket AI 뉴스</title>
@@ -47,6 +47,10 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .sources a:hover{color:var(--accent)}
 .home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.share-btn:hover{color:var(--ink);border-color:var(--ink)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -56,7 +60,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     <article>
       <div class="post-head"><span class="cat-label breaking">속보</span><span>cryptopolitan.com</span></div>
       <h1>메타 AI 수장, 초지능이 온다고 경고</h1>
-      <p class="meta"><time datetime="2026-11-24T17:41+09:00">2026년 11월 24일 (화) 17:41 KST</time></p>
+      <div class="meta-row"><p class="meta"><time datetime="2026-11-24T17:41+09:00">2026년 11월 24일 (화) 17:41 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <p class="summary">메타 최고 AI 책임자 알렉산더 왕이 11월 22일 일요일 X에 에세이 &quot;Superintelligence is Arriving&quot;를 올림. 앞으로 1년 동안 인류가 내리는 결정이 미래 세대가 살아갈 세상을 크게 좌우할 거라고 경고. 인간보다 똑똑한 시스템을 만드는 어려운 부분은 이미 대부분 해결됐고 남은 건 분야별 전문지식과 대규모 실험 인프라라고 주장. 계기는 11월 20일 앤트로픽 수학자 알포게가 클로드와 함께 리만 가설 증명을 찾았다고 밝힌 일로, 왕은 이를 &quot;지적 성취의 정점&quot;이라고 평가. 핵심 문장: &quot;모든 분야에서 인간보다 1,000배 똑똑한 초지능을 인류가 통제하는 세상을 상상하기 어렵다.&quot; 에세이 수 시간 만에 안사리 하원의원(민주, 애리조나)이 &quot;1일차 최우선 과제는 첨단 AI 개발 중단과 초지능 금지&quot;, 부커 상원의원도 &quot;재귀적 자기 개선 경쟁을 억제해야&quot;라고 촉구. 단, 왕 본인은 중단·금지를 직접 주장하지 않았고, 초지능 금지법안(S.5493/H.R.10538, 9월 샌더스·카사르 발의)은 상임위 문턱도 못 넘은 상태. 법안은 10^25 연산 이상 모델의 학습·미세조정·출시를 새 인공지능부 안전 규칙이 나올 때까지 동결하고 초지능을 영구 금지하며 무모한 위반에 최대 20년 징역. 트럼프 대통령은 속도 조절보다 미국 우위를 강조.</p>
       <section class="block"><h2>요약</h2><p>메타 최고 AI 책임자 알렉산더 왕이 11월 22일 일요일 X에 에세이 &quot;Superintelligence is Arriving&quot;를 올림. 앞으로 1년 동안 인류가 내리는 결정이 미래 세대가 살아갈 세상을 크게 좌우할 거라고 경고. 인간보다 똑똑한 시스템을 만드는 어려운 부분은 이미 대부분 해결됐고 남은 건 분야별 전문지식과 대규모 실험 인프라라고 주장. 계기는 11월 20일 앤트로픽 수학자 알포게가 클로드와 함께 리만 가설 증명을 찾았다고 밝힌 일로, 왕은 이를 &quot;지적 성취의 정점&quot;이라고 평가. 핵심 문장: &quot;모든 분야에서 인간보다 1,000배 똑똑한 초지능을 인류가 통제하는 세상을 상상하기 어렵다.&quot; 에세이 수 시간 만에 안사리 하원의원(민주, 애리조나)이 &quot;1일차 최우선 과제는 첨단 AI 개발 중단과 초지능 금지&quot;, 부커 상원의원도 &quot;재귀적 자기 개선 경쟁을 억제해야&quot;라고 촉구. 단, 왕 본인은 중단·금지를 직접 주장하지 않았고, 초지능 금지법안(S.5493/H.R.10538, 9월 샌더스·카사르 발의)은 상임위 문턱도 못 넘은 상태. 법안은 10^25 연산 이상 모델의 학습·미세조정·출시를 새 인공지능부 안전 규칙이 나올 때까지 동결하고 초지능을 영구 금지하며 무모한 위반에 최대 20년 징역. 트럼프 대통령은 속도 조절보다 미국 우위를 강조.</p></section>
       <section class="sources">
@@ -68,5 +72,31 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
   </div>
+  <script>(function () {
+  var btn = document.getElementById("shareBtn");
+  var url = document.querySelector('link[rel="canonical"]').href;
+  function done() {
+    btn.textContent = "링크 복사됨";
+    setTimeout(function () { btn.textContent = "공유"; }, 1800);
+  }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    if (ok) done();
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  });
+})();</script>
 </body>
 </html>

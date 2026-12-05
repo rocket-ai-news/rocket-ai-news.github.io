@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>30B 작은 모델이 120B 거인을 이겼다 | Rocket AI 뉴스</title>
@@ -47,6 +47,10 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .sources a:hover{color:var(--accent)}
 .home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.share-btn:hover{color:var(--ink);border-color:var(--ink)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -56,7 +60,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     <article>
       <div class="post-head"><span class="cat-label breaking">속보</span><span>sakana.ai</span></div>
       <h1>30B 작은 모델이 120B 거인을 이겼다</h1>
-      <p class="meta"><time datetime="2026-11-28T20:22+09:00">2026년 11월 28일 (토) 20:22 KST</time></p>
+      <div class="meta-row"><p class="meta"><time datetime="2026-11-28T20:22+09:00">2026년 11월 28일 (토) 20:22 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <p class="summary">사카나는 11월 25일 공식 발표로 나마즈 스몰을 공개했다. 네모트론 3 나노 사전학습 베이스에 자체 계속 사전학습·사후학습을 거친 30B 추론 모델로, 웹 검색·장문 근거 답변에 강하고 지식 단독 과제에서는 개선이 적다고 사카나 스스로 밝힌다. 일본 GENIAC(경제산업성·NEDO) 지원 연구개발 성과. 리퀴드는 11월 27일 X로 d1.3-울트라를 출시했고 Artificial Analysis 의사결정 지수 v2.1에서 76.4로 27개 모델 중 1위, 바이슨 31B와 동점(반올림 시 76)이나 작업당 비용은 약 60% 저렴하다. 다만 60% 수치는 리퀴드 프레이밍이고 속도는 바이슨이 154ms로 191ms보다 빠르다. MS는 11월 25일 위협 인텔리전스 보고로 ARTEX 채택 그룹 6개를 지목했다. ARTEX는 7월 깃허브 공개된 오픈소스 AI 침투 테스트 프레임워크로, 새 기법이 아니라 기존 도구를 AI 에이전트가 자동 연결하는 게 핵심이며, 130개 이상 변종이 유통 중이다. 텐센트는 11월 27일 Hy3D 3.6을 출시했다. 3.1 대비 기본 면수 4배, 텍스처 8K, PBR 재질로 게임·영화 파이프라인 투입을 겨냥하고, 토큰 허브 API로 제공하며 출시가 기준 3~9위안/건이다.</p>
       <section class="block"><h2>요약</h2><p>사카나는 11월 25일 공식 발표로 나마즈 스몰을 공개했다. 네모트론 3 나노 사전학습 베이스에 자체 계속 사전학습·사후학습을 거친 30B 추론 모델로, 웹 검색·장문 근거 답변에 강하고 지식 단독 과제에서는 개선이 적다고 사카나 스스로 밝힌다. 일본 GENIAC(경제산업성·NEDO) 지원 연구개발 성과. 리퀴드는 11월 27일 X로 d1.3-울트라를 출시했고 Artificial Analysis 의사결정 지수 v2.1에서 76.4로 27개 모델 중 1위, 바이슨 31B와 동점(반올림 시 76)이나 작업당 비용은 약 60% 저렴하다. 다만 60% 수치는 리퀴드 프레이밍이고 속도는 바이슨이 154ms로 191ms보다 빠르다. MS는 11월 25일 위협 인텔리전스 보고로 ARTEX 채택 그룹 6개를 지목했다. ARTEX는 7월 깃허브 공개된 오픈소스 AI 침투 테스트 프레임워크로, 새 기법이 아니라 기존 도구를 AI 에이전트가 자동 연결하는 게 핵심이며, 130개 이상 변종이 유통 중이다. 텐센트는 11월 27일 Hy3D 3.6을 출시했다. 3.1 대비 기본 면수 4배, 텍스처 8K, PBR 재질로 게임·영화 파이프라인 투입을 겨냥하고, 토큰 허브 API로 제공하며 출시가 기준 3~9위안/건이다.</p></section>
       <section class="sources">
@@ -68,5 +72,31 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
   </div>
+  <script>(function () {
+  var btn = document.getElementById("shareBtn");
+  var url = document.querySelector('link[rel="canonical"]').href;
+  function done() {
+    btn.textContent = "링크 복사됨";
+    setTimeout(function () { btn.textContent = "공유"; }, 1800);
+  }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    if (ok) done();
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  });
+})();</script>
 </body>
 </html>

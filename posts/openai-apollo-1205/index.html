@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>오픈AI, 독립 평가단 손발 묶었다? | Rocket AI 뉴스</title>
@@ -47,6 +47,10 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .sources a:hover{color:var(--accent)}
 .home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.share-btn:hover{color:var(--ink);border-color:var(--ink)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -56,7 +60,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     <article>
       <div class="post-head"><span class="cat-label breaking">속보</span><span>TechCrunch</span></div>
       <h1>오픈AI, 독립 평가단 손발 묶었다?</h1>
-      <p class="meta"><time datetime="2026-12-05T07:23+09:00">2026년 12월 5일 (토) 07:23 KST</time></p>
+      <div class="meta-row"><p class="meta"><time datetime="2026-12-05T07:23+09:00">2026년 12월 5일 (토) 07:23 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <p class="summary">오픈AI가 초청한 독립 평가단 아폴로 리서치가 &quot;평가 범위를 한 모델의 훈련 일부로만 제한받았다&quot;고 밝혔다. 약속했던 &#39;직원 수준 접근&#39;과는 거리가 멀다는 지적이며, 오픈AI는 안전을 실천하고 있다고 반박했다. 아폴로는 6명의 연구원을 4개월간 내부에 보내 모델을 검증하고 있다.</p>
       <section class="block"><p>오픈AI가 초청한 독립 평가단 아폴로 리서치가 &quot;평가 범위를 한 모델의 훈련 일부로만 제한받았다&quot;고 밝혔습니다.
 약속했던 &#39;직원 수준 접근&#39;과는 거리가 멀다는 지적입니다.
@@ -79,5 +83,31 @@ CFO 세라 프라이어는 액시오스에 &quot;안전을 말만 한 게 아니
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
   </div>
+  <script>(function () {
+  var btn = document.getElementById("shareBtn");
+  var url = document.querySelector('link[rel="canonical"]').href;
+  function done() {
+    btn.textContent = "링크 복사됨";
+    setTimeout(function () { btn.textContent = "공유"; }, 1800);
+  }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    if (ok) done();
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  });
+})();</script>
 </body>
 </html>

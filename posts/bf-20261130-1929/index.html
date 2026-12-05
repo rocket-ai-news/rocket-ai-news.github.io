@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>오픈AI, 인도 법원에 저작권 항소 | Rocket AI 뉴스</title>
@@ -47,6 +47,10 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .sources a:hover{color:var(--accent)}
 .home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.share-btn:hover{color:var(--ink);border-color:var(--ink)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -56,7 +60,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     <article>
       <div class="post-head"><span class="cat-label breaking">속보</span><span>Reuters</span></div>
       <h1>오픈AI, 인도 법원에 저작권 항소</h1>
-      <p class="meta"><time datetime="2026-11-30T19:29+09:00">2026년 11월 30일 (월) 19:29 KST</time></p>
+      <div class="meta-row"><p class="meta"><time datetime="2026-11-30T19:29+09:00">2026년 11월 30일 (월) 19:29 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <p class="summary">오픈AI가 11월 21일 인도 델리 고등법원에 항소를 내 7월 판결 중 인도 저작권법 적용 부분을 뒤집어달라고 했다. 7월 판결은 ANI 소송에서 오픈AI의 ANI 콘텐츠 학습이 연구 목적 공정 이용에 해당한다고 봤으나, 콘텐츠를 인도에서 가져간 만큼 인도 저작권법이 적용된다고 했다. 오픈AI는 &quot;학습은 전적으로 인도 영토 밖에서 이뤄진 행위&quot;라며 해외 서버 학습에는 인도법이 미치지 않는다고 주장한다. ANI는 학습이 인도 웹사이트에서 콘텐츠를 가져가는 데서 시작되므로 인도법이 적용된다고 맞서고, &quot;수십억 달러를 버는 기업이 사적 이용·연구 목적 공정 이용 예외 뒤에 숨을 수 있는지&quot;가 쟁점이라고 했다. 심리는 12월 5일 예정. 인도는 챗GPT 이용자 수 기준 오픈AI의 최대 시장 중 하나다. Reuters는 ANI 지분 26%를 보유하고 있으나 ANI 사업 관행에는 관여하지 않는다고 밝혔다.</p>
       <section class="block"><h2>요약</h2><p>오픈AI가 11월 21일 인도 델리 고등법원에 항소를 내 7월 판결 중 인도 저작권법 적용 부분을 뒤집어달라고 했다. 7월 판결은 ANI 소송에서 오픈AI의 ANI 콘텐츠 학습이 연구 목적 공정 이용에 해당한다고 봤으나, 콘텐츠를 인도에서 가져간 만큼 인도 저작권법이 적용된다고 했다. 오픈AI는 &quot;학습은 전적으로 인도 영토 밖에서 이뤄진 행위&quot;라며 해외 서버 학습에는 인도법이 미치지 않는다고 주장한다. ANI는 학습이 인도 웹사이트에서 콘텐츠를 가져가는 데서 시작되므로 인도법이 적용된다고 맞서고, &quot;수십억 달러를 버는 기업이 사적 이용·연구 목적 공정 이용 예외 뒤에 숨을 수 있는지&quot;가 쟁점이라고 했다. 심리는 12월 5일 예정. 인도는 챗GPT 이용자 수 기준 오픈AI의 최대 시장 중 하나다. Reuters는 ANI 지분 26%를 보유하고 있으나 ANI 사업 관행에는 관여하지 않는다고 밝혔다.</p></section>
       <section class="sources">
@@ -68,5 +72,31 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
   </div>
+  <script>(function () {
+  var btn = document.getElementById("shareBtn");
+  var url = document.querySelector('link[rel="canonical"]').href;
+  function done() {
+    btn.textContent = "링크 복사됨";
+    setTimeout(function () { btn.textContent = "공유"; }, 1800);
+  }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    if (ok) done();
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  });
+})();</script>
 </body>
 </html>

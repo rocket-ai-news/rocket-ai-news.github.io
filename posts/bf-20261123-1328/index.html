@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>OpenAI, 모델 훔치기 막는 방벽 세웠다 | Rocket AI 뉴스</title>
@@ -47,6 +47,10 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .sources a:hover{color:var(--accent)}
 .home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.share-btn:hover{color:var(--ink);border-color:var(--ink)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -56,7 +60,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     <article>
       <div class="post-head"><span class="cat-label breaking">속보</span><span>OpenAI</span></div>
       <h1>OpenAI, 모델 훔치기 막는 방벽 세웠다</h1>
-      <p class="meta"><time datetime="2026-11-23T13:28+09:00">2026년 11월 23일 (월) 13:28 KST</time></p>
+      <div class="meta-row"><p class="meta"><time datetime="2026-11-23T13:28+09:00">2026년 11월 23일 (월) 13:28 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <p class="summary">OpenAI 2026-11-20 공식 블로그. 적대적 증류(unauthorized distillation) 방어 강화: 내부 적응형 레드팀 평가에서 이전 요청의 숨은 추론을 빼내는 공격 성공률이 GPT-6 아스트라 54.0%에서 GPT-6.2 아스트라 0.2%로, 같은 요청 안에서 빼내는 공격은 22.9%에서 0.9%로 하락. GPT-6.2 솔도 두 항목 모두 1% 아래(시스템카드: 솔 이전 요청 0.5%). 방식은 보호된 추론을 대화 기록에 묶는 것으로, 앞 메시지를 고치면 그 뒤 추론이 API에서 지워짐. 방어는 적대적 학습·분류기·API 통제·캠페인 탐지/집행 4층 구조. 배경: 7월 1일부터 이어진 대규모 추출 시도를 7월 28일 차단. 7월 24~25일 이틀간 1만 6천 건 요청이 4천 명 넘는 계정에서 쏟아졌고 관련 1만 5천 명 규모 클러스터 적발, 핵심 그룹을 문샷AI(키미 개발사)와 연관된 개인들의 소행으로 지목. 왜 중요한지: 정확한 추론으로 학습한 학생 모델이 요약본으로 학습한 모델보다 사이버 과제에서 더 잘해, 추론 유출이 안전장치 없는 능력 복제로 이어짐. 단, 수치는 OpenAI 자체 내부 평가라 독립 검증 없음이라는 점에 유의.</p>
       <section class="block"><h2>요약</h2><p>OpenAI 2026-11-20 공식 블로그. 적대적 증류(unauthorized distillation) 방어 강화: 내부 적응형 레드팀 평가에서 이전 요청의 숨은 추론을 빼내는 공격 성공률이 GPT-6 아스트라 54.0%에서 GPT-6.2 아스트라 0.2%로, 같은 요청 안에서 빼내는 공격은 22.9%에서 0.9%로 하락. GPT-6.2 솔도 두 항목 모두 1% 아래(시스템카드: 솔 이전 요청 0.5%). 방식은 보호된 추론을 대화 기록에 묶는 것으로, 앞 메시지를 고치면 그 뒤 추론이 API에서 지워짐. 방어는 적대적 학습·분류기·API 통제·캠페인 탐지/집행 4층 구조. 배경: 7월 1일부터 이어진 대규모 추출 시도를 7월 28일 차단. 7월 24~25일 이틀간 1만 6천 건 요청이 4천 명 넘는 계정에서 쏟아졌고 관련 1만 5천 명 규모 클러스터 적발, 핵심 그룹을 문샷AI(키미 개발사)와 연관된 개인들의 소행으로 지목. 왜 중요한지: 정확한 추론으로 학습한 학생 모델이 요약본으로 학습한 모델보다 사이버 과제에서 더 잘해, 추론 유출이 안전장치 없는 능력 복제로 이어짐. 단, 수치는 OpenAI 자체 내부 평가라 독립 검증 없음이라는 점에 유의.</p></section>
       <section class="sources">
@@ -68,5 +72,31 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
   </div>
+  <script>(function () {
+  var btn = document.getElementById("shareBtn");
+  var url = document.querySelector('link[rel="canonical"]').href;
+  function done() {
+    btn.textContent = "링크 복사됨";
+    setTimeout(function () { btn.textContent = "공유"; }, 1800);
+  }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    if (ok) done();
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  });
+})();</script>
 </body>
 </html>

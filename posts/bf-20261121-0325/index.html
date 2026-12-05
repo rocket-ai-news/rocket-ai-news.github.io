@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>황 복귀 요구 엔비디아 직원 편지는 가짜였다 | Rocket AI 뉴스</title>
@@ -47,6 +47,10 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .sources a:hover{color:var(--accent)}
 .home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.share-btn:hover{color:var(--ink);border-color:var(--ink)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -56,7 +60,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     <article>
       <div class="post-head"><span class="cat-label breaking">속보</span><span>Reuters</span></div>
       <h1>황 복귀 요구 엔비디아 직원 편지는 가짜였다</h1>
-      <p class="meta"><time datetime="2026-11-21T03:25+09:00">2026년 11월 21일 (토) 03:25 KST</time></p>
+      <div class="meta-row"><p class="meta"><time datetime="2026-11-21T03:25+09:00">2026년 11월 21일 (토) 03:25 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <p class="summary">Reuters Fact Check 2026-11-20 보도 (미 동부 17:18 UTC 크롤, 한국시간 11-21 02:18). X에 &quot;내부 서한&quot;으로 퍼진 엔비디아 직원 명의 문서는 조작으로 판정. 서명자 6명 중 공동창업자 크리스 말라코스키가 로이터에 이메일로 가짜 확인, 브라이언 카탄자로도 X에 &quot;obviously fake&quot; 게시 (&quot;설령 진짜라도 서명 안 했을 것&quot;). 문장은 2023년 샘 올트먼 해임 뒤 오픈AI 직원 서한을 그대로 베낀 수준. 별개 실재 캠페인 &#39;스탠드 위드 젠슨&#39;은 공정한 심리 요구일 뿐 이사회 사임 요구 없음. 황은 11-17 X에서 복귀 의사 밝혔으나 이사회는 복귀 불가 입장 유지, 콜레트 크레스 임시 CEO·상임 CEO 서치 진행 중.</p>
       <section class="block"><h2>요약</h2><p>Reuters Fact Check 2026-11-20 보도 (미 동부 17:18 UTC 크롤, 한국시간 11-21 02:18). X에 &quot;내부 서한&quot;으로 퍼진 엔비디아 직원 명의 문서는 조작으로 판정. 서명자 6명 중 공동창업자 크리스 말라코스키가 로이터에 이메일로 가짜 확인, 브라이언 카탄자로도 X에 &quot;obviously fake&quot; 게시 (&quot;설령 진짜라도 서명 안 했을 것&quot;). 문장은 2023년 샘 올트먼 해임 뒤 오픈AI 직원 서한을 그대로 베낀 수준. 별개 실재 캠페인 &#39;스탠드 위드 젠슨&#39;은 공정한 심리 요구일 뿐 이사회 사임 요구 없음. 황은 11-17 X에서 복귀 의사 밝혔으나 이사회는 복귀 불가 입장 유지, 콜레트 크레스 임시 CEO·상임 CEO 서치 진행 중.</p></section>
       <section class="sources">
@@ -68,5 +72,31 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
   </div>
+  <script>(function () {
+  var btn = document.getElementById("shareBtn");
+  var url = document.querySelector('link[rel="canonical"]').href;
+  function done() {
+    btn.textContent = "링크 복사됨";
+    setTimeout(function () { btn.textContent = "공유"; }, 1800);
+  }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    if (ok) done();
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  });
+})();</script>
 </body>
 </html>

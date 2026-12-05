@@ -2,7 +2,7 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; script-src 'sha256-e7VPxwegwFXKdtdWz3tynCblzPk/497N1jr9ryMZlag='; base-uri 'none'; form-action 'none'" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="color-scheme" content="light dark" />
   <title>오픈AI, 200억 달러 모금 난항 | Rocket AI 뉴스</title>
@@ -47,6 +47,10 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
 .sources a:hover{color:var(--accent)}
 .home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
 .home a{color:var(--ink);font-weight:600}
+.meta-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.share-btn{min-height:30px;padding:0 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--muted);font:inherit;font-size:12.5px;font-weight:500;white-space:nowrap;cursor:pointer}
+.share-btn:hover{color:var(--ink);border-color:var(--ink)}
+.share-btn:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
   </style>
 </head>
@@ -56,7 +60,7 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     <article>
       <div class="post-head"><span class="cat-label breaking">속보</span><span>Reuters</span></div>
       <h1>오픈AI, 200억 달러 모금 난항</h1>
-      <p class="meta"><time datetime="2026-12-01T19:39+09:00">2026년 12월 1일 (화) 19:39 KST</time></p>
+      <div class="meta-row"><p class="meta"><time datetime="2026-12-01T19:39+09:00">2026년 12월 1일 (화) 19:39 KST</time></p><button type="button" class="share-btn" id="shareBtn">공유</button></div>
       <p class="summary">FT가 12월 1일 복수 소식통(6명)을 인용해 오픈AI가 200억 달러 투자 유치 마무리에 애를 먹고 있다고 보도했다. 오픈AI는 9월 300억 달러, 기업가치 1조4천억 달러 이상으로 모금을 시작했으나 수요 부진으로 200억 달러, 1조2천5백억 달러로 줄이고 마감 기한까지 늘렸다. 지금까지 약 110억 달러만 약정됐다(블룸버그). 6월 상장 신청 뒤 올해 상장을 기대받았으나 내년 상반기로 미뤘다. 3분기 영업손실은 주식 보상 포함 약 135억 달러로 앤트로픽(약 5억6천7백만 달러)의 24배다. 앤트로픽 IPO는 사상 최대 1천억 달러 넘게 조달했지만 기대했던 2조 달러보다 낮은 1조5천억 달러에 상장했고 지금은 약 1조4천억 달러에 거래된다. 양사에 투자한 한 투자자는 &quot;앤트로픽 IPO의 최대 피해자는 오픈AI&quot;라고 했다. 오픈AI 반박: 3분기 연환산 매출이 70% 넘게 늘었고 기업 매출은 2배가 됐으며 주간 이용자 12억 명, 유료 이용자 약 1억 명, 내년 매출 전망은 1천50억 달러(올해 350억 달러의 3배)다.</p>
       <section class="block"><h2>요약</h2><p>FT가 12월 1일 복수 소식통(6명)을 인용해 오픈AI가 200억 달러 투자 유치 마무리에 애를 먹고 있다고 보도했다. 오픈AI는 9월 300억 달러, 기업가치 1조4천억 달러 이상으로 모금을 시작했으나 수요 부진으로 200억 달러, 1조2천5백억 달러로 줄이고 마감 기한까지 늘렸다. 지금까지 약 110억 달러만 약정됐다(블룸버그). 6월 상장 신청 뒤 올해 상장을 기대받았으나 내년 상반기로 미뤘다. 3분기 영업손실은 주식 보상 포함 약 135억 달러로 앤트로픽(약 5억6천7백만 달러)의 24배다. 앤트로픽 IPO는 사상 최대 1천억 달러 넘게 조달했지만 기대했던 2조 달러보다 낮은 1조5천억 달러에 상장했고 지금은 약 1조4천억 달러에 거래된다. 양사에 투자한 한 투자자는 &quot;앤트로픽 IPO의 최대 피해자는 오픈AI&quot;라고 했다. 오픈AI 반박: 3분기 연환산 매출이 70% 넘게 늘었고 기업 매출은 2배가 됐으며 주간 이용자 12억 명, 유료 이용자 약 1억 명, 내년 매출 전망은 1천50억 달러(올해 350억 달러의 3배)다.</p></section>
       <section class="sources">
@@ -68,5 +72,31 @@ h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0
     </article>
     <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
   </div>
+  <script>(function () {
+  var btn = document.getElementById("shareBtn");
+  var url = document.querySelector('link[rel="canonical"]').href;
+  function done() {
+    btn.textContent = "링크 복사됨";
+    setTimeout(function () { btn.textContent = "공유"; }, 1800);
+  }
+  function fallback() {
+    var ta = document.createElement("textarea");
+    ta.value = url;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
+    if (ok) done();
+  }
+  btn.addEventListener("click", function () {
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fallback);
+    else fallback();
+  });
+})();</script>
 </body>
 </html>
