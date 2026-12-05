@@ -556,9 +556,7 @@
           <!-- ======== 상세 뷰 ======== -->
           <div id="detailView">
             <button class="back-btn" id="backBtn" type="button">← 목록으로</button>
-            <article id="detailArticle"><div class="detail-head"><div class="post-head"><span class="cat-label breaking">속보</span><span class="post-source">나스닥·로이터</span></div><h2>앤트로픽, 나스닥100 편입 확정</h2><div class="detail-meta-row"><p class="detail-meta">2026년 12월 4일 11:26 KST</p><button type="button" class="share-btn" id="shareBtn">공유</button></div><input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" /><p class="detail-summary">앤트로픽이 나스닥100에 편입된다. 12월 21일 장 시작부터 발효되고, JP모건은 지수 추종 자금이 약 127억 달러어치 주식을 사야 한다고 추산했다. 목요일 주가는 9.3% 급등해 사상 최고가 122.18달러를 찍었다. 순수 AI 기업 최초의 나스닥100 입성이다.</p></div><section class="section body-sec"><div class="body-block"><p>[속보] 앤트로픽, 나스닥100 편입 확정
-
-클로드 만든 앤트로픽이 나스닥100에 들어간다
+            <article id="detailArticle"><div class="detail-head"><div class="post-head"><span class="cat-label breaking">속보</span><span class="post-source">나스닥·로이터</span></div><h2>앤트로픽, 나스닥100 편입 확정</h2><div class="detail-meta-row"><p class="detail-meta">2026년 12월 4일 11:26 KST</p><button type="button" class="share-btn" id="shareBtn">공유</button></div><input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" /><p class="detail-summary">앤트로픽이 나스닥100에 편입된다. 12월 21일 장 시작부터 발효되고, JP모건은 지수 추종 자금이 약 127억 달러어치 주식을 사야 한다고 추산했다. 목요일 주가는 9.3% 급등해 사상 최고가 122.18달러를 찍었다. 순수 AI 기업 최초의 나스닥100 입성이다.</p></div><section class="section body-sec"><div class="body-block"><p>클로드 만든 앤트로픽이 나스닥100에 들어간다
 12월 21일 장 시작부터 편입, 상장 한 달 만의 쾌거다
 지수 추종 자금이 약 127억 달러어치 주식을 살 전망이다
 
@@ -823,14 +821,27 @@ JP모건은 코어위브가 나스닥100에서 제외될 것으로 보고 있다
       }
       return out;
     }
+    /* 첫 블록 본문의 첫 줄이 '[속보] ' + 제목 또는 제목 자체면 그 줄만 지운다. 정규화한 요약이 제목과 같으면 요약 문단을 그리지 않는다. */
+    function dropTitleLine(text, title) {
+      var nl = text.indexOf("\n");
+      var first = (nl < 0 ? text : text.slice(0, nl)).trim();
+      var t = String(title || "").trim();
+      if (first === t || first === "[속보] " + t) return (nl < 0 ? "" : text.slice(nl + 1)).trim();
+      return text;
+    }
+    function summaryIsTitle(d) {
+      var s = normWs(d.summary).replace(/^\[속보\]\s*/, "").replace(/\s*\[속보\]$/, "");
+      return s === normWs(d.title);
+    }
     function cleanBlocks(d) {
       var hasSources = !!(d.sources && d.sources.length);
       var out = [];
-      (d.blocks || []).forEach(function (b) {
+      (d.blocks || []).forEach(function (b, i) {
         var label = b.label || "";
         if (hasSources && (label === "원문 댓글" || label === "Source")) return;
         if (SUMMARY_LABEL.test(label) && normWs(b.text) === normWs(d.summary)) return;
         var text = cleanText(b.text, /^(?:대표글|Main post)(?: · |$)/.test(label) ? d.title : null);
+        if (i === 0) text = dropTitleLine(text, d.title);
         if (text) out.push({ label: label, text: text });
       });
       return out;
@@ -1086,7 +1097,7 @@ JP모건은 코어위브가 나스닥100에서 제외될 것으로 보고 있다
         '<div class="detail-meta-row"><p class="detail-meta">' + esc(ui.dateLine(postDate(p), p.time)) + "</p>" +
         '<button type="button" class="share-btn" id="shareBtn">' + esc(ui.share) + "</button></div>" +
         '<input type="text" class="share-box" id="shareBox" readonly hidden aria-label="' + esc(ui.shareBox) + '" />' +
-        (d.summary ? '<p class="detail-summary">' + esc(d.summary) + "</p>" : "") + "</div>";
+        (d.summary && !summaryIsTitle(d) ? '<p class="detail-summary">' + esc(d.summary) + "</p>" : "") + "</div>";
 
       if (d.items && d.items.length) {
         html += '<section class="section"><h3>' + esc(ui.itemsHead) + '</h3><div class="body-block"><ul class="items-list">';

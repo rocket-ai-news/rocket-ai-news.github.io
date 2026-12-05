@@ -556,9 +556,7 @@
           <!-- ======== 상세 뷰 ======== -->
           <div id="detailView">
             <button class="back-btn" id="backBtn" type="button">← 목록으로</button>
-            <article id="detailArticle"><div class="detail-head"><div class="post-head"><span class="cat-label breaking">속보</span><span class="post-source">Reuters</span></div><h2>학부모들, 구글에 제미나이 교실 퇴출 소송</h2><div class="detail-meta-row"><p class="detail-meta">2026년 12월 2일 18:04 KST</p><button type="button" class="share-btn" id="shareBtn">공유</button></div><input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" /><p class="detail-summary">미국 8개 주 학부모 8명이 자녀 11명을 대리해 구글·딥마인드·알파벳을 상대로 집단소송을 냈다. 금전 배상 없이 법원 명령으로 제미나이를 학교 제품에서 빼는 게 목표다. 미국 교실의 80%가 크롬북을 쓴다.</p></div><section class="section body-sec"><div class="body-block"><p>[속보] 학부모들, 구글에 제미나이 교실 퇴출 소송
-
-미국 8개 주 학부모들이 구글을 상대로 제미나이 교실 퇴출을 요구하는 집단소송을 냈다.
+            <article id="detailArticle"><div class="detail-head"><div class="post-head"><span class="cat-label breaking">속보</span><span class="post-source">Reuters</span></div><h2>학부모들, 구글에 제미나이 교실 퇴출 소송</h2><div class="detail-meta-row"><p class="detail-meta">2026년 12월 2일 18:04 KST</p><button type="button" class="share-btn" id="shareBtn">공유</button></div><input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" /><p class="detail-summary">미국 8개 주 학부모 8명이 자녀 11명을 대리해 구글·딥마인드·알파벳을 상대로 집단소송을 냈다. 금전 배상 없이 법원 명령으로 제미나이를 학교 제품에서 빼는 게 목표다. 미국 교실의 80%가 크롬북을 쓴다.</p></div><section class="section body-sec"><div class="body-block"><p>미국 8개 주 학부모들이 구글을 상대로 제미나이 교실 퇴출을 요구하는 집단소송을 냈다.
 크롬북 학생 계정에서 제미나이를 빼거나, 부모가 직접 켜고 끌 수 있게 해달라는 요구다.
 
 미국 교실의 80%가 크롬북을 씁니다.
@@ -828,14 +826,27 @@
       }
       return out;
     }
+    /* 첫 블록 본문의 첫 줄이 '[속보] ' + 제목 또는 제목 자체면 그 줄만 지운다. 정규화한 요약이 제목과 같으면 요약 문단을 그리지 않는다. */
+    function dropTitleLine(text, title) {
+      var nl = text.indexOf("\n");
+      var first = (nl < 0 ? text : text.slice(0, nl)).trim();
+      var t = String(title || "").trim();
+      if (first === t || first === "[속보] " + t) return (nl < 0 ? "" : text.slice(nl + 1)).trim();
+      return text;
+    }
+    function summaryIsTitle(d) {
+      var s = normWs(d.summary).replace(/^\[속보\]\s*/, "").replace(/\s*\[속보\]$/, "");
+      return s === normWs(d.title);
+    }
     function cleanBlocks(d) {
       var hasSources = !!(d.sources && d.sources.length);
       var out = [];
-      (d.blocks || []).forEach(function (b) {
+      (d.blocks || []).forEach(function (b, i) {
         var label = b.label || "";
         if (hasSources && (label === "원문 댓글" || label === "Source")) return;
         if (SUMMARY_LABEL.test(label) && normWs(b.text) === normWs(d.summary)) return;
         var text = cleanText(b.text, /^(?:대표글|Main post)(?: · |$)/.test(label) ? d.title : null);
+        if (i === 0) text = dropTitleLine(text, d.title);
         if (text) out.push({ label: label, text: text });
       });
       return out;
@@ -1091,7 +1102,7 @@
         '<div class="detail-meta-row"><p class="detail-meta">' + esc(ui.dateLine(postDate(p), p.time)) + "</p>" +
         '<button type="button" class="share-btn" id="shareBtn">' + esc(ui.share) + "</button></div>" +
         '<input type="text" class="share-box" id="shareBox" readonly hidden aria-label="' + esc(ui.shareBox) + '" />' +
-        (d.summary ? '<p class="detail-summary">' + esc(d.summary) + "</p>" : "") + "</div>";
+        (d.summary && !summaryIsTitle(d) ? '<p class="detail-summary">' + esc(d.summary) + "</p>" : "") + "</div>";
 
       if (d.items && d.items.length) {
         html += '<section class="section"><h3>' + esc(ui.itemsHead) + '</h3><div class="body-block"><ul class="items-list">';

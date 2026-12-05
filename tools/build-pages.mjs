@@ -33,14 +33,27 @@ function cleanText(text, title) {
   }
   return out;
 }
+// 첫 블록 본문의 첫 줄이 '[속보] ' + 제목 또는 제목 자체면 그 줄만 지운다. 정규화한 요약이 제목과 같으면 요약 문단을 그리지 않는다.
+function dropTitleLine(text, title) {
+  var nl = text.indexOf("\n");
+  var first = (nl < 0 ? text : text.slice(0, nl)).trim();
+  var t = String(title || "").trim();
+  if (first === t || first === "[속보] " + t) return (nl < 0 ? "" : text.slice(nl + 1)).trim();
+  return text;
+}
+function summaryIsTitle(d) {
+  var s = normWs(d.summary).replace(/^\[속보\]\s*/, "").replace(/\s*\[속보\]$/, "");
+  return s === normWs(d.title);
+}
 function cleanBlocks(d) {
   const hasSources = !!(d.sources && d.sources.length);
   const out = [];
-  for (const b of d.blocks || []) {
+  for (const [i, b] of (d.blocks || []).entries()) {
     const label = b.label || "";
     if (hasSources && (label === "원문 댓글" || label === "Source")) continue;
     if (SUMMARY_LABEL.test(label) && normWs(b.text) === normWs(d.summary)) continue;
-    const text = cleanText(b.text, /^(?:대표글|Main post)(?: · |$)/.test(label) ? d.title : null);
+    let text = cleanText(b.text, /^(?:대표글|Main post)(?: · |$)/.test(label) ? d.title : null);
+    if (i === 0) text = dropTitleLine(text, d.title);
     if (text) out.push({ label, text });
   }
   return out;
@@ -77,7 +90,7 @@ function detailHtml(p) {
     `<div class="detail-meta-row"><p class="detail-meta">${escHtml(dateLine(p))}</p>` +
     `<button type="button" class="share-btn" id="shareBtn">공유</button></div>` +
     `<input type="text" class="share-box" id="shareBox" readonly hidden aria-label="공유 링크" />` +
-    (d.summary ? `<p class="detail-summary">${escHtml(d.summary)}</p>` : "") + "</div>";
+    (d.summary && !summaryIsTitle(d) ? `<p class="detail-summary">${escHtml(d.summary)}</p>` : "") + "</div>";
   if (d.items && d.items.length) {
     html += `<section class="section"><h3>주요 항목</h3><div class="body-block"><ul class="items-list">` +
       d.items.map((it) => `<li><strong>${escHtml(it.head)}</strong> · ${escHtml(it.text)}</li>`).join("") +
