@@ -23,6 +23,10 @@
     <meta property="og:title" content="Rocket AI 뉴스 🚀" />
     <meta property="og:description" content="AI 정보를 로켓배송으로 전해요. 날짜별 AI 뉴스 아카이브." />
     <meta property="og:locale" content="ko_KR" />
+    <meta property="og:image" content="https://rocket-ai-news.github.io/assets/og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Rocket AI 뉴스 🚀" />
+    <meta name="twitter:description" content="AI 정보를 로켓배송으로 전해요. 날짜별 AI 뉴스 아카이브." />
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2315171a'/%3E%3Cpath d='M9 7h8.5a6 6 0 0 1 1.6 11.8L24 25h-4.6l-4.3-5.9H13V25H9zm4 3.6v4.9h4.3a2.45 2.45 0 0 0 0-4.9z' fill='%23fbfbf9'/%3E%3C/svg%3E" />
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" integrity="sha384-2nNKoOPayicGa+aRguOQuiZP+RqQ4G3jalfDeOgftkKD7zBM2gJXTwcFqCZltdv0" crossorigin="anonymous" />
@@ -2463,9 +2467,43 @@
       var h = parseInt(time.split(":")[0], 10);
       return h < 12 ? UI[lang].am : UI[lang].pm;
     }
+    /* 배지 표시명: 탭에 속한 cat은 탭 그룹명(속보·요약·심층), 탭이 없는 국내 소식·도구 소개는 원래 이름. */
+    function catGroup(cat) {
+      for (var k in TABS) { if (TABS[k].cats && TABS[k].cats.indexOf(cat) >= 0) return k; }
+      return null;
+    }
+    function catName(cat) {
+      var g = catGroup(cat);
+      return g ? TABS[g][lang] : CATS[cat][lang];
+    }
     function badge(cat) {
-      var c = CATS[cat];
-      return '<span class="cat-label' + (cat === "breaking" ? " breaking" : "") + '">' + esc(c[lang]) + "</span>";
+      return '<span class="cat-label' + (catGroup(cat) === "breaking" ? " breaking" : "") + '">' + esc(catName(cat)) + "</span>";
+    }
+
+    /* 상세 본문 정리(렌더 시점 전용, POSTS 데이터는 그대로 둔다). tools/build-pages.mjs와 같은 규칙. */
+    var TAIL_RE = /[ \t,]*(?:댓글에 이어서 풀어드릴게요|Full breakdown in the replies|Deep dive in the replies) 👇/gi;
+    var DROP_LINE_RE = /^(?:출처|Source)\s*:|로켓AI, AI 정보를 로켓배송으로 전해요 🚀|Rocket AI, delivering AI news at rocket speed 🚀|매일 AI 소식 받고 싶으면 팔로우 해주세요|Follow for daily AI news/i;
+    function cleanText(text, title) {
+      var lines = String(text || "").split("\n").map(function (ln) { return ln.replace(TAIL_RE, "").replace(/\s+$/, ""); });
+      lines = lines.filter(function (ln) { return !DROP_LINE_RE.test(ln.trim()); });
+      var out = lines.join("\n").replace(/\n{3,}/g, "\n\n").trim();
+      if (title != null) {
+        var nl = out.indexOf("\n");
+        var first = nl < 0 ? out : out.slice(0, nl);
+        if (first.trim() === String(title).trim()) out = (nl < 0 ? "" : out.slice(nl + 1)).trim();
+      }
+      return out;
+    }
+    function cleanBlocks(d) {
+      var hasSources = !!(d.sources && d.sources.length);
+      var out = [];
+      (d.blocks || []).forEach(function (b) {
+        var label = b.label || "";
+        if (hasSources && (label === "원문 댓글" || label === "Source")) return;
+        var text = cleanText(b.text, /^(?:대표글|Main post)(?: · |$)/.test(label) ? d.title : null);
+        if (text) out.push({ label: label, text: text });
+      });
+      return out;
     }
     function koOnlyTag(p) {
       return lang === "en" && p.koOnly ? '<span class="ko-only">' + esc(UI.en.koOnly) + "</span>" : "";
@@ -2714,13 +2752,14 @@
         html += "</ul></div></section>";
       }
 
-      html += '<section class="section"><h3>' + esc(ui.bodyHead) + "</h3>";
-      d.blocks.forEach(function (b) {
+      var blocks = cleanBlocks(d);
+      if (blocks.length) html += '<section class="section"><h3>' + esc(ui.bodyHead) + "</h3>";
+      blocks.forEach(function (b) {
         var lm = /^(?:상세(?: 댓글 \d+[a-z]?)?|Detail(?: \d+[a-z]?)?|대표글|Main post|원문 댓글|Source|(?:심층 )?체인 \d+[a-z]?|(?:Deep dive|Chain) \d+[a-z]?)(?: · (.*))?$/.exec(b.label || "");
         var blkLabel = lm ? (lm[1] || "").trim() : (b.label || "");
         html += '<div class="body-block">' + (blkLabel ? '<div class="blk-label">' + esc(blkLabel) + "</div>" : "") + "<p>" + esc(b.text) + "</p></div>";
       });
-      html += "</section>";
+      if (blocks.length) html += "</section>";
 
       if (d.sources && d.sources.length) {
         html += '<section class="section"><h3>' + esc(ui.sourcesHead) + '</h3><div class="links-list">';
@@ -2748,7 +2787,7 @@
       $("railSameDayHead").textContent = ui.railSameDay + " · " + fmtMonthDay(postDate(p));
       $("sameDayList").innerHTML = same.map(function (x) {
         return '<li><a href="#/post/' + esc(x.id) + '"' + (x === p ? ' aria-current="page"' : "") + '>' +
-          '<span class="rail-post-time">' + esc((x.time ? x.time + " · " : "") + CATS[x.cat][lang]) + "</span>" +
+          '<span class="rail-post-time">' + esc((x.time ? x.time + " · " : "") + catName(x.cat)) + "</span>" +
           '<span class="rail-post-title">' + esc(L(x).title) + "</span></a></li>";
       }).join("");
     }

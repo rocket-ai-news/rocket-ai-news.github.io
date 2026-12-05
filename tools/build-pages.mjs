@@ -1,0 +1,289 @@
+// Build static per-article pages (posts/<id>/index.html), sitemap.xml and robots.txt
+// from the POSTS array embedded in index.html. Pages read without JavaScript.
+// Run from anywhere: node tools/build-pages.mjs
+import { readFileSync, writeFileSync, mkdirSync, rmSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const root = join(dirname(fileURLToPath(import.meta.url)), "..");
+const html = readFileSync(join(root, "index.html"), "utf8");
+
+// POSTS parsing below is the same data-only parser as tools/build-feed.mjs (nothing is executed).
+// Extract the POSTS array literal, respecting string/template-literal state.
+const startMarker = "var POSTS = ";
+const start = html.indexOf(startMarker);
+if (start < 0) throw new Error("POSTS not found");
+let i = html.indexOf("[", start);
+const arrStart = i;
+let depth = 0;
+let state = null; // null | "'" | '"' | '`'
+let esc = false;
+for (; i < html.length; i++) {
+  const c = html[i];
+  if (state) {
+    if (esc) { esc = false; continue; }
+    if (c === "\\") { esc = true; continue; }
+    if (c === state) state = null;
+    continue;
+  }
+  if (c === "'" || c === '"' || c === "`") { state = c; continue; }
+  if (c === "[") depth++;
+  else if (c === "]") { depth--; if (depth === 0) { i++; break; } }
+}
+const literal = html.slice(arrStart, i);
+if (literal.includes("${")) throw new Error("POSTS contains a template expression '${'");
+if (/<\/script/i.test(literal)) throw new Error("POSTS contains '</script'");
+const POSTS = parseLiteral(literal);
+if (!Array.isArray(POSTS) || POSTS.length === 0) throw new Error("POSTS empty");
+
+// Parse the POSTS literal as data only (arrays, objects, '/"/` strings without
+// expressions, numbers, true/false/null). Nothing in it is executed.
+function parseLiteral(src) {
+  let pos = 0;
+  const fail = (msg) => { throw new Error(`POSTS parse error at ${pos}: ${msg}`); };
+  const ws = () => {
+    for (;;) {
+      while (pos < src.length && /\s/.test(src[pos])) pos++;
+      if (src.startsWith("/*", pos)) { const end = src.indexOf("*/", pos + 2); if (end < 0) fail("unterminated comment"); pos = end + 2; }
+      else if (src.startsWith("//", pos)) { while (pos < src.length && src[pos] !== "\n") pos++; }
+      else return;
+    }
+  };
+  const ESC = { n: "\n", t: "\t", r: "\r", b: "\b", f: "\f", v: "\v", 0: "\0" };
+  function str() {
+    const q = src[pos++];
+    let out = "";
+    for (;;) {
+      if (pos >= src.length) fail("unterminated string");
+      const c = src[pos++];
+      if (c === q) return out;
+      if (c === "\\") {
+        const e = src[pos++];
+        if (e in ESC && !(e === "0" && /[0-9]/.test(src[pos]))) out += ESC[e];
+        else if (e === "x") { out += String.fromCharCode(parseInt(src.slice(pos, pos + 2), 16)); pos += 2; }
+        else if (e === "u" && src[pos] === "{") { const end = src.indexOf("}", pos); out += String.fromCodePoint(parseInt(src.slice(pos + 1, end), 16)); pos = end + 1; }
+        else if (e === "u") { out += String.fromCharCode(parseInt(src.slice(pos, pos + 4), 16)); pos += 4; }
+        else if (e === "\r") { if (src[pos] === "\n") pos++; }
+        else if (e === "\n" || e === "\u2028" || e === "\u2029") { /* line continuation */ }
+        else if (/[1-9]/.test(e)) fail("octal escape");
+        else out += e;
+        continue;
+      }
+      if (q !== "`" && (c === "\n" || c === "\r")) fail("newline in string");
+      if (q === "`" && c === "$" && src[pos] === "{") fail("template expression");
+      if (q === "`" && c === "\r") { out += "\n"; if (src[pos] === "\n") pos++; continue; }
+      out += c;
+    }
+  }
+  function value() {
+    ws();
+    const c = src[pos];
+    if (c === "[") {
+      pos++; const arr = [];
+      for (;;) { ws(); if (src[pos] === "]") { pos++; return arr; } arr.push(value()); ws(); if (src[pos] === ",") pos++; else if (src[pos] !== "]") fail("expected , or ]"); }
+    }
+    if (c === "{") {
+      pos++; const obj = {};
+      for (;;) {
+        ws();
+        if (src[pos] === "}") { pos++; return obj; }
+        let key;
+        if (src[pos] === '"' || src[pos] === "'") key = str();
+        else { const m = /^[A-Za-z_$][\w$]*/.exec(src.slice(pos, pos + 256)); if (!m) fail("bad key"); key = m[0]; pos += key.length; }
+        ws(); if (src[pos++] !== ":") fail("expected :");
+        Object.defineProperty(obj, key, { value: value(), enumerable: true, writable: true, configurable: true });
+        ws(); if (src[pos] === ",") pos++; else if (src[pos] !== "}") fail("expected , or }");
+      }
+    }
+    if (c === '"' || c === "'" || c === "`") return str();
+    const m = /^(?:-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?|true|false|null)/.exec(src.slice(pos, pos + 64));
+    if (!m) fail("unexpected token");
+    pos += m[0].length;
+    return JSON.parse(m[0]);
+  }
+  const v = value();
+  ws();
+  if (pos !== src.length) fail("trailing data");
+  return v;
+}
+
+
+const SITE = "https://rocket-ai-news.github.io/";
+const OG_IMAGE = SITE + "assets/og.png";
+const PRETENDARD = `<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" integrity="sha384-2nNKoOPayicGa+aRguOQuiZP+RqQ4G3jalfDeOgftkKD7zBM2gJXTwcFqCZltdv0" crossorigin="anonymous" />`;
+
+const escHtml = (s) =>
+  String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+const safeUrl = (u) => { const s = String(u ?? "").trim(); return /^https?:/i.test(s) ? s : "#"; };
+
+// Category display name: same grouping as the badges in index.html (TABS groups, else the category name).
+const CAT_NAME = {
+  breaking: "속보", justin: "속보",
+  daily: "요약", top5: "요약",
+  deep: "심층",
+  korea: "국내 소식", tool: "도구 소개",
+};
+
+// Body cleanup: same rules as cleanText/cleanBlocks in index.html (keep the two in sync).
+const TAIL_RE = /[ \t,]*(?:댓글에 이어서 풀어드릴게요|Full breakdown in the replies|Deep dive in the replies) 👇/gi;
+const DROP_LINE_RE = /^(?:출처|Source)\s*:|로켓AI, AI 정보를 로켓배송으로 전해요 🚀|Rocket AI, delivering AI news at rocket speed 🚀|매일 AI 소식 받고 싶으면 팔로우 해주세요|Follow for daily AI news/i;
+function cleanText(text, title) {
+  let lines = String(text || "").split("\n").map((ln) => ln.replace(TAIL_RE, "").replace(/\s+$/, ""));
+  lines = lines.filter((ln) => !DROP_LINE_RE.test(ln.trim()));
+  let out = lines.join("\n").replace(/\n{3,}/g, "\n\n").trim();
+  if (title != null) {
+    const nl = out.indexOf("\n");
+    const first = nl < 0 ? out : out.slice(0, nl);
+    if (first.trim() === String(title).trim()) out = (nl < 0 ? "" : out.slice(nl + 1)).trim();
+  }
+  return out;
+}
+function cleanBlocks(d) {
+  const hasSources = !!(d.sources && d.sources.length);
+  const out = [];
+  for (const b of d.blocks || []) {
+    const label = b.label || "";
+    if (hasSources && (label === "원문 댓글" || label === "Source")) continue;
+    const text = cleanText(b.text, /^(?:대표글|Main post)(?: · |$)/.test(label) ? d.title : null);
+    if (text) out.push({ label, text });
+  }
+  return out;
+}
+// Label rule from index.html: machine labels are hidden; the part after ' · ' is shown as a subheading.
+const MACHINE_LABEL = /^(?:상세(?: 댓글 \d+[a-z]?)?|Detail(?: \d+[a-z]?)?|대표글|Main post|원문 댓글|Source|(?:심층 )?체인 \d+[a-z]?|(?:Deep dive|Chain) \d+[a-z]?)(?: · (.*))?$/;
+function blockHeading(label) {
+  const m = MACHINE_LABEL.exec(label || "");
+  return m ? (m[1] || "").trim() : (label || "");
+}
+
+const WD = ["일", "월", "화", "수", "목", "금", "토"];
+function dateLine(p) {
+  const [y, m, d] = p.date.split("-").map(Number);
+  const wd = WD[new Date(Date.UTC(y, m - 1, d)).getUTCDay()];
+  return `${y}년 ${m}월 ${d}일 (${wd})` + (p.time ? ` ${p.time} KST` : "");
+}
+
+const CSS = `
+:root{--bg:#fbfbf9;--ink:#15171a;--ink-2:#464a51;--muted:#6f747c;--faint:#b4b8be;--line:#e4e3df;--line-strong:#15171a;--accent:#b3261e;--font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121315;--ink:#ecebe8;--ink-2:#b8bbc0;--muted:#8f949b;--faint:#565a60;--line:#2a2c30;--line-strong:#ecebe8;--accent:#ff8b7e}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
+.wrap{max-width:740px;margin:0 auto;padding:0 20px 64px}
+.top{padding:22px 0 14px;border-bottom:3px solid var(--line-strong)}
+.top a{color:var(--ink);font-size:20px;font-weight:800;letter-spacing:-.03em;text-decoration:none}
+.post-head{margin:28px 0 12px;font-size:12.5px;color:var(--muted)}
+.post-head>*+*::before{content:"·";margin:0 7px;color:var(--faint)}
+.cat-label{font-size:12px;font-weight:700;color:var(--ink)}
+.cat-label.breaking{color:var(--accent)}
+h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0 0 14px;word-break:keep-all;overflow-wrap:anywhere}
+.meta{color:var(--muted);font-size:13px;margin:0;font-variant-numeric:tabular-nums}
+.summary{margin:22px 0 0;padding:0 0 28px;border-bottom:1px solid var(--line-strong);font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.block{padding:20px 0 22px;border-top:1px solid var(--line)}
+.summary+.block{border-top:0}
+.block h2{font-size:15px;font-weight:700;letter-spacing:-.015em;margin:0 0 8px}
+.block p{margin:0;white-space:pre-line;font-size:17px;line-height:1.85;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:anywhere}
+.sources{margin-top:36px}
+.sources h2{font-size:12px;font-weight:700;letter-spacing:.04em;margin:0;padding-bottom:10px;border-bottom:1px solid var(--line-strong)}
+.sources ul{list-style:none;margin:0;padding:8px 0 0}
+.sources li{padding:6px 0}
+.sources a{color:var(--ink);font-size:15px;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:5px}
+.sources a:hover{color:var(--accent)}
+.home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
+.home a{color:var(--ink);font-weight:600}
+@media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
+`.trim();
+
+function page(p) {
+  const d = p.ko;
+  const url = `${SITE}posts/${p.id}/`;
+  const title = `${d.title} | Rocket AI 뉴스`;
+  const cat = CAT_NAME[p.cat] || p.cat;
+  const isBreaking = p.cat === "breaking" || p.cat === "justin";
+  const blocks = cleanBlocks(d).map((b) => {
+    const h = blockHeading(b.label);
+    return `      <section class="block">${h ? `<h2>${escHtml(h)}</h2>` : ""}<p>${escHtml(b.text)}</p></section>`;
+  });
+  const sources = (d.sources || []).map(
+    (s) => `          <li><a href="${escHtml(safeUrl(s.url))}" rel="noopener noreferrer">${escHtml(s.label)} ↗</a></li>`
+  );
+  return `<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>${escHtml(title)}</title>
+  <meta name="description" content="${escHtml(d.summary)}" />
+  <link rel="canonical" href="${escHtml(url)}" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Rocket AI 뉴스" />
+  <meta property="og:title" content="${escHtml(d.title)}" />
+  <meta property="og:description" content="${escHtml(d.summary)}" />
+  <meta property="og:url" content="${escHtml(url)}" />
+  <meta property="og:image" content="${OG_IMAGE}" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="alternate" type="application/rss+xml" title="Rocket AI 뉴스" href="../../feed.xml" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  ${PRETENDARD}
+  <style>
+${CSS}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top"><a href="../../">Rocket AI 뉴스 🚀</a></header>
+    <article>
+      <div class="post-head"><span class="cat-label${isBreaking ? " breaking" : ""}">${escHtml(cat)}</span><span>${escHtml(d.source)}</span></div>
+      <h1>${escHtml(d.title)}</h1>
+      <p class="meta"><time datetime="${escHtml(p.date)}${p.time ? "T" + escHtml(p.time) + "+09:00" : ""}">${escHtml(dateLine(p))}</time></p>
+      <p class="summary">${escHtml(d.summary)}</p>
+${blocks.join("\n")}
+${sources.length ? `      <section class="sources">
+        <h2>원문 출처</h2>
+        <ul>
+${sources.join("\n")}
+        </ul>
+      </section>` : ""}
+    </article>
+    <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
+  </div>
+</body>
+</html>
+`;
+}
+
+// Validate ids before using them as directory names.
+const seen = new Set();
+for (const p of POSTS) {
+  if (!/^[a-z0-9][a-z0-9-]*$/i.test(p.id || "")) throw new Error(`unsafe post id: ${p.id}`);
+  if (seen.has(p.id)) throw new Error(`duplicate post id: ${p.id}`);
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(p.date || "")) throw new Error(`bad date for ${p.id}: ${p.date}`);
+  if (!p.ko) throw new Error(`missing ko content: ${p.id}`);
+  seen.add(p.id);
+}
+
+// posts/ is generated output only: rebuild it so removed posts do not linger.
+const postsDir = join(root, "posts");
+rmSync(postsDir, { recursive: true, force: true });
+for (const p of POSTS) {
+  const dir = join(postsDir, p.id);
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(join(dir, "index.html"), page(p), "utf8");
+}
+
+const latest = POSTS.reduce((a, p) => (p.date > a ? p.date : a), "");
+const urls = [
+  `  <url><loc>${SITE}</loc><lastmod>${latest}</lastmod></url>`,
+  ...POSTS.map((p) => `  <url><loc>${SITE}posts/${p.id}/</loc><lastmod>${p.date}</lastmod></url>`),
+];
+writeFileSync(
+  join(root, "sitemap.xml"),
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join("\n")}\n</urlset>\n`,
+  "utf8"
+);
+writeFileSync(join(root, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}sitemap.xml\n`, "utf8");
+
+console.log(`posts written: ${POSTS.length} pages, sitemap.xml (${urls.length} urls), robots.txt`);

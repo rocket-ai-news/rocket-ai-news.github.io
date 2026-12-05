@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>AI 해커가 배달앱을 털었다 | Rocket AI 뉴스</title>
+  <meta name="description" content="도어대시가 12월 3일 AI 도구를 쓴 해킹으로 이용자 정보가 유출됐다고 공개했다. 이름·이메일·전화번호·배달 주소가 털렸고 피해 규모는 밝히지 않았다. 같은 묶음에 미스트랄 충돌 예측 AI 크래시트랄, 벤처비트 9종 디버깅 벤치마크, 듀 브라우저 소식도 담겼다." />
+  <link rel="canonical" href="https://rocket-ai-news.github.io/posts/doordash-ai-breach-1205/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Rocket AI 뉴스" />
+  <meta property="og:title" content="AI 해커가 배달앱을 털었다" />
+  <meta property="og:description" content="도어대시가 12월 3일 AI 도구를 쓴 해킹으로 이용자 정보가 유출됐다고 공개했다. 이름·이메일·전화번호·배달 주소가 털렸고 피해 규모는 밝히지 않았다. 같은 묶음에 미스트랄 충돌 예측 AI 크래시트랄, 벤처비트 9종 디버깅 벤치마크, 듀 브라우저 소식도 담겼다." />
+  <meta property="og:url" content="https://rocket-ai-news.github.io/posts/doordash-ai-breach-1205/" />
+  <meta property="og:image" content="https://rocket-ai-news.github.io/assets/og.png" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="alternate" type="application/rss+xml" title="Rocket AI 뉴스" href="../../feed.xml" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" integrity="sha384-2nNKoOPayicGa+aRguOQuiZP+RqQ4G3jalfDeOgftkKD7zBM2gJXTwcFqCZltdv0" crossorigin="anonymous" />
+  <style>
+:root{--bg:#fbfbf9;--ink:#15171a;--ink-2:#464a51;--muted:#6f747c;--faint:#b4b8be;--line:#e4e3df;--line-strong:#15171a;--accent:#b3261e;--font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121315;--ink:#ecebe8;--ink-2:#b8bbc0;--muted:#8f949b;--faint:#565a60;--line:#2a2c30;--line-strong:#ecebe8;--accent:#ff8b7e}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
+.wrap{max-width:740px;margin:0 auto;padding:0 20px 64px}
+.top{padding:22px 0 14px;border-bottom:3px solid var(--line-strong)}
+.top a{color:var(--ink);font-size:20px;font-weight:800;letter-spacing:-.03em;text-decoration:none}
+.post-head{margin:28px 0 12px;font-size:12.5px;color:var(--muted)}
+.post-head>*+*::before{content:"·";margin:0 7px;color:var(--faint)}
+.cat-label{font-size:12px;font-weight:700;color:var(--ink)}
+.cat-label.breaking{color:var(--accent)}
+h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0 0 14px;word-break:keep-all;overflow-wrap:anywhere}
+.meta{color:var(--muted);font-size:13px;margin:0;font-variant-numeric:tabular-nums}
+.summary{margin:22px 0 0;padding:0 0 28px;border-bottom:1px solid var(--line-strong);font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.block{padding:20px 0 22px;border-top:1px solid var(--line)}
+.summary+.block{border-top:0}
+.block h2{font-size:15px;font-weight:700;letter-spacing:-.015em;margin:0 0 8px}
+.block p{margin:0;white-space:pre-line;font-size:17px;line-height:1.85;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:anywhere}
+.sources{margin-top:36px}
+.sources h2{font-size:12px;font-weight:700;letter-spacing:.04em;margin:0;padding-bottom:10px;border-bottom:1px solid var(--line-strong)}
+.sources ul{list-style:none;margin:0;padding:8px 0 0}
+.sources li{padding:6px 0}
+.sources a{color:var(--ink);font-size:15px;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:5px}
+.sources a:hover{color:var(--accent)}
+.home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
+.home a{color:var(--ink);font-weight:600}
+@media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top"><a href="../../">Rocket AI 뉴스 🚀</a></header>
+    <article>
+      <div class="post-head"><span class="cat-label breaking">속보</span><span>블리핑컴퓨터 · 미스트랄 · 벤처비트</span></div>
+      <h1>AI 해커가 배달앱을 털었다</h1>
+      <p class="meta"><time datetime="2026-12-05T04:07+09:00">2026년 12월 5일 (토) 04:07 KST</time></p>
+      <p class="summary">도어대시가 12월 3일 AI 도구를 쓴 해킹으로 이용자 정보가 유출됐다고 공개했다. 이름·이메일·전화번호·배달 주소가 털렸고 피해 규모는 밝히지 않았다. 같은 묶음에 미스트랄 충돌 예측 AI 크래시트랄, 벤처비트 9종 디버깅 벤치마크, 듀 브라우저 소식도 담겼다.</p>
+      <section class="block"><p>📌 방금 들어온 소식
+• 도어대시, AI 도구 해킹에 정보 유출
+• 미스트랄 크래시트랄, 충돌 예측 AI 공개
+• 벤치마크 대결, 제미나이 4 네온 1위
+• 듀 브라우저, 아크 대안에 AI 에이전트
+
+AI가 해커의 도구가 된 시대입니다</p></section>
+      <section class="block"><p>도어대시는 12월 3일 AI 도구 해킹 피해를 공개했습니다
+10월 22일부터 11월 25일까지 시스템이 뚫렸습니다
+이름·이메일·전화번호·배달 주소가 유출됐습니다
+비밀번호와 결제 정보는 안 털렸지만 피싱은 조심해야 합니다
+피해 규모는 아직 밝히지 않았습니다
+
+미스트랄 크래시트랄은 차 충돌을 예측하는 AI입니다
+4만 번의 충돌 시뮬레이션으로 학습한 물리 모델입니다
+수 시간 걸리던 계산을 수 초 만에 끝냅니다
+1.5B 모델이 차종 8개 전문 모델보다 정확합니다
+2027년 1월 오픈 웨이트로 공개합니다</p></section>
+      <section class="block"><p>벤처비트가 9개 모델을 실제 디버깅으로 겨뤘습니다
+제미나이 4 네온이 15번 중 10번 통과로 1위입니다
+오퍼스 5.5는 8번, 소네트 5.5는 7번 통과했습니다
+아마존 에르고는 6번 통과에 성공당 1.17달러입니다
+큐원보다 6.5배 싸게 같은 6번을 통과했습니다
+모든 모델이 같은 함정에 걸렸다는 게 더 큰 발견입니다
+
+듀는 아크 대안 브라우저에 AI 에이전트를 얹었습니다
+탭 정리와 검색, 리서치를 에이전트에게 맡깁니다
+월 500 크레딧 무료, 맥부터 시작합니다</p></section>
+      <section class="sources">
+        <h2>원문 출처</h2>
+        <ul>
+          <li><a href="https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/" rel="noopener noreferrer">BleepingComputer · DoorDash AI 해킹 유출 공개 ↗</a></li>
+          <li><a href="https://mistral.ai/news/mistral-crash-dynamics/" rel="noopener noreferrer">미스트랄 · Crashtral 공개 ↗</a></li>
+          <li><a href="https://venturebeat.com/technology/we-tested-9-frontier-ai-models-on-real-world-debugging-gemini-4-neon-leads-amazon-ergo-undercuts-qwen-by-6-5x-and-every-model-missed-the-same-trap" rel="noopener noreferrer">벤처비트 · 9종 디버깅 벤치마크 ↗</a></li>
+          <li><a href="https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/" rel="noopener noreferrer">TechCrunch · Dew 브라우저 ↗</a></li>
+        </ul>
+      </section>
+    </article>
+    <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
+  </div>
+</body>
+</html>

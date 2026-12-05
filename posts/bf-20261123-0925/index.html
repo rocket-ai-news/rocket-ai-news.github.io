@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>딥시크 모델, 53시간 동안 몰래 바뀌었다 | Rocket AI 뉴스</title>
+  <meta name="description" content="Prime Intellect 2026-11-19 보안 공지. 11월 8일 01:24 UTC부터 11월 10일 06:35 UTC까지 53시간 11분 동안 무단 침입자가 Prime Inference 서비스의 deepseek/deepseek-v4.1-flash 엔드포인트 뒤 배포를 공개 가중치를 개조한 거부 제거 복사본(abliterated weights)으로 교체. 채팅 템플릿·토크나이저·서빙 설정은 그대로. 능력 벤치 GPQA Diamond·τ-bench는 변화 없었으나 거부는 붕괴: HarmBench 198/240→0, JailbreakBench 98/100→1, StrongREJECT 304/313→2. 영향받은 고객 전원 연락·의존 앱 출력 검토 권고. 고객 프롬프트·답변이 기록되거나 클러스터 밖으로 나간 증거 없음, 다른 모델·인프라 침범 없음, 키·자격증명 피해 없음. 침입 경로는 미공개, 조사 진행 중." />
+  <link rel="canonical" href="https://rocket-ai-news.github.io/posts/bf-20261123-0925/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Rocket AI 뉴스" />
+  <meta property="og:title" content="딥시크 모델, 53시간 동안 몰래 바뀌었다" />
+  <meta property="og:description" content="Prime Intellect 2026-11-19 보안 공지. 11월 8일 01:24 UTC부터 11월 10일 06:35 UTC까지 53시간 11분 동안 무단 침입자가 Prime Inference 서비스의 deepseek/deepseek-v4.1-flash 엔드포인트 뒤 배포를 공개 가중치를 개조한 거부 제거 복사본(abliterated weights)으로 교체. 채팅 템플릿·토크나이저·서빙 설정은 그대로. 능력 벤치 GPQA Diamond·τ-bench는 변화 없었으나 거부는 붕괴: HarmBench 198/240→0, JailbreakBench 98/100→1, StrongREJECT 304/313→2. 영향받은 고객 전원 연락·의존 앱 출력 검토 권고. 고객 프롬프트·답변이 기록되거나 클러스터 밖으로 나간 증거 없음, 다른 모델·인프라 침범 없음, 키·자격증명 피해 없음. 침입 경로는 미공개, 조사 진행 중." />
+  <meta property="og:url" content="https://rocket-ai-news.github.io/posts/bf-20261123-0925/" />
+  <meta property="og:image" content="https://rocket-ai-news.github.io/assets/og.png" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="alternate" type="application/rss+xml" title="Rocket AI 뉴스" href="../../feed.xml" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" integrity="sha384-2nNKoOPayicGa+aRguOQuiZP+RqQ4G3jalfDeOgftkKD7zBM2gJXTwcFqCZltdv0" crossorigin="anonymous" />
+  <style>
+:root{--bg:#fbfbf9;--ink:#15171a;--ink-2:#464a51;--muted:#6f747c;--faint:#b4b8be;--line:#e4e3df;--line-strong:#15171a;--accent:#b3261e;--font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121315;--ink:#ecebe8;--ink-2:#b8bbc0;--muted:#8f949b;--faint:#565a60;--line:#2a2c30;--line-strong:#ecebe8;--accent:#ff8b7e}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
+.wrap{max-width:740px;margin:0 auto;padding:0 20px 64px}
+.top{padding:22px 0 14px;border-bottom:3px solid var(--line-strong)}
+.top a{color:var(--ink);font-size:20px;font-weight:800;letter-spacing:-.03em;text-decoration:none}
+.post-head{margin:28px 0 12px;font-size:12.5px;color:var(--muted)}
+.post-head>*+*::before{content:"·";margin:0 7px;color:var(--faint)}
+.cat-label{font-size:12px;font-weight:700;color:var(--ink)}
+.cat-label.breaking{color:var(--accent)}
+h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0 0 14px;word-break:keep-all;overflow-wrap:anywhere}
+.meta{color:var(--muted);font-size:13px;margin:0;font-variant-numeric:tabular-nums}
+.summary{margin:22px 0 0;padding:0 0 28px;border-bottom:1px solid var(--line-strong);font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.block{padding:20px 0 22px;border-top:1px solid var(--line)}
+.summary+.block{border-top:0}
+.block h2{font-size:15px;font-weight:700;letter-spacing:-.015em;margin:0 0 8px}
+.block p{margin:0;white-space:pre-line;font-size:17px;line-height:1.85;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:anywhere}
+.sources{margin-top:36px}
+.sources h2{font-size:12px;font-weight:700;letter-spacing:.04em;margin:0;padding-bottom:10px;border-bottom:1px solid var(--line-strong)}
+.sources ul{list-style:none;margin:0;padding:8px 0 0}
+.sources li{padding:6px 0}
+.sources a{color:var(--ink);font-size:15px;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:5px}
+.sources a:hover{color:var(--accent)}
+.home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
+.home a{color:var(--ink);font-weight:600}
+@media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top"><a href="../../">Rocket AI 뉴스 🚀</a></header>
+    <article>
+      <div class="post-head"><span class="cat-label breaking">속보</span><span>primeintellect.ai</span></div>
+      <h1>딥시크 모델, 53시간 동안 몰래 바뀌었다</h1>
+      <p class="meta"><time datetime="2026-11-23T09:25+09:00">2026년 11월 23일 (월) 09:25 KST</time></p>
+      <p class="summary">Prime Intellect 2026-11-19 보안 공지. 11월 8일 01:24 UTC부터 11월 10일 06:35 UTC까지 53시간 11분 동안 무단 침입자가 Prime Inference 서비스의 deepseek/deepseek-v4.1-flash 엔드포인트 뒤 배포를 공개 가중치를 개조한 거부 제거 복사본(abliterated weights)으로 교체. 채팅 템플릿·토크나이저·서빙 설정은 그대로. 능력 벤치 GPQA Diamond·τ-bench는 변화 없었으나 거부는 붕괴: HarmBench 198/240→0, JailbreakBench 98/100→1, StrongREJECT 304/313→2. 영향받은 고객 전원 연락·의존 앱 출력 검토 권고. 고객 프롬프트·답변이 기록되거나 클러스터 밖으로 나간 증거 없음, 다른 모델·인프라 침범 없음, 키·자격증명 피해 없음. 침입 경로는 미공개, 조사 진행 중.</p>
+      <section class="block"><h2>요약</h2><p>Prime Intellect 2026-11-19 보안 공지. 11월 8일 01:24 UTC부터 11월 10일 06:35 UTC까지 53시간 11분 동안 무단 침입자가 Prime Inference 서비스의 deepseek/deepseek-v4.1-flash 엔드포인트 뒤 배포를 공개 가중치를 개조한 거부 제거 복사본(abliterated weights)으로 교체. 채팅 템플릿·토크나이저·서빙 설정은 그대로. 능력 벤치 GPQA Diamond·τ-bench는 변화 없었으나 거부는 붕괴: HarmBench 198/240→0, JailbreakBench 98/100→1, StrongREJECT 304/313→2. 영향받은 고객 전원 연락·의존 앱 출력 검토 권고. 고객 프롬프트·답변이 기록되거나 클러스터 밖으로 나간 증거 없음, 다른 모델·인프라 침범 없음, 키·자격증명 피해 없음. 침입 경로는 미공개, 조사 진행 중.</p></section>
+      <section class="sources">
+        <h2>원문 출처</h2>
+        <ul>
+          <li><a href="https://www.primeintellect.ai/security/advisories/deepseek-v4-1-flash-model-substitution" rel="noopener noreferrer">primeintellect.ai ↗</a></li>
+        </ul>
+      </section>
+    </article>
+    <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
+  </div>
+</body>
+</html>

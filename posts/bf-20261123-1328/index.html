@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline' https://cdn.jsdelivr.net; font-src https://cdn.jsdelivr.net; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="light dark" />
+  <title>OpenAI, 모델 훔치기 막는 방벽 세웠다 | Rocket AI 뉴스</title>
+  <meta name="description" content="OpenAI 2026-11-20 공식 블로그. 적대적 증류(unauthorized distillation) 방어 강화: 내부 적응형 레드팀 평가에서 이전 요청의 숨은 추론을 빼내는 공격 성공률이 GPT-6 아스트라 54.0%에서 GPT-6.2 아스트라 0.2%로, 같은 요청 안에서 빼내는 공격은 22.9%에서 0.9%로 하락. GPT-6.2 솔도 두 항목 모두 1% 아래(시스템카드: 솔 이전 요청 0.5%). 방식은 보호된 추론을 대화 기록에 묶는 것으로, 앞 메시지를 고치면 그 뒤 추론이 API에서 지워짐. 방어는 적대적 학습·분류기·API 통제·캠페인 탐지/집행 4층 구조. 배경: 7월 1일부터 이어진 대규모 추출 시도를 7월 28일 차단. 7월 24~25일 이틀간 1만 6천 건 요청이 4천 명 넘는 계정에서 쏟아졌고 관련 1만 5천 명 규모 클러스터 적발, 핵심 그룹을 문샷AI(키미 개발사)와 연관된 개인들의 소행으로 지목. 왜 중요한지: 정확한 추론으로 학습한 학생 모델이 요약본으로 학습한 모델보다 사이버 과제에서 더 잘해, 추론 유출이 안전장치 없는 능력 복제로 이어짐. 단, 수치는 OpenAI 자체 내부 평가라 독립 검증 없음이라는 점에 유의." />
+  <link rel="canonical" href="https://rocket-ai-news.github.io/posts/bf-20261123-1328/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Rocket AI 뉴스" />
+  <meta property="og:title" content="OpenAI, 모델 훔치기 막는 방벽 세웠다" />
+  <meta property="og:description" content="OpenAI 2026-11-20 공식 블로그. 적대적 증류(unauthorized distillation) 방어 강화: 내부 적응형 레드팀 평가에서 이전 요청의 숨은 추론을 빼내는 공격 성공률이 GPT-6 아스트라 54.0%에서 GPT-6.2 아스트라 0.2%로, 같은 요청 안에서 빼내는 공격은 22.9%에서 0.9%로 하락. GPT-6.2 솔도 두 항목 모두 1% 아래(시스템카드: 솔 이전 요청 0.5%). 방식은 보호된 추론을 대화 기록에 묶는 것으로, 앞 메시지를 고치면 그 뒤 추론이 API에서 지워짐. 방어는 적대적 학습·분류기·API 통제·캠페인 탐지/집행 4층 구조. 배경: 7월 1일부터 이어진 대규모 추출 시도를 7월 28일 차단. 7월 24~25일 이틀간 1만 6천 건 요청이 4천 명 넘는 계정에서 쏟아졌고 관련 1만 5천 명 규모 클러스터 적발, 핵심 그룹을 문샷AI(키미 개발사)와 연관된 개인들의 소행으로 지목. 왜 중요한지: 정확한 추론으로 학습한 학생 모델이 요약본으로 학습한 모델보다 사이버 과제에서 더 잘해, 추론 유출이 안전장치 없는 능력 복제로 이어짐. 단, 수치는 OpenAI 자체 내부 평가라 독립 검증 없음이라는 점에 유의." />
+  <meta property="og:url" content="https://rocket-ai-news.github.io/posts/bf-20261123-1328/" />
+  <meta property="og:image" content="https://rocket-ai-news.github.io/assets/og.png" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="alternate" type="application/rss+xml" title="Rocket AI 뉴스" href="../../feed.xml" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.css" integrity="sha384-2nNKoOPayicGa+aRguOQuiZP+RqQ4G3jalfDeOgftkKD7zBM2gJXTwcFqCZltdv0" crossorigin="anonymous" />
+  <style>
+:root{--bg:#fbfbf9;--ink:#15171a;--ink-2:#464a51;--muted:#6f747c;--faint:#b4b8be;--line:#e4e3df;--line-strong:#15171a;--accent:#b3261e;--font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif}
+@media (prefers-color-scheme:dark){:root{--bg:#121315;--ink:#ecebe8;--ink-2:#b8bbc0;--muted:#8f949b;--faint:#565a60;--line:#2a2c30;--line-strong:#ecebe8;--accent:#ff8b7e}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);font-size:16px;line-height:1.6;letter-spacing:-.005em;-webkit-font-smoothing:antialiased}
+.wrap{max-width:740px;margin:0 auto;padding:0 20px 64px}
+.top{padding:22px 0 14px;border-bottom:3px solid var(--line-strong)}
+.top a{color:var(--ink);font-size:20px;font-weight:800;letter-spacing:-.03em;text-decoration:none}
+.post-head{margin:28px 0 12px;font-size:12.5px;color:var(--muted)}
+.post-head>*+*::before{content:"·";margin:0 7px;color:var(--faint)}
+.cat-label{font-size:12px;font-weight:700;color:var(--ink)}
+.cat-label.breaking{color:var(--accent)}
+h1{font-size:36px;font-weight:700;letter-spacing:-.04em;line-height:1.3;margin:0 0 14px;word-break:keep-all;overflow-wrap:anywhere}
+.meta{color:var(--muted);font-size:13px;margin:0;font-variant-numeric:tabular-nums}
+.summary{margin:22px 0 0;padding:0 0 28px;border-bottom:1px solid var(--line-strong);font-size:17.5px;line-height:1.8;color:var(--ink-2);word-break:keep-all;overflow-wrap:anywhere}
+.block{padding:20px 0 22px;border-top:1px solid var(--line)}
+.summary+.block{border-top:0}
+.block h2{font-size:15px;font-weight:700;letter-spacing:-.015em;margin:0 0 8px}
+.block p{margin:0;white-space:pre-line;font-size:17px;line-height:1.85;letter-spacing:-.012em;word-break:keep-all;overflow-wrap:anywhere}
+.sources{margin-top:36px}
+.sources h2{font-size:12px;font-weight:700;letter-spacing:.04em;margin:0;padding-bottom:10px;border-bottom:1px solid var(--line-strong)}
+.sources ul{list-style:none;margin:0;padding:8px 0 0}
+.sources li{padding:6px 0}
+.sources a{color:var(--ink);font-size:15px;overflow-wrap:anywhere;text-decoration:underline;text-decoration-color:var(--faint);text-underline-offset:5px}
+.sources a:hover{color:var(--accent)}
+.home{margin-top:56px;padding-top:18px;border-top:3px solid var(--line-strong);font-size:14px}
+.home a{color:var(--ink);font-weight:600}
+@media (max-width:600px){h1{font-size:27px}.block p{font-size:16.5px;line-height:1.8}.summary{font-size:16.5px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top"><a href="../../">Rocket AI 뉴스 🚀</a></header>
+    <article>
+      <div class="post-head"><span class="cat-label breaking">속보</span><span>OpenAI</span></div>
+      <h1>OpenAI, 모델 훔치기 막는 방벽 세웠다</h1>
+      <p class="meta"><time datetime="2026-11-23T13:28+09:00">2026년 11월 23일 (월) 13:28 KST</time></p>
+      <p class="summary">OpenAI 2026-11-20 공식 블로그. 적대적 증류(unauthorized distillation) 방어 강화: 내부 적응형 레드팀 평가에서 이전 요청의 숨은 추론을 빼내는 공격 성공률이 GPT-6 아스트라 54.0%에서 GPT-6.2 아스트라 0.2%로, 같은 요청 안에서 빼내는 공격은 22.9%에서 0.9%로 하락. GPT-6.2 솔도 두 항목 모두 1% 아래(시스템카드: 솔 이전 요청 0.5%). 방식은 보호된 추론을 대화 기록에 묶는 것으로, 앞 메시지를 고치면 그 뒤 추론이 API에서 지워짐. 방어는 적대적 학습·분류기·API 통제·캠페인 탐지/집행 4층 구조. 배경: 7월 1일부터 이어진 대규모 추출 시도를 7월 28일 차단. 7월 24~25일 이틀간 1만 6천 건 요청이 4천 명 넘는 계정에서 쏟아졌고 관련 1만 5천 명 규모 클러스터 적발, 핵심 그룹을 문샷AI(키미 개발사)와 연관된 개인들의 소행으로 지목. 왜 중요한지: 정확한 추론으로 학습한 학생 모델이 요약본으로 학습한 모델보다 사이버 과제에서 더 잘해, 추론 유출이 안전장치 없는 능력 복제로 이어짐. 단, 수치는 OpenAI 자체 내부 평가라 독립 검증 없음이라는 점에 유의.</p>
+      <section class="block"><h2>요약</h2><p>OpenAI 2026-11-20 공식 블로그. 적대적 증류(unauthorized distillation) 방어 강화: 내부 적응형 레드팀 평가에서 이전 요청의 숨은 추론을 빼내는 공격 성공률이 GPT-6 아스트라 54.0%에서 GPT-6.2 아스트라 0.2%로, 같은 요청 안에서 빼내는 공격은 22.9%에서 0.9%로 하락. GPT-6.2 솔도 두 항목 모두 1% 아래(시스템카드: 솔 이전 요청 0.5%). 방식은 보호된 추론을 대화 기록에 묶는 것으로, 앞 메시지를 고치면 그 뒤 추론이 API에서 지워짐. 방어는 적대적 학습·분류기·API 통제·캠페인 탐지/집행 4층 구조. 배경: 7월 1일부터 이어진 대규모 추출 시도를 7월 28일 차단. 7월 24~25일 이틀간 1만 6천 건 요청이 4천 명 넘는 계정에서 쏟아졌고 관련 1만 5천 명 규모 클러스터 적발, 핵심 그룹을 문샷AI(키미 개발사)와 연관된 개인들의 소행으로 지목. 왜 중요한지: 정확한 추론으로 학습한 학생 모델이 요약본으로 학습한 모델보다 사이버 과제에서 더 잘해, 추론 유출이 안전장치 없는 능력 복제로 이어짐. 단, 수치는 OpenAI 자체 내부 평가라 독립 검증 없음이라는 점에 유의.</p></section>
+      <section class="sources">
+        <h2>원문 출처</h2>
+        <ul>
+          <li><a href="https://openai.com/index/combatting-adversarial-distillation/" rel="noopener noreferrer">OpenAI ↗</a></li>
+        </ul>
+      </section>
+    </article>
+    <p class="home"><a href="../../">← Rocket AI 뉴스 아카이브 홈으로</a></p>
+  </div>
+</body>
+</html>
