@@ -2654,7 +2654,8 @@
 
       html += '<section class="section"><h3>' + esc(ui.bodyHead) + "</h3>";
       d.blocks.forEach(function (b) {
-        html += '<div class="body-block"><div class="blk-label">' + esc(b.label) + "</div><p>" + esc(b.text) + "</p></div>";
+        var hideLabel = /^(상세( 댓글 \d+[a-z]?)?|Detail( \d+[a-z]?)?)( · .*)?$/.test(b.label || "");
+        html += '<div class="body-block">' + (hideLabel ? "" : '<div class="blk-label">' + esc(b.label) + "</div>") + "<p>" + esc(b.text) + "</p></div>";
       });
       html += "</section>";
 
