@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 05 Dec 2026 18:23:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 19:08:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 에이전트 지키는 회사를 7억 달러에 샀다</title>
+      <link>https://rocket-ai-news.github.io/posts/f5-zenity-1206/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/f5-zenity-1206/</guid>
+      <pubDate>Sat, 05 Dec 2026 19:08:00 GMT</pubDate>
+      <category>속보</category>
+      <description>F5가 12월 3일 AI 에이전트 보안 업체 제니티를 약 7억 달러에 인수한다고 발표했다. 세일즈포스는 12월 2일 실적에서 에이전트포스 매출 수치를 빼고 사용량 지표로 바꿨고, 주가는 시간외 거래에서 10% 넘게 빠졌다. 캐릭터AI 파산 경매는 2,470만 달러에 낙찰됐고, 42개 주 법무장관이 2,100만 계정 대화 기록 매각 중단을 요구했다. AWS는 애서나를 덕DB 기반으로 다시 만들었다.</description>
+      <content:encoded><![CDATA[<p>F5가 12월 3일 AI 에이전트 보안 업체 제니티를 약 7억 달러에 인수한다고 발표했다. 세일즈포스는 12월 2일 실적에서 에이전트포스 매출 수치를 빼고 사용량 지표로 바꿨고, 주가는 시간외 거래에서 10% 넘게 빠졌다. 캐릭터AI 파산 경매는 2,470만 달러에 낙찰됐고, 42개 주 법무장관이 2,100만 계정 대화 기록 매각 중단을 요구했다. AWS는 애서나를 덕DB 기반으로 다시 만들었다.</p>
+<p><a href="https://www.f5.com/company/news/press-releases/f5-to-acquire-ai-agent-security-leader-zenity">F5 · F5 to acquire AI agent security leader Zenity</a> · <a href="https://financeintime.com/news/2026/12/03/salesforce-stops-publishing-agentforce-revenue-as-it-guides-to-slower-growth">FinanceInTime · Salesforce stops publishing Agentforce revenue</a> · <a href="https://superframeworks.com/articles/character-ai-user-data-sale-founder-privacy-policy">Superframeworks · Character.AI user data sale</a> · <a href="https://www.geekwire.com/2026/amazons-duckdb-bet-takes-shape-as-aws-rebuilds-athena-data-service-around-the-popular-database/">GeekWire · Amazon's DuckDB bet takes shape</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>오픈AI·앤트로픽, 인터넷 암호 약점 발견 공식 확인</title>
       <link>https://rocket-ai-news.github.io/posts/crypto-flaws-1206/</link>
