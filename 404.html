@@ -6,7 +6,7 @@
   <meta name="robots" content="noindex" />
   <title>Rocket AI 뉴스</title>
   <script>
-    /* 없는 주소: 원래 경로를 저장하고 홈으로 보낸다. 앱이 시작할 때 /posts/<id>/ 형태면 복원한다. */
+    /* 없는 주소: 원래 경로를 저장하고 홈으로 보낸다. 앱이 시작할 때 저장된 경로가 /post/<id>/ (옛 /posts/<id>/ 포함)이고 있는 글이면 /post/<id>/ 상세로 복원한다. */
     try { sessionStorage.setItem("rocketai.redirect", location.pathname + location.search + location.hash); } catch (e) {}
     location.replace("/");
   </script>

@@ -1,113 +1,12 @@
 // Build static per-article pages (posts/<id>/index.html), sitemap.xml and robots.txt
 // from the POSTS array embedded in index.html. Pages read without JavaScript (only the share button needs it).
 // Run from anywhere: node tools/build-pages.mjs
-import { readFileSync, writeFileSync, mkdirSync, rmSync } from "node:fs";
-import { dirname, join } from "node:path";
-import { fileURLToPath } from "node:url";
+import { writeFileSync, mkdirSync, rmSync, renameSync, existsSync } from "node:fs";
+import { join } from "node:path";
 import { createHash } from "node:crypto";
+import { root, loadPosts, catName } from "./posts-data.mjs";
 
-const root = join(dirname(fileURLToPath(import.meta.url)), "..");
-const html = readFileSync(join(root, "index.html"), "utf8");
-
-// POSTS parsing below is the same data-only parser as tools/build-feed.mjs (nothing is executed).
-// Extract the POSTS array literal, respecting string/template-literal state.
-const startMarker = "var POSTS = ";
-const start = html.indexOf(startMarker);
-if (start < 0) throw new Error("POSTS not found");
-let i = html.indexOf("[", start);
-const arrStart = i;
-let depth = 0;
-let state = null; // null | "'" | '"' | '`'
-let esc = false;
-for (; i < html.length; i++) {
-  const c = html[i];
-  if (state) {
-    if (esc) { esc = false; continue; }
-    if (c === "\\") { esc = true; continue; }
-    if (c === state) state = null;
-    continue;
-  }
-  if (c === "'" || c === '"' || c === "`") { state = c; continue; }
-  if (c === "[") depth++;
-  else if (c === "]") { depth--; if (depth === 0) { i++; break; } }
-}
-const literal = html.slice(arrStart, i);
-if (literal.includes("${")) throw new Error("POSTS contains a template expression '${'");
-if (/<\/script/i.test(literal)) throw new Error("POSTS contains '</script'");
-const POSTS = parseLiteral(literal);
-if (!Array.isArray(POSTS) || POSTS.length === 0) throw new Error("POSTS empty");
-
-// Parse the POSTS literal as data only (arrays, objects, '/"/` strings without
-// expressions, numbers, true/false/null). Nothing in it is executed.
-function parseLiteral(src) {
-  let pos = 0;
-  const fail = (msg) => { throw new Error(`POSTS parse error at ${pos}: ${msg}`); };
-  const ws = () => {
-    for (;;) {
-      while (pos < src.length && /\s/.test(src[pos])) pos++;
-      if (src.startsWith("/*", pos)) { const end = src.indexOf("*/", pos + 2); if (end < 0) fail("unterminated comment"); pos = end + 2; }
-      else if (src.startsWith("//", pos)) { while (pos < src.length && src[pos] !== "\n") pos++; }
-      else return;
-    }
-  };
-  const ESC = { n: "\n", t: "\t", r: "\r", b: "\b", f: "\f", v: "\v", 0: "\0" };
-  function str() {
-    const q = src[pos++];
-    let out = "";
-    for (;;) {
-      if (pos >= src.length) fail("unterminated string");
-      const c = src[pos++];
-      if (c === q) return out;
-      if (c === "\\") {
-        const e = src[pos++];
-        if (e in ESC && !(e === "0" && /[0-9]/.test(src[pos]))) out += ESC[e];
-        else if (e === "x") { out += String.fromCharCode(parseInt(src.slice(pos, pos + 2), 16)); pos += 2; }
-        else if (e === "u" && src[pos] === "{") { const end = src.indexOf("}", pos); out += String.fromCodePoint(parseInt(src.slice(pos + 1, end), 16)); pos = end + 1; }
-        else if (e === "u") { out += String.fromCharCode(parseInt(src.slice(pos, pos + 4), 16)); pos += 4; }
-        else if (e === "\r") { if (src[pos] === "\n") pos++; }
-        else if (e === "\n" || e === "\u2028" || e === "\u2029") { /* line continuation */ }
-        else if (/[1-9]/.test(e)) fail("octal escape");
-        else out += e;
-        continue;
-      }
-      if (q !== "`" && (c === "\n" || c === "\r")) fail("newline in string");
-      if (q === "`" && c === "$" && src[pos] === "{") fail("template expression");
-      if (q === "`" && c === "\r") { out += "\n"; if (src[pos] === "\n") pos++; continue; }
-      out += c;
-    }
-  }
-  function value() {
-    ws();
-    const c = src[pos];
-    if (c === "[") {
-      pos++; const arr = [];
-      for (;;) { ws(); if (src[pos] === "]") { pos++; return arr; } arr.push(value()); ws(); if (src[pos] === ",") pos++; else if (src[pos] !== "]") fail("expected , or ]"); }
-    }
-    if (c === "{") {
-      pos++; const obj = {};
-      for (;;) {
-        ws();
-        if (src[pos] === "}") { pos++; return obj; }
-        let key;
-        if (src[pos] === '"' || src[pos] === "'") key = str();
-        else { const m = /^[A-Za-z_$][\w$]*/.exec(src.slice(pos, pos + 256)); if (!m) fail("bad key"); key = m[0]; pos += key.length; }
-        ws(); if (src[pos++] !== ":") fail("expected :");
-        Object.defineProperty(obj, key, { value: value(), enumerable: true, writable: true, configurable: true });
-        ws(); if (src[pos] === ",") pos++; else if (src[pos] !== "}") fail("expected , or }");
-      }
-    }
-    if (c === '"' || c === "'" || c === "`") return str();
-    const m = /^(?:-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?|true|false|null)/.exec(src.slice(pos, pos + 64));
-    if (!m) fail("unexpected token");
-    pos += m[0].length;
-    return JSON.parse(m[0]);
-  }
-  const v = value();
-  ws();
-  if (pos !== src.length) fail("trailing data");
-  return v;
-}
-
+const POSTS = loadPosts();
 
 const SITE = "https://rocket-ai-news.github.io/";
 const OG_IMAGE = SITE + "assets/og.png";
@@ -117,17 +16,12 @@ const escHtml = (s) =>
   String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
 const safeUrl = (u) => { const s = String(u ?? "").trim(); return /^https?:/i.test(s) ? s : "#"; };
 
-// Category display name: same grouping as the badges in index.html (TABS groups, else the category name).
-const CAT_NAME = {
-  breaking: "속보", justin: "속보",
-  daily: "요약", top5: "요약",
-  deep: "심층",
-  korea: "국내 소식", tool: "도구 소개",
-};
-
 // Body cleanup: same rules as cleanText/cleanBlocks in index.html (keep the two in sync).
 const TAIL_RE = /[ \t,]*(?:(?:자세한 내용은\s*)?댓글에\s*(?:이어서\s*)?풀어드릴게요|(?:(?:full breakdown|deep dive)\s+)?in the replies)\s*👇/gi;
-const DROP_LINE_RE = /^(?:출처|Source)\s*:|로켓AI, AI 정보를 로켓배송으로 전해요 🚀|Rocket AI, delivering AI news at rocket speed 🚀|매일 AI 소식 받고 싶으면 팔로우 해주세요|Follow for daily AI news/i;
+const DROP_LINE_RE = /^(?:출처|Source)\s*:|로켓AI, AI 정보를 로켓배송으로 전해요 🚀|Rocket AI, delivering AI news at rocket speed 🚀|매일 AI 소식 받고 싶으면 팔로우 해주세요|Follow for daily AI news|원글 👇|Original post 👇|^https:\/\/www\.threads\.com\/@_rocket_ai_\/post\/\S+$/i;
+// A '요약'/'Summary' block is not a subheading; it is dropped when its text repeats the summary.
+const SUMMARY_LABEL = /^(?:요약|Summary)(?: \(Korean only\))?$/;
+const normWs = (s) => String(s || "").replace(/\s+/g, " ").trim();
 function cleanText(text, title) {
   let lines = String(text || "").split("\n").map((ln) => ln.replace(TAIL_RE, "").replace(/\s+$/, ""));
   lines = lines.filter((ln) => !DROP_LINE_RE.test(ln.trim()));
@@ -145,13 +39,14 @@ function cleanBlocks(d) {
   for (const b of d.blocks || []) {
     const label = b.label || "";
     if (hasSources && (label === "원문 댓글" || label === "Source")) continue;
+    if (SUMMARY_LABEL.test(label) && normWs(b.text) === normWs(d.summary)) continue;
     const text = cleanText(b.text, /^(?:대표글|Main post)(?: · |$)/.test(label) ? d.title : null);
     if (text) out.push({ label, text });
   }
   return out;
 }
 // Label rule from index.html: machine labels are hidden; the part after ' · ' is shown as a subheading.
-const MACHINE_LABEL = /^(?:상세(?: 댓글 \d+[a-z]?)?|Detail(?: \d+[a-z]?)?|대표글|Main post|원문 댓글|Source|(?:심층 )?체인 \d+[a-z]?|(?:Deep dive|Chain) \d+[a-z]?)(?: · (.*))?$/;
+const MACHINE_LABEL = /^(?:요약|Summary(?: \(Korean only\))?|상세(?: 댓글 \d+[a-z]?)?|Detail(?: \d+[a-z]?)?|대표글|Main post|원문 댓글|Source|(?:심층 )?체인 \d+[a-z]?|(?:Deep dive|Chain) \d+[a-z]?)(?: · (.*))?$/;
 function blockHeading(label) {
   const m = MACHINE_LABEL.exec(label || "");
   return m ? (m[1] || "").trim() : (label || "");
@@ -285,7 +180,7 @@ function page(p) {
   const d = p.ko;
   const url = `${SITE}posts/${p.id}/`;
   const title = `${d.title} | Rocket AI 뉴스`;
-  const cat = CAT_NAME[p.cat] || p.cat;
+  const cat = catName(p);
   const isBreaking = p.cat === "breaking" || p.cat === "justin";
   const blocks = cleanBlocks(d).map((b) => {
     const h = blockHeading(b.label);
@@ -363,25 +258,45 @@ ${sources.join("\n")}
 `;
 }
 
-// Validate ids before using them as directory names.
+// Validate all data before touching posts/ (ids become directory names).
 const seen = new Set();
 for (const p of POSTS) {
   if (!/^[a-z0-9][a-z0-9-]*$/i.test(p.id || "")) throw new Error(`unsafe post id: ${p.id}`);
   if (seen.has(p.id)) throw new Error(`duplicate post id: ${p.id}`);
+  seen.add(p.id);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(p.date || "")) throw new Error(`bad date for ${p.id}: ${p.date}`);
   if (p.origin_time != null && !/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(p.origin_time)) throw new Error(`bad origin_time for ${p.id}: ${p.origin_time}`);
-  if (!p.ko) throw new Error(`missing ko content: ${p.id}`);
-  seen.add(p.id);
+  catName(p);
+  const d = p.ko;
+  if (!d || typeof d !== "object") throw new Error(`missing ko content: ${p.id}`);
+  for (const k of ["blocks", "items", "sources"]) {
+    if (d[k] != null && !Array.isArray(d[k])) throw new Error(`ko.${k} is not an array: ${p.id}`);
+  }
+  for (const s of d.sources || []) {
+    if (!/^https?:\/\/\S+$/i.test(String(s && s.url))) throw new Error(`bad source url for ${p.id}: ${s && s.url}`);
+  }
 }
 
-// posts/ is generated output only: rebuild it so removed posts do not linger.
+// posts/ is generated output only: build everything in a temp folder, then swap it in,
+// so removed posts do not linger and a failed build leaves the old posts/ untouched.
 const postsDir = join(root, "posts");
-rmSync(postsDir, { recursive: true, force: true });
-for (const p of POSTS) {
-  const dir = join(postsDir, p.id);
-  mkdirSync(dir, { recursive: true });
-  writeFileSync(join(dir, "index.html"), page(p), "utf8");
+const tmpDir = join(root, "posts.tmp");
+const oldDir = join(root, "posts.old");
+rmSync(tmpDir, { recursive: true, force: true });
+rmSync(oldDir, { recursive: true, force: true });
+try {
+  for (const p of POSTS) {
+    const dir = join(tmpDir, p.id);
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, "index.html"), page(p), "utf8");
+  }
+} catch (e) {
+  rmSync(tmpDir, { recursive: true, force: true });
+  throw e;
 }
+if (existsSync(postsDir)) renameSync(postsDir, oldDir);
+renameSync(tmpDir, postsDir);
+rmSync(oldDir, { recursive: true, force: true });
 
 const latest = POSTS.reduce((a, p) => (p.date > a ? p.date : a), "");
 const urls = [

@@ -2515,7 +2515,7 @@
     function fmtMonthDay(ds) { var p = parseD(ds); return lang === "ko" ? p.m + "월 " + p.d + "일" : MONTHS_EN_SHORT[p.m - 1] + " " + p.d; }
 
     function esc(s) {
-      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+      return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
     }
     function safeUrl(u) {
       var s = String(u == null ? "" : u).trim();
@@ -2533,7 +2533,8 @@
     }
     function catName(cat) {
       var g = catGroup(cat);
-      return g ? TABS[g][lang] : CATS[cat][lang];
+      if (g) return TABS[g][lang];
+      return CATS[cat] ? CATS[cat][lang] : String(cat == null ? "" : cat); /* 모르는 cat은 값 그대로 표시 */
     }
     function badge(cat) {
       return '<span class="cat-label' + (catGroup(cat) === "breaking" ? " breaking" : "") + '">' + esc(catName(cat)) + "</span>";
@@ -2541,7 +2542,10 @@
 
     /* 상세 본문 정리(렌더 시점 전용, POSTS 데이터는 그대로 둔다). tools/build-pages.mjs와 같은 규칙. */
     var TAIL_RE = /[ \t,]*(?:(?:자세한 내용은\s*)?댓글에\s*(?:이어서\s*)?풀어드릴게요|(?:(?:full breakdown|deep dive)\s+)?in the replies)\s*👇/gi;
-    var DROP_LINE_RE = /^(?:출처|Source)\s*:|로켓AI, AI 정보를 로켓배송으로 전해요 🚀|Rocket AI, delivering AI news at rocket speed 🚀|매일 AI 소식 받고 싶으면 팔로우 해주세요|Follow for daily AI news/i;
+    var DROP_LINE_RE = /^(?:출처|Source)\s*:|로켓AI, AI 정보를 로켓배송으로 전해요 🚀|Rocket AI, delivering AI news at rocket speed 🚀|매일 AI 소식 받고 싶으면 팔로우 해주세요|Follow for daily AI news|원글 👇|Original post 👇|^https:\/\/www\.threads\.com\/@_rocket_ai_\/post\/\S+$/i;
+    /* '요약'/'Summary' 블록은 소제목으로 쓰지 않고, 본문이 summary와 같으면(공백 정규화 후) 그리지 않는다. */
+    var SUMMARY_LABEL = /^(?:요약|Summary)(?: \(Korean only\))?$/;
+    function normWs(s) { return String(s || "").replace(/\s+/g, " ").trim(); }
     function cleanText(text, title) {
       var lines = String(text || "").split("\n").map(function (ln) { return ln.replace(TAIL_RE, "").replace(/\s+$/, ""); });
       lines = lines.filter(function (ln) { return !DROP_LINE_RE.test(ln.trim()); });
@@ -2559,10 +2563,15 @@
       (d.blocks || []).forEach(function (b) {
         var label = b.label || "";
         if (hasSources && (label === "원문 댓글" || label === "Source")) return;
+        if (SUMMARY_LABEL.test(label) && normWs(b.text) === normWs(d.summary)) return;
         var text = cleanText(b.text, /^(?:대표글|Main post)(?: · |$)/.test(label) ? d.title : null);
         if (text) out.push({ label: label, text: text });
       });
       return out;
+    }
+    /* 출처가 비어 있으면 span 자체를 그리지 않는다(구분점 '·'만 남지 않게). 정적 페이지와 같은 동작. */
+    function sourceTag(d) {
+      return d.source ? '<span class="post-source">' + esc(d.source) + "</span>" : "";
     }
     function koOnlyTag(p) {
       return lang === "en" && p.koOnly ? '<span class="ko-only">' + esc(UI.en.koOnly) + "</span>" : "";
@@ -2746,7 +2755,7 @@
         '<span class="post-time">' + timeHtml + "</span>" +
         '<span class="post-main">' +
           '<span class="post-head">' + (withDate ? '<span class="post-date">' + esc(fmtDayShort(postDate(p))) + "</span>" : "") +
-            badge(p.cat) + '<span class="post-source">' + esc(d.source) + "</span>" + koOnlyTag(p) + "</span>" +
+            badge(p.cat) + sourceTag(d) + koOnlyTag(p) + "</span>" +
           '<span class="post-title">' + esc(d.title) + "</span>" +
           '<span class="post-sum">' + esc(d.summary) + "</span>" +
         "</span>";
@@ -2806,7 +2815,7 @@
       var d = L(p);
       var html = "";
       html += '<div class="detail-head"><div class="post-head">' + badge(p.cat) +
-        '<span class="post-source">' + esc(d.source) + "</span>" + originTag(p) + koOnlyTag(p) + "</div>" +
+        sourceTag(d) + originTag(p) + koOnlyTag(p) + "</div>" +
         "<h2>" + esc(d.title) + "</h2>" +
         '<div class="detail-meta-row"><p class="detail-meta">' + esc(ui.dateLine(postDate(p), p.time)) + "</p>" +
         '<button type="button" class="share-btn" id="shareBtn">' + esc(ui.share) + "</button></div>" +
@@ -2824,7 +2833,7 @@
       var blocks = cleanBlocks(d);
       if (blocks.length) html += '<section class="section body-sec">';
       blocks.forEach(function (b) {
-        var lm = /^(?:상세(?: 댓글 \d+[a-z]?)?|Detail(?: \d+[a-z]?)?|대표글|Main post|원문 댓글|Source|(?:심층 )?체인 \d+[a-z]?|(?:Deep dive|Chain) \d+[a-z]?)(?: · (.*))?$/.exec(b.label || "");
+        var lm = /^(?:요약|Summary(?: \(Korean only\))?|상세(?: 댓글 \d+[a-z]?)?|Detail(?: \d+[a-z]?)?|대표글|Main post|원문 댓글|Source|(?:심층 )?체인 \d+[a-z]?|(?:Deep dive|Chain) \d+[a-z]?)(?: · (.*))?$/.exec(b.label || "");
         var blkLabel = lm ? (lm[1] || "").trim() : (b.label || "");
         html += '<div class="body-block">' + (blkLabel ? '<div class="blk-label">' + esc(blkLabel) + "</div>" : "") + "<p>" + esc(b.text) + "</p></div>";
       });
@@ -2967,8 +2976,14 @@
       if (!m) return null;
       try { return findPost(decodeURIComponent(m[1])); } catch (e) { return null; }
     }
+    /* 상세로 갈 때 state.listBack에 목록까지 거슬러 갈 칸 수를 적는다(목록→상세 1, 상세→상세 +1, 직접 접속한 상세 뒤는 없음). */
     function navigate(path) {
-      if (location.pathname + location.search + location.hash !== path) history.pushState(null, "", path);
+      if (location.pathname + location.search + location.hash !== path) {
+        var fromDetail = !!postFromPath(location.pathname);
+        var n = history.state && history.state.listBack;
+        var st = !postFromPath(path) ? null : !fromDetail ? { listBack: 1 } : n ? { listBack: n + 1 } : null;
+        history.pushState(st, "", path);
+      }
       route(true);
     }
     function goList() { navigate("/"); }
@@ -3027,7 +3042,11 @@
       var p = postFromPath(a.pathname);
       if (p && !a.hash) { e.preventDefault(); navigate(postPath(p)); }
     });
-    $("backBtn").addEventListener("click", function () { goList(); });
+    /* 목록으로: 앱 안에서 들어왔으면 히스토리를 되돌리고, 직접 접속한 경우만 / 로 이동 */
+    $("backBtn").addEventListener("click", function () {
+      var n = history.state && history.state.listBack;
+      if (n > 0) history.go(-n); else goList();
+    });
     $("langKo").addEventListener("click", function () { setLang("ko"); });
     $("langEn").addEventListener("click", function () { setLang("en"); });
     $("themeAuto").addEventListener("click", function () { setTheme("auto"); });
