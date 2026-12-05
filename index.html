@@ -16,7 +16,7 @@
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#fbfbf9" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#121315" media="(prefers-color-scheme: dark)" />
-    <link rel="alternate" type="application/rss+xml" title="Rocket AI 뉴스" href="feed.xml" />
+    <link rel="alternate" type="application/rss+xml" title="Rocket AI 뉴스" href="/feed.xml" />
     <title>Rocket AI 뉴스 🚀</title>
     <meta name="description" content="Rocket AI가 매일 전하는 AI 뉴스 아카이브. 속보, 국내 소식, 오전 요약, 심층 분석을 날짜별로 모아 봅니다." />
     <meta property="og:type" content="website" />
@@ -486,11 +486,11 @@
               <button type="button" id="themeLight" aria-pressed="false">라이트</button>
               <button type="button" id="themeDark" aria-pressed="false">다크</button>
             </div>
-            <a class="rss-link" href="feed.xml" title="RSS로 구독하기" aria-label="RSS로 구독하기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.44v2.83c7.03 0 12.73 5.7 12.73 12.73h2.83c0-8.59-6.97-15.56-15.56-15.56zm0 5.66v2.83c3.9 0 7.07 3.17 7.07 7.07h2.83c0-5.47-4.43-9.9-9.9-9.9zM6.18 15.64a2.18 2.18 0 1 0 0 4.36 2.18 2.18 0 0 0 0-4.36z"/></svg><span>RSS</span></a>
+            <a class="rss-link" href="/feed.xml" title="RSS로 구독하기" aria-label="RSS로 구독하기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.44v2.83c7.03 0 12.73 5.7 12.73 12.73h2.83c0-8.59-6.97-15.56-15.56-15.56zm0 5.66v2.83c3.9 0 7.07 3.17 7.07 7.07h2.83c0-5.47-4.43-9.9-9.9-9.9zM6.18 15.64a2.18 2.18 0 1 0 0 4.36 2.18 2.18 0 0 0 0-4.36z"/></svg><span>RSS</span></a>
           </div>
         </div>
         <div class="nameplate">
-          <h1><a href="#/" id="siteTitle">Rocket AI 뉴스 🚀</a></h1>
+          <h1><a href="/" id="siteTitle">Rocket AI 뉴스 🚀</a></h1>
           <p class="tagline" id="siteTagline">AI 정보를 로켓배송으로 전해요</p>
         </div>
         <div class="meta-row" id="metaRow">
@@ -2696,11 +2696,11 @@
       searchInput.value = "";
       if (ds) { var p = parseD(ds); calCursor = { y: p.y, m: p.m }; }
       renderList();
-      if (isDetail()) { listScrollY = 0; location.hash = "#/"; }
+      if (isDetail()) { listScrollY = 0; goList(); }
       else scrollToList();
     }
     function showAllDates() { jumpToDate(null); }
-    function isDetail() { return /^#\/post\//.test(location.hash); }
+    function isDetail() { return !detailView.hidden; }
     function scrollToList() {
       var top = $("main");
       var r = top.getBoundingClientRect();
@@ -2741,7 +2741,7 @@
           '<span class="post-title">' + esc(d.title) + "</span>" +
           '<span class="post-sum">' + esc(d.summary) + "</span>" +
         "</span>";
-      btn.addEventListener("click", function () { listScrollY = window.scrollY; location.hash = "#/post/" + p.id; });
+      btn.addEventListener("click", function () { listScrollY = window.scrollY; navigate(postPath(p)); });
       li.appendChild(btn);
       return li;
     }
@@ -2858,11 +2858,11 @@
       var pn = "";
       if (idx < POSTS.length - 1) {
         var prev = POSTS[idx + 1];
-        pn += '<a href="#/post/' + esc(prev.id) + '"><span class="pn-label">' + esc(ui.prev) + " · " + esc(pnWhen(prev)) + '</span><span class="pn-title">' + esc(L(prev).title) + "</span></a>";
+        pn += '<a href="' + esc(postPath(prev)) + '"><span class="pn-label">' + esc(ui.prev) + " · " + esc(pnWhen(prev)) + '</span><span class="pn-title">' + esc(L(prev).title) + "</span></a>";
       }
       if (idx > 0) {
         var next = POSTS[idx - 1];
-        pn += '<a class="next" href="#/post/' + esc(next.id) + '"><span class="pn-label">' + esc(pnWhen(next)) + " · " + esc(ui.next) + '</span><span class="pn-title">' + esc(L(next).title) + "</span></a>";
+        pn += '<a class="next" href="' + esc(postPath(next)) + '"><span class="pn-label">' + esc(pnWhen(next)) + " · " + esc(ui.next) + '</span><span class="pn-title">' + esc(L(next).title) + "</span></a>";
       }
       prevNext.innerHTML = pn;
 
@@ -2870,7 +2870,7 @@
       var same = POSTS.filter(function (x) { return postDate(x) === postDate(p); });
       $("railSameDayHead").textContent = ui.railSameDay + " · " + fmtMonthDay(postDate(p));
       $("sameDayList").innerHTML = same.map(function (x) {
-        return '<li><a href="#/post/' + esc(x.id) + '"' + (x === p ? ' aria-current="page"' : "") + '>' +
+        return '<li><a href="' + esc(postPath(x)) + '"' + (x === p ? ' aria-current="page"' : "") + '>' +
           '<span class="rail-post-time">' + esc((x.time ? x.time + " · " : "") + catName(x.cat)) + "</span>" +
           '<span class="rail-post-title">' + esc(L(x).title) + "</span></a></li>";
       }).join("");
@@ -2945,21 +2945,54 @@
     }
     function setLang(l) { if (lang !== l) { lang = l; store("rocketai.lang", l); applyLang(); } }
 
+    /* 라우팅: 상세 = /posts/<id>/ (정적 페이지와 같은 주소), 목록 = /. History API 사용. */
+    function postPath(p) { return "/posts/" + encodeURIComponent(p.id) + "/"; }
+    function findPost(id) {
+      for (var i = 0; i < POSTS.length; i++) if (POSTS[i].id === id) return POSTS[i];
+      return null;
+    }
+    function postFromPath(path) {
+      var m = /^\/posts\/([^\/?#]+)\/?$/.exec(path || "");
+      if (!m) return null;
+      try { return findPost(decodeURIComponent(m[1])); } catch (e) { return null; }
+    }
+    function navigate(path) {
+      if (location.pathname + location.search + location.hash !== path) history.pushState(null, "", path);
+      route(true);
+    }
+    function goList() { navigate("/"); }
+    /* 옛 해시 주소(#/post/<id>, #/)를 실제 주소로 교체. 처리했으면 true */
+    function fixLegacyHash() {
+      var h = location.hash;
+      if (h !== "#/" && !/^#\/post\//.test(h)) return false;
+      var m = /^#\/post\/(.+)$/.exec(h), p = null;
+      if (m) { try { p = findPost(decodeURIComponent(m[1])); } catch (e) {} }
+      history.replaceState(null, "", p ? postPath(p) : "/");
+      return true;
+    }
+    /* 404.html이 sessionStorage에 남긴 원래 경로를 복원 */
+    function restoreRedirect() {
+      var saved = null;
+      try { saved = sessionStorage.getItem("rocketai.redirect"); sessionStorage.removeItem("rocketai.redirect"); } catch (e) {}
+      if (!saved) return;
+      var p = postFromPath(saved.split(/[?#]/)[0]);
+      if (p) history.replaceState(null, "", postPath(p));
+    }
+    var shownId = null;
+
     function route(scroll) {
-      var m = location.hash.match(/^#\/post\/(.+)$/);
-      if (m) {
-        var id = decodeURIComponent(m[1]), p = null;
-        POSTS.forEach(function (x) { if (x.id === id) p = x; });
-        if (p) {
-          renderDetail(p);
-          listView.hidden = true;
-          detailView.hidden = false;
-          document.body.setAttribute("data-view", "detail");
-          if (scroll !== false) window.scrollTo(0, 0);
-          document.title = L(p).title + " · " + UI[lang].siteTitle;
-          return;
-        }
+      var p = postFromPath(location.pathname);
+      if (p) {
+        shownId = p.id;
+        renderDetail(p);
+        listView.hidden = true;
+        detailView.hidden = false;
+        document.body.setAttribute("data-view", "detail");
+        if (scroll !== false) window.scrollTo(0, 0);
+        document.title = L(p).title + " · " + UI[lang].siteTitle;
+        return;
       }
+      shownId = null;
       var wasDetail = listView.hidden;
       detailView.hidden = true;
       listView.hidden = false;
@@ -2968,8 +3001,22 @@
       if (wasDetail && scroll !== false) window.scrollTo(0, listScrollY);
     }
 
-    window.addEventListener("hashchange", function () { route(true); });
-    $("backBtn").addEventListener("click", function () { location.hash = "#/"; });
+    window.addEventListener("popstate", function () {
+      var p = postFromPath(location.pathname);
+      if ((p ? p.id : null) === shownId) return; /* 같은 화면 안의 #앵커 이동 등은 무시 */
+      route(true);
+    });
+    window.addEventListener("hashchange", function () { if (fixLegacyHash()) route(true); });
+    /* 앱 안의 / 와 /posts/<id>/ 링크는 새로고침 없이 처리 (수정키·새 탭 클릭은 브라우저에 맡김) */
+    document.addEventListener("click", function (e) {
+      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+      var a = e.target.closest ? e.target.closest("a[href]") : null;
+      if (!a || (a.target && a.target !== "_self") || a.origin !== location.origin) return;
+      if (a.pathname === "/" && !a.hash) { e.preventDefault(); goList(); return; }
+      var p = postFromPath(a.pathname);
+      if (p && !a.hash) { e.preventDefault(); navigate(postPath(p)); }
+    });
+    $("backBtn").addEventListener("click", function () { goList(); });
     $("langKo").addEventListener("click", function () { setLang("ko"); });
     $("langEn").addEventListener("click", function () { setLang("en"); });
     $("themeAuto").addEventListener("click", function () { setTheme("auto"); });
@@ -2993,7 +3040,7 @@
         searchQuery = searchInput.value.trim();
         if (searchQuery) activeDate = null;
         renderList();
-        if (searchQuery && isDetail()) { listScrollY = 0; location.hash = "#/"; }
+        if (searchQuery && isDetail()) { listScrollY = 0; goList(); }
       }, 150);
     });
     searchInput.addEventListener("keydown", function (e) { if (e.key === "Escape" && searchInput.value) { e.preventDefault(); showAllDates(); } });
@@ -3011,6 +3058,7 @@
       if (t === "light" || t === "dark" || t === "auto") theme = t;
       if (l === "ko" || l === "en") lang = l;
     })();
+    if (!fixLegacyHash()) restoreRedirect();
     applyLang();
 </script>
 </body>
