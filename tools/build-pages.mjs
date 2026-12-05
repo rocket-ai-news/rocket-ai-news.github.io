@@ -1,5 +1,5 @@
 // Build static per-article pages (posts/<id>/index.html), sitemap.xml and robots.txt
-// from the POSTS array embedded in index.html. Pages read without JavaScript (only the share button needs it).
+// from the POSTS array in posts-data.js. Pages read without JavaScript (only the share button needs it).
 // Run from anywhere: node tools/build-pages.mjs
 import { writeFileSync, mkdirSync, rmSync, renameSync, existsSync } from "node:fs";
 import { join } from "node:path";
@@ -265,6 +265,7 @@ for (const p of POSTS) {
   if (seen.has(p.id)) throw new Error(`duplicate post id: ${p.id}`);
   seen.add(p.id);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(p.date || "")) throw new Error(`bad date for ${p.id}: ${p.date}`);
+  if (p.time && !/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(p.time)) throw new Error(`bad time for ${p.id}: ${p.time}`);
   if (p.origin_time != null && !/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(p.origin_time)) throw new Error(`bad origin_time for ${p.id}: ${p.origin_time}`);
   catName(p);
   const d = p.ko;

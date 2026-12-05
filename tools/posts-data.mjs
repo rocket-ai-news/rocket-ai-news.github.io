@@ -1,5 +1,5 @@
 // Shared POSTS loader for tools/build-pages.mjs and tools/build-feed.mjs.
-// Reads the POSTS array literal from index.html and parses it as data only (nothing is executed).
+// Reads the POSTS array literal from posts-data.js and parses it as data only (nothing is executed).
 import { readFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -20,7 +20,7 @@ export function catName(p) {
 }
 
 export function loadPosts() {
-  const html = readFileSync(join(root, "index.html"), "utf8");
+  const html = readFileSync(join(root, "posts-data.js"), "utf8");
   // Extract the POSTS array literal, respecting string/template-literal state.
   const startMarker = "var POSTS = ";
   const start = html.indexOf(startMarker);

@@ -1,4 +1,4 @@
-// Build feed.xml (RSS 2.0) from the POSTS array embedded in index.html.
+// Build feed.xml (RSS 2.0) from the POSTS array in posts-data.js.
 // Run from the repo root: node tools/build-feed.mjs
 import { writeFileSync } from "node:fs";
 import { join } from "node:path";
