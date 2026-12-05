@@ -163,6 +163,14 @@ function dateLine(p) {
   return `${y}년 ${m}월 ${d}일 (${wd})` + (p.time ? ` ${p.time} KST` : "");
 }
 
+// Optional origin_time 'YYYY-MM-DD HH:mm' (KST): same text as originTag in index.html.
+function originTag(p) {
+  if (!p.origin_time) return "";
+  const [ds, t] = p.origin_time.split(" ");
+  const [, m, d] = ds.split("-").map(Number);
+  return `<time class="post-origin" datetime="${ds}T${t}+09:00">원문 발행 ${m}월 ${d}일 ${t}</time>`;
+}
+
 const CSS = `
 :root{--bg:#fbfbf9;--ink:#15171a;--ink-2:#464a51;--muted:#6f747c;--faint:#b4b8be;--line:#e4e3df;--line-strong:#15171a;--accent:#b3261e;--font:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Segoe UI","Malgun Gothic",sans-serif}
 @media (prefers-color-scheme:dark){:root{--bg:#121315;--ink:#ecebe8;--ink-2:#b8bbc0;--muted:#8f949b;--faint:#565a60;--line:#2a2c30;--line-strong:#ecebe8;--accent:#ff8b7e}}
@@ -236,7 +244,7 @@ ${CSS}
   <div class="wrap">
     <header class="top"><a href="../../">Rocket AI 뉴스 🚀</a></header>
     <article>
-      <div class="post-head"><span class="cat-label${isBreaking ? " breaking" : ""}">${escHtml(cat)}</span><span>${escHtml(d.source)}</span></div>
+      <div class="post-head"><span class="cat-label${isBreaking ? " breaking" : ""}">${escHtml(cat)}</span><span>${escHtml(d.source)}</span>${originTag(p)}</div>
       <h1>${escHtml(d.title)}</h1>
       <p class="meta"><time datetime="${escHtml(p.date)}${p.time ? "T" + escHtml(p.time) + "+09:00" : ""}">${escHtml(dateLine(p))}</time></p>
       <p class="summary">${escHtml(d.summary)}</p>
@@ -261,6 +269,7 @@ for (const p of POSTS) {
   if (!/^[a-z0-9][a-z0-9-]*$/i.test(p.id || "")) throw new Error(`unsafe post id: ${p.id}`);
   if (seen.has(p.id)) throw new Error(`duplicate post id: ${p.id}`);
   if (!/^\d{4}-\d{2}-\d{2}$/.test(p.date || "")) throw new Error(`bad date for ${p.id}: ${p.date}`);
+  if (p.origin_time != null && !/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(p.origin_time)) throw new Error(`bad origin_time for ${p.id}: ${p.origin_time}`);
   if (!p.ko) throw new Error(`missing ko content: ${p.id}`);
   seen.add(p.id);
 }

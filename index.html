@@ -313,7 +313,7 @@
       .cat-label { font-size: 12px; font-weight: 700; letter-spacing: 0.01em; color: var(--ink); white-space: nowrap; }
       :lang(en) .cat-label { text-transform: uppercase; font-size: 11px; letter-spacing: 0.06em; }
       .cat-label.breaking { color: var(--accent); }
-      .post-source, .ko-only { font-size: 12.5px; color: var(--muted); }
+      .post-source, .post-origin, .ko-only { font-size: 12.5px; color: var(--muted); }
       .post-date { font-size: 12.5px; color: var(--ink-2); font-weight: 600; white-space: nowrap; font-variant-numeric: tabular-nums; }
       .post-title { display: block; font-size: 19px; font-weight: 700; letter-spacing: -0.025em; line-height: 1.42; margin: 0; text-wrap: pretty; }
       :lang(en) .post-title { letter-spacing: -0.012em; line-height: 1.36; }
@@ -591,6 +591,7 @@
         weekdaysShort: ["일", "월", "화", "수", "목", "금", "토"],
         dateLine: function (ds, t) { var p = parseD(ds); return p.y + "년 " + p.m + "월 " + p.d + "일 " + (t ? t + " KST" : "· 시각 미기록"); },
         detailLabel: function (t) { return t + " 상세 보기"; },
+        originTime: function (ds, t) { var p = parseD(ds); return "원문 발행 " + p.m + "월 " + p.d + "일 " + t; },
         noTime: "시각 미기록", allDates: "전체 날짜", allDatesBtn: "전체 날짜 보기",
         search: "검색", searchPh: "헤드라인·본문 검색 (전체 날짜)", clear: "지우기",
         searchTitle: function (q) { return "‘" + q + "’ 검색 결과"; },
@@ -616,6 +617,7 @@
         weekdaysShort: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
         dateLine: function (ds, t) { var p = parseD(ds); return MONTHS_EN[p.m - 1] + " " + p.d + ", " + p.y + " · " + (t ? t + " KST" : "time not recorded"); },
         detailLabel: function (t) { return "Read: " + t; },
+        originTime: function (ds, t) { var p = parseD(ds); return "Originally published " + MONTHS_EN_SHORT[p.m - 1] + " " + p.d + ", " + t; },
         noTime: "Time n/a", allDates: "All dates", allDatesBtn: "View all dates",
         search: "Search", searchPh: "Search headlines and text (all dates)", clear: "Clear",
         searchTitle: function (q) { return "Results for “" + q + "”"; },
@@ -2735,12 +2737,19 @@
       emptyMsg.hidden = shownCount > 0;
     }
 
+    /* origin_time: 선택 필드, 'YYYY-MM-DD HH:mm' (KST 원문 발행 시각). 형식이 맞을 때만 표시한다. */
+    function originTag(p) {
+      var m = /^(\d{4}-\d{2}-\d{2}) (\d{2}:\d{2})$/.exec(p.origin_time || "");
+      if (!m) return "";
+      return '<time class="post-origin" datetime="' + m[1] + "T" + m[2] + '+09:00">' + esc(UI[lang].originTime(m[1], m[2])) + "</time>";
+    }
+
     function renderDetail(p) {
       var ui = UI[lang];
       var d = L(p);
       var html = "";
       html += '<div class="detail-head"><div class="post-head">' + badge(p.cat) +
-        '<span class="post-source">' + esc(d.source) + "</span>" + koOnlyTag(p) + "</div>" +
+        '<span class="post-source">' + esc(d.source) + "</span>" + originTag(p) + koOnlyTag(p) + "</div>" +
         "<h2>" + esc(d.title) + "</h2>" +
         '<p class="detail-meta">' + esc(ui.dateLine(postDate(p), p.time)) + "</p></div>";
 
