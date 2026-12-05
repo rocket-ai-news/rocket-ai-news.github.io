@@ -812,12 +812,12 @@ SMIC 증설은 제한받고 TSMC도 중국 설계사 첨단 주문을 중단했�
       }
       return out;
     }
-    /* 첫 블록 본문의 첫 줄이 '[속보] ' + 제목 또는 제목 자체면 그 줄만 지운다. 정규화한 요약이 제목과 같으면 요약 문단을 그리지 않는다. */
+    /* 첫 블록 본문의 첫 줄이 '[속보] '(영어는 '[Breaking] ') + 제목 또는 제목 자체면 그 줄만 지운다. 정규화한 요약이 제목과 같으면 요약 문단을 그리지 않는다. */
     function dropTitleLine(text, title) {
       var nl = text.indexOf("\n");
       var first = (nl < 0 ? text : text.slice(0, nl)).trim();
       var t = String(title || "").trim();
-      if (first === t || first === "[속보] " + t) return (nl < 0 ? "" : text.slice(nl + 1)).trim();
+      if (first === t || first === "[속보] " + t || first === "[Breaking] " + t) return (nl < 0 ? "" : text.slice(nl + 1)).trim();
       return text;
     }
     function summaryIsTitle(d) {
