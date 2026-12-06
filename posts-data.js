@@ -1,5 +1,43 @@
     var POSTS = [
     {
+      id: "aisi-zero-energy-1206", cat: "justin", time: "12:03", date: "2026-12-06",
+      ko: {
+        title: `GPT-6.2, 영국 최난도 사이버 레인지 12번 전부 뚫었다`,
+        summary: `영국 AISI가 5개월 들여 만든 최난도 사이버 레인지 제로 에너지를 GPT-6.2 아스트라가 12번 시도해 12번 전부 뚫었다. 가장 빠른 돌파는 5시간 18분, 모델 비용 약 50달러였다. 바이브 코딩 스타트업 로켓닷뉴는 12월 31일 문을 닫는다. 케임브리지 RADAR는 실제 검진 3,999명 중 확인된 신장암 13건을 전부 찾아냈다. 캘리포니아는 내년부터 챗봇 상대에게 인간 상담원을 요구할 권리를 준다.`,
+        source: `AISI·TechCrunch·Nature·AI Weekly`,
+        blocks: [
+          { label: `대표글`, text: `영국 정부가 5개월 공들여 만든 최난도 해킹 시험장, GPT-6.2가 첫 사용에 12번 전부 뚫었다\n\n📌 방금 들어온 소식\n• GPT-6.2, 영국 최난도 사이버 레인지 12번 전부 돌파\n• 바이브 코딩 로켓닷뉴, 12월 31일 문 닫는다\n• 케임브리지 AI, 신장암 13건 전부 찾아냈다\n• 캘리포니아, 챗봇 상대에 인간 상담원 요구권\n\n출처: AISI·TechCrunch 외\n\n가장 빠른 돌파는 5시간 18분, 비용은 50달러였다\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `영국 AISI가 5개월 들여 만든 최난도 사이버 레인지, 제로 에너지다\n심어둔 취약 경로는 없는 가상 기업의 보안 네트워크다\nGPT-6.2 아스트라는 12번 시도해 12번 전부 뚫었다\n\n가장 빠른 돌파는 5시간 18분, 모델 비용은 약 50달러였다\nGPT-6 아스트라도 11번 전부 성공했고 GPT-5.6 솔은 12번 전부 실패했다\n다만 안전장치를 끈 테스트였고, 설정 오류로 출발부터 내부 접근이 넓었다는 한계가 있다` },
+          { label: `상세 댓글 2`, text: `로켓닷뉴는 11월 28일 이용자에게 12월 31일 종료를 알렸다\n오늘부터 크레딧으로 앱 만드는 기능이 멈추고, 12월 31일이면 계정과 호스팅 사이트가 전부 사라진다\n4000만~5000만 달러 투자 유치가 무산된 게 직접 원인이다\n\n케임브리지 RADAR는 실제 검진 3,999명 중 확인된 신장암 13건을 전부 찾아냈다\n특이도 93.4%, 정확도 지표 AUC 0.983이다\n비용 44%, 방사선 29% 절감은 시뮬레이션 추정치다\n\n캘리포니아는 내년부터 챗봇 상대에게 인간 상담원을 요구할 권리를 준다\n연 매출 5억 달러 이상 기업이 대상이고, 15분 안에 연결하거나 1영업일 안에 예약해야 한다\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date\nhttps://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/\nhttps://www.nature.com/articles/s44360-026-00223-w` }
+        ],
+        sources: [
+          { label: `AISI`, url: `https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date` },
+          { label: `TechCrunch`, url: `https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/` },
+          { label: `Nature Health`, url: `https://www.nature.com/articles/s44360-026-00223-w` },
+          { label: `AI Weekly`, url: `https://aiweekly.co/alerts/california-ab-1609-gives-customers-a-right-to-a-human-agent` }
+        ]
+      },
+      en: {
+        title: `GPT-6.2 cracks the UK's hardest cyber range 12 times out of 12`,
+        summary: `GPT-6.2 Astra solved AISI's hardest cyber range Zero Energy in all 12 runs; the fastest solve took 5 hours 18 minutes and cost about $50. Vibe-coding startup Rocket.new shuts down on Dec 31. Cambridge's RADAR found all 13 confirmed kidney cancers in a real screening trial of 3,999 people. From Jan 1, Californians can demand a human agent instead of a chatbot.`,
+        source: `AISI · TechCrunch · Nature · AI Weekly`,
+        blocks: [
+          { label: `Main post`, text: `The UK's hardest cyber range took 5 months to build. GPT-6.2 cracked it 12 times out of 12\n\n📌 Just in\n• GPT-6.2 cracks AISI's hardest cyber range 12/12\n• Vibe-coding startup Rocket.new shuts down Dec 31\n• Cambridge AI spots all 13 kidney cancers in trial\n• California grants a right to a human agent\n\nSource: AISI, TechCrunch and others\n\nFastest breach took 5h 18m and cost about $50\nFull breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `AISI spent 5 months building Zero Energy, its hardest cyber range\nIt mimics a fictional company doing sensitive research, with no planted attack path\nGPT-6.2 Astra solved it in all 12 runs\n\nThe fastest solve took 5 hours 18 minutes and cost about $50 in model usage\nGPT-6 Astra solved all 11 completed runs, while GPT-5.6 Sol solved none\nThe test ran with cyber safeguards off, and a misconfiguration gave the models wider starting access` },
+          { label: `Detail 2a`, text: `Rocket.new told users on Nov 28 it will shut down on Dec 31\nBuilding with credits stopped today, and accounts and hosted sites go dark on Dec 31\nA planned $40-50M round fell through after due diligence flagged its revenue figures\n\nCambridge's RADAR found all 13 confirmed kidney cancers in a real screening trial of 3,999 people\nSpecificity was 93.4% and AUC was 0.983\nThe 44% cost and 29% radiation cuts are simulation estimates, not measured results` },
+          { label: `Detail 2b`, text: `From Jan 1, Californians can demand a human agent instead of a chatbot\nLarge firms must connect one within 15 minutes or book an appointment within one business day\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date\nhttps://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/\nhttps://www.nature.com/articles/s44360-026-00223-w` }
+        ],
+        sources: [
+          { label: `AISI`, url: `https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date` },
+          { label: `TechCrunch`, url: `https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/` },
+          { label: `Nature Health`, url: `https://www.nature.com/articles/s44360-026-00223-w` },
+          { label: `AI Weekly`, url: `https://aiweekly.co/alerts/california-ab-1609-gives-customers-a-right-to-a-human-agent` }
+        ]
+      }
+    },
+    {
       id: "deepdive-crypto-flaws-1206", cat: "deep", time: "10:04", date: "2026-12-06",
       ko: {
         title: `인터넷 자물쇠, 원래부터 금이 가 있었다`,

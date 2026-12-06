@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 06 Dec 2026 01:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 03:03:00 GMT</lastBuildDate>
+    <item>
+      <title>GPT-6.2, 영국 최난도 사이버 레인지 12번 전부 뚫었다</title>
+      <link>https://rocket-ai-news.github.io/posts/aisi-zero-energy-1206/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/aisi-zero-energy-1206/</guid>
+      <pubDate>Sun, 06 Dec 2026 03:03:00 GMT</pubDate>
+      <category>속보</category>
+      <description>영국 AISI가 5개월 들여 만든 최난도 사이버 레인지 제로 에너지를 GPT-6.2 아스트라가 12번 시도해 12번 전부 뚫었다. 가장 빠른 돌파는 5시간 18분, 모델 비용 약 50달러였다. 바이브 코딩 스타트업 로켓닷뉴는 12월 31일 문을 닫는다. 케임브리지 RADAR는 실제 검진 3,999명 중 확인된 신장암 13건을 전부 찾아냈다. 캘리포니아는 내년부터 챗봇 상대에게 인간 상담원을 요구할 권리를 준다.</description>
+      <content:encoded><![CDATA[<p>영국 AISI가 5개월 들여 만든 최난도 사이버 레인지 제로 에너지를 GPT-6.2 아스트라가 12번 시도해 12번 전부 뚫었다. 가장 빠른 돌파는 5시간 18분, 모델 비용 약 50달러였다. 바이브 코딩 스타트업 로켓닷뉴는 12월 31일 문을 닫는다. 케임브리지 RADAR는 실제 검진 3,999명 중 확인된 신장암 13건을 전부 찾아냈다. 캘리포니아는 내년부터 챗봇 상대에게 인간 상담원을 요구할 권리를 준다.</p>
+<p><a href="https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date">AISI</a> · <a href="https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/">TechCrunch</a> · <a href="https://www.nature.com/articles/s44360-026-00223-w">Nature Health</a> · <a href="https://aiweekly.co/alerts/california-ab-1609-gives-customers-a-right-to-a-human-agent">AI Weekly</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>인터넷 자물쇠, 원래부터 금이 가 있었다</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-crypto-flaws-1206/</link>
