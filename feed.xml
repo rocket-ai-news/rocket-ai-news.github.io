@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 06 Dec 2026 11:06:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 14:21:00 GMT</lastBuildDate>
+    <item>
+      <title>법원이 죽은 줄 알았던 오픈AI 저작권 소송을 살렸다</title>
+      <link>https://rocket-ai-news.github.io/posts/rawstory-openai-1206/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/rawstory-openai-1206/</guid>
+      <pubDate>Sun, 06 Dec 2026 14:21:00 GMT</pubDate>
+      <category>속보</category>
+      <description>미 연방 제2순회항소법원이 로스토리와 얼터넷의 오픈AI 저작권 소송을 2대 1 판결로 부활시켰다. 2024년 2월 제기된 소송은 오픈AI가 챗GPT 학습용으로 기사를 가져가며 제목·저자·저작권 표시를 지웠다는 DMCA 1202조 위반 주장으로, 1심은 소 제기 자격이 없다며 각하했으나 항소심은 텍스트 추출 과정의 무단 복제만으로 원고 적격이 된다고 판단했다. 위법 여부에 대한 실체 판단은 아직 없다.</description>
+      <content:encoded><![CDATA[<p>미 연방 제2순회항소법원이 로스토리와 얼터넷의 오픈AI 저작권 소송을 2대 1 판결로 부활시켰다. 2024년 2월 제기된 소송은 오픈AI가 챗GPT 학습용으로 기사를 가져가며 제목·저자·저작권 표시를 지웠다는 DMCA 1202조 위반 주장으로, 1심은 소 제기 자격이 없다며 각하했으나 항소심은 텍스트 추출 과정의 무단 복제만으로 원고 적격이 된다고 판단했다. 위법 여부에 대한 실체 판단은 아직 없다.</p>
+<p><a href="https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/">TheWrap</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>집 앞 차고 카메라 영상, AI 학습용으로 넘어갑니다</title>
       <link>https://rocket-ai-news.github.io/posts/myq-terms-1206/</link>

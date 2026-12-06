@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "rawstory-openai-1206", cat: "justin", time: "23:21", date: "2026-12-06",
+      ko: {
+        title: `법원이 죽은 줄 알았던 오픈AI 저작권 소송을 살렸다`,
+        summary: `미 연방 제2순회항소법원이 로스토리와 얼터넷의 오픈AI 저작권 소송을 2대 1 판결로 부활시켰다. 2024년 2월 제기된 소송은 오픈AI가 챗GPT 학습용으로 기사를 가져가며 제목·저자·저작권 표시를 지웠다는 DMCA 1202조 위반 주장으로, 1심은 소 제기 자격이 없다며 각하했으나 항소심은 텍스트 추출 과정의 무단 복제만으로 원고 적격이 된다고 판단했다. 위법 여부에 대한 실체 판단은 아직 없다.`,
+        source: `TheWrap`,
+        blocks: [
+          { label: `대표글`, text: `법원이 죽은 줄 알았던 오픈AI 저작권 소송을 살렸다\n\n미 연방 항소법원이 로스토리와 얼터넷의\n오픈AI 저작권 소송을 2대 1 판결로 부활시켰다\n1심이 각하했던 소를 다시 심리하라고 돌려보냈다\n\n출처: TheWrap\n\n기사에서 저작권 표시를 지우고 학습했다는 혐의\n그 판결이 왜 중요한지 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `2024년 2월, 로스토리와 얼터넷은 오픈AI를 고소했다\n챗GPT 학습용으로 기사를 가져가면서\n제목과 저자 이름, 저작권 표시를 지웠다는 주장이다\n근거는 디지털저작권법(DMCA) 1202조\n저작권관리정보(CMI) 제거 금지 조항이다\n2024년 11월 1심은 원고에게 소 제기 자격이 없다며\n소를 각하했고 수정 소장 제출도 막았다\n이번 항소심은 그 판단을 뒤집었다` },
+          { label: `상세 댓글 2`, text: `항소심 다수 의견은 이렇게 봤다\n텍스트를 추출하는 과정의 무단 복제만으로도\n원고에게 소송할 자격이 된다는 것이다\n공개 유포가 없었어도 침해는 성립할 수 있다\n단, 오픈AI가 실제로 법을 어겼는지는\n아직 판단하지 않았다\n사건은 1심으로 돌아가 수정 소장부터 다시 다룬다\n오픈AI는 전원합의체 재심리를 신청할 수 있다\n비슷한 AI 학습 소송을 준비하는 출판사들에겐\n문을 열어준 판결이다\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/` }
+        ],
+        sources: [
+          { label: `TheWrap`, url: `https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/` }
+        ]
+      },
+      en: {
+        title: `A court just revived the OpenAI copyright suit everyone thought was dead`,
+        summary: `A US appeals court voted 2-1 to bring back Raw Story and AlterNet's lawsuit against OpenAI. Filed in February 2024, the DMCA Section 1202 claim says OpenAI stripped titles, author bylines and copyright notices from news articles before training ChatGPT. The trial court dismissed it for lack of standing, but the appeals court held that unauthorized copying during text extraction alone gives the publishers standing to sue. The court did not decide whether OpenAI actually broke the law.`,
+        source: `TheWrap`,
+        blocks: [
+          { label: `Main post`, text: `A court just revived the OpenAI copyright suit everyone thought was dead\n\nA US appeals court voted 2-1 to bring back\nRaw Story and AlterNet's lawsuit against OpenAI\nThe trial court had thrown the case out\nand now must hear it again\n\nSource: TheWrap\n\nOpenAI is accused of stripping copyright notices\nfrom news articles before training ChatGPT\nWhy the ruling matters, in the replies 👇` },
+          { label: `Detail 1`, text: `Raw Story and AlterNet sued OpenAI in February 2024\nThey say OpenAI stripped titles, author bylines\nand copyright notices from their articles\nbefore feeding them into ChatGPT's training\nThe claim rests on DMCA Section 1202\nwhich bans removing copyright management information\nIn November 2024 the trial court dismissed the case\nsaying the publishers had no standing to sue\nand refused to let them amend the complaint\nThe appeals court has now reversed that call` },
+          { label: `Detail 2`, text: `The majority said unauthorized copying\nduring text extraction alone gives the publishers\nstanding to sue, even without public dissemination\nBut the court did not decide whether OpenAI\nactually broke the law\nThe case goes back to the trial court\nto allow an amended complaint\nOpenAI can still seek a rehearing en banc\nFor publishers weighing similar AI training suits\nthe door is open again\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/` }
+        ],
+        sources: [
+          { label: `TheWrap`, url: `https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/` }
+        ]
+      }
+    },
+    {
       id: "myq-terms-1206", cat: "justin", time: "20:06", date: "2026-12-06",
       ko: {
         title: `집 앞 차고 카메라 영상, AI 학습용으로 넘어갑니다`,
