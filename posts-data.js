@@ -1,5 +1,56 @@
     var POSTS = [
     {
+      id: "korea-kt-ax-1206", cat: "korea", time: "16:17", date: "2026-12-06",
+      ko: {
+        title: `KT, 임원 25% 줄이고 AX에 올인한다`,
+        summary: `KT가 2027년 조직개편에서 경영 임원과 상무보를 약 25% 줄이고 AX사업본부를 플랫폼·솔루션 본부로 나눠 재편했다. 네이버클라우드는 브룩필드·엔비디아와 90억달러 AI 팩토리 계약을 맺고 글로벌 AI 인프라 시장에 도전한다. TTA는 AI 생성 음성 워터마킹 성능 평가 지침 등 표준 285건을 채택했고, 경기도는 31개 시·군과 글로벌 AI 허브 유치에 나섰다.`,
+        source: `AI타임스·블로터·디지털데일리·전자신문`,
+        items: [
+          { head: `KT, 임원 25% 축소하고 AX 조직 대수술`, text: `2027년 조직개편에서 경영 임원과 상무보를 약 25% 줄이고 신규 상무보 승진은 시행하지 않음, AX사업본부를 플랫폼·솔루션 본부로 나눠 재편, 토큰팩토리 등 AX 플랫폼 개발 기능을 AX사업부문으로 모음, B2B AX컨설팅본부와 B2C AX디지털혁신본부 신설, AX사업부문장에 김원태 부사장 선임. (AI타임스)` },
+          { head: `네이버클라우드, 글로벌 AI 인프라 도전`, text: `지난해 별도 매출 1조5545억원 중 계열사 비중 76.4%, 비계열사 매출 3671억원에 그침, 네이버가 브룩필드·엔비디아와 90억달러, 약 12조원 규모 AI 팩토리 계약 체결, 네이버클라우드가 운영 주도, 미국 AI 추론 기업과 20MW 공급계약으로 4~5년간 2조원 매출 기대, 각 세종 데이터센터 내년 상반기 55MW 가동, 2028년 200MW까지 확대. (블로터)` },
+          { head: `TTA, AI 가짜 목소리 판별 표준 마련`, text: `4일 제110차 정보통신표준총회에서 정보통신단체표준 285건 채택, AI 생성 오디오 워터마킹 기술의 성능 평가 지침이 핵심, 음질 저하와 소음이 섞여도 워터마크를 찾아낼 수 있는지 같은 기준으로 검증, 통신사 보이스피싱 탐지 서비스에 적용 가능. (디지털데일리)` },
+          { head: `경기도, 글로벌 AI 허브 유치 총력`, text: `31개 시·군과 함께 글로벌 AI 허브 유치에 나서 4일 경기바이오센터에서 합동 전략회의 개최, 글로벌 AI 허브는 정부가 유엔 산하 국제기구 등과 함께 추진하는 AI 국제협력 거점, 입지는 정부 공모로 선정, 판교 AI 기업 집적과 용인·화성·평택 반도체 기반을 강점으로 내세움. (전자신문)` }
+        ],
+        blocks: [
+          { label: `대표글`, text: `KT, 임원 25% 줄이고 AX에 올인한다\n\n📌 오늘의 국내 AI 소식\n• KT, 임원 25% 축소하고 AX 조직 대수술\n• 네이버클라우드, 글로벌 AI 인프라 도전\n• TTA, AI 가짜 목소리 판별 표준 마련\n• 경기도, 글로벌 AI 허브 유치 총력\n\n출처: AI타임스·블로터·디지털데일리·전자신문\n\n국내 AI 판이 빠르게 움직이고 있어요\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1 · KT`, text: `KT는 2027년 조직개편과 임원인사를 단행했어요.\n경영 임원과 상무보 규모를 전년보다 약 25% 줄였어요.\n신규 상무보 승진은 없고, 검증된 상무보의 임원 승진을 늘렸어요.\nAX사업부문장에는 김원태 부사장, 커스터머부문장에는 민혜병 부사장이 선임됐어요.\nAX사업본부는 AX플랫폼사업본부와 AX솔루션사업본부로 나눠 재편했어요.\n토큰팩토리 등 AX 플랫폼 개발 기능을 AX사업부문으로 모았어요.\nB2B에는 AX컨설팅본부를, B2C에는 AX디지털혁신본부를 새로 만들었어요.\n박윤영 대표는 AX를 실질적인 성장으로 연결하겠다고 밝혔어요.` },
+          { label: `상세 댓글 2 · 네이버클라우드`, text: `네이버클라우드는 그룹 밖으로 나가 글로벌 AI 인프라 시장에 도전해요.\n지난해 별도 매출 1조5545억원 중 계열사 비중이 76.4%였어요.\n비계열사 매출은 3671억원, 23.6%에 그쳤어요.\n네이버는 브룩필드·엔비디아와 90억달러, 약 12조원 규모 AI 팩토리 계약을 맺었어요.\n네이버클라우드가 AI 팩토리 운영을 주도해요.\n미국 AI 추론 기업과 20MW 공급계약을 맺었고, 4~5년간 2조원 매출을 기대해요.\n각 세종 데이터센터는 내년 상반기 55MW 가동, 2028년 200MW까지 늘려요.` },
+          { label: `상세 댓글 3 · TTA + 경기도`, text: `TTA는 AI로 만든 가짜 목소리를 판별하는 기술 표준을 마련했어요.\n4일 제110차 정보통신표준총회에서 정보통신단체표준 285건을 채택했어요.\nAI 생성 오디오 워터마킹 기술의 성능 평가 지침이 핵심이에요.\n음질이 떨어지거나 소음이 섞여도 워터마크를 찾아낼 수 있는지 같은 기준으로 검증해요.\n통신사의 보이스피싱 탐지 서비스에 바로 쓸 수 있는 기준이에요.\n\n경기도는 31개 시·군과 함께 글로벌 AI 허브 유치에 나섰어요.\n4일 경기바이오센터에서 도-시군 합동 전략회의를 열었어요.\n글로벌 AI 허브는 정부가 유엔 산하 국제기구 등과 함께 추진하는 AI 국제협력 거점이에요.\n입지는 정부 공모로 정해져요.\n경기도는 판교 AI 기업 집적과 용인·화성·평택 반도체 기반을 강점으로 내세워요.\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.aitimes.com/news/articleView.html?idxno=218151` }
+        ],
+        sources: [
+          { label: `AI타임스 · KT 임원 25% 축소하고 AX 조직 대수술`, url: `https://www.aitimes.com/news/articleView.html?idxno=218151` },
+          { label: `블로터 · 네이버클라우드 글로벌 AI 인프라 도전`, url: `https://www.bloter.net/news/articleView.html?idxno=680459` },
+          { label: `디지털데일리 · TTA AI 가짜 목소리 판별 표준 마련`, url: `https://m.ddaily.co.kr/page/view/2026120413591443640` },
+          { label: `전자신문 · 경기도 글로벌 AI 허브 유치 총력`, url: `https://m.etnews.com/20261205000054` }
+        ]
+      },
+      en: {
+        title: `KT cuts executives 25% and goes all in on AX`,
+        summary: `KT's 2027 reorganization cuts executives and senior managers by about 25% and splits its AX business unit into platform and solutions divisions. Naver Cloud signed a $9 billion AI factory deal with Brookfield and Nvidia to take on the global AI infrastructure market. TTA adopted 285 standards including a performance evaluation guideline for AI-generated audio watermarking, and Gyeonggi Province joined all 31 of its cities and counties to bid for the Global AI Hub.`,
+        source: `AI Times · Bloter · Digital Daily · ET News`,
+        items: [
+          { head: `KT cuts executives 25% in major AX reorganization`, text: `The 2027 reorganization cuts executives and senior managers by about 25% with no new senior manager promotions. The AX business unit splits into platform and solutions divisions, AX platform development including Token Factory moves under the AX business division, and new AX consulting (B2B) and AX digital innovation (B2C) divisions are created. Kim Won-tae leads the AX business division. (AI Times)` },
+          { head: `Naver Cloud takes on global AI infrastructure`, text: `Affiliates made up 76.4% of last year's 1.5545 trillion won in standalone revenue, with non-affiliate revenue at just 367.1 billion won. Naver signed a $9 billion, roughly 12 trillion won, AI factory deal with Brookfield and Nvidia, with Naver Cloud leading operations. A 20MW deal with a US AI inference company is expected to bring 2 trillion won over 4 to 5 years, and the Gak Sejong data center starts 55MW next half and grows to 200MW by 2028. (Bloter)` },
+          { head: `TTA sets standard to spot AI fake voices`, text: `At its 110th standards general assembly on the 4th, TTA adopted 285 ICT group standards. The key one is a performance evaluation guideline for AI-generated audio watermarking, testing under one common standard whether a watermark can still be found when audio quality drops or noise is mixed in, for use in carriers' voice phishing detection services. (Digital Daily)` },
+          { head: `Gyeonggi bids for the Global AI Hub`, text: `Gyeonggi Province joined all 31 of its cities and counties to bid for the Global AI Hub and held a joint strategy meeting at the Gyeonggi Bio Center on the 4th. The hub is an AI international cooperation platform the government is pursuing with UN agencies and others, with its location chosen through a government competition. Gyeonggi is pitching its Pangyo AI cluster and the semiconductor base in Yongin, Hwaseong and Pyeongtaek. (ET News)` }
+        ],
+        blocks: [
+          { label: `Main post`, text: `KT cuts executives 25% and goes all in on AX\n\n📌 Today's Korea AI news\n• KT cuts executives 25% in major AX reorganization\n• Naver Cloud takes on global AI infrastructure\n• TTA sets standard to spot AI fake voices\n• Gyeonggi bids for the Global AI Hub\n\nSource: AI Times, Bloter, Digital Daily, ET News\n\nKorea's AI scene is moving fast\nFull breakdown in the replies 👇` },
+          { label: `Detail 1 · KT`, text: `KT carried out its 2027 reorganization and executive reshuffle.\nIt cut executives and senior managers by about 25% from last year.\nNo new senior managers were promoted, and proven ones were promoted to executive roles instead.\nKim Won-tae became head of the AX business division and Min Hye-byeong head of the customer division.\nThe AX business unit was split into an AX platform division and an AX solutions division.\nAX platform development work, including Token Factory, was gathered into the AX business division.\nA new AX consulting division was created for B2B, and an AX digital innovation division for B2C.\nCEO Park Yun-young said the company will turn AX into real growth.` },
+          { label: `Detail 2 · Naver Cloud`, text: `Naver Cloud is stepping outside the group to take on the global AI infrastructure market.\nLast year, affiliates made up 76.4% of its 1.5545 trillion won in standalone revenue.\nNon-affiliate revenue was 367.1 billion won, just 23.6%.\nNaver signed a $9 billion, roughly 12 trillion won, AI factory deal with Brookfield and Nvidia.\nNaver Cloud leads the operation of the AI factory.\nIt signed a 20MW supply deal with a US AI inference company and expects 2 trillion won in revenue over 4 to 5 years.\nIts Gak Sejong data center starts 55MW in the first half of next year and grows to 200MW by 2028.` },
+          { label: `Detail 3 · TTA + Gyeonggi`, text: `TTA set a technical standard for telling AI-generated fake voices apart.\nAt its 110th standards general assembly on the 4th, it adopted 285 ICT group standards.\nThe key one is a performance evaluation guideline for AI-generated audio watermarking.\nIt tests, under one common standard, whether a watermark can still be found when audio quality drops or noise is mixed in.\nIt is a standard telecom carriers can apply directly to voice phishing detection services.\n\nGyeonggi Province joined all 31 of its cities and counties to bid for the Global AI Hub.\nOn the 4th they held a joint strategy meeting at the Gyeonggi Bio Center.\nThe Global AI Hub is an AI international cooperation hub the government is pursuing with UN agencies and others.\nIts location will be chosen through a government competition.\nGyeonggi is pitching its Pangyo AI company cluster and the semiconductor base in Yongin, Hwaseong and Pyeongtaek.\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.aitimes.com/news/articleView.html?idxno=218151` }
+        ],
+        sources: [
+          { label: `AI Times · KT cuts executives 25% in major AX reorganization`, url: `https://www.aitimes.com/news/articleView.html?idxno=218151` },
+          { label: `Bloter · Naver Cloud takes on global AI infrastructure`, url: `https://www.bloter.net/news/articleView.html?idxno=680459` },
+          { label: `Digital Daily · TTA sets standard to spot AI fake voices`, url: `https://m.ddaily.co.kr/page/view/2026120413591443640` },
+          { label: `ET News · Gyeonggi bids for the Global AI Hub`, url: `https://m.etnews.com/20261205000054` }
+        ]
+      }
+    },
+    {
       id: "ft-hackers-1206", cat: "justin", time: "13:21", date: "2026-12-06",
       ko: {
         title: `국가 해커 앞에선 최강 AI도 뚫린다`,
