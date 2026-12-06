@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 06 Dec 2026 19:09:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 22:23:00 GMT</lastBuildDate>
+    <item>
+      <title>NSA가 AI 모델 출시를 비밀 심사했다</title>
+      <link>https://rocket-ai-news.github.io/posts/nsa-vetting-1207/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/nsa-vetting-1207/</guid>
+      <pubDate>Sun, 06 Dec 2026 22:23:00 GMT</pubDate>
+      <category>속보</category>
+      <description>로이터와 악시오스 보도에 따르면 미국 국가안보국(NSA)은 미공개 프론티어 AI 모델을 비밀리에 심사해 여러 건의 출시를 이미 막았고, AI 기업의 암호 연구에 보안 허가제와 중대 발견 사전 보고를 검토 중이다. 구글·오픈AI·앤트로픽은 NSA 요청으로 암호 연구를 이미 중단했다. 앤트로픽은 10월부터 약 2개월째 연구가 멈췄고, 소식통은 중국 AI 모델과의 격차가 약 90일에 불과하다고 전했다.</description>
+      <content:encoded><![CDATA[<p>로이터와 악시오스 보도에 따르면 미국 국가안보국(NSA)은 미공개 프론티어 AI 모델을 비밀리에 심사해 여러 건의 출시를 이미 막았고, AI 기업의 암호 연구에 보안 허가제와 중대 발견 사전 보고를 검토 중이다. 구글·오픈AI·앤트로픽은 NSA 요청으로 암호 연구를 이미 중단했다. 앤트로픽은 10월부터 약 2개월째 연구가 멈췄고, 소식통은 중국 AI 모델과의 격차가 약 90일에 불과하다고 전했다.</p>
+<p><a href="https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/">Reuters · US NSA weighing restrictions on AI-powered cryptography work</a> · <a href="https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models">Axios · The NSA's secret scramble to slow down AI</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>클로드가 CTO의 코드 절도를 도왔다</title>
       <link>https://rocket-ai-news.github.io/posts/claude-float-theft-1207/</link>

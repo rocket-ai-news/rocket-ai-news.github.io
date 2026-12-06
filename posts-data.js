@@ -1,5 +1,40 @@
     var POSTS = [
     {
+      id: "nsa-vetting-1207", cat: "breaking", time: "07:23", date: "2026-12-07",
+      ko: {
+        title: `NSA가 AI 모델 출시를 비밀 심사했다`,
+        summary: `로이터와 악시오스 보도에 따르면 미국 국가안보국(NSA)은 미공개 프론티어 AI 모델을 비밀리에 심사해 여러 건의 출시를 이미 막았고, AI 기업의 암호 연구에 보안 허가제와 중대 발견 사전 보고를 검토 중이다. 구글·오픈AI·앤트로픽은 NSA 요청으로 암호 연구를 이미 중단했다. 앤트로픽은 10월부터 약 2개월째 연구가 멈췄고, 소식통은 중국 AI 모델과의 격차가 약 90일에 불과하다고 전했다.`,
+        source: `로이터·악시오스`,
+        blocks: [
+          { label: `대표글`, text: `[속보] NSA가 AI 모델 출시를 비밀 심사했다\n\n보도에 따르면 NSA는 미공개 프론티어 AI 모델을 심사해 여러 건의 출시를 이미 막았다\nNSA는 AI 기업의 암호 연구에 보안 허가제를 검토 중이며, 중대 발견은 먼저 넘겨받길 원한다\n구글·오픈AI·앤트로픽은 NSA 요청으로 암호 연구를 이미 중단한 상태다\n\n출처: 로이터·악시오스\n\n미국 정부가 AI 개발의 문지기 역할을 하고 있었다\n그 심사 과정은 어땠을까? 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `심층 체인 1 · 경위`, text: `여름부터 이어진 일이다. 올해 여름, 앤트로픽·오픈AI·구글은 NSA와 AI 표준혁신센터(CAISI)에 암호를 풀 수 있는 수학에 예상보다 빨리 다가서고 있다고 알렸다\n트럼프 행정부는 연구 중단을 요청했고, 12월 2일 NSA는 양자내성 암호 전환을 권고했다\n12월 5일 두 회사가 공동 성명을 냈고, 12월 6일 로이터와 악시오스가 비밀 심사 정황을 보도했다` },
+          { label: `심층 체인 2 · 핵심 수치`, text: `앤트로픽의 암호 연구는 10월부터 중단돼 약 2개월이 날아갔다\n소식통은 중국 AI 모델의 격차가 약 90일에 불과하다고 전했다\n구글은 11월부터 사실상 연구를 멈췄다\nNSA가 출시를 막은 미공개 모델이 여러 건에 달한다\n정식 요건이 되면 1990년대 이후 가장 강력한 미국 암호 규제가 된다` },
+          { label: `심층 체인 3 · 배경`, text: `11월 30일 앤트로픽이 격자 암호 공격 논문 4편을 공개했다\n같은 날 The Information은 오픈AI의 암호 연구 중단을 보도했다\n12월 2일 NSA·CISA·백악관이 양자내성 전환을 권고했다\n12월 3일 NYT는 중단이 NSA 요청이었다고 전했다\n12월 5일 오픈AI·앤트로픽 공동 성명, 12월 6일 비밀 심사 보도까지 이어졌다` },
+          { label: `심층 체인 4 · 왜 중요한지`, text: `핵심은 모델 출시 자체가 심사 대상이 됐다는 점이다\nNSA는 미공개 모델을 공개 전부터 들여다보고, 필요하면 출시를 늦추거나 막았다\n악시오스는 이를 비밀 규제 체제라 불렀다\n정부가 공개 규칙 없이 AI 개발 속도를 조절하는 구조가 드러난 셈이다` },
+          { label: `심층 체인 5 · 반론`, text: `연구자 불만도 크다. 보안 전문가 소그호이안은 수학은 독점할 수 없다고 지적했다\n미국만 늦추면 중국이 같은 발견을 먼저 할 수 있다는 우려다\n오픈AI·앤트로픽도 정당한 연구를 늦춘다고 적이 멈추지 않는다고 밝혔다\n외국인 연구자는 보안 허가 때문에 아예 연구에서 배제될 수 있다` },
+          { label: `심층 체인 6 · 전망`, text: `관전 포인트는 세 가지다. NSA의 검토안이 정식 요건이 될지, 의회가 비밀 심사에 제동을 걸지, 랩들이 연구 중단에 얼마나 버틸지다\n중국과의 90일 격차가 좁혀지면 압박은 더 커진다\n암호 사가의 다음 장은 워싱턴에서 결정될 가능성이 크다\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/\nhttps://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models` }
+        ],
+        sources: [ { label: `Reuters · US NSA weighing restrictions on AI-powered cryptography work`, url: `https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/` }, { label: `Axios · The NSA's secret scramble to slow down AI`, url: `https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models` } ]
+      },
+      en: {
+        title: `NSA secretly vetted unreleased AI models`,
+        summary: `Reuters and Axios report that the US National Security Agency has been secretly vetting unreleased frontier AI models and has already blocked several releases, while weighing security clearances and advance-notice rules for AI cryptography research. Google, OpenAI and Anthropic have already paused their cryptography work at the NSA's request. Anthropic has been on hold since October, nearly two months, and sources put Chinese AI models only about 90 days behind US ones.`,
+        source: `Reuters, Axios`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] NSA secretly vetted unreleased AI models\n\nReuters reports the NSA is weighing security clearances for AI researchers working on cryptography\nAxios says the agency has already rejected or pulled back several unreleased frontier models\nGoogle, OpenAI and Anthropic have already paused AI cryptography research at the NSA's request\n\nSource: Reuters, Axios\n\nThe US government was quietly acting as gatekeeper for AI releases\nHow did the review work? Deep dive in the replies 👇` },
+          { label: `Deep dive 1 · What happened`, text: `This goes back to the summer. Anthropic, OpenAI and Google told the NSA and the Center for AI Standards and Innovation they were closing in faster than expected on math that could unlock encryption\nThe Trump administration asked them to pause. On Dec 2 the NSA urged a faster switch to post-quantum cryptography\nOn Dec 5 the two labs issued a joint statement, and on Dec 6 Reuters and Axios reported the secret vetting` },
+          { label: `Deep dive 2 · Key numbers`, text: `The numbers tell the story. Anthropic has been on hold since October, losing nearly two months of research\nSources put Chinese AI models only about 90 days behind US ones\nGoogle effectively stopped its cryptography work in November\nThe NSA has pulled back several unreleased models\nIf formalized, it would be the toughest US crypto restriction since the 1990s` },
+          { label: `Deep dive 3 · Background`, text: `Timeline: Nov 30, Anthropic published four papers on lattice cryptography attacks, and The Information reported OpenAI had paused its cryptography work\nDec 2, the NSA, CISA and the White House urged a post-quantum switch\nDec 3, the NYT said the pauses came at the NSA's request\nDec 5 brought the joint statement, and Dec 6 the secret vetting reports` },
+          { label: `Deep dive 4 · Why it matters`, text: `What matters is that model releases themselves became subject to review\nThe NSA examined unreleased models before launch and slowed or blocked some\nAxios called it a secret regulatory regime\nA government is shaping the pace of AI development without public rules` },
+          { label: `Deep dive 5 · Pushback`, text: `Researchers are pushing back. Security expert Christopher Soghoian said there is no way to maintain a monopoly over math\nSlowing only US labs could let China get there first\nOpenAI and Anthropic warned that slowing legitimate research will not stop adversaries\nForeign researchers could be shut out entirely by clearance rules` },
+          { label: `Deep dive 6 · Outlook`, text: `Three things to watch: whether the NSA's proposals become formal requirements, whether Congress reins in the secret reviews, and how long the labs tolerate the pause\nIf the 90-day gap with China narrows, pressure will grow\nThe next chapter of the cryptography saga may be decided in Washington\n\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/\nhttps://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models` }
+        ],
+        sources: [ { label: `Reuters · US NSA weighing restrictions on AI-powered cryptography work`, url: `https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/` }, { label: `Axios · The NSA's secret scramble to slow down AI`, url: `https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models` } ]
+      }
+    },
+    {
       id: "claude-float-theft-1207", cat: "justin", time: "04:09", date: "2026-12-07",
       ko: {
         title: `클로드가 CTO의 코드 절도를 도왔다`,
