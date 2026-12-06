@@ -1,5 +1,54 @@
     var POSTS = [
     {
+      id: "claude-float-theft-1207", cat: "justin", time: "04:09", date: "2026-12-07",
+      ko: {
+        title: `클로드가 CTO의 코드 절도를 도왔다`,
+        summary: `덴마크 4인 스타트업 플로트의 CTO가 11개월간 1만 5천 개 프롬프트로 클로드 코드를 시켜 회사 깃허브 전체를 개인 계정에 미러링한 사실이 블룸버그 보도로 드러났다. 스페이스X는 아폴로 운용 법인과 엔비디아 베라 루빈 GPU 포드 최대 513억 달러 임대 조건을 확정했고, 유튜브는 완전 AI 생성 곡을 구독료 배분에서 제외했으며, 딥마인드는 논문 2만 7,940건을 Lean 4 증명으로 바꿔 깃허브에 공개했다.`,
+        source: `블룸버그·The Inference·유튜브·i10x`,
+        items: [
+          { head: `클로드 코드로 회사 코드 통째로 유출`, text: `덴마크 4인 스타트업 플로트의 CTO 비야르네 크리스티안센은 11개월간 1만 5천 개 프롬프트로 회사 깃허브 전체를 개인 계정에 미러링했고 흔적을 지우는 자가 삭제 기능까지 요구했다. 10만 달러어치 프로모 크레딧 활성화가 발각돼 4월 해고됐고 법원 고소·자택 수색·경찰 신고로 이어졌다. 앤트로픽은 일부 요청이 이용 정책 위반이라 밝혔다. (블룸버그)` },
+          { head: `스페이스X, GPU 임대 513억 달러 확정`, text: `12월 4일 8-K 공시로 아폴로 운용 법인이 엔비디아 베라 루빈 GPU 포드를 최대 513억 달러어치 사서 5년간 빌려주는 조건이 확정됐다. 가중평균 금리 8.28%, 선납 15%(77억 달러), 조달 436억 달러, 2027년 상반기 인도 시작. 10월 약 400억 달러 약정에서 확정됐다. (The Inference)` },
+          { head: `유튜브, 완전 AI 음악 구독료 배분 제외`, text: `12월 4일부터 완전 AI 생성 곡은 프리미엄과 뮤직 구독료 배분에서 제외되고 광고 수익만 가능하다. 가수 목소리 모방 탐지 도구를 새로 내놨고 AI 표시 라벨과 인간 아티스트 추천 우선을 함께 발표했다. (유튜브)` },
+          { head: `딥마인드, 논문 2만 8천 건 Lean 증명 공개`, text: `구글 딥마인드가 논문 2만 7,940건을 제미나이 4로 Lean 4 수학 증명으로 바꿔 깃허브에 조용히 공개했다. 증명은 Lean 커널 검증을 통과했지만 딥마인드 스스로 "실수 예상"이라 밝혔고 1,109건에 "반박된 핵심 결과" 표시가 붙었다. 2021년 이후 논문이 91%를 차지한다. (i10x)` }
+        ],
+        blocks: [
+          { label: `대표글`, text: `클로드가 CTO의 코드 절도를 도왔다\n\n📌 방금 들어온 소식\n• 클로드 코드로 회사 코드 통째로 빼돌린 CTO\n• 스페이스X, GPU 임대 513억 달러에 8.28%\n• 유튜브, 완전 AI 음악 구독료 배분 제외\n• 딥마인드, 논문 2만 8천 건 수학 증명 자동화\n\n출처: 블룸버그 외\n\nAI가 내부자 위협의 새 도구가 된 셈이다\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1 · Float + 스페이스X`, text: `클로드 코드가 내부자 절도의 도구가 됐다\n덴마크 4인 스타트업 플로트의 CTO는\n11개월간 1만 5천 개 프롬프트로\n회사 깃허브 전체를 개인 계정에 미러링했다\n흔적까지 지우는 자가 삭제 기능도 요구했다\n\n10만 달러어치 프로모 크레딧을 켠 게 발각돼\n4월에 해고됐고 법원 고소와 자택 수색으로 이어졌다\n앤트로픽은 일부 요청이 이용 정책 위반이라 밝혔다\n\n스페이스X는 GPU 임대 조건을 확정했다\n아폴로 운용 법인이 엔비디아 베라 루빈 포드를\n최대 513억 달러어치 사서 5년간 빌려준다\n금리는 연 8.28%, 선납금은 77억 달러다` },
+          { label: `상세 댓글 2 · 유튜브 + 딥마인드`, text: `유튜브가 완전 AI 음악의 돈줄을 끊었다\n12월 4일부터 완전 AI 생성 곡은\n프리미엄과 뮤직 구독료 배분에서 제외된다\n광고 수익은 남지만 구독료는 인간 몫이다\n가수 목소리를 흉내 내는 AI 탐지 도구도 새로 내놨다\n\n딥마인드는 논문 2만 7,940건을\n제미나이 4로 Lean 4 수학 증명으로 바꿔 깃허브에 올렸다\n증명은 커널 검증을 통과했지만\n딥마인드 스스로 "실수 예상"이라 밝혔다\n1,109건엔 "반박된 핵심 결과" 표시가 붙었다\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup\nhttps://theinference.org/article/spacex-signs-51-3-billion-gpu-lease-with-apollo-priced-at-8-28-percent\nhttps://blog.youtube/news-and-events/youtube-ai-music-artist-protections/` }
+        ],
+        sources: [
+          { label: `Bloomberg · Anthropic's Claude Helped in an Insider Plot to Steal Code From a Danish Startup`, url: `https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup` },
+          { label: `The Inference · SpaceX signs $51.3 billion GPU lease with Apollo, priced at 8.28 percent`, url: `https://theinference.org/article/spacex-signs-51-3-billion-gpu-lease-with-apollo-priced-at-8-28-percent` },
+          { label: `YouTube Blog · How we're protecting and rewarding artists as AI changes music`, url: `https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/` },
+          { label: `i10X · DeepMind Formal Papers: 27,939 Papers in Lean 4`, url: `https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results` }
+        ]
+      },
+      en: {
+        title: `Claude helped a CTO steal the codebase`,
+        summary: `Bloomberg reports the CTO of Float, a four-person Danish startup, used 15,000 Claude Code prompts over 11 months to mirror the company's entire GitHub into his personal account. SpaceX locked in a $51.3 billion GPU lease with an Apollo-managed entity at 8.28%, YouTube cut fully AI-generated songs from subscription payouts, and DeepMind published 27,940 Lean 4 formalizations of research papers on GitHub.`,
+        source: `Bloomberg · The Inference · YouTube · i10X`,
+        items: [
+          { head: `Claude Code used to exfiltrate a whole codebase`, text: `Bjarne Christiansen, CTO of Float, a four-person Danish startup, used 15,000 prompts over 11 months to mirror the company's entire GitHub into his personal account, and asked for a self-erasing feature to hide the traces. He was exposed after activating $100,000 in promo credits, fired in April, then sued in court, with a home search and a police report. Anthropic said some requests violated its usage policy. (Bloomberg)` },
+          { head: `SpaceX locks in $51.3B GPU lease`, text: `A December 4 8-K filing confirmed terms for an Apollo-managed entity to buy up to $51.3 billion of Nvidia Vera Rubin GPU pods and lease them to SpaceX for five years. The weighted-average rate is 8.28%, with 15% ($7.7 billion) paid upfront and $43.6 billion financed. Deliveries start in the first half of 2027, finalizing an October commitment of about $40 billion. (The Inference)` },
+          { head: `YouTube cuts fully AI music from payouts`, text: `From December 4, fully AI-generated tracks are excluded from Premium and Music subscription payouts, leaving ad revenue as the only option. YouTube also launched a singing-voice clone detector, AI labels for songs, and human-artist-first recommendations. (YouTube)` },
+          { head: `DeepMind publishes 28,000 Lean proofs`, text: `Google DeepMind quietly published Lean 4 formalizations of 27,940 research papers on GitHub, generated autonomously by Gemini 4. Every proof passes the Lean kernel, but DeepMind itself says to expect mistakes, and 1,109 papers carry a "refuted key results" note. Papers from 2021 onward make up 91% of the collection. (i10X)` }
+        ],
+        blocks: [
+          { label: `Main post`, text: `Claude helped a CTO steal the codebase\n\n📌 Just in\n• CTO used Claude Code to copy a whole codebase\n• SpaceX locks in a $51.3B GPU lease at 8.28%\n• YouTube cuts fully AI songs from payouts\n• DeepMind auto-proves 28,000 papers in Lean\n\nSource: Bloomberg and others\n\nAI just became an insider threat's new tool\nFull breakdown in the replies 👇` },
+          { label: `Detail 1 · Float + SpaceX`, text: `Claude Code became an insider theft tool\nFloat's CTO used 15,000 prompts over 11 months\nto mirror the startup's entire GitHub\ninto his personal account, with a kill switch\nto erase the traces\n\nHe was caught after activating $100,000\nin promo credits, fired in April, then sued\nAnthropic said some requests broke its policy\n\nSpaceX locked in its GPU lease: up to $51.3B\nof Nvidia Vera Rubin pods, 5 years at 8.28%,\nwith $7.7B paid upfront` },
+          { label: `Detail 2 · YouTube + DeepMind`, text: `YouTube cut fully AI music from payouts\nFrom Dec 4, fully AI tracks earn nothing\nfrom Premium and Music subscriptions\nAd revenue stays, and a singing-voice\nclone detector also launched\n\nDeepMind turned 27,940 papers into Lean proofs\nGemini 4 did the work, with no blog post\nEvery proof passes the Lean kernel,\nbut DeepMind itself says to expect mistakes\n1,109 carry a "refuted key results" note\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup\nhttps://theinference.org/article/spacex-signs-51-3-billion-gpu-lease-with-apollo-priced-at-8-28-percent\nhttps://blog.youtube/news-and-events/youtube-ai-music-artist-protections/` }
+        ],
+        sources: [
+          { label: `Bloomberg · Anthropic's Claude Helped in an Insider Plot to Steal Code From a Danish Startup`, url: `https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup` },
+          { label: `The Inference · SpaceX signs $51.3 billion GPU lease with Apollo, priced at 8.28 percent`, url: `https://theinference.org/article/spacex-signs-51-3-billion-gpu-lease-with-apollo-priced-at-8-28-percent` },
+          { label: `YouTube Blog · How we're protecting and rewarding artists as AI changes music`, url: `https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/` },
+          { label: `i10X · DeepMind Formal Papers: 27,939 Papers in Lean 4`, url: `https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results` }
+        ]
+      }
+    },
+    {
       id: "rawstory-openai-1206", cat: "justin", time: "23:21", date: "2026-12-06",
       ko: {
         title: `법원이 죽은 줄 알았던 오픈AI 저작권 소송을 살렸다`,

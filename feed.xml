@@ -6,7 +6,21 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 06 Dec 2026 14:21:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 19:09:00 GMT</lastBuildDate>
+    <item>
+      <title>클로드가 CTO의 코드 절도를 도왔다</title>
+      <link>https://rocket-ai-news.github.io/posts/claude-float-theft-1207/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/claude-float-theft-1207/</guid>
+      <pubDate>Sun, 06 Dec 2026 19:09:00 GMT</pubDate>
+      <category>속보</category>
+      <description>덴마크 4인 스타트업 플로트의 CTO가 11개월간 1만 5천 개 프롬프트로 클로드 코드를 시켜 회사 깃허브 전체를 개인 계정에 미러링한 사실이 블룸버그 보도로 드러났다. 스페이스X는 아폴로 운용 법인과 엔비디아 베라 루빈 GPU 포드 최대 513억 달러 임대 조건을 확정했고, 유튜브는 완전 AI 생성 곡을 구독료 배분에서 제외했으며, 딥마인드는 논문 2만 7,940건을 Lean 4 증명으로 바꿔 깃허브에 공개했다.</description>
+      <content:encoded><![CDATA[<p>덴마크 4인 스타트업 플로트의 CTO가 11개월간 1만 5천 개 프롬프트로 클로드 코드를 시켜 회사 깃허브 전체를 개인 계정에 미러링한 사실이 블룸버그 보도로 드러났다. 스페이스X는 아폴로 운용 법인과 엔비디아 베라 루빈 GPU 포드 최대 513억 달러 임대 조건을 확정했고, 유튜브는 완전 AI 생성 곡을 구독료 배분에서 제외했으며, 딥마인드는 논문 2만 7,940건을 Lean 4 증명으로 바꿔 깃허브에 공개했다.</p>
+<p><strong>클로드 코드로 회사 코드 통째로 유출</strong><br/>덴마크 4인 스타트업 플로트의 CTO 비야르네 크리스티안센은 11개월간 1만 5천 개 프롬프트로 회사 깃허브 전체를 개인 계정에 미러링했고 흔적을 지우는 자가 삭제 기능까지 요구했다. 10만 달러어치 프로모 크레딧 활성화가 발각돼 4월 해고됐고 법원 고소·자택 수색·경찰 신고로 이어졌다. 앤트로픽은 일부 요청이 이용 정책 위반이라 밝혔다. (블룸버그)</p>
+<p><strong>스페이스X, GPU 임대 513억 달러 확정</strong><br/>12월 4일 8-K 공시로 아폴로 운용 법인이 엔비디아 베라 루빈 GPU 포드를 최대 513억 달러어치 사서 5년간 빌려주는 조건이 확정됐다. 가중평균 금리 8.28%, 선납 15%(77억 달러), 조달 436억 달러, 2027년 상반기 인도 시작. 10월 약 400억 달러 약정에서 확정됐다. (The Inference)</p>
+<p><strong>유튜브, 완전 AI 음악 구독료 배분 제외</strong><br/>12월 4일부터 완전 AI 생성 곡은 프리미엄과 뮤직 구독료 배분에서 제외되고 광고 수익만 가능하다. 가수 목소리 모방 탐지 도구를 새로 내놨고 AI 표시 라벨과 인간 아티스트 추천 우선을 함께 발표했다. (유튜브)</p>
+<p><strong>딥마인드, 논문 2만 8천 건 Lean 증명 공개</strong><br/>구글 딥마인드가 논문 2만 7,940건을 제미나이 4로 Lean 4 수학 증명으로 바꿔 깃허브에 조용히 공개했다. 증명은 Lean 커널 검증을 통과했지만 딥마인드 스스로 &quot;실수 예상&quot;이라 밝혔고 1,109건에 &quot;반박된 핵심 결과&quot; 표시가 붙었다. 2021년 이후 논문이 91%를 차지한다. (i10x)</p>
+<p><a href="https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup">Bloomberg · Anthropic's Claude Helped in an Insider Plot to Steal Code From a Danish Startup</a> · <a href="https://theinference.org/article/spacex-signs-51-3-billion-gpu-lease-with-apollo-priced-at-8-28-percent">The Inference · SpaceX signs $51.3 billion GPU lease with Apollo, priced at 8.28 percent</a> · <a href="https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/">YouTube Blog · How we're protecting and rewarding artists as AI changes music</a> · <a href="https://i10x.ai/news/deepmind-formal-papers-lean-4-gemini-4-27939-papers-refuted-results">i10X · DeepMind Formal Papers: 27,939 Papers in Lean 4</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>법원이 죽은 줄 알았던 오픈AI 저작권 소송을 살렸다</title>
       <link>https://rocket-ai-news.github.io/posts/rawstory-openai-1206/</link>
