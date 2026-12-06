@@ -6,7 +6,21 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 06 Dec 2026 07:17:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 11:06:00 GMT</lastBuildDate>
+    <item>
+      <title>집 앞 차고 카메라 영상, AI 학습용으로 넘어갑니다</title>
+      <link>https://rocket-ai-news.github.io/posts/myq-terms-1206/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/myq-terms-1206/</guid>
+      <pubDate>Sun, 06 Dec 2026 11:06:00 GMT</pubDate>
+      <category>속보</category>
+      <description>챔벌레인이 2027년 1월 6일 시행 myQ 약관에서 집 영상·음성·사진에 영구·양도 가능한 사용권을 확보하고 AI 학습용 사용을 명시했다. 브라질 법원은 가짜 AI 의사가 치료법을 팔던 유튜브 채널 14개 폐쇄와 구글에 200만 헤알 배상을 명령했다. 구글 AI 울트라 이용자들은 12월 1일 초기화 뒤 주간 한도가 약 40% 줄었다고 측정했고, 미 제2순회항소법원은 로스토리·얼터넷의 오픈AI 상대 저작권 소송을 되살렸다.</description>
+      <content:encoded><![CDATA[<p>챔벌레인이 2027년 1월 6일 시행 myQ 약관에서 집 영상·음성·사진에 영구·양도 가능한 사용권을 확보하고 AI 학습용 사용을 명시했다. 브라질 법원은 가짜 AI 의사가 치료법을 팔던 유튜브 채널 14개 폐쇄와 구글에 200만 헤알 배상을 명령했다. 구글 AI 울트라 이용자들은 12월 1일 초기화 뒤 주간 한도가 약 40% 줄었다고 측정했고, 미 제2순회항소법원은 로스토리·얼터넷의 오픈AI 상대 저작권 소송을 되살렸다.</p>
+<p><strong>챔벌레인, 집 영상 영구 사용권 확보</strong><br/>2027년 1월 6일 시행 myQ 약관에서 영상·음성·사진 등 모든 콘텐츠에 영구·취소 불가·양도·재라이선스 가능 사용권 확보, AI 학습용 사용 명시, AI 기능 꺼도 라이선스 유지, 영상 검색·설명 알림·출입 패턴 이상 감지 AI 기능 3종 공개, 미국·캐나다만 적용·일리노이 제외. (The Verge)</p>
+<p><strong>브라질, 가짜 AI 의사에 구글 벌금</strong><br/>상파울루 법원 11월 25일 판결, 집단 배상 200만 헤알(약 35만 달러) 명령, 가짜 의사 채널 14개 폐쇄·108개 URL 유지 중단, 보건부 2026년 1~7월 가짜 의사 프로필 97건 확인, 연방검찰청 9월 4일 72시간 내 삭제·표시 요구, 구글 항소 가능. (LatinAmerican Post)</p>
+<p><strong>구글 AI 울트라 한도 40% 축소</strong><br/>이용자 측정에 따르면 12월 1일 초기화 뒤 20x 요금제 주 약 2,200단위에서 1,300단위로, 5x는 325단위로 축소, 5시간 가드레일 사실상 해제·백그라운드 안전 검사도 한도 차감, 구글은 아직 설명 없음, 피차이는 네온 API 누적 100조 토큰·울트라 가입 2배 발표. (TechRadar)</p>
+<p><strong>미 법원, 오픈AI 저작권 소송 되살려</strong><br/>제2순회항소법원 12월 4일 2대 1 판결, 로스토리·얼터넷 DMCA 소송의 소 제기 자격 인정·원심 파기 환송, 학습용 텍스트 추출 과정에서 저작권 표시를 뗀 새 복사본을 만든 것 자체가 무단 복제 소지, 실체 판단은 아니고 소송 계속 자격만 인정. (제2순회항소법원)</p>
+<p><a href="https://www.ce-sphere.com/home/chamberlain-s-new-terms-claim-a-permanent-license-to-your-data-44827975">CE-Sphere · Chamberlain's New Terms Claim a Permanent License to Your Data</a> · <a href="https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/">LatinAmerican Post · Brazil Sends Google the Bill for YouTube's Fake AI Doctors</a> · <a href="https://techprolonged.com/2026/12/google-ai-ultra-users-report-a-40-drop-in-weekly-usage-limits/">TechProlonged · Google AI Ultra users report a 40% drop in weekly usage limits</a> · <a href="https://www.lexfed.com/cases/2000170359/in-re-openai-inc-copyright-lit">LexFed · In re: OpenAI, Inc. Copyright Lit.</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>KT, 임원 25% 줄이고 AX에 올인한다</title>
       <link>https://rocket-ai-news.github.io/posts/korea-kt-ax-1206/</link>

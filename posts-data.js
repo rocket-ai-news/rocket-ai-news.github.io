@@ -1,5 +1,54 @@
     var POSTS = [
     {
+      id: "myq-terms-1206", cat: "justin", time: "20:06", date: "2026-12-06",
+      ko: {
+        title: `집 앞 차고 카메라 영상, AI 학습용으로 넘어갑니다`,
+        summary: `챔벌레인이 2027년 1월 6일 시행 myQ 약관에서 집 영상·음성·사진에 영구·양도 가능한 사용권을 확보하고 AI 학습용 사용을 명시했다. 브라질 법원은 가짜 AI 의사가 치료법을 팔던 유튜브 채널 14개 폐쇄와 구글에 200만 헤알 배상을 명령했다. 구글 AI 울트라 이용자들은 12월 1일 초기화 뒤 주간 한도가 약 40% 줄었다고 측정했고, 미 제2순회항소법원은 로스토리·얼터넷의 오픈AI 상대 저작권 소송을 되살렸다.`,
+        source: `The Verge·LatinAmerican Post·TechRadar·제2순회항소법원`,
+        items: [
+          { head: `챔벌레인, 집 영상 영구 사용권 확보`, text: `2027년 1월 6일 시행 myQ 약관에서 영상·음성·사진 등 모든 콘텐츠에 영구·취소 불가·양도·재라이선스 가능 사용권 확보, AI 학습용 사용 명시, AI 기능 꺼도 라이선스 유지, 영상 검색·설명 알림·출입 패턴 이상 감지 AI 기능 3종 공개, 미국·캐나다만 적용·일리노이 제외. (The Verge)` },
+          { head: `브라질, 가짜 AI 의사에 구글 벌금`, text: `상파울루 법원 11월 25일 판결, 집단 배상 200만 헤알(약 35만 달러) 명령, 가짜 의사 채널 14개 폐쇄·108개 URL 유지 중단, 보건부 2026년 1~7월 가짜 의사 프로필 97건 확인, 연방검찰청 9월 4일 72시간 내 삭제·표시 요구, 구글 항소 가능. (LatinAmerican Post)` },
+          { head: `구글 AI 울트라 한도 40% 축소`, text: `이용자 측정에 따르면 12월 1일 초기화 뒤 20x 요금제 주 약 2,200단위에서 1,300단위로, 5x는 325단위로 축소, 5시간 가드레일 사실상 해제·백그라운드 안전 검사도 한도 차감, 구글은 아직 설명 없음, 피차이는 네온 API 누적 100조 토큰·울트라 가입 2배 발표. (TechRadar)` },
+          { head: `미 법원, 오픈AI 저작권 소송 되살려`, text: `제2순회항소법원 12월 4일 2대 1 판결, 로스토리·얼터넷 DMCA 소송의 소 제기 자격 인정·원심 파기 환송, 학습용 텍스트 추출 과정에서 저작권 표시를 뗀 새 복사본을 만든 것 자체가 무단 복제 소지, 실체 판단은 아니고 소송 계속 자격만 인정. (제2순회항소법원)` }
+        ],
+        blocks: [
+          { label: `대표글`, text: `집 앞 차고 카메라 영상, AI 학습용으로 넘어갑니다\n\n📌 방금 들어온 소식\n• 챔벌레인, myQ 약관 바꿔 집 영상 영구 사용권 확보\n• 브라질 법원, 가짜 AI 의사 유튜브에 구글 벌금 35만 달러\n• 구글 AI 울트라 한도 조용히 40% 축소, 이용자 반발\n• 미 항소법원, 오픈AI 저작권 소송 되살렸다\n\n출처: The Verge 외\n\n약관 한 줄이 바꾸는 게 생각보다 큽니다\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1 · 챔벌레인 + 브라질`, text: `챔벌레인, myQ 약관 2027년 1월 6일부터 변경\n집 영상·음성·사진 전부 영구·양도 가능 사용권\nAI 학습용 사용도 명시, 기능 꺼도 라이선스 유지\n영상 검색·출입 패턴 감지 등 AI 기능 3종도 공개\n\n브라질, 가짜 AI 의사 채널에 구글 벌금\n상파울루 법원, 200만 헤알(약 35만 달러) 배상 명령\n당뇨·치매 치료법 팔던 가짜 의사 채널 14개 폐쇄\nAI 표시·광고 중단만으론 부족하다고 판단` },
+          { label: `상세 댓글 2 · 울트라 + 제2순회`, text: `구글 AI 울트라, 주간 한도 40% 줄었다는 이용자 측정\n20x 요금제 주 2,200→1,300 단위, 구글은 아직 설명 없어\n5시간 가드레일 사실상 해제, 안전 검사도 한도 차감\n피차이는 네온 100조 토큰·울트라 가입 2배라 발표\n\n미 제2순회항소법원, 오픈AI 저작권 소송 되살려\n학습용 텍스트 추출 복제 자체가 침해 소지 인정\n실체 판단은 아니고 소송 자격만 인정한 2대 1 판결\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.ce-sphere.com/home/chamberlain-s-new-terms-claim-a-permanent-license-to-your-data-44827975\nhttps://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/\nhttps://techprolonged.com/2026/12/google-ai-ultra-users-report-a-40-drop-in-weekly-usage-limits/` }
+        ],
+        sources: [
+          { label: `CE-Sphere · Chamberlain's New Terms Claim a Permanent License to Your Data`, url: `https://www.ce-sphere.com/home/chamberlain-s-new-terms-claim-a-permanent-license-to-your-data-44827975` },
+          { label: `LatinAmerican Post · Brazil Sends Google the Bill for YouTube's Fake AI Doctors`, url: `https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/` },
+          { label: `TechProlonged · Google AI Ultra users report a 40% drop in weekly usage limits`, url: `https://techprolonged.com/2026/12/google-ai-ultra-users-report-a-40-drop-in-weekly-usage-limits/` },
+          { label: `LexFed · In re: OpenAI, Inc. Copyright Lit.`, url: `https://www.lexfed.com/cases/2000170359/in-re-openai-inc-copyright-lit` }
+        ]
+      },
+      en: {
+        title: `Your garage camera footage is now AI training data`,
+        summary: `Chamberlain's myQ terms, effective January 6, 2027, claim a perpetual, transferable license to home video, audio and photos and name AI training explicitly. A Brazilian court ordered Google to pay 2 million reais and shut 14 YouTube channels where AI-generated fake doctors sold cures. Google AI Ultra users report weekly limits down about 40% after the December 1 reset, and the US Second Circuit revived Raw Story and AlterNet's copyright suit against OpenAI.`,
+        source: `The Verge · LatinAmerican Post · TechRadar · Second Circuit`,
+        items: [
+          { head: `Chamberlain claims a perpetual license to home video`, text: `Under myQ terms effective January 6, 2027, Chamberlain takes a perpetual, irrevocable, transferable and sublicensable license to all content including video, audio and photos, names AI training explicitly, and keeps the license even if AI features are turned off. Three new AI features ship: video search, descriptive notifications and arrival-pattern anomaly detection. US and Canada only, excluding Illinois. (The Verge)` },
+          { head: `Brazil fines Google over fake AI doctors`, text: `A São Paulo court ruled on November 25 that Google must pay 2 million reais, about $350,000, in collective damages and shut 14 channels where AI-generated fake doctors sold cures, with 108 URLs to stay down. The health ministry identified 97 fake-doctor profiles from January to July 2026, and the federal attorney general demanded removal or labeling within 72 hours on September 4. Google can appeal. (LatinAmerican Post)` },
+          { head: `Google AI Ultra limits down 40%, users say`, text: `By users' measurements, the 20x plan fell from about 2,200 to 1,300 units a week after the December 1 reset, and the 5x plan to 325 units. The five-hour guardrail no longer caps usage and background safety checks count against limits. Google has not explained the change, while CEO Sundar Pichai announced Neon passed 100 trillion API tokens and Ultra sign-ups doubled. (TechRadar)` },
+          { head: `US court revives OpenAI copyright suit`, text: `The Second Circuit ruled 2-1 on December 4 that Raw Story and AlterNet have standing to bring their DMCA claim against OpenAI and sent the case back for an amended complaint. Copying articles to strip copyright management information for training can itself be unauthorized reproduction. The ruling decides standing only, not liability or fair use. (Second Circuit)` }
+        ],
+        blocks: [
+          { label: `Main post`, text: `Your garage camera footage is now AI training data\n\n📌 Just in\n• Chamberlain claims a perpetual license to myQ video\n• Brazil fines Google $350K over fake AI doctors\n• Google AI Ultra limits quietly cut 40%, users say\n• US court revives OpenAI copyright suit\n\nSource: The Verge\n\nOne clause in the terms changes more than you'd think\nFull breakdown in the replies 👇` },
+          { label: `Detail 1 · Chamberlain + Brazil`, text: `Chamberlain rewrites myQ terms from January 6, 2027\nA perpetual license to home video, audio and photos\nAI training is named, and turning features off changes nothing\nVideo search and arrival detection ship as new AI features\n\nBrazil fines Google over fake AI doctors on YouTube\nA São Paulo court ordered 2 million reais, about $350,000\nFourteen channels pushing fake diabetes and dementia cures go down\nAI labels and demonetization were not enough` },
+          { label: `Detail 2 · Ultra + Second Circuit`, text: `Google AI Ultra users report weekly limits down 40%\n20x plan fell from 2,200 to 1,300 units a week, users say\nFive-hour guardrail no longer caps usage; safety checks count too\nPichai touts 100T Neon tokens and doubled Ultra sign-ups\n\nThe Second Circuit revived Raw Story's copyright case against OpenAI\nCopying to strip copyright info can itself be infringement\nA 2-1 ruling on standing only, not on liability\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.ce-sphere.com/home/chamberlain-s-new-terms-claim-a-permanent-license-to-your-data-44827975\nhttps://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/\nhttps://techprolonged.com/2026/12/google-ai-ultra-users-report-a-40-drop-in-weekly-usage-limits/` }
+        ],
+        sources: [
+          { label: `CE-Sphere · Chamberlain's New Terms Claim a Permanent License to Your Data`, url: `https://www.ce-sphere.com/home/chamberlain-s-new-terms-claim-a-permanent-license-to-your-data-44827975` },
+          { label: `LatinAmerican Post · Brazil Sends Google the Bill for YouTube's Fake AI Doctors`, url: `https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/` },
+          { label: `TechProlonged · Google AI Ultra users report a 40% drop in weekly usage limits`, url: `https://techprolonged.com/2026/12/google-ai-ultra-users-report-a-40-drop-in-weekly-usage-limits/` },
+          { label: `LexFed · In re: OpenAI, Inc. Copyright Lit.`, url: `https://www.lexfed.com/cases/2000170359/in-re-openai-inc-copyright-lit` }
+        ]
+      }
+    },
+    {
       id: "korea-kt-ax-1206", cat: "korea", time: "16:17", date: "2026-12-06",
       ko: {
         title: `KT, 임원 25% 줄이고 AX에 올인한다`,
