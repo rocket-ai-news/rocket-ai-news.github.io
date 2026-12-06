@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 05 Dec 2026 23:13:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 01:04:00 GMT</lastBuildDate>
+    <item>
+      <title>인터넷 자물쇠, 원래부터 금이 가 있었다</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-crypto-flaws-1206/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-crypto-flaws-1206/</guid>
+      <pubDate>Sun, 06 Dec 2026 01:04:00 GMT</pubDate>
+      <category>심층</category>
+      <description>오픈AI와 앤트로픽이 12월 5일 공동 성명으로 미공개 모델 테스트 중 각자 따로 인터넷 암호의 수학적 약점을 발견했다고 확인했다. NSA는 12월 2일 이미 언급했고, 양사는 양자내성 암호 전환을 2027년 상반기로 앞당겼다. 크롬은 2027년 3월 15일부터 P-256 인증기관 키 체인의 신뢰를 중단한다. 11월 30일 격자 연구부터 일주일 타임라인, P-256의 의미, 선 수집·후 해독의 위험, 시장 반응과 반론까지 9개 댓글로 풀었다.</description>
+      <content:encoded><![CDATA[<p>오픈AI와 앤트로픽이 12월 5일 공동 성명으로 미공개 모델 테스트 중 각자 따로 인터넷 암호의 수학적 약점을 발견했다고 확인했다. NSA는 12월 2일 이미 언급했고, 양사는 양자내성 암호 전환을 2027년 상반기로 앞당겼다. 크롬은 2027년 3월 15일부터 P-256 인증기관 키 체인의 신뢰를 중단한다. 11월 30일 격자 연구부터 일주일 타임라인, P-256의 의미, 선 수집·후 해독의 위험, 시장 반응과 반론까지 9개 댓글로 풀었다.</p>
+<p><a href="https://www.anthropic.com/news/joint-statement-cryptography">Anthropic</a> · <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>노드, 내 컴퓨터에 사는 개인 비서</title>
       <link>https://rocket-ai-news.github.io/posts/bf-20261206-0813/</link>
