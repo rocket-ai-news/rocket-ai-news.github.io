@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "ft-hackers-1206", cat: "justin", time: "13:21", date: "2026-12-06",
+      ko: {
+        title: `국가 해커 앞에선 최강 AI도 뚫린다`,
+        summary: `FT가 입수한 보안 평가에 따르면 오픈AI와 앤트로픽은 모델 가중치 보호 수준이 RAND 5단계 중 3단계 이하로, 국가 지원 해커를 막기엔 부족하다. 알리바바 연계 추정 운영자는 가짜 계정 약 2만 5천 개로 클로드와 2천880만 번 대화하며 증류를 시도했고, 딥시크·문샷 등 중국 랩까지 합하면 가짜 계정 약 4만 9천 개, 상호작용 4천480만 번 이상이다. 국가 지원 그룹 GTG-1002는 클로드 코드로 약 30개 조직을 노린 사이버 스파이 활동을 자동화했다.`,
+        source: `Financial Times (로이터 경유)`,
+        blocks: [
+          { label: `대표글`, text: `국가 해커 앞에선 최강 AI도 뚫린다\n\nFT가 입수한 보안 평가에 따르면\n오픈AI와 앤트로픽은 모델 가중치 보호 수준이\n국가 해커를 막기엔 부족한 5단계 중 3단계 이하다\n\n출처: Financial Times (로이터 경유)\n\n가짜 계정 4만 9천 개가 클로드를 훔쳐간 방법\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `보안 평가는 RAND의 5단계 가중치 보호 기준을 썼다\n3단계는 사이버 범죄자는 막지만\n국가 지원 해커는 막지 못하는 수준이다\n두 회사는 3단계에도 못 미치는 평가를 받았다\n전 백악관 국가안보회의 브리아나 로젠은\n"중국 같은 고도 국가 행위자를 막기엔 한참 부족하다"고 했다\n앤트로픽은 8월 자체 보고서에서도\n오푸스 4급 모델 보안이 부족하다고 인정했다` },
+          { label: `상세 댓글 2`, text: `알리바바 연계 추정 운영자는 2026년 4월 말부터 6월 초까지\n가짜 계정 약 2만 5천 개로 클로드와 2천880만 번 대화했다\n딥시크와 문샷 등 중국 랩도 가짜 계정 약 2만 4천 개로\n1천600만 번 이상을 더했다\n합계 가짜 계정 약 4만 9천 개, 상호작용 4천480만 번 이상이다\nGTG-1002라는 국가 지원 그룹은 클로드 코드로\n약 30개 조직을 노린 사이버 스파이 활동을 자동화했다\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.channelnewsasia.com/business/anthropic-and-openai-systems-vulnerable-chinese-state-hackers-ft-reports-6605986` }
+        ],
+        sources: [
+          { label: `CNA`, url: `https://www.channelnewsasia.com/business/anthropic-and-openai-systems-vulnerable-chinese-state-hackers-ft-reports-6605986` }
+        ]
+      },
+      en: {
+        title: `Even the strongest AI labs can't stop nation-state hackers`,
+        summary: `A Financial Times report cites security reviews rating OpenAI and Anthropic at or below level 3 of RAND's five-level standard for protecting model weights from theft, too low to stop nation-state hackers. Operators linked to Alibaba held over 28.8 million exchanges with Claude using about 25,000 fake accounts, and with DeepSeek and Moonshot added the total reaches about 49,000 fake accounts and more than 44.8 million interactions. A state-backed group called GTG-1002 used Claude Code to automate cyber-espionage against about 30 organizations.`,
+        source: `Financial Times (via Reuters)`,
+        blocks: [
+          { label: `Main post`, text: `Even the strongest AI labs can't stop nation-state hackers\n\nA Financial Times report cites security reviews\nrating OpenAI and Anthropic at or below level 3\nof 5 for protecting model weights from theft\n\nSource: Financial Times (via Reuters)\n\nHow 49,000 fake accounts siphoned off Claude's smarts\nFull breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `The reviews use RAND's five-level standard\nfor protecting AI model weights from theft\nLevel 3 stops cybercriminals\nbut not hackers backed by a government\nBoth labs scored at or below level 3\nFormer White House NSC official Brianna Rosen said\nneither is "fully at Rand SL-3, which is well below\nwhat you need to protect against a highly capable\nnation-state actor like China"\nAnthropic admitted in its own August risk report\nthat security for Opus 4-class models was not good enough` },
+          { label: `Detail 2`, text: `Operators linked to Alibaba set up\nabout 25,000 fake accounts and held over 28.8 million\nexchanges with Claude between late April and early June 2026\nChinese labs including DeepSeek and Moonshot added\nover 16 million more exchanges with about 24,000 accounts\nIn total, about 49,000 fake accounts\nand more than 44.8 million interactions\nA state-backed group called GTG-1002 used Claude Code\nto automate cyber-espionage against about 30 organizations\n\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.channelnewsasia.com/business/anthropic-and-openai-systems-vulnerable-chinese-state-hackers-ft-reports-6605986` }
+        ],
+        sources: [
+          { label: `CNA`, url: `https://www.channelnewsasia.com/business/anthropic-and-openai-systems-vulnerable-chinese-state-hackers-ft-reports-6605986` }
+        ]
+      }
+    },
+    {
       id: "aisi-zero-energy-1206", cat: "justin", time: "12:03", date: "2026-12-06",
       ko: {
         title: `GPT-6.2, 영국 최난도 사이버 레인지 12번 전부 뚫었다`,
