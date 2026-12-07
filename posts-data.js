@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "deepseek-policy-removal-1207", cat: "justin", time: "19:22", date: "2026-12-07",
+      ko: {
+        title: `딥시크 안전 정책, 공개 하루 만에 사라졌다`,
+        summary: `딥시크가 12월 3일 공개한 AI 안전 정책 문서가 하루 만에 홈페이지에서 사라졌다. 중국 랩 최초로 최첨단 모델의 오픈 웨이트 공개에 조건을 단 안전 틀이었다. 3단계(L1-L3) 체계에 사이버공격, 생화학 위협, 유해 조작, 통제 상실 4대 위험 영역을 다뤘고, 세계 최고 수준 모델은 문서화된 안전 여유가 확인돼야 공개 다운로드가 가능했다. 삭제 이유는 밝히지 않았다.`,
+        source: `Techstrong.ai`,
+        blocks: [
+          { label: `대표글`, text: `딥시크 안전 정책, 공개 하루 만에 사라졌다\n\n딥시크가 12월 3일 공개한 AI 안전 정책 문서가 하루 만에 홈페이지에서 사라졌다.\n중국 랩 최초로 최첨단 모델의 오픈 웨이트 공개에 조건을 단 안전 틀이었다.\n삭제 이유는 밝히지 않았다.\n\n출처: Techstrong.ai\n\n왜 하루 만에 내렸는지, 남은 의문이 궁금하다면 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `정책은 3단계(L1-L3) 체계였다.\n사이버공격, 생화학 위협, 유해 조작, 통제 상실 4대 위험 영역을 다뤘다.\n세계 최고 수준에 오르는 모델은 문서화된 안전 여유가 확인돼야 공개 다운로드가 가능했다.\nL2 이상은 7인 이상 윤리위원회 심사를 거치게 돼 있었다.` },
+          { label: `상세 댓글 2`, text: `딥시크는 오픈 웨이트의 상징 같은 회사다.\n그런 회사가 최첨단 모델 공개 제한 가능성을 처음 공식화한 게 이 문서였다.\n하루 만에 조용히 사라지자 개발자들은 다음 모델 공개 조건을 알 수 없게 됐다.\n단, 확인된 건 공개 문서 삭제뿐이다.\n정책 자체가 철회됐는지, 내부에서 그대로 적용되는지는 알 수 없다.\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://techstrong.ai/articles/deepseek-signals-shift-from-open-source-ai-over-safety-cyberattack-fears/` }
+        ],
+        sources: [ { label: `Techstrong.ai`, url: `https://techstrong.ai/articles/deepseek-signals-shift-from-open-source-ai-over-safety-cyberattack-fears/` } ]
+      },
+      en: {
+        title: `DeepSeek's safety policy vanished a day after launch`,
+        summary: `DeepSeek published an AI safety policy on Dec 3, then quietly removed it from its website a day later. It was the first Chinese lab's framework to put conditions on releasing frontier open-weight models. The three-tier (L1-L3) system covered cyberattacks, chemical and biological threats, harmful manipulation and loss of control, and frontier models could only be released as open weights if a red-line assessment confirmed a documented safety margin. No explanation was given.`,
+        source: `Techstrong.ai`,
+        blocks: [
+          { label: `Main post`, text: `DeepSeek's safety policy vanished a day after launch\n\nDeepSeek published an AI safety policy on Dec 3, then quietly removed it from its website a day later.\nIt was the first Chinese lab's framework to put conditions on releasing frontier open-weight models.\nNo explanation was given.\n\nSource: Techstrong.ai\n\nWhat was in it, and why the sudden removal matters. Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `The policy set up a three-tier system, L1 to L3.\nIt covered four risk areas: cyberattacks, chemical and biological threats, harmful manipulation, and loss of control.\nFrontier-level models could only be released as open weights if a red-line assessment confirmed a documented safety margin.\nL2 and above required review by an ethics committee of at least seven members.` },
+          { label: `Detail 2`, text: `DeepSeek is a symbol of the open-weight movement.\nSo its first formal move to possibly keep frontier models closed was a big deal.\nWith the document gone a day later and no explanation, developers cannot tell what rules the next release will follow.\nOne caution: only the public document's removal is confirmed.\nWhether the policy itself was dropped, or still applies internally, is unknown.\n\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://techstrong.ai/articles/deepseek-signals-shift-from-open-source-ai-over-safety-cyberattack-fears/` }
+        ],
+        sources: [ { label: `Techstrong.ai`, url: `https://techstrong.ai/articles/deepseek-signals-shift-from-open-source-ai-over-safety-cyberattack-fears/` } ]
+      }
+    },
+    {
       id: "korea-lguplus-ixi-1207", cat: "korea", time: "16:00", date: "2026-12-07",
       ko: {
         title: `LG유플러스가 AI 개발부터 배포까지 60% 줄였다`,

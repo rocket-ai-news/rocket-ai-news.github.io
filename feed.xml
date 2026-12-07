@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 10:22:00 GMT</lastBuildDate>
+    <item>
+      <title>딥시크 안전 정책, 공개 하루 만에 사라졌다</title>
+      <link>https://rocket-ai-news.github.io/posts/deepseek-policy-removal-1207/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepseek-policy-removal-1207/</guid>
+      <pubDate>Mon, 07 Dec 2026 10:22:00 GMT</pubDate>
+      <category>속보</category>
+      <description>딥시크가 12월 3일 공개한 AI 안전 정책 문서가 하루 만에 홈페이지에서 사라졌다. 중국 랩 최초로 최첨단 모델의 오픈 웨이트 공개에 조건을 단 안전 틀이었다. 3단계(L1-L3) 체계에 사이버공격, 생화학 위협, 유해 조작, 통제 상실 4대 위험 영역을 다뤘고, 세계 최고 수준 모델은 문서화된 안전 여유가 확인돼야 공개 다운로드가 가능했다. 삭제 이유는 밝히지 않았다.</description>
+      <content:encoded><![CDATA[<p>딥시크가 12월 3일 공개한 AI 안전 정책 문서가 하루 만에 홈페이지에서 사라졌다. 중국 랩 최초로 최첨단 모델의 오픈 웨이트 공개에 조건을 단 안전 틀이었다. 3단계(L1-L3) 체계에 사이버공격, 생화학 위협, 유해 조작, 통제 상실 4대 위험 영역을 다뤘고, 세계 최고 수준 모델은 문서화된 안전 여유가 확인돼야 공개 다운로드가 가능했다. 삭제 이유는 밝히지 않았다.</p>
+<p><a href="https://techstrong.ai/articles/deepseek-signals-shift-from-open-source-ai-over-safety-cyberattack-fears/">Techstrong.ai</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>LG유플러스가 AI 개발부터 배포까지 60% 줄였다</title>
       <link>https://rocket-ai-news.github.io/posts/korea-lguplus-ixi-1207/</link>
