@@ -1,5 +1,33 @@
     var POSTS = [
     {
+      id: "assure-act-1208", cat: "justin", time: "07:20", date: "2026-12-08", origin_time: "2026-12-08 03:10",
+      ko: {
+        title: `캘리포니아, 오픈AI·앤트로픽 안에 주 감사관 상주 추진`,
+        summary: `캘리포니아 의회가 대형 AI 개발사 안에 주 지정 감사관을 상주시키는 Assure Act를 발의했다. 감사관은 최첨단 모델의 안전 관행을 최소 90일마다, 대형 출시 전에도 점검하고, 주 당국에는 모델 학습·사용·출시를 중단시킬 긴급 권한이 부여된다. 발의자는 하원의원 레베카 바우어-카한, 법무장관 롭 본타가 후원한다.`,
+        source: `월스트리트저널`,
+        blocks: [
+          { label: `대표글`, text: `캘리포니아, 오픈AI·앤트로픽 안에 주 감사관 상주 추진\n\n캘리포니아 의회가 대형 AI 개발사 안에 주 지정 감사관을 상주시키는 법안을 발의했다.\n감사관은 최첨단 모델의 안전 관행을 최소 90일마다, 대형 출시 전에도 점검한다.\n주 당국에는 모델 학습·사용·출시를 중단시킬 긴급 권한도 부여한다.\n\n출처: 월스트리트저널\n\n왜 지금, 왜 캘리포니아인지 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `발의자는 하원의원 레베카 바우어-카한, 법무장관 롭 본타가 후원한다.\n하원의장 로버트 리바스, 상원의원 스티브 파딜라도 공동 발의했다.\n뉴섬 주지사가 지난주 AI 규제 강화 행정명령을 예고한 직후 나왔다.` },
+          { label: `상세 댓글 2`, text: `배경에는 NSA 암호 사가도 있다.\n미공개 모델이 인터넷 암호의 취약점을 찾은 뒤 NSA가 암호 강화를 촉구했다.\n아모데이 CEO도 지난주 제3자 감사 도입을 촉구하는 글을 냈다.\n오픈AI·앤트로픽은 이미 자발적으로 내부 평가자를 받아들였지만 접근 범위 다툼이 있었다.\n별도 법안(베커 의원)은 프런티어 AI 연구개발 연산량 제한도 추진한다.\n업계는 과도한 규제가 미국의 AI 우위를 해친다고 반발해온 만큼 통과까지 진통이 예상된다.\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23` }
+        ],
+        sources: [ { label: `월스트리트저널`, url: `https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23` } ]
+      },
+      en: {
+        title: `California moves to put state auditors inside OpenAI and Anthropic`,
+        summary: `California lawmakers introduced the Assure Act, a bill to embed state-assigned auditors inside large AI developers. Auditors would review safety practices for the most advanced models at least every 90 days and before major releases, and state officials would get emergency powers to suspend model training, use, or release. Assemblywoman Rebecca Bauer-Kahan introduced the bill, sponsored by Attorney General Rob Bonta.`,
+        source: `The Wall Street Journal`,
+        blocks: [
+          { label: `Main post`, text: `California moves to put state auditors inside OpenAI and Anthropic\n\nCalifornia lawmakers introduced a bill to embed state-assigned auditors inside large AI developers.\nAuditors would review safety practices for the most advanced models at least every 90 days, and before major releases.\nState officials would also get emergency powers to suspend model training, use, or release.\n\nSource: The Wall Street Journal\n\nWhy now, and why California, full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `The bill was introduced by Assemblywoman Rebecca Bauer-Kahan, sponsored by Attorney General Rob Bonta.\nSpeaker Robert Rivas and State Senator Steve Padilla co-authored it.\nIt follows Governor Newsom's announcement last week of an executive order to strengthen AI regulation.` },
+          { label: `Detail 2A`, text: `The NSA crypto saga is part of the backdrop.\nAfter unreleased models found weaknesses in internet encryption, the NSA urged stronger standards.\nAnthropic CEO Dario Amodei also called for third-party auditing in an essay last week.\nOpenAI and Anthropic already let assessors inside voluntarily, but the scope of access has been disputed.` },
+          { label: `Detail 2B`, text: `A separate bill from Senator Josh Becker would cap computing power for frontier AI research.\nThe tech industry has warned strict guardrails could hurt the US lead in AI, so passage will face a fight.\n\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23` }
+        ],
+        sources: [ { label: `The Wall Street Journal`, url: `https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23` } ]
+      }
+    },
+    {
       id: "cohere-transcribe2-1208", cat: "justin", time: "04:03", date: "2026-12-08",
       ko: {
         title: `코히어 음성인식, 오픈 모델 1위 찍었다`,

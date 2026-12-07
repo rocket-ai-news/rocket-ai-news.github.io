@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 19:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 22:20:00 GMT</lastBuildDate>
+    <item>
+      <title>캘리포니아, 오픈AI·앤트로픽 안에 주 감사관 상주 추진</title>
+      <link>https://rocket-ai-news.github.io/posts/assure-act-1208/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/assure-act-1208/</guid>
+      <pubDate>Mon, 07 Dec 2026 22:20:00 GMT</pubDate>
+      <category>속보</category>
+      <description>캘리포니아 의회가 대형 AI 개발사 안에 주 지정 감사관을 상주시키는 Assure Act를 발의했다. 감사관은 최첨단 모델의 안전 관행을 최소 90일마다, 대형 출시 전에도 점검하고, 주 당국에는 모델 학습·사용·출시를 중단시킬 긴급 권한이 부여된다. 발의자는 하원의원 레베카 바우어-카한, 법무장관 롭 본타가 후원한다.</description>
+      <content:encoded><![CDATA[<p>캘리포니아 의회가 대형 AI 개발사 안에 주 지정 감사관을 상주시키는 Assure Act를 발의했다. 감사관은 최첨단 모델의 안전 관행을 최소 90일마다, 대형 출시 전에도 점검하고, 주 당국에는 모델 학습·사용·출시를 중단시킬 긴급 권한이 부여된다. 발의자는 하원의원 레베카 바우어-카한, 법무장관 롭 본타가 후원한다.</p>
+<p><a href="https://www.wsj.com/tech/ai/california-assure-act-ai-safety-law-3725ee23">월스트리트저널</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>코히어 음성인식, 오픈 모델 1위 찍었다</title>
       <link>https://rocket-ai-news.github.io/posts/cohere-transcribe2-1208/</link>
