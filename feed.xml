@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 06 Dec 2026 22:23:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:31:00 GMT</lastBuildDate>
+    <item>
+      <title>바이브 코딩 스타트업 Anything, 앱 빌더 문 닫는다</title>
+      <link>https://rocket-ai-news.github.io/posts/anything-shutdown-1207/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/anything-shutdown-1207/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:31:00 GMT</pubDate>
+      <category>속보</category>
+      <description>샌프란시스코 바이브 코딩 스타트업 Anything이 AI 앱 빌더를 종료한다. 작년 1,100만 달러 유치에 기업가치 1억 달러를 인정받은 지 1년여 만이다. 앱 에디터는 12월 11일에 꺼지고 호스팅은 내년 1월 4일에 끝나 만든 앱이 오프라인이 된다. 이용자는 3월 4일까지 코드와 데이터베이스, 자산을 내보낼 수 있고 그 뒤에는 영구 삭제된다. 8월에 시작한 AI 에이전트 플랫폼 스카이다이브도 기존 서비스를 접는다.</description>
+      <content:encoded><![CDATA[<p>샌프란시스코 바이브 코딩 스타트업 Anything이 AI 앱 빌더를 종료한다. 작년 1,100만 달러 유치에 기업가치 1억 달러를 인정받은 지 1년여 만이다. 앱 에디터는 12월 11일에 꺼지고 호스팅은 내년 1월 4일에 끝나 만든 앱이 오프라인이 된다. 이용자는 3월 4일까지 코드와 데이터베이스, 자산을 내보낼 수 있고 그 뒤에는 영구 삭제된다. 8월에 시작한 AI 에이전트 플랫폼 스카이다이브도 기존 서비스를 접는다.</p>
+<p><a href="https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/">TechCrunch</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>NSA가 AI 모델 출시를 비밀 심사했다</title>
       <link>https://rocket-ai-news.github.io/posts/nsa-vetting-1207/</link>

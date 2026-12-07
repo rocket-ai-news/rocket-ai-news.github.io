@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "anything-shutdown-1207", cat: "justin", time: "09:31", date: "2026-12-07",
+      ko: {
+        title: `바이브 코딩 스타트업 Anything, 앱 빌더 문 닫는다`,
+        summary: `샌프란시스코 바이브 코딩 스타트업 Anything이 AI 앱 빌더를 종료한다. 작년 1,100만 달러 유치에 기업가치 1억 달러를 인정받은 지 1년여 만이다. 앱 에디터는 12월 11일에 꺼지고 호스팅은 내년 1월 4일에 끝나 만든 앱이 오프라인이 된다. 이용자는 3월 4일까지 코드와 데이터베이스, 자산을 내보낼 수 있고 그 뒤에는 영구 삭제된다. 8월에 시작한 AI 에이전트 플랫폼 스카이다이브도 기존 서비스를 접는다.`,
+        source: `TechCrunch`,
+        blocks: [
+          { label: `대표글`, text: `바이브 코딩 스타트업 Anything, 앱 빌더 문 닫는다\n\n작년 1억 달러 가치로 1,100만 달러를 유치한 지 1년여 만이다\n앱 에디터는 12월 11일에 꺼지고\n호스팅은 내년 1월 4일에 끝나 앱이 오프라인이 된다\n\n출처: TechCrunch\n\n150만 명이 만든 앱은 어떻게 될까\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `Anything은 말로 설명하면 앱을 만들어주는 바이브 코딩 스타트업이다\n샌프란시스코 회사로 러버블·렙릿과 경쟁했다\n창업자는 드루브 아민과 마커스 로우, 투자사는 풋워크·언코크·베서머·M13이다\n출시 2주 만에 연 매출 2백만 달러 속도를 냈다\n작년 12월에는 도메인 Anything.com을 2백만 달러에 사들였다` },
+          { label: `상세 댓글 2`, text: `주말 이메일로 이용자에게 종료를 알렸다\n12월 11일 앱 에디터 중단, 내년 1월 4일 호스팅 종료로 만든 앱이 오프라인이 된다\n3월 4일까지 코드·데이터베이스·자산을 내보낼 수 있고, 그 뒤엔 영구 삭제된다\n회사는 경쟁사 렙릿으로 옮기라고 안내했다\n8월 시작한 AI 에이전트 플랫폼 스카이다이브도 1월 4일 기존 서비스를 접는다\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/` } ]
+      },
+      en: {
+        title: `Vibe-coding startup Anything is shutting down its app builder`,
+        summary: `San Francisco vibe-coding startup Anything is shutting down its AI app builder, just over a year after raising $11 million at a $100 million valuation. The app editor shuts off on December 11 and hosting ends on January 4, taking built apps offline. Users have until March 4 to export their code, databases and assets before they are permanently deleted. Its AI agent platform Skydive, launched in August, is winding down its existing service too.`,
+        source: `TechCrunch`,
+        blocks: [
+          { label: `Main post`, text: `Vibe-coding startup Anything is shutting down its app builder\n\nIt raised $11M at a $100M valuation just over a year ago\nThe app editor shuts off on December 11\nHosting ends January 4, taking built apps offline\n\nSource: TechCrunch\n\nWhat happens to the apps 1.5M builders made?\nFull breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `Anything let users build apps by describing them in plain English\nThe San Francisco startup competed with Lovable and Replit\nFounders Dhruv Amin and Marcus Lowe raised from Footwork, Uncork, Bessemer and M13\nIt hit a $2M revenue run rate within two weeks of launch\nLast December it spent $2M just to buy the Anything.com domain` },
+          { label: `Detail 2`, text: `Users got the news in an email over the weekend\nThe editor goes dark December 11, hosting ends January 4\nProjects can be exported until March 4, then code, databases and assets are deleted for good\nThe company points users to rival Replit\nIts AI agent platform Skydive, launched in August, is winding down too\n\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/` } ]
+      }
+    },
+    {
       id: "nsa-vetting-1207", cat: "breaking", time: "07:23", date: "2026-12-07",
       ko: {
         title: `NSA가 AI 모델 출시를 비밀 심사했다`,
