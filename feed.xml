@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 11:07:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:27:00 GMT</lastBuildDate>
+    <item>
+      <title>블루 오리진, 첫 외부 자금 100억 달러 유치</title>
+      <link>https://rocket-ai-news.github.io/posts/blue-origin-10b-1207/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/blue-origin-10b-1207/</guid>
+      <pubDate>Mon, 07 Dec 2026 14:27:00 GMT</pubDate>
+      <category>속보</category>
+      <description>블루 오리진이 창립 26년 만에 첫 외부 자금 조달로 100억 달러 넘게 유치했다. 기업가치는 1,400억 달러를 넘겼고, 코튜와 제프 베조스가 공동 주도했다. 아마존·엔비디아·오픈AI도 이번 라운드에 참여했다. 자금은 뉴글렌 고빈도 발사와 테라웨이브(5,408기), 프로젝트 선라이즈(5만1,600기 궤도 데이터센터망) 구축에 쓰인다. AI 연산의 다음 전장이 지상에서 궤도로 넓어지고 있다.</description>
+      <content:encoded><![CDATA[<p>블루 오리진이 창립 26년 만에 첫 외부 자금 조달로 100억 달러 넘게 유치했다. 기업가치는 1,400억 달러를 넘겼고, 코튜와 제프 베조스가 공동 주도했다. 아마존·엔비디아·오픈AI도 이번 라운드에 참여했다. 자금은 뉴글렌 고빈도 발사와 테라웨이브(5,408기), 프로젝트 선라이즈(5만1,600기 궤도 데이터센터망) 구축에 쓰인다. AI 연산의 다음 전장이 지상에서 궤도로 넓어지고 있다.</p>
+<p><a href="https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a">Blue Origin · Blue Origin Raises More Than $10 Billion in Oversubscribed Series A</a> · <a href="https://www.reuters.com/world/blue-origin-says-first-outside-fundraising-tops-10-billion-140-billion-valuation-2026-12-07/">Reuters · Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>AI로 만든 노래 2,900만 곡이 통째로 지워진다</title>
       <link>https://rocket-ai-news.github.io/posts/tidal-ai-music-purge-1207/</link>

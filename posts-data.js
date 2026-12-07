@@ -1,5 +1,38 @@
     var POSTS = [
     {
+      id: "blue-origin-10b-1207", cat: "breaking", time: "23:27", date: "2026-12-07",
+      ko: {
+        title: `블루 오리진, 첫 외부 자금 100억 달러 유치`,
+        summary: `블루 오리진이 창립 26년 만에 첫 외부 자금 조달로 100억 달러 넘게 유치했다. 기업가치는 1,400억 달러를 넘겼고, 코튜와 제프 베조스가 공동 주도했다. 아마존·엔비디아·오픈AI도 이번 라운드에 참여했다. 자금은 뉴글렌 고빈도 발사와 테라웨이브(5,408기), 프로젝트 선라이즈(5만1,600기 궤도 데이터센터망) 구축에 쓰인다. AI 연산의 다음 전장이 지상에서 궤도로 넓어지고 있다.`,
+        source: `Blue Origin·Reuters`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 블루 오리진, 첫 외부 자금 100억 달러 유치\n\n블루 오리진이 창립 26년 만에 첫 외부 자금 조달로 100억 달러 넘게 유치했다\n기업가치는 1,400억 달러를 넘겼다\n아마존과 엔비디아, 오픈AI도 이번 라운드에 참여했다\n\n출처: Blue Origin\n\n오픈AI와 엔비디아가 베조스의 우주 기업에 베팅한 이유\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `심층 체인 1 · 경위`, text: `블루 오리진이 7일 공식 발표했다\n초과 청약된 시리즈 A 라운드로, 2000년 창립 이후 첫 외부 자금 조달이다\n코튜와 제프 베조스가 공동 주도했다\n액셀과 피델리티, 프랭클린템플턴, 골드만삭스 자산운용, JPMorgan체이스 전략투자그룹, 코슬라벤처스 등이 참여했다\n아마존과 엔비디아, 오픈AI도 이름을 올렸다` },
+          { label: `심층 체인 2 · 핵심 수치`, text: `유치액은 100억 달러를 넘고, 기업가치는 1,400억 달러를 넘겼다\n베조스 본인도 이번 라운드에 20억 달러를 보탠 것으로 전해졌다\n창립 이후 베조스가 투입한 자금은 약 300억 달러에 이른다\n아마존은 지난주 뉴글렌 로켓 120기 발사 계약을 맺었다\n레오 위성 5,000기를 쏘아 올리는 역대 최대 발사 일괄 구매다` },
+          { label: `심층 체인 3 · 배경`, text: `자금은 뉴글렌 고빈도 발사와 두 위성망 구축에 쓰인다\n테라웨이브는 5,408기로 꾸리는 대형 통신망이다\n프로젝트 선라이즈는 5만1,600기 규모의 궤도 데이터센터망이다\n뉴글렌은 2025년 이후 3차례 비행했다\n5월 발사대 폭발 이후 수리 중이며, 1월 완료 예정이다` },
+          { label: `심층 체인 4 · 왜 중요한지`, text: `핵심은 오픈AI와 엔비디아의 참여다\nAI 연산의 다음 전장이 지상에서 궤도로 넓어지고 있다\n지상 데이터센터의 전력과 부지 병목을 피하려는 움직임이다\n스페이스X 스타마인드와 정면으로 맞서는 구도가 됐다\n베조스도 26년 만에 외부 자금을 받으며 본격 경쟁에 들어갔다` },
+          { label: `심층 체인 5 · 전망`, text: `먼저 볼 건 뉴글렌 발사 빈도다\n목표는 10년 말까지 주 수차례 발사다\n테라웨이브 첫 발사는 내년 말로 잡혀 있다\n선라이즈의 구체 일정과 오픈AI·엔비디아의 협력 내용도 관전 포인트다\n궤도 AI 데이터센터 경쟁이 이제 두 진영 구도로 굳어진다\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a` }
+        ],
+        sources: [ { label: `Blue Origin · Blue Origin Raises More Than $10 Billion in Oversubscribed Series A`, url: `https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a` }, { label: `Reuters · Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation`, url: `https://www.reuters.com/world/blue-origin-says-first-outside-fundraising-tops-10-billion-140-billion-valuation-2026-12-07/` } ]
+      },
+      en: {
+        title: `Blue Origin raises over $10B in first outside round`,
+        summary: `Blue Origin has raised more than $10 billion in its first external funding round, valuing the company at over $140 billion. Coatue and Jeff Bezos co-led the oversubscribed Series A, with Amazon, Nvidia and OpenAI joining. The money will speed up high-cadence New Glenn launches and the TeraWave (5,408 satellites) and Project Sunrise (51,600-satellite orbital data center network) constellations. AI compute is moving from the ground toward orbit.`,
+        source: `Blue Origin, Reuters`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Blue Origin raises over $10B in first outside round\n\nBlue Origin has raised more than $10 billion in its first external funding round\nThe round values the company at over $140 billion\nAmazon, Nvidia and OpenAI joined the round\n\nSource: Blue Origin\n\nWhy OpenAI and Nvidia just bet on Bezos's space company\nDeep dive in the replies 👇` },
+          { label: `Deep dive 1 · What happened`, text: `Blue Origin announced the round on Monday\nIt is an oversubscribed Series A, the company's first external financing since its founding in 2000\nCoatue and Jeff Bezos co-led the round\nAccel, Fidelity, Franklin Templeton, Goldman Sachs Asset Management, JPMorganChase Strategic Investment Group and Khosla Ventures joined\nAmazon, Nvidia and OpenAI joined too` },
+          { label: `Deep dive 2 · Key numbers`, text: `The round raised more than $10 billion at a valuation above $140 billion\nBezos himself added $2 billion to the round, reports said\nHis total investment since founding is now about $30 billion\nAmazon signed a deal last week for 120 New Glenn launches\nIt will loft 5,000 Leo satellites, the largest bulk launch buy on record` },
+          { label: `Deep dive 3 · Background`, text: `The money will speed up high-cadence New Glenn launches and two constellations\nTeraWave is a heavy data network of 5,408 satellites\nProject Sunrise is an orbital data center network of 51,600 satellites\nNew Glenn has flown three times since 2025\nIts launchpad is under repair after a May explosion, due back in January` },
+          { label: `Deep dive 4 · Why it matters`, text: `The key signal is who invested: OpenAI and Nvidia\nAI compute is moving from the ground toward orbit\nOrbital data centers dodge the power and land bottlenecks of ground sites\nBlue Origin now squares off directly against SpaceX's Starmind\nBezos taking outside money after 26 years shows the race is on` },
+          { label: `Deep dive 5 · Outlook`, text: `First watchpoint: New Glenn's flight rate\nThe goal is multiple launches a week by the end of the decade\nTeraWave's first satellites are due late next year\nWatch for Sunrise timelines and what OpenAI and Nvidia actually do together with Blue Origin\nThe orbital AI data center race now has two camps\n\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a` }
+        ],
+        sources: [ { label: `Blue Origin · Blue Origin Raises More Than $10 Billion in Oversubscribed Series A`, url: `https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a` }, { label: `Reuters · Blue Origin says first outside fundraising tops $10 billion at $140 billion valuation`, url: `https://www.reuters.com/world/blue-origin-says-first-outside-fundraising-tops-10-billion-140-billion-valuation-2026-12-07/` } ]
+      }
+    },
+    {
       id: "tidal-ai-music-purge-1207", cat: "justin", time: "20:07", date: "2026-12-07",
       ko: {
         title: `AI로 만든 노래 2,900만 곡이 통째로 지워진다`,
