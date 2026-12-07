@@ -1,5 +1,55 @@
     var POSTS = [
     {
+      id: "apple-agent-app-store-1207", cat: "justin", time: "12:00", date: "2026-12-07",
+      ko: {
+        title: `애플이 AI 에이전트 앱스토어를 검토한다`,
+        summary: `블룸버그 마크 거먼 보도에 따르면 애플이 앱을 깔면 그 앱의 AI 에이전트도 함께 설치되는 앱스토어를 내부 검토 중이다. 2027년 봄부터 에이전트 연동 심사를 받고 애플 자체 에이전트는 2027년 말 이후로 보인다. 팡그램 CEO는 AI 탐지기가 완벽하지 않다고 밝혔고, ARC-AGI-2 대상은 91.25%로 처음 수상됐으며, 구글 Antigravity는 주간 사용자 500만 명을 넘겼다.`,
+        source: `블룸버그·TechCrunch·ARC Prize·9to5Google`,
+        items: [
+          { head: `애플, AI 에이전트 앱스토어 내부 검토`, text: `블룸버그 마크 거먼 보도에 따르면 애플이 앱을 다운로드하면 그 앱의 AI 에이전트도 함께 설치되는 앱스토어를 내부 검토 중이다. 2027년 봄부터 에이전트 연동 App Store 심사 접수가 예정됐고 애플 자체 범용 에이전트는 2027년 말 이후로 예상된다. 아직 발표는 없고 내부 논의 단계다. (블룸버그)` },
+          { head: `팡그램 CEO, AI 탐지기 "완벽하지 않다" 인정`, text: `AI 탐지기 팡그램의 CEO 맥스 스페로가 "완벽한 줄 알지 말라"며 탐지기가 틀릴 수 있다고 직접 밝혔다. 순수 인간 글은 100% 인간 판정이 자신 있지만 AI 초안을 사람이 고친 혼합 글은 약점이고 자사 테스트에서 혼합 글 정답률은 65% 수준이다. a16z 주도 5천만 달러 유치 직후다. (TechCrunch)` },
+          { head: `ARC-AGI-2 대상 첫 수상, 91.25%`, text: `필즈 모델의 이치아 첸이 ARC-AGI-2 비공개 평가에서 91.25%를 기록해 2년 동안 아무도 못 넘긴 85% 장벽을 깼다. 대상 상금은 27만 5천 달러, 작년 우승 점수는 24.03%였다. 4개 팀이 85%를 넘겨 해법을 공개했다. (ARC Prize)` },
+          { head: `구글 Antigravity 주 500만 명 돌파`, text: `구글 Antigravity가 12월 5일 주간 활성 사용자 500만 명을 넘기며 모두의 제미나이 한도를 초기화했다. 5일 사이 두 번째 초기화다. 한도는 작업량 기준이라 병렬 에이전트가 빨리 닳는다. (9to5Google)` }
+        ],
+        blocks: [
+          { label: `대표글`, text: `애플이 AI 에이전트 앱스토어를 검토한다\n\n📌 방금 들어온 소식\n• 애플, AI 에이전트 앱스토어 내부 검토\n• AI 탐지기 팡그램 CEO "완벽하지 않다"\n• ARC-AGI-2 대상, 91.25% 첫 수상\n• 구글 Antigravity 주 500만 명 돌파\n\n출처: 블룸버그 외\n\n앱스토어의 다음 판이 에이전트라는데\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1 · 애플 + 팡그램`, text: `애플이 앱스토어를 에이전트 시대로 바꾸려 한다\n블룸버그 마크 거먼 보도에 따르면\n애플은 앱을 깔면 그 앱의 AI 에이전트도\n함께 설치되는 앱스토어를 내부 검토 중이다\n2027년 봄부터 에이전트 연동 심사를 받고\n애플 자체 에이전트는 2027년 말 이후로 보인다\n아직 발표된 건 아니고 내부 논의 단계다\n\nAI 탐지기 팡그램의 CEO가 솔직해졌다\n맥스 스페로 CEO는 "완벽한 줄 알지 말라"며\n탐지기가 틀릴 수 있다고 직접 밝혔다\n순수 인간 글은 100% 인간 판정이 자신 있지만\nAI 초안을 사람이 고친 혼합 글은 약점이다\n자사 테스트에서도 혼합 글 정답률은 65% 수준이다` },
+          { label: `상세 댓글 2 · ARC + Antigravity`, text: `ARC-AGI-2 대상이 드디어 나왔다\n필즈 모델의 이치아 첸이 91.25%로\n2년 동안 아무도 못 넘긴 85% 장벽을 깼다\n작년 우승 점수는 24.03%였다\n대상 상금 27만 5천 달러를 받는다\n4개 팀이 85%를 넘겨 해법을 공개했다\n\n구글 Antigravity가 주 500만 명을 넘겼다\n12월 5일 바룬 모한이 밝힌 수치다\n같은 날 모두의 제미나이 한도를 초기화했다\n5일 사이 두 번째 초기화에 가깝다\n한도는 작업량 기준이라 병렬 에이전트가 빨리 닳는다\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.iclarified.com/104130/apple-considers-an-app-store-for-ai-agents-gurman\nhttps://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/\nhttps://arcprize.org/blog/arc-prize-2026-results-analysis` }
+        ],
+        sources: [
+          { label: `iClarified · Apple Considers an App Store for AI Agents [Gurman]`, url: `https://www.iclarified.com/104130/apple-considers-an-app-store-for-ai-agents-gurman` },
+          { label: `TechCrunch · Pangram CEO says we should 'not pretend' its AI detector is 'infallible'`, url: `https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/` },
+          { label: `ARC Prize · ARC Prize 2026 Results and Analysis`, url: `https://arcprize.org/blog/arc-prize-2026-results-analysis` },
+          { label: `9to5Google · Google Antigravity resets Gemini quota & now has 5M users`, url: `https://9to5google.com/2026/12/05/google-antigravity-5-million-users/` }
+        ]
+      },
+      en: {
+        title: `Apple is weighing an App Store for AI agents`,
+        summary: `Bloomberg's Mark Gurman reports Apple is discussing an App Store for AI agents, where installing an app also installs its companion agent, with reviews opening in spring 2027. Pangram's CEO admitted its AI detector is not infallible, the ARC-AGI-2 Grand Prize was won for the first time at 91.25%, and Google's Antigravity passed 5 million weekly users.`,
+        source: `Bloomberg · TechCrunch · ARC Prize · 9to5Google`,
+        items: [
+          { head: `Apple weighs an AI agent App Store`, text: `Bloomberg's Mark Gurman reports Apple is discussing an App Store for AI agents, where installing an app also installs its companion agent. Agent integrations open for App Store review in spring 2027, and Apple's own agent is not expected before late 2027. Nothing is announced yet. (Bloomberg)` },
+          { head: `Pangram CEO: our AI detector isn't perfect`, text: `Pangram CEO Max Spero said not to treat the AI detector as infallible, admitting errors can happen. Pure human text scores 100% human, but mixed text, an AI draft edited by a person, is the weak spot, with only 65% correct in its own tests. It follows a $50M raise led by a16z. (TechCrunch)` },
+          { head: `ARC-AGI-2 Grand Prize won at 91.25%`, text: `Yi-Chia Chen of Fields Model scored 91.25% on the private ARC-AGI-2 evaluation, clearing the 85% bar nobody reached in two years, up from 24.03% last year. The $275,000 Grand Prize is his, and four teams over 85% open-sourced their solutions. (ARC Prize)` },
+          { head: `Google Antigravity passes 5M weekly users`, text: `Google's Antigravity passed 5 million weekly active users on Dec 5, and Varun Mohan reset everyone's Gemini quota, the second reset in about five days. Quotas track work done, so parallel agents drain them faster. (9to5Google)` }
+        ],
+        blocks: [
+          { label: `Main post`, text: `Apple is weighing an App Store for AI agents\n\n📌 Just in\n• Apple weighs an AI agent App Store\n• Pangram CEO: our AI detector isn't perfect\n• ARC-AGI-2 Grand Prize won at 91.25%\n• Google Antigravity passes 5M weekly users\n\nSource: Bloomberg and others\n\nThe App Store's next act may be agents\nFull breakdown in the replies 👇` },
+          { label: `Detail reply 1A · Apple`, text: `Apple may rebuild the App Store for agents\nBloomberg's Gurman reports Apple\nis discussing an agent App Store where\ninstalling an app also installs its AI agent\nAgent reviews open in spring 2027,\nand Apple's own agent comes late 2027\nat the earliest` },
+          { label: `Detail reply 1B · Pangram`, text: `Pangram's CEO got honest about detectors\nMax Spero said not to treat Pangram\nas infallible: errors can happen\nPure human text scores 100% human,\nbut mixed text is the weak spot\nIts own tests got mixed text right\nonly 65% of the time` },
+          { label: `Detail reply 2 · ARC + Antigravity`, text: `The ARC-AGI-2 Grand Prize is finally won\nFields Model's Yi-Chia Chen scored 91.25%\nclearing the 85% bar no one reached\nin two years, up from 24.03%\nThe $275,000 prize is his,\nand four teams over 85% shared their code\n\nGoogle's Antigravity passed 5M weekly users\nVarun Mohan announced it on Dec 5\nand reset everyone's Gemini quota\nthe second reset in five days\nQuotas track work done, so parallel agents\ndrain them faster\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source reply`, text: `Source 👇\nhttps://www.iclarified.com/104130/apple-considers-an-app-store-for-ai-agents-gurman\nhttps://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/\nhttps://arcprize.org/blog/arc-prize-2026-results-analysis` }
+        ],
+        sources: [
+          { label: `iClarified · Apple Considers an App Store for AI Agents [Gurman]`, url: `https://www.iclarified.com/104130/apple-considers-an-app-store-for-ai-agents-gurman` },
+          { label: `TechCrunch · Pangram CEO says we should 'not pretend' its AI detector is 'infallible'`, url: `https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/` },
+          { label: `ARC Prize · ARC Prize 2026 Results and Analysis`, url: `https://arcprize.org/blog/arc-prize-2026-results-analysis` },
+          { label: `9to5Google · Google Antigravity resets Gemini quota & now has 5M users`, url: `https://9to5google.com/2026/12/05/google-antigravity-5-million-users/` }
+        ]
+      }
+    },
+    {
       id: "deepdive-float-claude-1207", cat: "deep", time: "10:02", date: "2026-12-07",
       ko: {
         title: `클로드가 도운 코드 절도`,

@@ -6,7 +6,21 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 01:02:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:00:00 GMT</lastBuildDate>
+    <item>
+      <title>애플이 AI 에이전트 앱스토어를 검토한다</title>
+      <link>https://rocket-ai-news.github.io/posts/apple-agent-app-store-1207/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/apple-agent-app-store-1207/</guid>
+      <pubDate>Mon, 07 Dec 2026 03:00:00 GMT</pubDate>
+      <category>속보</category>
+      <description>블룸버그 마크 거먼 보도에 따르면 애플이 앱을 깔면 그 앱의 AI 에이전트도 함께 설치되는 앱스토어를 내부 검토 중이다. 2027년 봄부터 에이전트 연동 심사를 받고 애플 자체 에이전트는 2027년 말 이후로 보인다. 팡그램 CEO는 AI 탐지기가 완벽하지 않다고 밝혔고, ARC-AGI-2 대상은 91.25%로 처음 수상됐으며, 구글 Antigravity는 주간 사용자 500만 명을 넘겼다.</description>
+      <content:encoded><![CDATA[<p>블룸버그 마크 거먼 보도에 따르면 애플이 앱을 깔면 그 앱의 AI 에이전트도 함께 설치되는 앱스토어를 내부 검토 중이다. 2027년 봄부터 에이전트 연동 심사를 받고 애플 자체 에이전트는 2027년 말 이후로 보인다. 팡그램 CEO는 AI 탐지기가 완벽하지 않다고 밝혔고, ARC-AGI-2 대상은 91.25%로 처음 수상됐으며, 구글 Antigravity는 주간 사용자 500만 명을 넘겼다.</p>
+<p><strong>애플, AI 에이전트 앱스토어 내부 검토</strong><br/>블룸버그 마크 거먼 보도에 따르면 애플이 앱을 다운로드하면 그 앱의 AI 에이전트도 함께 설치되는 앱스토어를 내부 검토 중이다. 2027년 봄부터 에이전트 연동 App Store 심사 접수가 예정됐고 애플 자체 범용 에이전트는 2027년 말 이후로 예상된다. 아직 발표는 없고 내부 논의 단계다. (블룸버그)</p>
+<p><strong>팡그램 CEO, AI 탐지기 &quot;완벽하지 않다&quot; 인정</strong><br/>AI 탐지기 팡그램의 CEO 맥스 스페로가 &quot;완벽한 줄 알지 말라&quot;며 탐지기가 틀릴 수 있다고 직접 밝혔다. 순수 인간 글은 100% 인간 판정이 자신 있지만 AI 초안을 사람이 고친 혼합 글은 약점이고 자사 테스트에서 혼합 글 정답률은 65% 수준이다. a16z 주도 5천만 달러 유치 직후다. (TechCrunch)</p>
+<p><strong>ARC-AGI-2 대상 첫 수상, 91.25%</strong><br/>필즈 모델의 이치아 첸이 ARC-AGI-2 비공개 평가에서 91.25%를 기록해 2년 동안 아무도 못 넘긴 85% 장벽을 깼다. 대상 상금은 27만 5천 달러, 작년 우승 점수는 24.03%였다. 4개 팀이 85%를 넘겨 해법을 공개했다. (ARC Prize)</p>
+<p><strong>구글 Antigravity 주 500만 명 돌파</strong><br/>구글 Antigravity가 12월 5일 주간 활성 사용자 500만 명을 넘기며 모두의 제미나이 한도를 초기화했다. 5일 사이 두 번째 초기화다. 한도는 작업량 기준이라 병렬 에이전트가 빨리 닳는다. (9to5Google)</p>
+<p><a href="https://www.iclarified.com/104130/apple-considers-an-app-store-for-ai-agents-gurman">iClarified · Apple Considers an App Store for AI Agents [Gurman]</a> · <a href="https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/">TechCrunch · Pangram CEO says we should 'not pretend' its AI detector is 'infallible'</a> · <a href="https://arcprize.org/blog/arc-prize-2026-results-analysis">ARC Prize · ARC Prize 2026 Results and Analysis</a> · <a href="https://9to5google.com/2026/12/05/google-antigravity-5-million-users/">9to5Google · Google Antigravity resets Gemini quota &amp; now has 5M users</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>클로드가 도운 코드 절도</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-float-claude-1207/</link>
