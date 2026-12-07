@@ -1,5 +1,56 @@
     var POSTS = [
     {
+      id: "korea-lguplus-ixi-1207", cat: "korea", time: "16:00", date: "2026-12-07",
+      ko: {
+        title: `LG유플러스가 AI 개발부터 배포까지 60% 줄였다`,
+        summary: `LG유플러스가 AWS 리인벤트 2026에서 AI 개발·운영 시스템 익시 심플로우를 공개해 개발부터 서비스 배포까지 걸리는 시간을 60% 이상 줄였다. 비드래프트는 모델 재학습 없이 한국어 평가 점수를 최대 5.8배 높였고, 플리토는 실리콘밸리에 현지 법인을 세우며, 크래프톤은 뉴립스 2026에서 구두 발표 1편 포함 9편의 논문이 채택됐다.`,
+        source: `AI타임스`,
+        items: [
+          { head: `LGU+, AI 개발부터 배포까지 60% 단축`, text: `AWS 리인벤트 2026에서 AI 개발·운영 시스템 익시 심플로우를 공개했다. 학습 데이터 준비부터 모델 학습, 서비스 배포까지를 하나의 시스템으로 연결하고 배포 설정 작업을 자동화해 개발부터 배포까지 걸리는 시간을 60% 이상 줄였다. AI 통화 에이전트 익시오와 기업용 AI 고객센터 에이전틱 AICC에 적용한 사례를 소개했고 정성권 LGU+ CTO가 직접 발표했다. (AI타임스)` },
+          { head: `비드래프트, 재학습 없이 한국어 평가 5.8배`, text: `지식을 모델 안에 넣는 대신 외부 저장소에 두는 콜드웨이트 기술로 한국어 평가 점수를 최대 5.8배 높였다. 메타의 멀티로코 한국어 문항 250개 평가에서 17.2점이 80.6점으로, LG CNS의 KorQuAD 평가에서 14.0점이 81.2점으로 올랐다. 360억 매개변수 다윈-36B-오퍼스를 엔비디아 DGX 스파크 한 대에서 돌렸고 질문과 데이터가 밖으로 나가지 않는다. (AI타임스)` },
+          { head: `플리토, 실리콘밸리 법인 설립`, text: `미국 시장 공략을 위해 실리콘밸리에 현지 법인 보글 AI를 세운다. 내년 1월 200만달러, 약 26억원을 출자하고 지분 100%를 가져간다. 올해 3분기 누적 데이터 판매 매출 약 212억원 중 80% 이상이 해외 수출이었다. AI 통번역 솔루션 보글과 노트테이킹 디바이스 등으로 현지 수요를 발굴한다. (AI타임스)` },
+          { head: `크래프톤, 뉴립스서 9편 논문 채택`, text: `뉴립스 2026에서 구두 발표 1편과 스포트라이트 1편을 포함해 9편의 논문이 채택됐다. 전체 제출 논문 3만709편 중 구두 발표는 112편, 0.36%에 불과하다. 이 기법은 소형 언어모델 라온-1 나노 개발에도 쓰였다. 라온-1 나노는 31억 매개변수 규모로 스마트폰에서도 돌아가며 같은 품질에 도달하는 연산량이 처음부터 학습할 때보다 약 40% 줄었다. (AI타임스)` }
+        ],
+        blocks: [
+          { label: `대표글`, text: `LG유플러스가 AI 개발부터 배포까지 60% 줄였다\n\n📌 오늘의 국내 AI 소식\n• LGU+, AI 개발부터 배포까지 60% 단축\n• 비드래프트, 재학습 없이 한국어 평가 5.8배\n• 플리토, 실리콘밸리 법인 설립\n• 크래프톤, 뉴립스서 9편 논문 채택\n\n출처: AI타임스\n\n한국 AI, 속도 내는 중입니다\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1 · LGU+`, text: `LGU+는 AWS 리인벤트 2026에서 AI 개발·운영 시스템 익시 심플로우를 공개했어요.\n학습 데이터 준비부터 모델 학습, 서비스 배포까지를 하나의 시스템으로 연결했어요.\n배포 설정 작업을 자동화해 개발부터 배포까지 걸리는 시간을 60% 이상 줄였어요.\nAI 통화 에이전트 익시오와 기업용 AI 고객센터 에이전틱 AICC에 적용한 사례를 소개했어요.\n정성권 LGU+ CTO가 직접 발표했어요.` },
+          { label: `상세 댓글 2 · 비드래프트`, text: `비드래프트는 모델을 다시 학습시키지 않고 한국어 평가 점수를 최대 5.8배 높였어요.\n지식을 모델 안에 넣는 대신 외부 저장소에 두는 콜드웨이트 기술이에요.\n메타의 멀티로코 한국어 문항 250개 평가에서 17.2점이 80.6점으로 올랐어요.\nLG CNS의 KorQuAD 평가에서도 14.0점이 81.2점으로 올랐어요.\n360억 매개변수 다윈-36B-오퍼스를 엔비디아 DGX 스파크 한 대에서 돌렸어요.\n질문과 데이터가 밖으로 나가지 않아 병원·금융 같은 폐쇄망을 노려요.` },
+          { label: `상세 댓글 3 · 플리토 + 크래프톤`, text: `플리토는 미국 시장 공략을 위해 실리콘밸리에 현지 법인 보글 AI를 세워요.\n내년 1월 200만달러, 약 26억원을 출자하고 지분 100%를 가져요.\n올해 3분기 누적 데이터 판매 매출 약 212억원 중 80% 이상이 해외 수출이었어요.\nAI 통번역 솔루션 보글과 노트테이킹 디바이스 등으로 현지 수요를 발굴해요.\n\n크래프톤은 뉴립스 2026에서 구두 발표 1편을 포함해 9편의 논문이 채택됐어요.\n전체 제출 논문 3만709편 중 구두 발표는 112편, 0.36%에 불과해요.\n이 기법은 소형 언어모델 라온-1 나노 개발에도 쓰였어요.\n라온-1 나노는 31억 매개변수 규모로 스마트폰에서도 돌아가요.\n같은 품질에 도달하는 연산량이 처음부터 학습할 때보다 약 40% 줄었어요.\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.aitimes.com/news/articleView.html?idxno=218186` }
+        ],
+        sources: [
+          { label: `AI타임스 · LGU+, AWS서 '익시 심플로우' 공개…AI 개발~배포 60% 단축`, url: `https://www.aitimes.com/news/articleView.html?idxno=218186` },
+          { label: `AI타임스 · 비드래프트, 모델 재학습 없이 한국어 평가 점수 4~6배 높여`, url: `https://www.aitimes.com/news/articleView.html?idxno=218174` },
+          { label: `AI타임스 · 플리토, 실리콘밸리에 법인 설립…고품질 AI 데이터로 현지 공략`, url: `https://www.aitimes.com/news/articleView.html?idxno=218184` },
+          { label: `AI타임스 · 크래프톤, '뉴립스 2026'서 구두발표 포함 9편 논문 선정`, url: `https://www.aitimes.com/news/articleView.html?idxno=218170` }
+        ]
+      },
+      en: {
+        title: `LGU+ cuts AI development-to-deployment time by 60%`,
+        summary: `LG Uplus unveiled ixi-simflow, an integrated AI development and operations system, at AWS re:Invent 2026, cutting the time from AI development to service deployment by more than 60%. Vdraft raised Korean evaluation scores up to 5.8x without retraining, Flitto set up a Silicon Valley subsidiary, and Krafton had nine papers accepted at NeurIPS 2026, including one oral presentation.`,
+        source: `AI Times`,
+        items: [
+          { head: `LGU+ cuts AI development-to-deployment 60%`, text: `At AWS re:Invent 2026, LG Uplus unveiled ixi-simflow, an integrated system linking data preparation, model training and service deployment, with automated deployment configuration. It cut the time from development to deployment by more than 60%, applied to its AI call agent ixi-O and enterprise AI contact center Agentic AICC. CTO Jung Sung-kwon presented it himself. (AI Times)` },
+          { head: `Vdraft lifts Korean scores 5.8x without retraining`, text: `Vdraft's ColdWeight keeps knowledge in an external store instead of inside the model, lifting Korean evaluation scores up to 5.8x. On Meta's MultiLoKo Korean questions, scores rose from 17.2 to 80.6, and on LG CNS's KorQuAD from 14.0 to 81.2. The 36-billion-parameter Darwin-36B-Opus ran on a single Nvidia DGX Spark, with no data leaving the premises. (AI Times)` },
+          { head: `Flitto sets up Silicon Valley subsidiary`, text: `Flitto is setting up Vogl AI Inc. in Silicon Valley to expand in the US market, investing $2 million, about 2.6 billion won, in January for a 100% stake. Overseas exports made up more than 80% of about 21.2 billion won in cumulative data sales through Q3 2026. It will pitch its AI translation solution Vogl and note-taking devices to local demand. (AI Times)` },
+          { head: `Krafton lands nine NeurIPS 2026 papers`, text: `Krafton had nine papers accepted at NeurIPS 2026, including one oral presentation and one spotlight. Only 112 of 30,709 submissions were chosen for oral presentation, about 0.36%. The technique also went into its small language model Raon-1 nano, a 3.1-billion-parameter model that runs on smartphones, cutting the compute needed to reach the same quality by about 40%. (AI Times)` }
+        ],
+        blocks: [
+          { label: `Main post`, text: `LGU+ cuts AI development-to-deployment time by 60%\n\n📌 Today's Korea AI news\n• LGU+ cuts AI development-to-deployment 60%\n• Vdraft lifts Korean scores 5.8x without retraining\n• Flitto sets up Silicon Valley subsidiary\n• Krafton lands nine NeurIPS 2026 papers\n\nSource: AI Times\n\nKorea's AI is picking up speed\nFull breakdown in the replies 👇` },
+          { label: `Detail 1 · LGU+`, text: `LG Uplus unveiled its AI development and operations system ixi-simflow at AWS re:Invent 2026.\nIt connects data preparation, model training and service deployment in a single system.\nAutomating deployment configuration cut the time from development to deployment by more than 60%.\nIt shared how the system was applied to its AI call agent ixi-O and enterprise AI contact center Agentic AICC.\nCTO Jung Sung-kwon presented it himself.` },
+          { label: `Detail 2 · Vdraft`, text: `Vdraft raised Korean evaluation scores up to 5.8x without retraining the model.\nIts ColdWeight technology keeps knowledge in an external store instead of inside the model.\nOn Meta's MultiLoKo Korean questions, the score rose from 17.2 to 80.6.\nOn LG CNS's KorQuAD, it rose from 14.0 to 81.2.\nThe 36-billion-parameter Darwin-36B-Opus ran on a single Nvidia DGX Spark.\nWith questions and data never leaving the premises, it targets closed networks like hospitals and banks.` },
+          { label: `Detail 3 · Flitto + Krafton`, text: `Flitto is setting up a Silicon Valley subsidiary, Vogl AI, to expand in the US market.\nIt will invest $2 million, about 2.6 billion won, in January and hold a 100% stake.\nOverseas exports made up more than 80% of about 21.2 billion won in cumulative data sales through Q3 2026.\nIt will pitch its AI translation solution Vogl and note-taking devices to local demand.\n\nKrafton had nine papers accepted at NeurIPS 2026, including one oral presentation.\nOnly 112 of 30,709 submissions were chosen for oral presentation, 0.36%.\nThe technique also went into its small language model Raon-1 nano.\nRaon-1 nano has 3.1 billion parameters and runs on smartphones.\nIt cut the compute needed to reach the same quality by about 40% compared with training from scratch.\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.aitimes.com/news/articleView.html?idxno=218186` }
+        ],
+        sources: [
+          { label: `AI Times · LG Uplus unveils ixi-simflow at AWS re:Invent, cutting AI development-to-deployment time 60%`, url: `https://www.aitimes.com/news/articleView.html?idxno=218186` },
+          { label: `AI Times · Vdraft lifts Korean evaluation scores 4 to 6 times without model retraining`, url: `https://www.aitimes.com/news/articleView.html?idxno=218174` },
+          { label: `AI Times · Flitto sets up Silicon Valley subsidiary to target US market with high-quality AI data`, url: `https://www.aitimes.com/news/articleView.html?idxno=218184` },
+          { label: `AI Times · Krafton has nine papers accepted at NeurIPS 2026, including an oral presentation`, url: `https://www.aitimes.com/news/articleView.html?idxno=218170` }
+        ]
+      }
+    },
+    {
       id: "apple-agent-app-store-1207", cat: "justin", time: "12:00", date: "2026-12-07",
       ko: {
         title: `애플이 AI 에이전트 앱스토어를 검토한다`,

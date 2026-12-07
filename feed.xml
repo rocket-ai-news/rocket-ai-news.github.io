@@ -6,7 +6,21 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 03:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <item>
+      <title>LG유플러스가 AI 개발부터 배포까지 60% 줄였다</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-lguplus-ixi-1207/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-lguplus-ixi-1207/</guid>
+      <pubDate>Mon, 07 Dec 2026 07:00:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>LG유플러스가 AWS 리인벤트 2026에서 AI 개발·운영 시스템 익시 심플로우를 공개해 개발부터 서비스 배포까지 걸리는 시간을 60% 이상 줄였다. 비드래프트는 모델 재학습 없이 한국어 평가 점수를 최대 5.8배 높였고, 플리토는 실리콘밸리에 현지 법인을 세우며, 크래프톤은 뉴립스 2026에서 구두 발표 1편 포함 9편의 논문이 채택됐다.</description>
+      <content:encoded><![CDATA[<p>LG유플러스가 AWS 리인벤트 2026에서 AI 개발·운영 시스템 익시 심플로우를 공개해 개발부터 서비스 배포까지 걸리는 시간을 60% 이상 줄였다. 비드래프트는 모델 재학습 없이 한국어 평가 점수를 최대 5.8배 높였고, 플리토는 실리콘밸리에 현지 법인을 세우며, 크래프톤은 뉴립스 2026에서 구두 발표 1편 포함 9편의 논문이 채택됐다.</p>
+<p><strong>LGU+, AI 개발부터 배포까지 60% 단축</strong><br/>AWS 리인벤트 2026에서 AI 개발·운영 시스템 익시 심플로우를 공개했다. 학습 데이터 준비부터 모델 학습, 서비스 배포까지를 하나의 시스템으로 연결하고 배포 설정 작업을 자동화해 개발부터 배포까지 걸리는 시간을 60% 이상 줄였다. AI 통화 에이전트 익시오와 기업용 AI 고객센터 에이전틱 AICC에 적용한 사례를 소개했고 정성권 LGU+ CTO가 직접 발표했다. (AI타임스)</p>
+<p><strong>비드래프트, 재학습 없이 한국어 평가 5.8배</strong><br/>지식을 모델 안에 넣는 대신 외부 저장소에 두는 콜드웨이트 기술로 한국어 평가 점수를 최대 5.8배 높였다. 메타의 멀티로코 한국어 문항 250개 평가에서 17.2점이 80.6점으로, LG CNS의 KorQuAD 평가에서 14.0점이 81.2점으로 올랐다. 360억 매개변수 다윈-36B-오퍼스를 엔비디아 DGX 스파크 한 대에서 돌렸고 질문과 데이터가 밖으로 나가지 않는다. (AI타임스)</p>
+<p><strong>플리토, 실리콘밸리 법인 설립</strong><br/>미국 시장 공략을 위해 실리콘밸리에 현지 법인 보글 AI를 세운다. 내년 1월 200만달러, 약 26억원을 출자하고 지분 100%를 가져간다. 올해 3분기 누적 데이터 판매 매출 약 212억원 중 80% 이상이 해외 수출이었다. AI 통번역 솔루션 보글과 노트테이킹 디바이스 등으로 현지 수요를 발굴한다. (AI타임스)</p>
+<p><strong>크래프톤, 뉴립스서 9편 논문 채택</strong><br/>뉴립스 2026에서 구두 발표 1편과 스포트라이트 1편을 포함해 9편의 논문이 채택됐다. 전체 제출 논문 3만709편 중 구두 발표는 112편, 0.36%에 불과하다. 이 기법은 소형 언어모델 라온-1 나노 개발에도 쓰였다. 라온-1 나노는 31억 매개변수 규모로 스마트폰에서도 돌아가며 같은 품질에 도달하는 연산량이 처음부터 학습할 때보다 약 40% 줄었다. (AI타임스)</p>
+<p><a href="https://www.aitimes.com/news/articleView.html?idxno=218186">AI타임스 · LGU+, AWS서 '익시 심플로우' 공개…AI 개발~배포 60% 단축</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218174">AI타임스 · 비드래프트, 모델 재학습 없이 한국어 평가 점수 4~6배 높여</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218184">AI타임스 · 플리토, 실리콘밸리에 법인 설립…고품질 AI 데이터로 현지 공략</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218170">AI타임스 · 크래프톤, '뉴립스 2026'서 구두발표 포함 9편 논문 선정</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>애플이 AI 에이전트 앱스토어를 검토한다</title>
       <link>https://rocket-ai-news.github.io/posts/apple-agent-app-store-1207/</link>
