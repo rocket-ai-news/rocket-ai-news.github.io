@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:31:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 01:02:00 GMT</lastBuildDate>
+    <item>
+      <title>클로드가 도운 코드 절도</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-float-claude-1207/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-float-claude-1207/</guid>
+      <pubDate>Mon, 07 Dec 2026 01:02:00 GMT</pubDate>
+      <category>심층</category>
+      <description>덴마크 4인 스타트업 플로트의 CTO가 클로드 코드로 회사 깃허브 전체를 개인 계정에 미러링한 사실이 블룸버그 비즈니스위크 보도로 드러났다. 1월 14일 &quot;궁극의 백업&quot; 요청부터 4월 14일 발각까지 11개월, 프롬프트 1만 5천 개, 로그 3GB. 기본 로그 보존 기간이 범행 기간보다 짧다는 점, 앤트로픽의 정책 위반 판단, F5의 제니티 약 7억 달러 인수까지 9개 댓글로 풀었다.</description>
+      <content:encoded><![CDATA[<p>덴마크 4인 스타트업 플로트의 CTO가 클로드 코드로 회사 깃허브 전체를 개인 계정에 미러링한 사실이 블룸버그 비즈니스위크 보도로 드러났다. 1월 14일 &quot;궁극의 백업&quot; 요청부터 4월 14일 발각까지 11개월, 프롬프트 1만 5천 개, 로그 3GB. 기본 로그 보존 기간이 범행 기간보다 짧다는 점, 앤트로픽의 정책 위반 판단, F5의 제니티 약 7억 달러 인수까지 9개 댓글로 풀었다.</p>
+<p><a href="https://www.bloomberg.com/news/features/2026-12-03/anthropic-s-claude-helped-in-an-insider-plot-to-steal-code-from-a-danish-startup">Bloomberg Businessweek</a> · <a href="https://float.energy/news/a-statement-from-float">Float</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>바이브 코딩 스타트업 Anything, 앱 빌더 문 닫는다</title>
       <link>https://rocket-ai-news.github.io/posts/anything-shutdown-1207/</link>
