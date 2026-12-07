@@ -1,5 +1,56 @@
     var POSTS = [
     {
+      id: "tidal-ai-music-purge-1207", cat: "justin", time: "20:07", date: "2026-12-07",
+      ko: {
+        title: `AI로 만든 노래 2,900만 곡이 통째로 지워진다`,
+        summary: `타이달이 12월 9일부터 완전 AI 생성곡 약 2,900만 곡을 삭제한다. 최근 3개월 접수곡의 43%가 완전 AI 생성곡이었고 하루 8만 5천 곡씩 쏟아졌지만 96%는 한 번도 들은 적 없었다. 페블은 충전 포트도 없는 75달러짜리 AI 음성 반지를 내놨고, 드레이퍼 어소시에이츠는 클로드 답에 출처를 강제하는 규칙을 도입했으며, 캘리포니아는 2027년 1월 1일부터 AI 챗봇 대신 사람 상담원 연결을 요구할 수 있게 된다.`,
+        source: `WIRED·TechCrunch·VentureBeat·Ars Technica`,
+        items: [
+          { head: `타이달, 완전 AI 생성곡 2,900만 곡 삭제`, text: `타이달이 12월 9일부터 완전 AI 생성곡 약 2,900만 곡을 삭제한다. 최근 3개월 접수곡의 43%가 완전 AI 생성곡이었고 하루 8만 5천 곡씩 쏟아졌지만 96%는 한 번도 들은 적이 없었다. 핑크 플로이드 명의 가짜 앨범 같은 사칭이 계기였고, 탐지는 프랑스 이르캄 앰플리파이가 맡아 오탐률 0.02% 미만을 주장한다. 여름 정산 제외로는 막지 못해 아예 퇴출로 바꿨다. (WIRED)` },
+          { head: `페블, 75달러 AI 음성 반지 출시`, text: `페블 인덱스 01은 75달러짜리 AI 음성 반지로, 버튼 하나와 마이크만 있고 충전 포트도 없다. 평생 녹음 12~15시간을 다 쓰면 반지를 새로 사야 한다. 음성 메모는 노션·옵시디언·리마인더로 보내지고 기본 에이전트 대신 챗GPT·클로드를 고를 수 있다. (TechCrunch)` },
+          { head: `드레이퍼, 클로드 답에 출처 강제`, text: `드레이퍼 어소시에이츠가 클로드를 회사 기록에 연결하고 출처 없는 답은 버그로 취급하는 규칙을 코드에 넣었다. 운용 23억 달러, 400개사, 1만 5천 개 연락처 규모다. 101개 기업 중 57%가 자신 있게 틀리는 AI 에이전트를 봤고, 직원들은 한 번 틀리면 조용히 도구를 안 쓰게 된다. (VentureBeat)` },
+          { head: `캘리포니아, AI 챗봇 대신 사람 연결 권리`, text: `캘리포니아 AI 챗봇법(AB1609)이 2027년 1월 1일부터 시행된다. 연 매출 5억 달러 이상 기업이 대상으로, 고객이 원하면 15분 안에 사람 상담원을 연결하거나 1영업일 안에 콜백을 잡아야 한다. 챗봇을 사람인 척 속이는 것도 금지되고 위반 시 첫 회 5천 달러, 이후 1만 달러 벌금이다. (Ars Technica)` }
+        ],
+        blocks: [
+          { label: `대표글`, text: `AI로 만든 노래 2,900만 곡이 통째로 지워진다\n\n📌 방금 들어온 소식\n• 타이달, 완전 AI 생성곡 2,900만 곡 삭제\n• 페블, 75달러 AI 음성 반지 출시\n• VC, 클로드 답에 출처 강제하는 규칙 도입\n• 캘리포니아, AI 챗봇 대신 사람 연결 권리\n\n출처: WIRED·TechCrunch·VentureBeat\n\n왜 타이달이 2,900만 곡을 지우는지, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1 · 타이달 + 페블`, text: `타이달은 12월 9일부터 완전 AI 생성곡을 삭제한다.\n대상은 약 2,900만 곡, 정리는 몇 주가 걸린다.\n최근 3개월 접수곡의 43%가 완전 AI 생성곡이었다.\n하루 8만 5천 곡씩 쏟아졌는데 96%는 한 번도 안 들었다.\n핑크 플로이드 명의 가짜 앨범 같은 사칭이 계기였다.\n탐지는 프랑스 이르캄 앰플리파이가 맡고 오탐률은 0.02% 미만이다.\n여름 정산 제외로는 못 막아서 아예 퇴출로 바꿨다.\n\n페블 인덱스 01은 75달러짜리 AI 음성 반지다.\n버튼 하나와 마이크만 있고 충전 포트도 없다.\n평생 녹음 12~15시간, 다 쓰면 반지를 새로 산다.\n음성 메모는 노션·옵시디언·리마인더로 보내진다.\n기본 에이전트 대신 챗GPT·클로드를 고를 수도 있다.` },
+          { label: `상세 댓글 2 · 드레이퍼 + 캘리포니아`, text: `드레이퍼 어소시에이츠는 클로드를 회사 기록에 연결했다.\n운용 23억 달러, 400개사, 1만 5천 개 연락처 규모다.\n규칙은 하나, 출처 없는 답은 버그로 취급한다.\n101개 기업 중 57%가 자신 있게 틀리는 AI 에이전트를 봤다.\n직원들은 한 번 틀리면 조용히 도구를 안 쓰게 된다.\n그래서 모든 주장에 원본 기록 링크를 붙인다.\n\n캘리포니아는 2027년 1월 1일부터 AI 챗봇법을 시행한다.\n연 매출 5억 달러 이상 기업이 대상이다.\n고객이 원하면 15분 안에 사람 상담원을 연결해야 한다.\n챗봇을 사람인 척 속이는 것도 금지된다.\n위반하면 첫 회 5천 달러, 이후 1만 달러 벌금이다.\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop\nhttps://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/\nhttps://venturebeat.com/ai/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk` }
+        ],
+        sources: [
+          { label: `WIRED · Tidal Is Building a Safe Haven From AI Music Slop`, url: `https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop` },
+          { label: `TechCrunch · Pebble's $75 ring puts AI agents at your fingertips`, url: `https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/` },
+          { label: `VentureBeat · One confidently wrong answer can drive employees away from AI`, url: `https://venturebeat.com/ai/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk` },
+          { label: `AI Weekly · California AB 1609 gives customers a right to a human agent (Ars Technica 보도 인용)`, url: `https://aiweekly.co/alerts/california-ab-1609-gives-customers-a-right-to-a-human-agent` }
+        ]
+      },
+      en: {
+        title: `Tidal is deleting 29 million songs made entirely by AI`,
+        summary: `Tidal will start removing about 29 million fully AI-generated tracks on Dec 9, after 43% of recent submissions turned out to be fully AI-made and 96% of them were never played. Pebble launched a $75 AI voice ring with no charging port, Draper Associates wired Claude into its records with a rule that an answer without a source is a bug, and California's AI chatbot law takes effect Jan 1, 2027.`,
+        source: `WIRED · TechCrunch · VentureBeat · Ars Technica`,
+        items: [
+          { head: `Tidal to remove 29M fully AI-generated tracks`, text: `Tidal will start removing about 29 million fully AI-generated tracks on Dec 9, with cleanup taking weeks. In the last 3 months, 43% of submitted tracks were fully AI-made, around 85,000 AI songs arrived every day, and 96% were never played. Fake albums under names like Pink Floyd triggered the crackdown; French firm Ircam Amplify runs detection with a false-positive rate under 0.02%. Demonetizing AI music this summer did not stop the flood. (WIRED)` },
+          { head: `Pebble launches a $75 AI voice ring`, text: `Pebble's Index 01 is a $75 AI voice ring with one button and a mic and no charging port at all. It records 12 to 15 hours in total across its lifetime, then you buy a new ring. Voice notes go to Notion, Obsidian, or reminders, and you can pick ChatGPT or Claude instead of its own agent. (TechCrunch)` },
+          { head: `Draper forces Claude to cite every answer`, text: `Draper Associates wired Claude into the firm's records and put a rule in code: an answer without a source is a bug. It manages $2.3B across 400 companies and 15,000 contacts. In VentureBeat's survey, 57% of 101 companies have seen an AI agent confidently wrong, and staff who get one wrong answer quietly stop using the tool. (VentureBeat)` },
+          { head: `California gives chatbot users a right to a human`, text: `California's AI chatbot law (AB1609) takes effect Jan 1, 2027, covering companies with over $500M in annual revenue. Customers who ask must reach a human within 15 minutes or get a callback scheduled within one business day. Chatbots may not pose as humans, with fines up to $5,000 for a first violation and $10,000 for later ones. (Ars Technica)` }
+        ],
+        blocks: [
+          { label: `Main post`, text: `Tidal is deleting 29 million songs made entirely by AI\n\n📌 Just in\n• Tidal to remove 29M fully AI-generated tracks\n• Pebble launches a $75 AI voice ring\n• A VC firm forces Claude to cite every answer\n• California gives chatbot users a right to a human\n\nSource: WIRED·TechCrunch·VentureBeat\n\nWhy Tidal is wiping 29 million tracks, full breakdown in the replies 👇` },
+          { label: `Detail reply 1A · Tidal`, text: `Tidal starts removing fully AI-generated songs on Dec 9.\nAbout 29 million tracks are targeted, and cleanup takes weeks.\nIn the last 3 months, 43% of submitted tracks were fully AI-made.\nAround 85,000 AI songs arrived every day, and 96% were never played.\nFake albums under names like Pink Floyd triggered the crackdown.\nFrench firm Ircam Amplify runs detection, with a false-positive rate under 0.02%.\nDemonetizing AI music this summer did not stop the flood, so Tidal switched to removal.` },
+          { label: `Detail reply 1B · Pebble`, text: `Pebble's Index 01 is a $75 AI voice ring.\nOne button and a mic, with no charging port at all.\nIt records 12 to 15 hours in total, then you buy a new ring.\nVoice notes go to Notion, Obsidian, or reminders.\nYou can pick ChatGPT or Claude instead of its own agent.` },
+          { label: `Detail reply 2A · Draper`, text: `Draper Associates wired Claude into the firm's records.\nIt manages $2.3B across 400 companies and 15,000 contacts.\nOne rule: an answer without a source is a bug.\n57% of 101 companies have seen an AI agent confidently wrong.\nStaff who get one wrong answer quietly stop using the tool.\nSo every claim now carries a link to its source record.` },
+          { label: `Detail reply 2B · California`, text: `California's AI chatbot law takes effect Jan 1, 2027.\nIt covers companies with over $500M in annual revenue.\nCustomers who ask must reach a human within 15 minutes.\nChatbots may not pose as humans.\nFirst violations draw up to $5,000, later ones $10,000.\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source reply`, text: `Source 👇\nhttps://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop\nhttps://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/\nhttps://venturebeat.com/ai/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk` }
+        ],
+        sources: [
+          { label: `WIRED · Tidal Is Building a Safe Haven From AI Music Slop`, url: `https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop` },
+          { label: `TechCrunch · Pebble's $75 ring puts AI agents at your fingertips`, url: `https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/` },
+          { label: `VentureBeat · One confidently wrong answer can drive employees away from AI`, url: `https://venturebeat.com/ai/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk` },
+          { label: `AI Weekly · California AB 1609 gives customers a right to a human agent (Ars Technica report cited)`, url: `https://aiweekly.co/alerts/california-ab-1609-gives-customers-a-right-to-a-human-agent` }
+        ]
+      }
+    },
+    {
       id: "deepseek-policy-removal-1207", cat: "justin", time: "19:22", date: "2026-12-07",
       ko: {
         title: `딥시크 안전 정책, 공개 하루 만에 사라졌다`,
