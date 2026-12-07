@@ -1,5 +1,60 @@
     var POSTS = [
     {
+      id: "daily-1208", cat: "daily", time: "08:09", date: "2026-12-08",
+      ko: {
+        title: `앤트로픽이 숨겨온 학습 곡선을 공개했다`,
+        summary: `앤트로픽이 숨겨두던 학습 곡선을 처음으로 공개했다. 오픈AI가 제안한 손실 기준 속도 제한에 대한 답으로, 손실이 같아도 능력은 다르다는 게 핵심이다. 콜로설은 다이어울프 새끼 2마리를 더 태어나게 했고, 메타는 모임 앱 IRL을 2027년 4월 27일 내놓을 예정이다. The Rundown AI 12-07호 요약.`,
+        source: `The Rundown AI`,
+        items: [
+          { head: `앤트로픽, 미공개 모델까지 학습 곡선 공개`, text: `오픈AI가 제안한 손실 기준 속도 제한에 대한 답이다. GPT-4o와 o1은 손실 0.904로 같은데 능력 지수는 127 대 142.5로 갈린다. 차트에는 미공개 모델 3개가 실렸고, 그중 하나가 내부 최고 성능 모델이다.` },
+          { head: `콜로설, 다이어울프 새끼 2마리 추가`, text: `베어(9월 18일생)와 고스트(10월 30일생)가 새 기증자 세포주에서 태어났다. 무리는 5마리로 늘었고 종 복원 2번째 혈통이다. 외부 학자들은 회색늑대 변형이라는 지적도 한다.` },
+          { head: `메타, 모임 앱 IRL 내년 4월 출시`, text: `미국 앱스토어 목록에 2027년 4월 27일 출시 예정일이 떴다. 공연, 장터, 축제, 퀴즈 밤을 찾고 친구를 초대하는 모임 앱이다. 페이스북 이벤트 앱은 2021년 접은 전례가 있다.` },
+          { head: `한 줄 뉴스`, text: `엔비디아, 베이징과 멜라녹스 비공개 합의 · 오픈AI 연구원 사직, 인간 무력화 경고 · 무어 스레드 GPU 2만 장 단일 클러스터 납품 · 미국인 2.9%만 AI 유료 구독.` }
+        ],
+        blocks: [
+          { label: `대표글`, text: `앤트로픽이 숨겨온 학습 곡선을 공개했다\n\n📌 오늘의 AI 요약\n• 앤트로픽, 미공개 모델까지 학습 곡선 공개\n• 콜로설, 다이어울프 새끼 2마리 더 태어났다\n• 메타, 모임 앱 IRL 내년 4월 출시 예고\n\n⚡ 한 줄 뉴스\n• 엔비디아, 베이징과 멜라녹스 비공개 합의\n• 오픈AI 연구원 사직, 인간 무력화 경고\n• 무어 스레드, GPU 2만 장 단일 클러스터 납품\n• 미국인 2.9%만 AI 유료 구독, 하버드 조사\n\n출처: The Rundown AI 외\n\n미공개 모델의 정체, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1 · 앤트로픽 학습 곡선`, text: `앤트로픽이 숨겨둔 학습 곡선을 처음으로 공개했다\n오픈AI가 손실 기준 속도 제한을 제안한 데 대한 답이다\n핵심은 손실이 같아도 능력은 다르다는 점이다\nGPT-4o와 o1은 손실이 둘 다 0.904인데\n능력 지수는 127 대 142.5로 크게 갈린다\no3는 149까지 오르고 GPT-4.5는 137에 그쳤다\n올해 나온 클로드 대부분은 10의 26승 연산 미만으로 학습했다\n차트에는 미공개 모델 3개도 들어 있다\n그중 하나가 내부 최고 성능 모델이라고 캐플런은 밝혔다` },
+          { label: `상세 댓글 2 · 콜로설 + 메타 IRL`, text: `콜로설, 다이어울프 새끼 2마리가 더 태어났다\n베어(9월 18일생)와 고스트(10월 30일생)다\n기존 3마리와는 다른 기증자 세포주에서 나왔다\n무리는 5마리로 늘었고 종 복원 2번째 혈통이다\n외부 학자들은 회색늑대 변형이란 지적도 한다\n메타는 모임 앱 IRL을 내년 4월 27일 내놓는다\n앱스토어 목록에 출시 예정일이 떴다\n공연, 장터, 축제, 퀴즈 밤을 찾고 친구를 초대한다\n페이스북 이벤트 앱은 2021년 접은 전례가 있다\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` }
+        ],
+        sources: [
+          { label: `The Rundown AI (2026-12-07호)`, url: `https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai` },
+          { label: `Anthropic · 학습 곡선 공개`, url: `https://www.anthropic.com/research/measuring-capabilities-pacing-frontier` },
+          { label: `PR Newswire · 콜로설 다이어울프 새끼`, url: `https://www.prnewswire.com/news-releases/colossal-welcomes-two-new-dire-wolf-pups-302953263.html` },
+          { label: `The Rundown AI · 메타 IRL`, url: `https://www.therundown.ai/news/meta-irl-standalone-events-app` },
+          { label: `TechCrunch · 엔비디아 베이징 비공개 합의`, url: `https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/` },
+          { label: `Chip Dispatch · 맥코이 사직`, url: `https://chipdispatch.com/articles/openai-researcher-vie-mccoy-resigns-warns-of-permanent-human-disempowerment` },
+          { label: `SCMP · 무어 스레드 2만 장 납품`, url: `https://www.scmp.com/tech/tech-war/article/3377076/moore-threads-jumps-record-20000-gpu-cluster-goes-live-defying-lock-expiry` },
+          { label: `Dataconomy · 하버드 조사`, url: `https://dataconomy.com/2026/12/07/harvard-finds-only-29-of-americans-pay-for-ai-subscriptions/` }
+        ]
+      },
+      en: {
+        title: `Anthropic publishes its secret training curve`,
+        summary: `Anthropic published its secret training curves for the first time. Its answer to OpenAI's proposed loss-based speed limits: equal loss does not mean equal skill. Colossal added two dire wolf pups, and Meta's IRL events app is due April 27, 2027. From The Rundown AI, December 7 issue.`,
+        source: `The Rundown AI`,
+        items: [
+          { head: `Anthropic publishes its secret loss curves`, text: `Its answer to OpenAI's proposed loss-based speed limits. GPT-4o and o1 share a loss of 0.904 but score 127 and 142.5 on the capability index. The charts include three unreleased models, one of them the most capable internal model.` },
+          { head: `Colossal adds two dire wolf pups`, text: `Baer (born Sept. 18) and Ghost (born Oct. 30) come from a new donor cell line. The pack now counts five wolves, a second founder lineage for de-extinction. Outside experts still call them modified gray wolves.` },
+          { head: `Meta's IRL events app due next April`, text: `The US App Store listing shows an expected release of April 27, 2027. The app finds gigs, markets, festivals and trivia nights and invites friends along. Facebook's own Events app shut down in 2021.` },
+          { head: `In other news`, text: `Nvidia's secret Mellanox deal with Beijing · OpenAI researcher quits over disempowerment fears · Moore Threads ships 20,000 GPUs in one cluster · Only 2.9% of Americans pay for AI.` }
+        ],
+        blocks: [
+          { label: `Main post`, text: `Anthropic just published its secret training curve\n\n📌 Today's AI Roundup\n• Anthropic publishes its secret loss curves\n• Colossal adds two dire wolf pups\n• Meta's IRL events app due next April\n\n⚡ In other news\n• Nvidia's secret Mellanox deal with Beijing\n• OpenAI researcher quits over disempowerment fears\n• Moore Threads ships 20,000 GPUs in one go\n• Only 2.9% of Americans pay for AI\n\nSource: The Rundown AI\n\nWhat the unreleased models mean, full breakdown in the replies 👇` },
+          { label: `Detail 1 · Anthropic training curves`, text: `Anthropic just published its secret training curves\nIt answers OpenAI's Nov. 22 call for shared loss limits\nThe point is that equal loss does not mean equal skill\nGPT-4o and o1 share a loss near 0.904\nBut their capability scores are 127 and 142.5\no3 reaches 149 while GPT-4.5 stops at 137\nMost Claude models this year trained on under 1e26 FLOPs\nThe charts include three unreleased models\nKaplan calls one the most capable internal model` },
+          { label: `Detail 2 · Colossal + Meta IRL`, text: `Colossal welcomed two more dire wolf pups\nBaer was born Sept. 18 and Ghost on Oct. 30\nThey come from a new donor cell line\nThe pack now counts five wolves\nOutside experts still call them modified gray wolves\nMeta's IRL events app is due April 27, 2027\nThe App Store listing shows the date\nIt covers gigs, markets, festivals and trivia nights\nFacebook's own Events app shut down in 2021\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` }
+        ],
+        sources: [
+          { label: `The Rundown AI (Dec 7 issue)`, url: `https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai` },
+          { label: `Anthropic · Measuring model capabilities for pacing the frontier`, url: `https://www.anthropic.com/research/measuring-capabilities-pacing-frontier` },
+          { label: `PR Newswire · Colossal welcomes two new dire wolf pups`, url: `https://www.prnewswire.com/news-releases/colossal-welcomes-two-new-dire-wolf-pups-302953263.html` },
+          { label: `The Rundown AI · Meta IRL`, url: `https://www.therundown.ai/news/meta-irl-standalone-events-app` },
+          { label: `TechCrunch · Nvidia's secret deal with Beijing`, url: `https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/` },
+          { label: `Chip Dispatch · Vie McCoy resigns`, url: `https://chipdispatch.com/articles/openai-researcher-vie-mccoy-resigns-warns-of-permanent-human-disempowerment` },
+          { label: `SCMP · Moore Threads 20,000 GPUs`, url: `https://www.scmp.com/tech/tech-war/article/3377076/moore-threads-jumps-record-20000-gpu-cluster-goes-live-defying-lock-expiry` },
+          { label: `Dataconomy · Harvard study`, url: `https://dataconomy.com/2026/12/07/harvard-finds-only-29-of-americans-pay-for-ai-subscriptions/` }
+        ]
+      }
+    },
+    {
       id: "assure-act-1208", cat: "justin", time: "07:20", date: "2026-12-08", origin_time: "2026-12-08 03:10",
       ko: {
         title: `캘리포니아, 오픈AI·앤트로픽 안에 주 감사관 상주 추진`,

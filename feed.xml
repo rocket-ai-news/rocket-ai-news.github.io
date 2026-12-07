@@ -6,7 +6,21 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 22:20:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 23:09:00 GMT</lastBuildDate>
+    <item>
+      <title>앤트로픽이 숨겨온 학습 곡선을 공개했다</title>
+      <link>https://rocket-ai-news.github.io/posts/daily-1208/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/daily-1208/</guid>
+      <pubDate>Mon, 07 Dec 2026 23:09:00 GMT</pubDate>
+      <category>요약</category>
+      <description>앤트로픽이 숨겨두던 학습 곡선을 처음으로 공개했다. 오픈AI가 제안한 손실 기준 속도 제한에 대한 답으로, 손실이 같아도 능력은 다르다는 게 핵심이다. 콜로설은 다이어울프 새끼 2마리를 더 태어나게 했고, 메타는 모임 앱 IRL을 2027년 4월 27일 내놓을 예정이다. The Rundown AI 12-07호 요약.</description>
+      <content:encoded><![CDATA[<p>앤트로픽이 숨겨두던 학습 곡선을 처음으로 공개했다. 오픈AI가 제안한 손실 기준 속도 제한에 대한 답으로, 손실이 같아도 능력은 다르다는 게 핵심이다. 콜로설은 다이어울프 새끼 2마리를 더 태어나게 했고, 메타는 모임 앱 IRL을 2027년 4월 27일 내놓을 예정이다. The Rundown AI 12-07호 요약.</p>
+<p><strong>앤트로픽, 미공개 모델까지 학습 곡선 공개</strong><br/>오픈AI가 제안한 손실 기준 속도 제한에 대한 답이다. GPT-4o와 o1은 손실 0.904로 같은데 능력 지수는 127 대 142.5로 갈린다. 차트에는 미공개 모델 3개가 실렸고, 그중 하나가 내부 최고 성능 모델이다.</p>
+<p><strong>콜로설, 다이어울프 새끼 2마리 추가</strong><br/>베어(9월 18일생)와 고스트(10월 30일생)가 새 기증자 세포주에서 태어났다. 무리는 5마리로 늘었고 종 복원 2번째 혈통이다. 외부 학자들은 회색늑대 변형이라는 지적도 한다.</p>
+<p><strong>메타, 모임 앱 IRL 내년 4월 출시</strong><br/>미국 앱스토어 목록에 2027년 4월 27일 출시 예정일이 떴다. 공연, 장터, 축제, 퀴즈 밤을 찾고 친구를 초대하는 모임 앱이다. 페이스북 이벤트 앱은 2021년 접은 전례가 있다.</p>
+<p><strong>한 줄 뉴스</strong><br/>엔비디아, 베이징과 멜라녹스 비공개 합의 · 오픈AI 연구원 사직, 인간 무력화 경고 · 무어 스레드 GPU 2만 장 단일 클러스터 납품 · 미국인 2.9%만 AI 유료 구독.</p>
+<p><a href="https://therundownai.beehiiv.com/p/the-nsa-quiet-brake-on-frontier-ai">The Rundown AI (2026-12-07호)</a> · <a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Anthropic · 학습 곡선 공개</a> · <a href="https://www.prnewswire.com/news-releases/colossal-welcomes-two-new-dire-wolf-pups-302953263.html">PR Newswire · 콜로설 다이어울프 새끼</a> · <a href="https://www.therundown.ai/news/meta-irl-standalone-events-app">The Rundown AI · 메타 IRL</a> · <a href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/">TechCrunch · 엔비디아 베이징 비공개 합의</a> · <a href="https://chipdispatch.com/articles/openai-researcher-vie-mccoy-resigns-warns-of-permanent-human-disempowerment">Chip Dispatch · 맥코이 사직</a> · <a href="https://www.scmp.com/tech/tech-war/article/3377076/moore-threads-jumps-record-20000-gpu-cluster-goes-live-defying-lock-expiry">SCMP · 무어 스레드 2만 장 납품</a> · <a href="https://dataconomy.com/2026/12/07/harvard-finds-only-29-of-americans-pay-for-ai-subscriptions/">Dataconomy · 하버드 조사</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>캘리포니아, 오픈AI·앤트로픽 안에 주 감사관 상주 추진</title>
       <link>https://rocket-ai-news.github.io/posts/assure-act-1208/</link>
