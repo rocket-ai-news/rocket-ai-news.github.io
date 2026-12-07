@@ -1,5 +1,38 @@
     var POSTS = [
     {
+      id: "tesla-spacex-collapse-1208", cat: "breaking", time: "03:24", date: "2026-12-08", origin_time: "2026-12-07 21:11",
+      ko: {
+        title: `테슬라·스페이스X 합병 결렬, 3.4조 달러 무산`,
+        summary: `테슬라가 스페이스X와의 합병 협상을 끝냈다. 기업가치 평가에서 합의에 실패해 특별위원회를 해산했다. 합치면 약 3조 4천억 달러, 사상 최대 합병이 될 거래였다. 발표 뒤 테슬라 주가는 12% 급락했다. 11월 30일 합병 임박 보도가 나온 지 일주일 만의 반전이다.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 테슬라·스페이스X 합병 결렬… 3.4조 달러 무산 (후속)\n\n테슬라가 스페이스X와의 합병 협상을 끝냈다고 7일 밝혔다\n기업가치 평가에서 합의에 실패해 특별위원회를 해산했다\n합치면 약 3조 4천억 달러, 사상 최대 합병이 될 거래였다\n발표 뒤 테슬라 주가는 12% 급락했다\n\n출처: Reuters\n\n일주일 전만 해도 임박했던 역대 최대 합병이 왜 무너졌는지, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `심층 체인 1 · 경위`, text: `테슬라가 7일(현지) 증권거래위원회 공시로 협상 종료를 밝혔다\n양사 특별위원회가 기업가치를 비롯한 조건에 합의하지 못했다\n테슬라 특별위원회는 해산했고 외부 자문 계약도 끝냈다\n스페이스X도 같은 취지로 협상 종료를 확인했다\n10월 머스크가 특별위원회 구성을 밝힌 지 두 달 만이다\n머스크는 양사 최고경영자라 이해충돌로 협상에서 빠진 상태였다` },
+          { label: `심층 체인 2 · 핵심 수치`, text: `테슬라 기업가치는 약 1조 6,200억 달러, 스페이스X는 약 1조 7,900억 달러다\n합치면 약 3조 4천억 달러로, 성사 시 사상 최대 기업 결합이었다\n애플과 알파벳에 이어 세계 3위 기업이 될 판이었다\n발표 뒤 테슬라 주가는 12% 급락했고 스페이스X도 3.8% 내렸다\n애널리스트 댄 아이브스는 테슬라 주가가 주당 475달러는 돼야 거래가 됐다고 봤다` },
+          { label: `심층 체인 3 · 배경`, text: `11월 30일 WSJ는 양사가 전액 주식 합병 협상의 막바지라고 보도했다\n연내 또는 연초 합의가 가능하다는 소식통 발언도 함께 전했다\n머스크는 크리스마스 전 타결을 원했다는 보도도 나왔다\n일부 협상 당사자는 12월 3일 테슬라 연례 주주총회 전 합의를 바랐다\n올해 2월 스페이스X는 xAI를 인수해 1조 2,500억 달러 회사가 됐고 6월 상장했다` },
+          { label: `심층 체인 4 · 왜 중요한지`, text: `머스크의 AI 야심이 걸린 거래였다\n로켓과 위성, xAI와 전기차, 로봇, 자율주행을 한 회사로 묶는 구상이다\n테슬라 주주들의 지지를 얻으려면 20% 이상의 프리미엄이 필요하다는 관측도 있었다\n테슬라 주주 과반 찬성과 각국 규제 심사라는 관문도 남아 있었다\n기업가치 평가 이견이 결국 협상을 멈춰 세웠다` },
+          { label: `심층 체인 5 · 전망`, text: `아이브스는 "나중에 다시 추진될 수 있다"면서도 "당분간은 물 건너갔다"고 봤다\n양사 협력은 이어진다\n텍사스 중부 공동 반도체 공장은 머스크 AI 야심의 핵심으로 계속 추진된다\n스페이스X 상장 이후 주가 흐름과 머스크의 다음 행보가 관전 포인트다\n역대 최대 합병의 부활 여부는 테슬라 주가 회복에 달렸다\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/` }
+        ],
+        sources: [ { label: `Reuters · Tesla, SpaceX end merger talks after valuation deadlock`, url: `https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/` }, { label: `TechCrunch · Tesla, SpaceX call off merger over disagreements on valuation`, url: `https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/` } ]
+      },
+      en: {
+        title: `Tesla-SpaceX merger talks collapse, $3.4T deal off`,
+        summary: `Tesla said on Monday it ended merger talks with SpaceX after failing to agree on terms, including valuation. The special committees were dissolved. Combined at about $3.4 trillion, it would have been the largest merger ever. Tesla shares plunged 12% after the announcement, a reversal a week after reports said a deal was close.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Tesla-SpaceX merger talks collapse (follow-up)\n\nTesla said on Monday it ended merger talks with SpaceX\nThe two sides failed to agree on terms, including valuation, and dissolved their special committees\nCombined at about $3.4 trillion, it would have been the largest merger ever\nTesla shares plunged 12% after the announcement\n\nSource: Reuters\n\nWhy the largest merger in history fell apart in a week, deep dive in the replies 👇` },
+          { label: `Deep dive 1 · What happened`, text: `Tesla disclosed the end of talks in a filing with the Securities and Exchange Commission on Monday\nThe special committees of both companies failed to agree on terms, including valuation\nTesla's special committee has been dissolved and its outside advisers let go\nSpaceX confirmed the talks are over on the same terms\nIt is two months since Musk said in October the companies had formed the committees\nMusk stayed out of the talks because he leads both companies` },
+          { label: `Deep dive 2 · Key numbers`, text: `Tesla is valued at about $1.62 trillion and SpaceX at about $1.79 trillion\nCombined at about $3.4 trillion, it would have ranked as the largest corporate tie-up of all time\nIt would have formed the world's third-largest company, behind Apple and Alphabet\nTesla shares plunged 12% after the announcement, while SpaceX fell 3.8%\nAnalyst Dan Ives said Tesla shares would have needed to top $475 for a deal to work` },
+          { label: `Deep dive 3 · Background`, text: `On November 30, the Wall Street Journal reported the two companies were closing in on an all-stock merger\nSources said a deal could come before the end of the year or soon after\nMusk had been pushing to close a deal before Christmas, CNBC reported\nSome involved had hoped for an agreement before Tesla's annual meeting on December 3\nIn February, SpaceX acquired xAI to form a $1.25 trillion company, which listed in June` },
+          { label: `Deep dive 4 · Why it matters`, text: `The deal carried Musk's AI ambitions\nIt would have folded rockets, satellites and xAI together with EVs, robots and self-driving tech\nTesla shareholders would have needed a premium of around 20% or more to back it\nShareholder approval and clearance from regulators around the world also stood in the way\nIn the end, the valuation gap stopped the talks` },
+          { label: `Deep dive 5 · Outlook`, text: `Ives said a deal "could still happen at one point but is clearly off for now"\nCooperation between the two companies continues\nTheir joint semiconductor factory in central Texas remains central to Musk's AI plans\nWatch SpaceX's share price after its listing and Musk's next move\nWhether the largest merger ever comes back may hinge on a Tesla recovery\n\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/` }
+        ],
+        sources: [ { label: `Reuters · Tesla, SpaceX end merger talks after valuation deadlock`, url: `https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/` }, { label: `TechCrunch · Tesla, SpaceX call off merger over disagreements on valuation`, url: `https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/` } ]
+      }
+    },
+    {
       id: "blue-origin-10b-1207", cat: "breaking", time: "23:27", date: "2026-12-07",
       ko: {
         title: `블루 오리진, 첫 외부 자금 100억 달러 유치`,

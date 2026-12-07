@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 14:27:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 18:24:00 GMT</lastBuildDate>
+    <item>
+      <title>테슬라·스페이스X 합병 결렬, 3.4조 달러 무산</title>
+      <link>https://rocket-ai-news.github.io/posts/tesla-spacex-collapse-1208/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/tesla-spacex-collapse-1208/</guid>
+      <pubDate>Mon, 07 Dec 2026 18:24:00 GMT</pubDate>
+      <category>속보</category>
+      <description>테슬라가 스페이스X와의 합병 협상을 끝냈다. 기업가치 평가에서 합의에 실패해 특별위원회를 해산했다. 합치면 약 3조 4천억 달러, 사상 최대 합병이 될 거래였다. 발표 뒤 테슬라 주가는 12% 급락했다. 11월 30일 합병 임박 보도가 나온 지 일주일 만의 반전이다.</description>
+      <content:encoded><![CDATA[<p>테슬라가 스페이스X와의 합병 협상을 끝냈다. 기업가치 평가에서 합의에 실패해 특별위원회를 해산했다. 합치면 약 3조 4천억 달러, 사상 최대 합병이 될 거래였다. 발표 뒤 테슬라 주가는 12% 급락했다. 11월 30일 합병 임박 보도가 나온 지 일주일 만의 반전이다.</p>
+<p><a href="https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/">Reuters · Tesla, SpaceX end merger talks after valuation deadlock</a> · <a href="https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/">TechCrunch · Tesla, SpaceX call off merger over disagreements on valuation</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>블루 오리진, 첫 외부 자금 100억 달러 유치</title>
       <link>https://rocket-ai-news.github.io/posts/blue-origin-10b-1207/</link>
