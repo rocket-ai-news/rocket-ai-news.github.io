@@ -1,5 +1,55 @@
     var POSTS = [
     {
+      id: "cohere-transcribe2-1208", cat: "justin", time: "04:03", date: "2026-12-08",
+      ko: {
+        title: `코히어 음성인식, 오픈 모델 1위 찍었다`,
+        summary: `코히어가 음성인식 모델 Transcribe 2와 나노를 공개했다. Transcribe 2는 영어 단어 오류율 4.39%로 오픈 모델 중 1위이고, 4.5억 개 크기의 나노는 구형 2B 모델보다 정확하다. 오픈AI는 12월 17일부터 20일까지 성수동에서 한국 첫 챗GPT 팝업 "닷생 본부"를 열고, 데이터올로지AI는 시리즈 B 1억 달러를 유치해 기업가치 10억 달러에 올랐으며, 가와사키는 고베에서 돌봄 로봇견 Home LEO 실증을 시작했다.`,
+        source: `TechCrunch·Korea Times·Reuters·The Neuron`,
+        items: [
+          { head: `코히어, Transcribe 2·나노 출시`, text: `코히어가 음성인식 모델 Transcribe 2와 나노를 공개했다. 2B 모델인 Transcribe 2는 영어 단어 오류율 4.39%로 오픈 모델 중 1위이고, 위스퍼 large-v3(7.84%)보다 오류가 적다. 나노는 4.5억 개로 4분의 1 크기인데 구형 2B 모델보다 정확하다. 14개 언어를 지원하고 아파치 2.0으로 공개됐으며, 단어별 타임스탬프·언어 자동 감지·클린 모드를 담았다. (TechCrunch·코히어 공식 블로그)` },
+          { head: `오픈AI, 성수동에 첫 한국 팝업 "닷생 본부"`, text: `오픈AI가 12월 17일부터 20일까지 서울 성수동에서 한국 첫 챗GPT 팝업 "닷생 본부"를 연다. 닷츠로 새해 목표를 계획해보는 체험 공간이다. 올리브영·무신사·NOL·G마켓·컬리·요기요·교보문고·하나투어 8개사가 참여해 대화로 상품을 찾고 장바구니에 담을 수 있고, 결제는 각 서비스에서 직접 한다. 운영은 오전 11시부터 오후 8시까지, 예약은 네이버 지도로 받는다. (Korea Times·연합뉴스)` },
+          { head: `데이터올로지AI, 1억 달러 유치하며 유니콘 진입`, text: `AI 학습 데이터 큐레이션 스타트업 데이터올로지AI가 시리즈 B로 1억 달러를 유치했다. 기업가치는 10억 달러로 유니콘에 올랐다. 베인캐피털벤처스와 NEA가 공동 주도했다. 기업이 자사 데이터로 자체 모델을 만드는 수요가 급증한 것이 배경이다. (Reuters)` },
+          { head: `가와사키 돌봄 로봇견, 고베서 5일 실증`, text: `가와사키가 돌봄 로봇견 Home LEO를 고베의 주거형 돌봄 시설에서 12월 7일부터 11일까지 5일간 실증한다. 입주자와 대화하고 동행하며 활동을 기록해 직원 부담을 줄이는 것이 목표다. 10월에 프로토타입을 공개했고 2028 회계연도 상용화를 목표로 한다. (The Neuron)` }
+        ],
+        blocks: [
+          { label: `대표글`, text: `코히어 음성인식, 오픈 모델 1위 찍었다\n\n📌 방금 들어온 소식\n• 코히어, 음성인식 Transcribe 2 출시…나노는 4.5억 개\n• 오픈AI, 성수동에 첫 한국 팝업…닷츠 체험 공간\n• 데이터올로지AI, 1억 달러 유치…기업가치 10억 달러\n• 가와사키 돌봄 로봇견, 고베서 5일 실증 시작\n\n출처: TechCrunch 외\n\n새벽에 쏟아진 AI 소식, 핵심만 모았어요\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1 · 코히어`, text: `코히어 Transcribe 2가 나왔다\n영어 단어 오류율 4.39%, 오픈 모델 1위\n위스퍼 large-v3보다 오류가 적다\n나노는 4.5억 개로 4분의 1 크기\n구형 2B 모델보다 정확하다\n14개 언어, 아파치 2.0으로 공개\n단어별 타임스탬프와 언어 자동 감지\n받아쓰기용 클린 모드도 담았다` },
+          { label: `상세 댓글 2 · 오픈AI + 데이터올로지AI + 가와사키`, text: `오픈AI 팝업은 성수동 신에서 열린다\n12월 17일부터 20일까지 나흘간\n한국 첫 챗GPT 팝업, 이름은 닷생 본부\n닷츠로 새해 목표를 계획해본다\n올리브영·무신사 등 8개사와 함께한다\n대화로 상품을 찾고 장바구니에 담는다\n\n데이터올로지AI가 1억 달러를 유치했다\n기업가치 10억 달러, 유니콘에 올랐다\n베인·NEA가 공동으로 주도했다\n기업 데이터를 AI 학습용으로 다듬는다\n\n가와사키 돌봄 로봇견이 고베에서 실증한다\n12월 7일부터 11일까지 닷새간\n입주자와 대화하고 동행하며 기록한다\n직원 부담을 줄이는 게 목표, 2028년 상용화\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/\nhttps://www.koreatimes.co.kr/amp/business/companies/20261207/openai-brings-chatgpt-pop-up-experience-to-seouls-trendy-seongsu-dong\nhttps://www.reuters.com/technology/ai-data-startup-datology-raises-100-million-1-billion-valuation-2026-12-07/` }
+        ],
+        sources: [
+          { label: `TechCrunch · Cohere updates its open-source transcription model, launches a Nano version`, url: `https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/` },
+          { label: `Korea Times · OpenAI brings ChatGPT pop-up experience to Seoul's trendy Seongsu-dong`, url: `https://www.koreatimes.co.kr/amp/business/companies/20261207/openai-brings-chatgpt-pop-up-experience-to-seouls-trendy-seongsu-dong` },
+          { label: `Reuters · AI data startup Datology raises $100 million at $1 billion valuation`, url: `https://www.reuters.com/technology/ai-data-startup-datology-raises-100-million-1-billion-valuation-2026-12-07/` },
+          { label: `The Neuron · Kawasaki Tests Home LEO AI Robot Dog in Elderly Care`, url: `https://www.theneuron.ai/robotics-insider/kawasaki-home-leo-ai-robot-dog-eldercare/` }
+        ]
+      },
+      en: {
+        title: `Cohere's speech model just topped the open charts`,
+        summary: `Cohere released its speech recognition model Transcribe 2 along with a Nano version. Transcribe 2 posts a 4.39% English word error rate, the best among open models, and the 450M-parameter Nano is more accurate than the older 2B model. OpenAI will run its first Korea ChatGPT pop-up, Dots Life HQ, in Seongsu-dong from Dec 17 to 20, DatologyAI raised a $100M Series B at a $1B valuation, and Kawasaki began trialing its Home LEO care robot dog in Kobe.`,
+        source: `TechCrunch · Korea Times · Reuters · The Neuron`,
+        items: [
+          { head: `Cohere ships Transcribe 2 and Nano`, text: `Cohere released Transcribe 2, a 2B speech recognition model with a 4.39% English word error rate, the best among open models and lower than OpenAI Whisper large-v3 (7.84%). Nano has 450M parameters, a quarter of the size, yet is more accurate than the older 2B model. Both cover 14 languages under Apache 2.0, with word timestamps, automatic language detection, and a clean mode. (TechCrunch, Cohere blog)` },
+          { head: `OpenAI opens first Korea pop-up, Dots Life HQ`, text: `OpenAI will run Korea's first ChatGPT pop-up, Dots Life HQ, in Seongsu-dong, Seoul from Dec 17 to 20. Visitors try Dots on their New Year goals. Eight Korean partners, Olive Young, Musinsa, NOL, Gmarket, Kurly, Yogiyo, Kyobo Book Centre, and Hanatour, let visitors find products by chat and add them to carts, with checkout on each service. It runs 11 a.m. to 8 p.m. with reservations through Naver Map. (Korea Times, Yonhap)` },
+          { head: `DatologyAI raises $100M at a $1B valuation`, text: `DatologyAI, a startup that curates data for AI training, raised $100M in a Series B at a $1B valuation, making it a unicorn. Bain Capital Ventures and NEA co-led the round. Demand from companies building their own models on their own data is surging. (Reuters)` },
+          { head: `Kawasaki trials eldercare robot dog in Kobe`, text: `Kawasaki is trialing its Home LEO care robot dog at a residential care facility in Kobe for five days, Dec 7 to 11. It chats with residents, walks with them, and logs their activity, aiming to ease the load on care staff. The prototype was unveiled in October, and Kawasaki targets commercial launch in fiscal 2028. (The Neuron)` }
+        ],
+        blocks: [
+          { label: `Main post`, text: `Cohere's speech model just topped the open charts\n\n📌 Just in\n• Cohere ships Transcribe 2, Nano runs on devices\n• OpenAI opens first Korea pop-up in Seongsu-dong\n• DatologyAI raises $100M at a $1B valuation\n• Kawasaki trials eldercare robot dog in Kobe\n\nSource: TechCrunch and others\n\nFour fresh AI stories, boiled down to the essentials\nFull breakdown in the replies 👇` },
+          { label: `Detail reply 1 · Cohere`, text: `Cohere Transcribe 2 is out\n4.39% word error rate in English\nTop open model on the Open ASR board\nBeats OpenAI Whisper large-v3\nNano is just 450M parameters\nA quarter of the old 2B model, yet more accurate\n14 languages, Apache 2.0 open weights\nWord timestamps, auto language detection\nClean mode for dictation too` },
+          { label: `Detail reply 2A · OpenAI + DatologyAI`, text: `OpenAI's pop-up lands in Seongsu-dong\nDecember 17 to 20, four days\nKorea's first ChatGPT pop-up, Dots Life HQ\nTry Dots on your New Year goals\nEight Korean partners join in\nChat to find products, add them to carts\n\nDatologyAI raised $100M in Series B\nValuation hits $1B, a new unicorn\nBain and NEA co-led the round\nIt curates enterprise data for AI training` },
+          { label: `Detail reply 2B · Kawasaki`, text: `Kawasaki's care robot dog trials in Kobe\nFive days from December 7 to 11\nIt chats, walks with residents, logs activity\nGoal: ease caregiver load, launch in fiscal 2028\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source reply`, text: `Source 👇\nhttps://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/\nhttps://www.koreatimes.co.kr/amp/business/companies/20261207/openai-brings-chatgpt-pop-up-experience-to-seouls-trendy-seongsu-dong\nhttps://www.reuters.com/technology/ai-data-startup-datology-raises-100-million-1-billion-valuation-2026-12-07/` }
+        ],
+        sources: [
+          { label: `TechCrunch · Cohere updates its open-source transcription model, launches a Nano version`, url: `https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/` },
+          { label: `Korea Times · OpenAI brings ChatGPT pop-up experience to Seoul's trendy Seongsu-dong`, url: `https://www.koreatimes.co.kr/amp/business/companies/20261207/openai-brings-chatgpt-pop-up-experience-to-seouls-trendy-seongsu-dong` },
+          { label: `Reuters · AI data startup Datology raises $100 million at $1 billion valuation`, url: `https://www.reuters.com/technology/ai-data-startup-datology-raises-100-million-1-billion-valuation-2026-12-07/` },
+          { label: `The Neuron · Kawasaki Tests Home LEO AI Robot Dog in Elderly Care`, url: `https://www.theneuron.ai/robotics-insider/kawasaki-home-leo-ai-robot-dog-eldercare/` }
+        ]
+      }
+    },
+    {
       id: "tesla-spacex-collapse-1208", cat: "breaking", time: "03:24", date: "2026-12-08", origin_time: "2026-12-07 21:11",
       ko: {
         title: `테슬라·스페이스X 합병 결렬, 3.4조 달러 무산`,

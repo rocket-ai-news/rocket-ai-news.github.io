@@ -6,7 +6,21 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 18:24:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 19:03:00 GMT</lastBuildDate>
+    <item>
+      <title>코히어 음성인식, 오픈 모델 1위 찍었다</title>
+      <link>https://rocket-ai-news.github.io/posts/cohere-transcribe2-1208/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/cohere-transcribe2-1208/</guid>
+      <pubDate>Mon, 07 Dec 2026 19:03:00 GMT</pubDate>
+      <category>속보</category>
+      <description>코히어가 음성인식 모델 Transcribe 2와 나노를 공개했다. Transcribe 2는 영어 단어 오류율 4.39%로 오픈 모델 중 1위이고, 4.5억 개 크기의 나노는 구형 2B 모델보다 정확하다. 오픈AI는 12월 17일부터 20일까지 성수동에서 한국 첫 챗GPT 팝업 &quot;닷생 본부&quot;를 열고, 데이터올로지AI는 시리즈 B 1억 달러를 유치해 기업가치 10억 달러에 올랐으며, 가와사키는 고베에서 돌봄 로봇견 Home LEO 실증을 시작했다.</description>
+      <content:encoded><![CDATA[<p>코히어가 음성인식 모델 Transcribe 2와 나노를 공개했다. Transcribe 2는 영어 단어 오류율 4.39%로 오픈 모델 중 1위이고, 4.5억 개 크기의 나노는 구형 2B 모델보다 정확하다. 오픈AI는 12월 17일부터 20일까지 성수동에서 한국 첫 챗GPT 팝업 &quot;닷생 본부&quot;를 열고, 데이터올로지AI는 시리즈 B 1억 달러를 유치해 기업가치 10억 달러에 올랐으며, 가와사키는 고베에서 돌봄 로봇견 Home LEO 실증을 시작했다.</p>
+<p><strong>코히어, Transcribe 2·나노 출시</strong><br/>코히어가 음성인식 모델 Transcribe 2와 나노를 공개했다. 2B 모델인 Transcribe 2는 영어 단어 오류율 4.39%로 오픈 모델 중 1위이고, 위스퍼 large-v3(7.84%)보다 오류가 적다. 나노는 4.5억 개로 4분의 1 크기인데 구형 2B 모델보다 정확하다. 14개 언어를 지원하고 아파치 2.0으로 공개됐으며, 단어별 타임스탬프·언어 자동 감지·클린 모드를 담았다. (TechCrunch·코히어 공식 블로그)</p>
+<p><strong>오픈AI, 성수동에 첫 한국 팝업 &quot;닷생 본부&quot;</strong><br/>오픈AI가 12월 17일부터 20일까지 서울 성수동에서 한국 첫 챗GPT 팝업 &quot;닷생 본부&quot;를 연다. 닷츠로 새해 목표를 계획해보는 체험 공간이다. 올리브영·무신사·NOL·G마켓·컬리·요기요·교보문고·하나투어 8개사가 참여해 대화로 상품을 찾고 장바구니에 담을 수 있고, 결제는 각 서비스에서 직접 한다. 운영은 오전 11시부터 오후 8시까지, 예약은 네이버 지도로 받는다. (Korea Times·연합뉴스)</p>
+<p><strong>데이터올로지AI, 1억 달러 유치하며 유니콘 진입</strong><br/>AI 학습 데이터 큐레이션 스타트업 데이터올로지AI가 시리즈 B로 1억 달러를 유치했다. 기업가치는 10억 달러로 유니콘에 올랐다. 베인캐피털벤처스와 NEA가 공동 주도했다. 기업이 자사 데이터로 자체 모델을 만드는 수요가 급증한 것이 배경이다. (Reuters)</p>
+<p><strong>가와사키 돌봄 로봇견, 고베서 5일 실증</strong><br/>가와사키가 돌봄 로봇견 Home LEO를 고베의 주거형 돌봄 시설에서 12월 7일부터 11일까지 5일간 실증한다. 입주자와 대화하고 동행하며 활동을 기록해 직원 부담을 줄이는 것이 목표다. 10월에 프로토타입을 공개했고 2028 회계연도 상용화를 목표로 한다. (The Neuron)</p>
+<p><a href="https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/">TechCrunch · Cohere updates its open-source transcription model, launches a Nano version</a> · <a href="https://www.koreatimes.co.kr/amp/business/companies/20261207/openai-brings-chatgpt-pop-up-experience-to-seouls-trendy-seongsu-dong">Korea Times · OpenAI brings ChatGPT pop-up experience to Seoul's trendy Seongsu-dong</a> · <a href="https://www.reuters.com/technology/ai-data-startup-datology-raises-100-million-1-billion-valuation-2026-12-07/">Reuters · AI data startup Datology raises $100 million at $1 billion valuation</a> · <a href="https://www.theneuron.ai/robotics-insider/kawasaki-home-leo-ai-robot-dog-eldercare/">The Neuron · Kawasaki Tests Home LEO AI Robot Dog in Elderly Care</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>테슬라·스페이스X 합병 결렬, 3.4조 달러 무산</title>
       <link>https://rocket-ai-news.github.io/posts/tesla-spacex-collapse-1208/</link>
