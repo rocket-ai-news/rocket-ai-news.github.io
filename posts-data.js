@@ -1,5 +1,34 @@
     var POSTS = [
     {
+      id: "digest-mfl-1208", cat: "justin", time: "20:04", date: "2026-12-08",
+      ko: {
+        title: `최고 코딩 에이전트도 AI 연구소 일의 3.4%만 통과했다`,
+        summary: `메타 FAIR가 공개한 미니-프론티어-랩에서 최고 코딩 에이전트도 AI 연구소 일 29개 과제 중 전문가 기준을 3.4%만 통과했다. 코히어는 영어 오류율 4.39%의 오픈 음성인식 모델 트랜스크라이브 2를 내놨고, 메타의 개인 AI 에이전트 뮤즈는 EU에 상륙했으며, 음성 비서 컬러는 1,250만 달러를 유치했다.`,
+        source: `메타 FAIR`,
+        blocks: [
+          { label: `대표글`, text: `최고 코딩 에이전트도 AI 연구소 일의 3.4%만 통과했다\n\n📌 방금 들어온 소식\n• 메타, AI 연구 과제 29개 벤치마크 공개\n• 코히어 음성인식 2, 오픈 모델 1위 차지\n• 메타 뮤즈 EU 출시, 18세부터 이용 가능\n• 컬러 음성 비서 출시, 1,250만 달러 유치\n\n출처: 메타 FAIR·코히어·메타\n\nAI가 AI를 만드는 시대, 아직 갈 길이 멀다\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `메타 FAIR가 AI 연구소 일을 그대로 옮긴 벤치마크를 내놨다\n29개 과제는 사전학습부터 서빙까지 실제 연구 과정이다\n과제마다 H100·H200 8장, 3~14시간이 주어진다\n최고 성적인 페이블 5.2도 전문가 기준을 58번 중 2번만 넘겼다\nGPT-6.2 아스트라는 격차의 43.7%를 메워 점수 1위다\n8개 에이전트, 464번 시도, 3,390시간의 결론은 하나다\nAI가 AI 연구를 대신하기엔 아직 멀었다\n\n코히어는 음성인식 모델 트랜스크라이브 2를 공개했다\n20억 개 매개변수, 영어 오류율 4.39%로 오픈 모델 1위다\n나노는 4억5천만 개로 5.22%, 기기에서도 돌아간다\n14개 언어, 단어 단위 타임스탬프, 자동 언어 감지까지\n아파치 2.0이라 가중치를 내려받아 직접 쓸 수 있다` },
+          { label: `상세 댓글 2`, text: `메타의 개인 AI 에이전트 뮤즈가 EU에 상륙했다\n12월 7일부터 18세 이상이 iOS·안드로이드·웹에서 쓴다\n뮤즈 스파크 모델이 요청을 계획으로 바꿔 일을 대신 처리한다\n현지 앱 연동 파트너는 이름을 밝히지 않았다\nAI 안경 탑재도 앞으로 몇 달 안에 온다고 했다\n\n컬러는 먼저 챙겨주는 음성 비서로 1,250만 달러를 모았다\nNFX가 주도하고 a16z 스피드런이 참여한 시드 투자다\n1,700개 앱, 7만 개 도구에 연결돼 일정을 미리 챙긴다\n기다렸다 답하는 비서가 아니라 먼저 움직이는 수호자다\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://mini-frontier-lab.ai/paper\nhttps://cohere.com/blog/transcribe-2\nhttps://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/` }
+        ],
+        sources: [ { label: `미니-프론티어-랩 논문`, url: `https://mini-frontier-lab.ai/paper` }, { label: `코히어 블로그`, url: `https://cohere.com/blog/transcribe-2` }, { label: `메타 뉴스룸`, url: `https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/` }, { label: `Pulse 2.0`, url: `https://pulse2.com/color-raises-12-5-million-to-date-and-launches-ai-assistant-for-everyday-tasks/` } ]
+      },
+      en: {
+        title: `The best coding agent cleared just 3.4% of real AI lab work`,
+        summary: `In Meta FAIR's Mini-Frontier-Lab, the best coding agent cleared the expert bar on just 3.4% of 29 real AI research tasks. Cohere released Transcribe 2, the top open speech model at 4.39% English word error rate, Meta's personal AI agent Muse launched in the EU, and voice assistant Color raised $12.5 million.`,
+        source: `Meta FAIR`,
+        blocks: [
+          { label: `Main post`, text: `The best coding agent cleared just 3.4% of real AI lab work\n\n📌 Just in\n• Meta's Mini-Frontier-Lab: 29 AI research tasks\n• Cohere Transcribe 2 tops open speech models\n• Meta Muse launches in the EU for ages 18+\n• Color raises $12.5M for a proactive voice assistant\n\nSource: Meta FAIR, Cohere, Meta\n\nAI building AI still has a long way to go\nFull breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `Meta FAIR turned a real AI lab's work into a benchmark\n29 tasks cover pretraining, RL, agents and serving\nEach task gets 8 H100 or H200 GPUs for 3 to 14 hours\nFable 5.2 in Claude Code cleared the expert bar 2 of 58 times\nGPT-6.2 Astra closed 43.7% of the gap, the best score\n8 agents, 464 trials and 3,390 hours point to one conclusion\nAI is still far from doing AI research on its own` },
+          { label: `Detail 2`, text: `Cohere released Transcribe 2, its open speech model\nAt 2B parameters it leads open models with 4.39% English WER\nNano matches the old model at 450M parameters and 5.22% WER\nIt covers 14 languages with word timestamps and auto detection\nApache 2.0 means you can download the weights and run them` },
+          { label: `Detail 3`, text: `Meta's personal AI agent Muse is now live across the EU\nFrom Dec 7, anyone 18 and over can use it on iOS, Android and the web\nMuse Spark turns requests into plans and does the work across apps\nMeta named no local connector partners for the EU launch\nMeta says the agent is coming to its AI glasses in the months ahead` },
+          { label: `Detail 4`, text: `Color raised $12.5M for a voice assistant that acts before you ask\nNFX led the seed round with a16z speedrun joining in\nIt connects to 1,700 apps and 70,000 tools to stay ahead of your day\nLess waiting for prompts, more doing the work first\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://mini-frontier-lab.ai/paper\nhttps://cohere.com/blog/transcribe-2\nhttps://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/` }
+        ],
+        sources: [ { label: `Mini-Frontier-Lab paper`, url: `https://mini-frontier-lab.ai/paper` }, { label: `Cohere blog`, url: `https://cohere.com/blog/transcribe-2` }, { label: `Meta Newsroom`, url: `https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/` }, { label: `Pulse 2.0`, url: `https://pulse2.com/color-raises-12-5-million-to-date-and-launches-ai-assistant-for-everyday-tasks/` } ]
+      }
+    },
+    {
       id: "texas-ai-power-1208", cat: "justin", time: "17:21", date: "2026-12-08", origin_time: "2026-12-08 16:06",
       ko: {
         title: `미국, 텍사스 AI 발전소에 76억 달러 더 요청`,

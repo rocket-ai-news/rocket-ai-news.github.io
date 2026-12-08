@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 08:21:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 11:04:00 GMT</lastBuildDate>
+    <item>
+      <title>최고 코딩 에이전트도 AI 연구소 일의 3.4%만 통과했다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-mfl-1208/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-mfl-1208/</guid>
+      <pubDate>Tue, 08 Dec 2026 11:04:00 GMT</pubDate>
+      <category>속보</category>
+      <description>메타 FAIR가 공개한 미니-프론티어-랩에서 최고 코딩 에이전트도 AI 연구소 일 29개 과제 중 전문가 기준을 3.4%만 통과했다. 코히어는 영어 오류율 4.39%의 오픈 음성인식 모델 트랜스크라이브 2를 내놨고, 메타의 개인 AI 에이전트 뮤즈는 EU에 상륙했으며, 음성 비서 컬러는 1,250만 달러를 유치했다.</description>
+      <content:encoded><![CDATA[<p>메타 FAIR가 공개한 미니-프론티어-랩에서 최고 코딩 에이전트도 AI 연구소 일 29개 과제 중 전문가 기준을 3.4%만 통과했다. 코히어는 영어 오류율 4.39%의 오픈 음성인식 모델 트랜스크라이브 2를 내놨고, 메타의 개인 AI 에이전트 뮤즈는 EU에 상륙했으며, 음성 비서 컬러는 1,250만 달러를 유치했다.</p>
+<p><a href="https://mini-frontier-lab.ai/paper">미니-프론티어-랩 논문</a> · <a href="https://cohere.com/blog/transcribe-2">코히어 블로그</a> · <a href="https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu/">메타 뉴스룸</a> · <a href="https://pulse2.com/color-raises-12-5-million-to-date-and-launches-ai-assistant-for-everyday-tasks/">Pulse 2.0</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>미국, 텍사스 AI 발전소에 76억 달러 더 요청</title>
       <link>https://rocket-ai-news.github.io/posts/texas-ai-power-1208/</link>
