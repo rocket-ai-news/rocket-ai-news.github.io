@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 08:21:00 GMT</lastBuildDate>
+    <item>
+      <title>미국, 텍사스 AI 발전소에 76억 달러 더 요청</title>
+      <link>https://rocket-ai-news.github.io/posts/texas-ai-power-1208/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/texas-ai-power-1208/</guid>
+      <pubDate>Tue, 08 Dec 2026 08:21:00 GMT</pubDate>
+      <category>속보</category>
+      <description>미국이 한국에 텍사스 AI 데이터센터용 가스복합화력발전소의 2차 분담금 76억 달러를 요청했다. 총사업비 223억 달러, 6.5GW 규모의 프로젝트 스타로, 한국은 10월 1일 1차분 24억 달러를 이미 냈고 이번 몫까지 더하면 올해 요구액 100억 달러가 채워진다. 납입 기한은 12월 22일이며 송금 여부는 이달 하순 한미전략투자 운영위원회가 정한다.</description>
+      <content:encoded><![CDATA[<p>미국이 한국에 텍사스 AI 데이터센터용 가스복합화력발전소의 2차 분담금 76억 달러를 요청했다. 총사업비 223억 달러, 6.5GW 규모의 프로젝트 스타로, 한국은 10월 1일 1차분 24억 달러를 이미 냈고 이번 몫까지 더하면 올해 요구액 100억 달러가 채워진다. 납입 기한은 12월 22일이며 송금 여부는 이달 하순 한미전략투자 운영위원회가 정한다.</p>
+<p><a href="https://www.reuters.com/markets/asia/south-korea-says-us-asked-76-billion-second-payment-texas-ai-power-plant-2026-12-08/">로이터</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>피클 주간 이용자 117만 명 돌파, 네카오는 이달 비서로 맞불</title>
       <link>https://rocket-ai-news.github.io/posts/korea-pickle-1208/</link>

@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "texas-ai-power-1208", cat: "justin", time: "17:21", date: "2026-12-08", origin_time: "2026-12-08 16:06",
+      ko: {
+        title: `미국, 텍사스 AI 발전소에 76억 달러 더 요청`,
+        summary: `미국이 한국에 텍사스 AI 데이터센터용 가스복합화력발전소의 2차 분담금 76억 달러를 요청했다. 총사업비 223억 달러, 6.5GW 규모의 프로젝트 스타로, 한국은 10월 1일 1차분 24억 달러를 이미 냈고 이번 몫까지 더하면 올해 요구액 100억 달러가 채워진다. 납입 기한은 12월 22일이며 송금 여부는 이달 하순 한미전략투자 운영위원회가 정한다.`,
+        source: `로이터`,
+        blocks: [
+          { label: `대표글`, text: `미국, 텍사스 AI 발전소에 76억 달러 더 요청\n\n미국이 한국에 텍사스 AI 데이터센터용 발전소 2차 분담금 76억 달러를 요청했습니다.\n총사업비 223억 달러, 발전 용량 6.5GW 규모의 가스복합화력발전소입니다.\n납입 기한은 12월 22일, 송금 여부는 이달 하순 한미전략투자 운영위원회가 결정합니다.\n\n출처: 로이터\n\n100억 달러 청구서의 전말, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `이번이 두 번째 요청입니다.\n한국은 지난 10월 1일 1차분 24억 달러를 이미 보냈습니다.\n이번 76억 달러까지 내면 올해 요구액 100억 달러가 채워집니다.\n총사업비 223억 달러의 약 45%에 해당합니다.\n사업은 텍사스 엔시널에 짓는 6.5GW 가스복합화력발전소, 이름은 프로젝트 스타입니다.\n1·2단계는 2027년 착공해 2029년 가동이 목표입니다.` },
+          { label: `상세 댓글 2`, text: `왜 이 돈이 중요한지 짚어볼게요.\n이 사업은 한미 3,500억 달러 투자 패키지의 1호 사업입니다.\n관세 15% 인하 대가로 약속한 2,000억 달러 전략투자 중 첫 사례입니다.\n정부는 송금 여부를 "가부"로 결정하겠다고 밝혔습니다.\n안 보내면 관세나 이자 불이익이 거론될 수 있습니다.\n한국 돈으로 짓는 미국 AI 전력 인프라, 그 셈법이 관건입니다.\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.reuters.com/markets/asia/south-korea-says-us-asked-76-billion-second-payment-texas-ai-power-plant-2026-12-08/` }
+        ],
+        sources: [ { label: `로이터`, url: `https://www.reuters.com/markets/asia/south-korea-says-us-asked-76-billion-second-payment-texas-ai-power-plant-2026-12-08/` } ]
+      },
+      en: {
+        title: `US asks South Korea for another $7.6B for Texas AI power plant`,
+        summary: `The US has asked South Korea for a second $7.6 billion payment toward a gas-fired power plant for Texas AI data centers. The 6.5GW Project Star carries a $22.3 billion price tag, and Seoul already sent $2.4 billion on October 1, so this payment would complete the $10 billion asked for this year. The deadline is December 22, and a joint investment committee will decide on the transfer late this month.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `Main post`, text: `US asks South Korea for another $7.6B for Texas AI power plant\n\nThe US has asked South Korea for a second $7.6 billion payment for a Texas power plant serving AI data centers.\nThe $22.3 billion project will build a 6.5GW gas-fired plant in Encinal, Texas.\nThe payment deadline is December 22, and a joint investment committee will decide late this month.\n\nSource: Reuters\n\nThe story behind the $10 billion bill, full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `This is the second request.\nSouth Korea already sent $2.4 billion on October 1.\nPaying this $7.6 billion would complete the $10 billion asked for this year.\nThat is about 45% of the project's $22.3 billion total cost.\nThe plant, dubbed Project Star, is a 6.5GW gas-fired facility in Encinal, Texas.\nPhases 1 and 2 aim to break ground in 2027 and start running in 2029.` },
+          { label: `Detail 2`, text: `Why this money matters.\nThe plant is the first project under the $350 billion Korea-US investment package.\nIt is the first case in the $200 billion strategic investment pledge made in exchange for 15% tariffs.\nSeoul says it will decide on a simple yes or no.\nNot paying could risk tariff or interest penalties.\nKorean money building US AI power infrastructure, the math is the point.\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.reuters.com/markets/asia/south-korea-says-us-asked-76-billion-second-payment-texas-ai-power-plant-2026-12-08/` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/markets/asia/south-korea-says-us-asked-76-billion-second-payment-texas-ai-power-plant-2026-12-08/` } ]
+      }
+    },
+    {
       id: "korea-pickle-1208", cat: "korea", time: "16:00", date: "2026-12-08",
       ko: {
         title: `피클 주간 이용자 117만 명 돌파, 네카오는 이달 비서로 맞불`,
