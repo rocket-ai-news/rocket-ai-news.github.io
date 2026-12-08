@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:23:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:04:00 GMT</lastBuildDate>
+    <item>
+      <title>앤트로픽, 학습 곡선 공개로 AI 속도 조절 논쟁에 답하다</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-anthropic-pacing-1208/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-anthropic-pacing-1208/</guid>
+      <pubDate>Tue, 08 Dec 2026 01:04:00 GMT</pubDate>
+      <category>심층</category>
+      <description>앤트로픽 최고과학자 제러드 캐플런이 오픈AI 파초츠키의 손실 기준 속도 제한 제안에 답하며 앤트로픽의 사전학습 손실 곡선을 공개했다. GPT-4o와 o1은 손실이 둘 다 약 0.904인데 능력 지수는 127 대 142.5, o3는 0.902에 149, GPT-4.5는 0.876으로 더 낮은데 137에 그친다. 손실만으로는 RL이 만든 능력 점프를 못 보고, 속이기 쉽고, 사전학습만 묶으면 더 위험한 RL로 밀려난다는 세 가지 결함을 9개 댓글로 풀었다.</description>
+      <content:encoded><![CDATA[<p>앤트로픽 최고과학자 제러드 캐플런이 오픈AI 파초츠키의 손실 기준 속도 제한 제안에 답하며 앤트로픽의 사전학습 손실 곡선을 공개했다. GPT-4o와 o1은 손실이 둘 다 약 0.904인데 능력 지수는 127 대 142.5, o3는 0.902에 149, GPT-4.5는 0.876으로 더 낮은데 137에 그친다. 손실만으로는 RL이 만든 능력 점프를 못 보고, 속이기 쉽고, 사전학습만 묶으면 더 위험한 RL로 밀려난다는 세 가지 결함을 9개 댓글로 풀었다.</p>
+<p><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Anthropic</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>엔비디아, 베이징과 비밀 합의 드러나</title>
       <link>https://rocket-ai-news.github.io/posts/nvidia-secret-deal-1208/</link>
