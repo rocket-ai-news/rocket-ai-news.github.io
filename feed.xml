@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 03:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:22:00 GMT</lastBuildDate>
+    <item>
+      <title>NYT, 머스크의 그록 고소</title>
+      <link>https://rocket-ai-news.github.io/posts/nyt-grok-lawsuit-1208/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/nyt-grok-lawsuit-1208/</guid>
+      <pubDate>Tue, 08 Dec 2026 06:22:00 GMT</pubDate>
+      <category>속보</category>
+      <description>뉴욕타임스가 머스크의 스페이스XSI를 저작권 침해로 고소했다. 챗봇 그록을 학습시키는 데 자사 기사 수백만 건을 허락 없이 썼다는 주장으로, 수십억 달러의 배상을 청구했다. 미국 언론사가 스페이스XSI를 AI 학습 문제로 고소한 건 이번이 처음이다. 법원이 NYT의 손을 들면 AI 학습 데이터의 합법성 자체가 흔들린다.</description>
+      <content:encoded><![CDATA[<p>뉴욕타임스가 머스크의 스페이스XSI를 저작권 침해로 고소했다. 챗봇 그록을 학습시키는 데 자사 기사 수백만 건을 허락 없이 썼다는 주장으로, 수십억 달러의 배상을 청구했다. 미국 언론사가 스페이스XSI를 AI 학습 문제로 고소한 건 이번이 처음이다. 법원이 NYT의 손을 들면 AI 학습 데이터의 합법성 자체가 흔들린다.</p>
+<p><a href="https://www.reuters.com/world/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-2026-12-08/">Reuters · New York Times sues Musk's SpaceXSI for copyright infringement over AI training</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>에이전트가 대신 배달 주문한다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-instinct-doordash-1208/</link>

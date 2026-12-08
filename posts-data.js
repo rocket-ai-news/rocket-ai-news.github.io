@@ -1,5 +1,38 @@
     var POSTS = [
     {
+      id: "nyt-grok-lawsuit-1208", cat: "breaking", time: "15:22", date: "2026-12-08", origin_time: "2026-12-08 14:59",
+      ko: {
+        title: `NYT, 머스크의 그록 고소`,
+        summary: `뉴욕타임스가 머스크의 스페이스XSI를 저작권 침해로 고소했다. 챗봇 그록을 학습시키는 데 자사 기사 수백만 건을 허락 없이 썼다는 주장으로, 수십억 달러의 배상을 청구했다. 미국 언론사가 스페이스XSI를 AI 학습 문제로 고소한 건 이번이 처음이다. 법원이 NYT의 손을 들면 AI 학습 데이터의 합법성 자체가 흔들린다.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `대표글`, text: `[속보] NYT, 머스크의 그록 고소\n\n뉴욕타임스가 머스크의 스페이스XSI를 저작권 침해로 고소했다\n그록 학습에 자사 기사 수백만 건을 허락 없이 썼다는 주장이다\n수십억 달러의 배상을 청구했다\n\n출처: Reuters\n\n미국 언론사가 스페이스XSI를 AI 학습 문제로 고소한 건 이번이 처음이다\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `심층 체인 1 · 경위`, text: `뉴욕타임스는 현지시간 월요일, 샌프란시스코 연방법원에 소장을 냈다\n머스크의 AI 회사 스페이스XSI가 챗봇 그록을 학습시키는 데 NYT 기사 수백만 건을 허락 없이 썼다는 주장이다\n소장은 저작권 침해와 함께, 그록이 NYT의 웹 트래픽을 빼앗고 있다고 적었다\n스페이스XSI는 머스크의 xAI가 스페이스X와 합쳐진 뒤의 새 이름이다` },
+          { label: `심층 체인 2 · 핵심 수치`, text: `소송이 겨냥한 건 수백만 건에 달하는 NYT 기사다\n청구한 배상액은 수십억 달러 규모다\n미국 언론사가 스페이스XSI를 AI 학습 문제로 고소한 건 이번이 처음이다\nNYT는 2023년 12월 오픈AI와 마이크로소프트도 같은 이유로 맨해튼 법원에 고소했고, 그 소송은 아직 진행 중이다\n앤트로픽은 지난해 작가 집단소송을 15억 달러에 합의로 끝냈다` },
+          { label: `심층 체인 3 · 배경`, text: `AI 학습 저작권을 둘러싼 소송은 이미 물결처럼 번지고 있다\n신문사와 작가, 음악 출판사들이 대형 테크 기업들을 상대로 잇달아 소장을 냈다\n그록은 머스크의 X에 통합된 챗봇으로, 학습 데이터의 출처가 계속 쟁점이 돼 왔다\n오리건과 버지니아 주도 11월 그록 이미지 문제를 들어 스페이스X를 고소했지만, 그건 소비자보호법 사안으로 이번 저작권 소송과는 쟁점이 다르다` },
+          { label: `심층 체인 4 · 왜 중요한지`, text: `NYT는 미국에서 가장 영향력 있는 신문 중 하나다\n언론사가 직접 원고로 나선 첫 사례라, 다른 언론사의 추가 소송으로 번질 수 있다\n법원이 NYT의 손을 들면, AI 학습 데이터의 합법성 자체가 흔들린다\n스페이스X로선 테슬라 합병 결렬 직후라 악재가 겹친 셈이다` },
+          { label: `심층 체인 5 · 전망`, text: `앞으로 볼 포인트는 세 가지다\n첫째, 스페이스XSI가 공정 이용을 내세워 어떻게 항변할지다\n둘째, 법원의 심리 일정과 가처분 여부다\n셋째, 오픈AI 소송과의 병합이나 다른 언론사의 동참 여부다\nAI 학습 저작권 전쟁이 새 국면에 들어갔다\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.reuters.com/world/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-2026-12-08/` }
+        ],
+        sources: [ { label: `Reuters · New York Times sues Musk's SpaceXSI for copyright infringement over AI training`, url: `https://www.reuters.com/world/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-2026-12-08/` } ]
+      },
+      en: {
+        title: `NYT sues Musk's Grok over AI training`,
+        summary: `The New York Times has sued Musk's SpaceXSI for copyright infringement, saying the chatbot Grok was trained on millions of its articles without permission. The suit seeks billions of dollars in damages. It is the first suit by a US news outlet against SpaceXSI over AI training. If the court sides with the Times, the legality of AI training data itself comes into question.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] NYT sues Musk's Grok over AI training\n\nThe New York Times sued Musk's SpaceXSI for copyright infringement\nIt says Grok was trained on millions of its articles without permission\nThe suit seeks billions of dollars in damages\n\nSource: Reuters\n\nIt is the first suit by a US news outlet against SpaceXSI over AI training\nDeep dive in the replies 👇` },
+          { label: `Deep dive 1 · What happened`, text: `The Times filed the complaint on Monday in federal court in San Francisco\nIt says Musk's AI company SpaceXSI used millions of its articles without permission to train the chatbot Grok\nThe suit also claims Grok diverts the Times' web traffic to itself\nSpaceXSI is the new name for xAI after it combined with SpaceX` },
+          { label: `Deep dive 2 · Key numbers`, text: `The suit covers millions of New York Times articles\nIt seeks billions of dollars in damages\nIt is the first suit by a US news outlet against SpaceXSI over AI training\nThe Times sued OpenAI and Microsoft on the same grounds in Manhattan in December 2023, and that case is still going\nAnthropic settled a class action from authors last year for $1.5 billion` },
+          { label: `Deep dive 3 · Background`, text: `Copyright lawsuits over AI training are already spreading fast\nNewspapers, authors and music publishers have sued big tech companies one after another\nGrok is the chatbot built into Musk's X, and the source of its training data has been a running question\nOregon and Virginia sued SpaceX in November over Grok images, but that was a consumer-protection case, a different fight from this copyright suit` },
+          { label: `Deep dive 4 · Why it matters`, text: `The Times is one of the most influential newspapers in the US\nAs the first news outlet to sue, it could open the door for others to follow\nIf the court sides with the Times, the legality of AI training data itself comes into question\nFor SpaceX, it lands right after the Tesla merger talks collapsed` },
+          { label: `Deep dive 5 · Outlook`, text: `Three things to watch next\nFirst, how SpaceXSI defends itself, and whether it argues fair use\nSecond, the court schedule and whether any injunction follows\nThird, whether the case merges with the OpenAI suit or draws in other publishers\nThe AI copyright war just entered a new phase\n\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.reuters.com/world/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-2026-12-08/` }
+        ],
+        sources: [ { label: `Reuters · New York Times sues Musk's SpaceXSI for copyright infringement over AI training`, url: `https://www.reuters.com/world/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-2026-12-08/` } ]
+      }
+    },
+    {
       id: "digest-instinct-doordash-1208", cat: "justin", time: "12:01", date: "2026-12-08", origin_time: "2026-12-08 08:21",
       ko: {
         title: `에이전트가 대신 배달 주문한다`,
