@@ -6,7 +6,21 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:22:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <item>
+      <title>피클 주간 이용자 117만 명 돌파, 네카오는 이달 비서로 맞불</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-pickle-1208/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-pickle-1208/</guid>
+      <pubDate>Tue, 08 Dec 2026 07:00:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>피클의 12월 첫째 주 주간 이용자가 117만 명을 돌파했고, 네이버와 카카오는 이달 자체 AI 비서로 맞불을 놓는다. KT는 엔비디아와 AI 기반 6G 기술 공동 연구에 나섰고, 정부는 AI 안전·신뢰 마스터플랜 초안을 마무리해 이르면 이달 공개한다.</description>
+      <content:encoded><![CDATA[<p>피클의 12월 첫째 주 주간 이용자가 117만 명을 돌파했고, 네이버와 카카오는 이달 자체 AI 비서로 맞불을 놓는다. KT는 엔비디아와 AI 기반 6G 기술 공동 연구에 나섰고, 정부는 AI 안전·신뢰 마스터플랜 초안을 마무리해 이르면 이달 공개한다.</p>
+<p><strong>피클, 주간 이용자 117만 명 돌파</strong><br/>와이즈앱·리테일 조사에서 12월 첫째 주 주간 이용자가 117만 명을 기록해 직전 주보다 41% 늘었고, 6주 전 2만3천 명에서 50배 넘게 커졌다. 일간 이용자는 86만 명, 누적 설치자는 175만 명이다. 11월 신규 설치는 54만8327건으로 전월 대비 약 19배, 국내 AI 앱 신규 설치 3위다. 한편 피클은 12월 8일부터 새 이용약관을 시행하는데, 이용자 지시로 한 행동의 결과는 회사가 책임지지 않는다는 내용이라 책임 논란이 커지고 있다. (연합뉴스·뉴스1)</p>
+<p><strong>네이버·카카오, 이달 AI 비서 출격</strong><br/>네이버는 검색·쇼핑·플레이스·결제를 묶은 통합 AI 에이전트 전용 앱을 이달 내놓을 계획이다. 카카오는 카카오톡 기반 카나나 스페이스의 비공개 테스트를 이달 시작해 메시지 전송과 일정 관리부터 주문·예약·송금으로 넓힐 예정이다. 오픈AI 닷츠는 12월 3일 국내 챗GPT 플러스 가입자에게 열렸고, 메타 뮤즈도 이달 국내 출시가 전망된다. 네이버는 12월 2일 피클의 로그인 연동을 막았고 쿠팡도 12월 4일부터 미승인 외부 AI 접근을 차단했다. (연합뉴스)</p>
+<p><strong>KT·엔비디아, AI 6G 기술 공동 연구</strong><br/>KT가 엔비디아와 손잡고 AI 기반 6G 핵심 기술 연구개발에 나선다. 통신 국사에 GPU를 넣어 로봇과 산업 현장 데이터를 가까이서 처리하는 마이크로 AI 엣지를 내년부터 검증하고, 핵심 정보만 골라 보내는 시맨틱 통신과 AI-RAN도 함께 개발한다. 모바일 코리아 2026에서 엔비디아 로니 바시스타 수석부사장이 협력 계획을 공개했다. (디지털데일리)</p>
+<p><strong>정부 AI 안전·신뢰 마스터플랜 이달 공개</strong><br/>과기정통부가 AI 안전·신뢰 마스터플랜 초안 작성을 마무리하고 이르면 이달 공개할 계획이다. AI안전연구소의 평가 기능을 키우고 조직·예산 체계를 손보는 게 핵심이다. AI기본법 개정 초안도 마련해 이달 공청회를 열고 내년 1월까지 국회와 논의를 이어간다. (디지털데일리)</p>
+<p><a href="https://www.yna.co.kr/view/AKR20261207132700017">연합뉴스 · 피클이 불붙인 AI 에이전트 시장…토종·외산 5개사 격돌 예고</a> · <a href="https://www.news1.kr/it-science/internet-platform/6379892">뉴스1 · AI 비서 '피클' 인기 이정도야?…주간 이용자 117만명 돌파</a> · <a href="https://www.ddaily.co.kr/page/view/2026120810155664839">디지털데일리 · KT, 통신국사에 엔비디아 GPU 심는다…'마이크로 AI 엣지' 내년 검증</a> · <a href="https://m.ddaily.co.kr/page/view/2026120715551767105">디지털데일리 · 정부 'AI안전' 정책·거버넌스 개편 작업 막바지…&quot;이르면 이달 초안 공개&quot;</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>NYT, 머스크의 그록 고소</title>
       <link>https://rocket-ai-news.github.io/posts/nyt-grok-lawsuit-1208/</link>

@@ -1,5 +1,54 @@
     var POSTS = [
     {
+      id: "korea-pickle-1208", cat: "korea", time: "16:00", date: "2026-12-08",
+      ko: {
+        title: `피클 주간 이용자 117만 명 돌파, 네카오는 이달 비서로 맞불`,
+        summary: `피클의 12월 첫째 주 주간 이용자가 117만 명을 돌파했고, 네이버와 카카오는 이달 자체 AI 비서로 맞불을 놓는다. KT는 엔비디아와 AI 기반 6G 기술 공동 연구에 나섰고, 정부는 AI 안전·신뢰 마스터플랜 초안을 마무리해 이르면 이달 공개한다.`,
+        source: `연합뉴스·디지털데일리·뉴스1`,
+        items: [
+          { head: `피클, 주간 이용자 117만 명 돌파`, text: `와이즈앱·리테일 조사에서 12월 첫째 주 주간 이용자가 117만 명을 기록해 직전 주보다 41% 늘었고, 6주 전 2만3천 명에서 50배 넘게 커졌다. 일간 이용자는 86만 명, 누적 설치자는 175만 명이다. 11월 신규 설치는 54만8327건으로 전월 대비 약 19배, 국내 AI 앱 신규 설치 3위다. 한편 피클은 12월 8일부터 새 이용약관을 시행하는데, 이용자 지시로 한 행동의 결과는 회사가 책임지지 않는다는 내용이라 책임 논란이 커지고 있다. (연합뉴스·뉴스1)` },
+          { head: `네이버·카카오, 이달 AI 비서 출격`, text: `네이버는 검색·쇼핑·플레이스·결제를 묶은 통합 AI 에이전트 전용 앱을 이달 내놓을 계획이다. 카카오는 카카오톡 기반 카나나 스페이스의 비공개 테스트를 이달 시작해 메시지 전송과 일정 관리부터 주문·예약·송금으로 넓힐 예정이다. 오픈AI 닷츠는 12월 3일 국내 챗GPT 플러스 가입자에게 열렸고, 메타 뮤즈도 이달 국내 출시가 전망된다. 네이버는 12월 2일 피클의 로그인 연동을 막았고 쿠팡도 12월 4일부터 미승인 외부 AI 접근을 차단했다. (연합뉴스)` },
+          { head: `KT·엔비디아, AI 6G 기술 공동 연구`, text: `KT가 엔비디아와 손잡고 AI 기반 6G 핵심 기술 연구개발에 나선다. 통신 국사에 GPU를 넣어 로봇과 산업 현장 데이터를 가까이서 처리하는 마이크로 AI 엣지를 내년부터 검증하고, 핵심 정보만 골라 보내는 시맨틱 통신과 AI-RAN도 함께 개발한다. 모바일 코리아 2026에서 엔비디아 로니 바시스타 수석부사장이 협력 계획을 공개했다. (디지털데일리)` },
+          { head: `정부 AI 안전·신뢰 마스터플랜 이달 공개`, text: `과기정통부가 AI 안전·신뢰 마스터플랜 초안 작성을 마무리하고 이르면 이달 공개할 계획이다. AI안전연구소의 평가 기능을 키우고 조직·예산 체계를 손보는 게 핵심이다. AI기본법 개정 초안도 마련해 이달 공청회를 열고 내년 1월까지 국회와 논의를 이어간다. (디지털데일리)` }
+        ],
+        blocks: [
+          { label: `대표글`, text: `피클 주간 이용자 117만 명 돌파, 네카오는 이달 비서로 맞불\n\n📌 오늘의 국내 AI 소식\n• 피클 주간 이용자 117만 명 돌파\n• 네이버·카카오, 이달 AI 비서 출격\n• KT·엔비디아, AI 6G 기술 공동 연구\n• 정부 AI 안전 마스터플랜 이달 공개\n\n출처: 연합뉴스·디지털데일리·뉴스1\n\n국내 AI 비서 경쟁, 이제 진짜 시작입니다\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1 · 피클 + 네카오`, text: `피클 돌풍이 식지 않고 있습니다\n와이즈앱·리테일 조사에서 12월 첫째 주 주간 이용자가 117만 명을 기록했습니다\n직전 주보다 41% 늘었고, 6주 전 2만3천 명에서 50배 넘게 커졌습니다\n일간 이용자는 86만 명, 누적 설치자는 175만 명입니다\n\n네이버와 카카오는 이달 자체 비서로 맞불을 놓습니다\n네이버는 검색·쇼핑·플레이스·결제를 묶은 통합 AI 에이전트 전용 앱을 이달 내놓을 계획입니다\n카카오는 카카오톡 기반 카나나 스페이스의 비공개 테스트를 이달 시작합니다\n메시지 전송과 일정 관리부터 시작해 주문·예약·송금으로 넓힐 예정입니다\n\n한편 피클은 오늘부터 새 이용약관을 시행합니다\n이용자 지시로 한 행동의 결과는 회사가 책임지지 않는다는 내용이라 책임 논란이 커지고 있습니다` },
+          { label: `상세 댓글 2 · KT + 정부`, text: `KT는 엔비디아와 손잡고 AI 기반 6G 기술 공동 연구에 나섭니다\n통신 국사에 GPU를 넣어 로봇과 산업 현장 데이터를 가까이서 처리하는 마이크로 AI 엣지를 내년부터 검증합니다\n영상·음성 전체가 아니라 핵심 정보만 골라 보내는 시맨틱 통신도 함께 개발합니다\n\n정부는 AI 안전·신뢰 마스터플랜 초안을 마무리했습니다\nAI안전연구소의 평가 기능을 키우고 조직과 예산 체계를 손보는 게 핵심입니다\n이르면 이달 공개하고, AI기본법 개정도 이달 공청회를 거쳐 내년 1월까지 국회와 논의합니다\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.yna.co.kr/view/AKR20261207132700017` }
+        ],
+        sources: [
+          { label: `연합뉴스 · 피클이 불붙인 AI 에이전트 시장…토종·외산 5개사 격돌 예고`, url: `https://www.yna.co.kr/view/AKR20261207132700017` },
+          { label: `뉴스1 · AI 비서 '피클' 인기 이정도야?…주간 이용자 117만명 돌파`, url: `https://www.news1.kr/it-science/internet-platform/6379892` },
+          { label: `디지털데일리 · KT, 통신국사에 엔비디아 GPU 심는다…'마이크로 AI 엣지' 내년 검증`, url: `https://www.ddaily.co.kr/page/view/2026120810155664839` },
+          { label: `디지털데일리 · 정부 'AI안전' 정책·거버넌스 개편 작업 막바지…"이르면 이달 초안 공개"`, url: `https://m.ddaily.co.kr/page/view/2026120715551767105` }
+        ]
+      },
+      en: {
+        title: `Pickle tops 1.17 million weekly users as Naver and Kakao answer with their own assistants this month`,
+        summary: `Pickle passed 1.17 million weekly users in the first week of December, and Naver and Kakao will answer with their own AI assistants this month. KT is starting joint research with Nvidia on AI-based 6G, and the government has finished a draft AI safety and trust master plan that could be released as early as this month.`,
+        source: `Yonhap·Digital Daily·News1`,
+        items: [
+          { head: `Pickle tops 1.17 million weekly users`, text: `Per a WiseApp·Retail survey, Pickle recorded 1.17 million weekly users in the first week of December, up 41% from the previous week and more than 50x the 23,000 of six weeks ago. Daily users are 860,000 and cumulative installs are 1.75 million. November new installs hit 548,327, about 19x the prior month and third among AI apps in Korea. Pickle also put new terms of service into effect on December 8, stating that the company is not responsible for the results of actions taken on a user's instruction, which is fueling a liability debate. (Yonhap·News1)` },
+          { head: `Naver and Kakao launch AI assistants this month`, text: `Naver plans to release a dedicated integrated AI agent app this month that bundles search, shopping, places and payments. Kakao will start closed testing of its KakaoTalk-based Kanana Space this month, starting with messaging and scheduling and expanding to ordering, booking and money transfers. OpenAI's Dots opened to Korean ChatGPT Plus subscribers on December 3, and Meta's Muse is also expected to launch in Korea this month. Naver blocked Pickle's login integration on December 2, and Coupang has blocked unapproved external AI access since December 4. (Yonhap)` },
+          { head: `KT and Nvidia research AI-based 6G`, text: `KT is teaming up with Nvidia on R&D for core AI-based 6G technology. From next year it will validate micro AI edge, which puts GPUs in telecom central offices to process robot and industrial site data nearby, and will also develop semantic communication that sends only key information, along with AI-RAN. Nvidia senior vice president Ronnie Vasishta revealed the collaboration plan at Mobile Korea 2026. (Digital Daily)` },
+          { head: `Government to release AI safety and trust master plan this month`, text: `The Ministry of Science and ICT has finished drafting its AI safety and trust master plan and plans to release it as early as this month. The core is expanding the evaluation capabilities of the AI Safety Institute and reworking its organization and budget structure. It has also prepared a draft amendment to the AI Basic Act, will hold a public hearing this month, and will keep discussing it with the National Assembly through January. (Digital Daily)` }
+        ],
+        blocks: [
+          { label: `Main post`, text: `Pickle tops 1.17 million weekly users as Naver and Kakao answer with their own assistants this month\n\n📌 Today's Korea AI news\n• Pickle tops 1.17 million weekly users\n• Naver and Kakao launch AI assistants this month\n• KT and Nvidia research AI-based 6G\n• Government to release AI safety master plan this month\n\nSource: Yonhap·Digital Daily·News1\n\nThe race for Korea's AI assistants is only just beginning\nFull breakdown in the replies 👇` },
+          { label: `Detail 1 · Pickle + Naver and Kakao`, text: `Pickle's surge shows no sign of cooling.\nPer a WiseApp·Retail survey, it recorded 1.17 million weekly users in the first week of December.\nThat is up 41% from the previous week and more than 50x the 23,000 of six weeks ago.\nDaily users are 860,000 and cumulative installs are 1.75 million.\n\nNaver and Kakao will answer with their own assistants this month.\nNaver plans to release a dedicated integrated AI agent app this month that bundles search, shopping, places and payments.\nKakao will start closed testing of its KakaoTalk-based Kanana Space this month.\nIt starts with messaging and scheduling and will expand to ordering, booking and money transfers.\n\nMeanwhile, Pickle put new terms of service into effect today.\nThey state that the company is not responsible for the results of actions taken on a user's instruction, which is fueling a liability debate.` },
+          { label: `Detail 2 · KT + Government`, text: `KT is teaming up with Nvidia on joint research into AI-based 6G.\nFrom next year it will validate micro AI edge, which puts GPUs in telecom central offices to process robot and industrial site data nearby.\nIt will also develop semantic communication that sends only key information instead of full video and audio.\n\nThe government has finished a draft AI safety and trust master plan.\nThe core is expanding the evaluation capabilities of the AI Safety Institute and reworking its organization and budget structure.\nIt could be released as early as this month, and the AI Basic Act amendment will go through a public hearing this month and be discussed with the National Assembly through January.\n\nFollow us for daily AI news 🚀\nRocket AI delivers AI information by rocket 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.yna.co.kr/view/AKR20261207132700017` }
+        ],
+        sources: [
+          { label: `Yonhap · AI agent market ignited by Pickle: five domestic and foreign players set to clash`, url: `https://www.yna.co.kr/view/AKR20261207132700017` },
+          { label: `News1 · How popular is AI assistant Pickle? Weekly users top 1.17 million`, url: `https://www.news1.kr/it-science/internet-platform/6379892` },
+          { label: `Digital Daily · KT to put Nvidia GPUs in telecom central offices, validating micro AI edge next year`, url: `https://www.ddaily.co.kr/page/view/2026120810155664839` },
+          { label: `Digital Daily · Government's AI safety policy and governance overhaul in final stretch, draft as early as this month`, url: `https://m.ddaily.co.kr/page/view/2026120715551767105` }
+        ]
+      }
+    },
+    {
       id: "nyt-grok-lawsuit-1208", cat: "breaking", time: "15:22", date: "2026-12-08", origin_time: "2026-12-08 14:59",
       ko: {
         title: `NYT, 머스크의 그록 고소`,
