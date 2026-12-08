@@ -1,5 +1,40 @@
     var POSTS = [
     {
+      id: "digest-instinct-doordash-1208", cat: "justin", time: "12:01", date: "2026-12-08", origin_time: "2026-12-08 08:21",
+      ko: {
+        title: `에이전트가 대신 배달 주문한다`,
+        summary: `인스팅트와 도어대시가 손잡고 에이전트 배달 주문을 시작했다. 도어대시 계정을 한 번 연결하면 식당, 식료품, 소매 주문을 에이전트가 대신 처리한다. 깃허브 코파일럿 퓨전은 코딩 에이전트 지수에서 60점으로 1위에 올랐고 과제당 비용은 클로드 코드의 3분의 1 수준이다. 오픈AI, 엔비디아, MS, 노션은 에이전트 이사 표준을 추진하고, QIZ 시큐리티는 시리즈 A 1,900만 달러를 유치했다.`,
+        source: `TechCrunch 외`,
+        blocks: [
+          { label: `대표글`, text: `문자 한 통이면 에이전트가 배달 주문까지 끝낸다\n\n📌 방금 들어온 소식\n• 인스팅트×도어대시, 에이전트 배달 주문 제휴\n• 코파일럿 퓨전, 코딩 에이전트 1위… 비용은 3분의 1\n• 오픈AI·MS·엔비디아·노션, 에이전트 이사 표준 추진\n• QIZ 시큐리티, 암호 점검 스타트업 1,900만 달러 유치\n\n출처: 테크크런치 외` },
+          { label: `상세 댓글 1`, text: `인스팅트×도어대시, 문자 한 통으로 배달 주문이 된다.\n도어대시 계정을 한 번 연결하면 식당, 식료품, 소매 주문을 에이전트가 대신 처리한다.\n초대장 날짜와 주소를 읽어 와인을 보내고, 장보기 목록 사진만으로 장바구니를 채운다.\n같은 날 도어대시는 구글 윙과 드론 배달 확대도 발표했다.\n다만 아직은 시기상조라는 지적도 있다.\n우버 3분기 실적에서 3억2천만 건 중 에이전트 주문은 500건에 그쳤다.\n\n코파일럿 퓨전은 모델이 아니라 라우터다.\n작업마다 최적 모델과 추론 강도를 골라준다.\n아티피셜 애널리시스 코딩 에이전트 지수에서 퓨전 맥스 60점으로 1위다.\n과제당 4.13달러, 29.8분으로 클로드 코드의 3분의 1 수준이다.\n터미널벤치 4.1 해결율 71.2%로 오퍼스 5.5보다 5.4포인트 높다.\n다만 1위는 터미널벤치 한 종목이 이끈 결과다.` },
+          { label: `상세 댓글 2`, text: `오픈AI, 엔비디아, MS, 노션은 에이전트 이사 표준을 추진한다.\n스킬, 플러그인, 지침, 지식베이스를 다른 에이전트로 그대로 옮기는 게 목표다.\n기반은 MCP, AGENTS.md, 에이전트 스킬, 에이전트 플러그인이다.\n다만 대화 기록과 기억, 개인화는 공유 대상에서 빠졌다.\n앤트로픽이 빠져 있다는 점도 눈에 띈다.\n\nQIZ 시큐리티는 암호 점검 스타트업이다.\n기업의 암호를 전수 조사해 약한 곳을 찾고 양자내성 암호로 갈아타는 길을 짠다.\n팀8 주도로 시리즈 A 1,900만 달러를 유치했고 누적 3,600만 달러다.\nNSA가 12월 2일 양자내성 암호 전환 가속을 촉구한 직후라 수요가 몰리고 있다.` }
+        ],
+        sources: [
+          { label: `TechCrunch · Instinct and DoorDash team up for agent-led deliveries`, url: `https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/` },
+          { label: `GitHub Blog · Copilot Fusion: #1 among coding agents, at one-third the cost`, url: `https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/` },
+          { label: `PYMNTS · Tech Giants Team Up to Make AI Data Portable`, url: `https://www.pymnts.com/news/artificial-intelligence/2026/tech-giants-team-up-to-make-ai-data-portable/` },
+          { label: `TechCrunch · QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety`, url: `https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/` }
+        ]
+      },
+      en: {
+        title: `Your agent orders delivery for you`,
+        summary: `Instinct and DoorDash teamed up so an AI agent can place delivery orders after a one-time account link. GitHub Copilot Fusion topped the Coding Agent Index at 60 points, costing about a third of Claude Code per task. OpenAI, Nvidia, Microsoft and Notion are pushing a portable agent context standard, and QIZ Security raised a $19M Series A.`,
+        source: `TechCrunch and others`,
+        blocks: [
+          { label: `Main post`, text: `Your AI agent can now order delivery for you\n\n📌 Just in\n• Instinct x DoorDash bring agent-led delivery orders\n• Copilot Fusion tops coding agent index at a third of the cost\n• OpenAI, Microsoft, Nvidia, Notion push portable agent context\n• QIZ Security raises $19M to audit enterprise encryption\n\nSource: TechCrunch and others` },
+          { label: `Detail 1`, text: `Instinct x DoorDash lets you order by texting your agent.\nConnect DoorDash once and the agent orders from restaurants, grocery stores and retail shops.\nIt reads a party invite to send wine to a friend, and fills your cart from a photo of a grocery list.\nDoorDash also expanded its drone delivery partnership with Google's Wing the same day.\nStill, adoption looks early.\nUber said only 500 of 320 million trips and orders last quarter came through an agent.\n\nCopilot Fusion is a router, not a model.\nIt picks the best model and reasoning effort for each turn of a coding task.\nFusion Max scored 60 on the Coding Agent Index, at $4.13 and 29.8 minutes per task.\nClaude Code with Opus 5.5 costs $12.61 per task, Fable 5.2 costs $15.47.\nIt solved 71.2% of Terminal-Bench 4.1, 5.4 points ahead of both.\nBut the lead rests largely on that one benchmark.` },
+          { label: `Detail 2`, text: `OpenAI, Nvidia, Microsoft and Notion launched Interoperable Context.\nSkills, plugins, instructions and knowledge bases should move with you between agents.\nIt builds on MCP, AGENTS.md, Agent Skills and Agent Plugins.\nBut memories and chat histories stay out of scope.\nAnthropic is notably absent.\n\nQIZ Security audits enterprise encryption for weak spots.\nIt maps keys, certificates and algorithms, then charts a move to post-quantum cryptography.\nThe $19M Series A was led by Team8, bringing total funding to $36M.\nIt comes days after the NSA urged faster post-quantum adoption.` }
+        ],
+        sources: [
+          { label: `TechCrunch · Instinct and DoorDash team up for agent-led deliveries`, url: `https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/` },
+          { label: `GitHub Blog · Copilot Fusion: #1 among coding agents, at one-third the cost`, url: `https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/` },
+          { label: `PYMNTS · Tech Giants Team Up to Make AI Data Portable`, url: `https://www.pymnts.com/news/artificial-intelligence/2026/tech-giants-team-up-to-make-ai-data-portable/` },
+          { label: `TechCrunch · QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety`, url: `https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/` }
+        ]
+      }
+    },
+    {
       id: "deepdive-anthropic-pacing-1208", cat: "deep", time: "10:04", date: "2026-12-08",
       ko: {
         title: `앤트로픽, 학습 곡선 공개로 AI 속도 조절 논쟁에 답하다`,

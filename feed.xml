@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 01:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 03:01:00 GMT</lastBuildDate>
+    <item>
+      <title>에이전트가 대신 배달 주문한다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-instinct-doordash-1208/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-instinct-doordash-1208/</guid>
+      <pubDate>Tue, 08 Dec 2026 03:01:00 GMT</pubDate>
+      <category>속보</category>
+      <description>인스팅트와 도어대시가 손잡고 에이전트 배달 주문을 시작했다. 도어대시 계정을 한 번 연결하면 식당, 식료품, 소매 주문을 에이전트가 대신 처리한다. 깃허브 코파일럿 퓨전은 코딩 에이전트 지수에서 60점으로 1위에 올랐고 과제당 비용은 클로드 코드의 3분의 1 수준이다. 오픈AI, 엔비디아, MS, 노션은 에이전트 이사 표준을 추진하고, QIZ 시큐리티는 시리즈 A 1,900만 달러를 유치했다.</description>
+      <content:encoded><![CDATA[<p>인스팅트와 도어대시가 손잡고 에이전트 배달 주문을 시작했다. 도어대시 계정을 한 번 연결하면 식당, 식료품, 소매 주문을 에이전트가 대신 처리한다. 깃허브 코파일럿 퓨전은 코딩 에이전트 지수에서 60점으로 1위에 올랐고 과제당 비용은 클로드 코드의 3분의 1 수준이다. 오픈AI, 엔비디아, MS, 노션은 에이전트 이사 표준을 추진하고, QIZ 시큐리티는 시리즈 A 1,900만 달러를 유치했다.</p>
+<p><a href="https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/">TechCrunch · Instinct and DoorDash team up for agent-led deliveries</a> · <a href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/">GitHub Blog · Copilot Fusion: #1 among coding agents, at one-third the cost</a> · <a href="https://www.pymnts.com/news/artificial-intelligence/2026/tech-giants-team-up-to-make-ai-data-portable/">PYMNTS · Tech Giants Team Up to Make AI Data Portable</a> · <a href="https://techcrunch.com/2026/12/07/qiz-security-raises-19-million-series-a-promising-better-encryption-in-a-time-of-cyber-anxiety/">TechCrunch · QIZ Security raises $19M Series A, promising better encryption in a time of cyber anxiety</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>앤트로픽, 학습 곡선 공개로 AI 속도 조절 논쟁에 답하다</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-anthropic-pacing-1208/</link>
