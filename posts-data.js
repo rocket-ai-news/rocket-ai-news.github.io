@@ -1,5 +1,59 @@
     var POSTS = [
     {
+      id: "daily-1209", cat: "daily", time: "08:05", date: "2026-12-09", origin_time: "2026-12-08 20:00",
+      ko: {
+        title: `샤크와 대화한 AI 아바타, 한 달 만에 바이럴`,
+        summary: `뉴언스 랩스의 실시간 AI 아바타 엠마가 샤크, 카이 세나트와의 영상통화로 한 달 만에 바이럴 주인공이 됐다. 할리우드 첫 AI 장편은 내년 1월 22일 개봉하고, 오픈AI·MS·엔비디아·노션은 에이전트 표준을 함께 만들기로 했다.`,
+        source: `The Rundown AI`,
+        items: [
+          { head: `뉴언스 엠마, 실시간 AI 아바타 바이럴`, text: `샤크와 2분 영상통화, 카이 세나트 생방송으로 한 달 만에 대중 앞에 섰다. 애플 출신 연구자 3명이 18개월 연구 끝에 만들었고, 9월 5,000만 달러를 유치했다. 응답의 89%가 사람의 말 타이밍과 맞았다.` },
+          { head: `할리우드 첫 AI 장편, 내년 1월 22일 개봉`, text: `고십 고블린과 페이블의 갓츠 돈트 기브 기프츠다. AI가 모든 영상을 만들고, 31명이 1년 동안 주 60시간씩 작업했다. 아카데미는 38편 적격작에서 제외했고, 제작진은 이의를 제기할 계획이다.` },
+          { head: `오픈AI·MS·엔비디아·노션, 에이전트 표준 손잡았다`, text: `지시와 파일, 스킬을 에이전트끼리 옮기는 공통 표준을 만드는 공개 서한과 워킹그룹을 냈다. MCP와 AGENTS.md, 에이전트 스킬과 플러그인이 토대다.` },
+          { head: `투자자, 엔비디아 이사회 제소`, text: `롭 제니스가 12월 4일 델라웨어 법원에 제소했다. 외부 조사 끝나기 전 황을 복직시킨 게 문제라며, 이사회가 황이 1년 거짓말한 걸 알았다고 소장에 적었다.` },
+          { head: `한 줄 뉴스`, text: `도쿄대 나방 더듬이 드론 · 중국 휴머노이드 감정 모드 오프 스위치 · 파운데이션 공동창업자 CEO 460만 달러 대출 소송.` }
+        ],
+        blocks: [
+          { label: `대표글`, text: `샤크와 영상통화한 AI 아바타, 한 달 만에 바이럴 주인공이 됐다\n\n📌 오늘의 AI 요약\n• 뉴언스 엠마, 실시간 AI 아바타로 샤크·카이 세나트와 대면\n• 할리우드 첫 AI 장편, 내년 1월 22일 미국 개봉\n• 오픈AI·MS·엔비디아·노션, 에이전트 표준 손잡았다\n• 투자자, 엔비디아 이사회 제소, 황 복직이 문제\n\n⚡ 한 줄 뉴스\n• 도쿄대, 나방 더듬이 단 드론으로 냄새 추적\n• 중국, 휴머노이드 감정 모드에 오프 스위치 제안\n• 파운데이션 공동창업자, CEO 460만 달러 대출 소송\n\n출처: The Rundown AI\n\nAI 아바타가 드디어 대중 앞에 섰다, 그 속도가 궁금하다면\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `뉴언스 랩스의 엠마는 얼굴을 마주 보고 대화하는 실시간 AI 아바타다.\n애플 출신 연구자 3명이 18개월 연구 끝에 만들었다.\n9월 5,000만 달러를 유치했고 11월 9일 공개됐다.\n밑단의 눕플렉스 1.0은 듣기와 말하기를 동시에 처리한다.\n테스트에서 응답의 89%가 사람의 말 타이밍과 맞았다.\n배우 코트니 고프니가 얼굴과 목소리를 빌려줬다.\n인종과 종교 주제 제한은 고프니 본인의 요청이었다.\n샤크는 인스타그램에 2분짜리 대화를 올렸다.\n카이 세나트 등 스트리머들과의 생방송도 화제다.\nA를 100번 읊게 하자 고장 나는 장면도 바이럴됐다.` },
+          { label: `상세 댓글 2`, text: `할리우드 첫 AI 장편 시험대가 온다.\n고십 고블린과 페이블의 공상과학 선집, 갓츠 돈트 기브 기프츠다.\n내년 1월 22일 미국 전역 개봉을 앞두고 LA에서 프리미어했다.\nAI가 모든 영상을 만들고 사람은 각본과 목소리, 음악을 맡았다.\n인스타그램 팔로워 150만 명의 잭 런던이 연출했다.\n31명이 1년 동안 주 60시간씩 작업했다.\n아카데미는 38편의 장편 애니메이션 적격작에서 제외했다.\n제작진은 이의를 제기할 계획이다.\nMS AI CEO 술레이만은 주말에 보고 시각적으로 장관이라 평했다.\n중국 첫 전 AI 장편은 10월 개봉해 150만 달러 들여 25만 달러 벌었다.` },
+          { label: `상세 댓글 3`, text: `에이전트 표준 경쟁이 손잡는 쪽으로 움직였다.\n오픈AI·MS·엔비디아·노션이 공개 서한과 워킹그룹을 냈다.\n지시와 파일, 스킬을 에이전트끼리 옮기는 공통 표준을 만든다.\nMCP와 AGENTS.md, 에이전트 스킬과 플러그인이 토대다.\n한편 엔비디아 이사회도 법정에 섰다.\n투자자 롭 제니스가 12월 4일 델라웨어 법원에 제소했다.\n이사회가 외부 조사 끝나기 전 황을 복직시켰다는 주장이다.\n소장은 이사회가 황이 1년 거짓말한 걸 알았다고 적었다.\n2,900억 달러 자사주 매입도 부풀린 주가 탓이라 주장했다.\n트럼프 대통령의 복직 지지도 근거가 될 수 없다고 했다.\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.therundown.ai/articles/real-time-ai-avatar-has-a-shaq-sized-moment\nhttps://interoperable-context.org\nhttps://www.cnbctv18.com/market/nvidia-board-sued-by-investor-for-rehiring-jensen-huang-after-affairs-20050085.htm` }
+        ],
+        sources: [
+          { label: `The Rundown AI · Real-time AI avatar has a Shaq-sized moment`, url: `https://www.therundown.ai/articles/real-time-ai-avatar-has-a-shaq-sized-moment` },
+          { label: `Interoperable Context`, url: `https://interoperable-context.org` },
+          { label: `CNBC TV18 · Nvidia board sued by investor for rehiring Jensen Huang after affairs`, url: `https://www.cnbctv18.com/market/nvidia-board-sued-by-investor-for-rehiring-jensen-huang-after-affairs-20050085.htm` }
+        ]
+      },
+      en: {
+        title: `The AI avatar that chatted with Shaq went viral`,
+        summary: `Nuance Labs real-time AI avatar Emma went viral within a month of launch after video chats with Shaq and Kai Cenat. Hollywood's first AI feature opens January 22, and OpenAI, Microsoft, Nvidia and Notion agreed to build shared agent standards together.`,
+        source: `The Rundown AI`,
+        items: [
+          { head: `Nuance's Emma goes viral`, text: `A two-minute video chat with Shaq and live streams with Kai Cenat put the real-time AI avatar in front of everyone within a month. Three ex-Apple researchers built it over 18 months and raised $50M in September. 89% of its replies matched a person's timing.` },
+          { head: `Hollywood's first AI feature opens Jan 22`, text: `Gods Don't Give Gifts, from Gossip Goblin and Fable, has AI make all the visuals. About 31 people spent a year on it, working 60-hour weeks. The Academy left it out of the 38 eligible animated features, and the filmmakers plan to appeal.` },
+          { head: `OpenAI, Microsoft, Nvidia and Notion back agent standards`, text: `They published an open letter and a working group to build shared standards for moving instructions, files and skills between agents. MCP, AGENTS.md, Agent Skills and Agent Plugins are the foundation.` },
+          { head: `Investor sues Nvidia board`, text: `Rob Jennis sued in Delaware on Dec 4, saying the board reinstated Huang before its outside probe ended. The complaint says the board knew Huang had lied to it for a year.` },
+          { head: `In other news`, text: `Tokyo drone with moth antennae · China proposes an off switch for robot emotional modes · Foundation cofounder sues CEO over a $4.6M loan.` }
+        ],
+        blocks: [
+          { label: `Main post`, text: `The AI avatar that chatted with Shaq went viral\n\n📌 Today's AI Roundup\n• Nuance's Emma met Shaq and Kai Cenat\n• Hollywood's first AI feature opens Jan 22\n• OpenAI, Microsoft, Nvidia, Notion back standards\n• Investor sues Nvidia board over Huang's return\n\n⚡ In other news\n• Tokyo drone tracks odors with moth antennae\n• China proposes an off switch for robot emotions\n• Foundation cofounder sues CEO over a $4.6M loan\n\nSource: The Rundown AI\n\nWant to see how fast?\nFull breakdown in the replies 👇` },
+          { label: `Detail 1A`, text: `Nuance Labs' Emma is a real-time AI avatar you talk to face to face.\nThree ex-Apple researchers built it after 18 months of research.\nIt raised $50M in September and went live on Nov 9.\nIts Nuplex 1.0 model listens and talks at the same time.\nIn testing, 89% of its replies matched a person's timing.` },
+          { label: `Detail 1B`, text: `Actress Courtney Goffney licensed her face and voice for Emma.\nThe limits on race and religion topics were her own request.\nShaq posted a two-minute chat with her on Instagram.\nLive streams with Kai Cenat and other streamers also took off.\nA clip of it glitching while reciting "A" 100 times went viral too.` },
+          { label: `Detail 2A`, text: `Hollywood's first AI box office test is coming.\nGods Don't Give Gifts is a sci-fi anthology from Gossip Goblin and Fable.\nIt premiered in LA ahead of a wide US release on Jan 22.\nAI made all the visuals while humans handled script, voices and music.\nZack London directed it, with 1.5M Instagram followers as Gossip Goblin.\nAbout 31 people spent a year making it, working 60-hour weeks.` },
+          { label: `Detail 2B`, text: `The Academy left it out of the 38 animated features ruled eligible.\nThe filmmakers plan to appeal the decision.\nMicrosoft AI CEO Mustafa Suleyman saw it and called it visually spectacular.\nChina's first all-AI feature opened in October and grossed about $250K on a $1.5M budget.` },
+          { label: `Detail 3A`, text: `The agent standards race is turning cooperative.\nOpenAI, Microsoft, Nvidia and Notion published an open letter and a working group.\nThey want shared standards to move instructions, files and skills between agents.\nMCP, AGENTS.md, Agent Skills and Agent Plugins are the foundation.` },
+          { label: `Detail 3B`, text: `Meanwhile Nvidia's board is in court too.\nInvestor Rob Jennis sued in Delaware Chancery Court on Dec 4.\nHe says the board reinstated Huang before its outside probe ended.\nThe complaint says the board knew Huang had lied to it for a year.\nIt also blames $290B in buybacks on an inflated stock price.\nTrump's endorsement of the comeback is no substitute, it argues.\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.therundown.ai/articles/real-time-ai-avatar-has-a-shaq-sized-moment\nhttps://interoperable-context.org\nhttps://www.cnbctv18.com/market/nvidia-board-sued-by-investor-for-rehiring-jensen-huang-after-affairs-20050085.htm` }
+        ],
+        sources: [
+          { label: `The Rundown AI · Real-time AI avatar has a Shaq-sized moment`, url: `https://www.therundown.ai/articles/real-time-ai-avatar-has-a-shaq-sized-moment` },
+          { label: `Interoperable Context`, url: `https://interoperable-context.org` },
+          { label: `CNBC TV18 · Nvidia board sued by investor for rehiring Jensen Huang after affairs`, url: `https://www.cnbctv18.com/market/nvidia-board-sued-by-investor-for-rehiring-jensen-huang-after-affairs-20050085.htm` }
+        ]
+      }
+    },
+    {
       id: "fallback-anthropic-crypto-1209", cat: "justin", time: "07:22", date: "2026-12-09",
       ko: {
         title: `클로드, 암호 해독 연구에 문 닫았다`,

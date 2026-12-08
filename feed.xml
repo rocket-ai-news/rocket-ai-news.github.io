@@ -6,7 +6,22 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 22:22:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 23:05:00 GMT</lastBuildDate>
+    <item>
+      <title>샤크와 대화한 AI 아바타, 한 달 만에 바이럴</title>
+      <link>https://rocket-ai-news.github.io/posts/daily-1209/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/daily-1209/</guid>
+      <pubDate>Tue, 08 Dec 2026 23:05:00 GMT</pubDate>
+      <category>요약</category>
+      <description>뉴언스 랩스의 실시간 AI 아바타 엠마가 샤크, 카이 세나트와의 영상통화로 한 달 만에 바이럴 주인공이 됐다. 할리우드 첫 AI 장편은 내년 1월 22일 개봉하고, 오픈AI·MS·엔비디아·노션은 에이전트 표준을 함께 만들기로 했다.</description>
+      <content:encoded><![CDATA[<p>뉴언스 랩스의 실시간 AI 아바타 엠마가 샤크, 카이 세나트와의 영상통화로 한 달 만에 바이럴 주인공이 됐다. 할리우드 첫 AI 장편은 내년 1월 22일 개봉하고, 오픈AI·MS·엔비디아·노션은 에이전트 표준을 함께 만들기로 했다.</p>
+<p><strong>뉴언스 엠마, 실시간 AI 아바타 바이럴</strong><br/>샤크와 2분 영상통화, 카이 세나트 생방송으로 한 달 만에 대중 앞에 섰다. 애플 출신 연구자 3명이 18개월 연구 끝에 만들었고, 9월 5,000만 달러를 유치했다. 응답의 89%가 사람의 말 타이밍과 맞았다.</p>
+<p><strong>할리우드 첫 AI 장편, 내년 1월 22일 개봉</strong><br/>고십 고블린과 페이블의 갓츠 돈트 기브 기프츠다. AI가 모든 영상을 만들고, 31명이 1년 동안 주 60시간씩 작업했다. 아카데미는 38편 적격작에서 제외했고, 제작진은 이의를 제기할 계획이다.</p>
+<p><strong>오픈AI·MS·엔비디아·노션, 에이전트 표준 손잡았다</strong><br/>지시와 파일, 스킬을 에이전트끼리 옮기는 공통 표준을 만드는 공개 서한과 워킹그룹을 냈다. MCP와 AGENTS.md, 에이전트 스킬과 플러그인이 토대다.</p>
+<p><strong>투자자, 엔비디아 이사회 제소</strong><br/>롭 제니스가 12월 4일 델라웨어 법원에 제소했다. 외부 조사 끝나기 전 황을 복직시킨 게 문제라며, 이사회가 황이 1년 거짓말한 걸 알았다고 소장에 적었다.</p>
+<p><strong>한 줄 뉴스</strong><br/>도쿄대 나방 더듬이 드론 · 중국 휴머노이드 감정 모드 오프 스위치 · 파운데이션 공동창업자 CEO 460만 달러 대출 소송.</p>
+<p><a href="https://www.therundown.ai/articles/real-time-ai-avatar-has-a-shaq-sized-moment">The Rundown AI · Real-time AI avatar has a Shaq-sized moment</a> · <a href="https://interoperable-context.org">Interoperable Context</a> · <a href="https://www.cnbctv18.com/market/nvidia-board-sued-by-investor-for-rehiring-jensen-huang-after-affairs-20050085.htm">CNBC TV18 · Nvidia board sued by investor for rehiring Jensen Huang after affairs</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>클로드, 암호 해독 연구에 문 닫았다</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-anthropic-crypto-1209/</link>
