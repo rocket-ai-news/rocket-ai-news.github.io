@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "fallback-anthropic-crypto-1209", cat: "justin", time: "07:22", date: "2026-12-09",
+      ko: {
+        title: `클로드, 암호 해독 연구에 문 닫았다`,
+        summary: `앤트로픽이 클로드 사용 정책에 암호 공격 연구를 금지하는 조항을 새로 넣었다. 현행 암호와 양자내성 대체 암호를 깨는 방법 연구가 모두 막히며, 조치는 오퍼스 5.5·페이블 5.2·미토스 5.2에 이미 적용됐다.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `대표글`, text: `클로드, 암호 해독 연구에 문 닫았다\n\n📌 방금 들어온 소식\n• 앤트로픽, 클로드에 암호 공격 연구 금지 조항 신설\n\n출처: 로이터\n\n왜 하필 지금인지, NSA 경고와 무슨 관련이 있는지 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `무슨 일이 있었나\n\n10월 앤트로픽이 타원곡선 암호의 약점을 찾았다.\n11월 오픈AI가 대부분을 재현했고, 12월 2일 NSA는 국가안보 시스템의 양자내성 암호 전환을 서두르라고 경고했다.\n12월 5일 두 회사는 공동 성명으로 연구가 연방 기관에 경보를 울렸다고 밝혔다.\nNSA는 AI 암호 연구 제한을 검토 중이고, 두 회사는 기관 요청으로 일부 연구를 이미 중단했다.\n이번 조치는 그 후속으로 나온 첫 번째 공식 사용 정책 변경이다.` },
+          { label: `상세 댓글 2`, text: `어디까지 막히나\n\n차단은 모든 고객에게 적용되고, 검증된 보안 전문가 모임인 사이버 검증 프로그램 회원도 예외가 아니다.\n앤트로픽은 오퍼스 세션 중 영향받는 비율이 0.006% 미만이라고 밝혔다.\n차단된 요청은 "cryptanalysis"로 표시된다.\n공개된 암호를 배우거나 암호를 구현하고 코드 버그를 고치는 일은 계속 허용된다.\n다만 수론·계산복잡도처럼 겹치는 수학 연구가 실수로 막힐 수 있다고 회사도 인정했다.\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.reuters.com/legal/litigation/anthropic-bars-claude-use-new-methods-break-encryption-2026-12-08/` }
+        ],
+        sources: [ { label: `Reuters · Anthropic bars Claude use for new methods to break encryption`, url: `https://www.reuters.com/legal/litigation/anthropic-bars-claude-use-new-methods-break-encryption-2026-12-08/` } ]
+      },
+      en: {
+        title: `Claude closes the door on code-breaking research`,
+        summary: `Anthropic added a clause to Claude's usage policy banning research into breaking encryption. It covers today's cryptography and its post-quantum replacements, and the safeguards are already live on Opus 5.5, Fable 5.2 and Mythos 5.2.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `Main post`, text: `Claude closes the door on code-breaking research\n\n📌 Just in\n• Anthropic adds a cryptography attack research ban to Claude's usage policy\n\nSource: Reuters\n\nWhy now, and how it ties to the NSA warning, in the replies 👇` },
+          { label: `Detail 1`, text: `What happened\n\nIn October Anthropic found a weakness in elliptic-curve cryptography.\nOpenAI reproduced most of it in November, and on December 2 the NSA urged a faster switch to post-quantum encryption.\nOn December 5 the two labs said the research had set off alarms at federal agencies.\nThe NSA is weighing limits on such research, and both labs had already paused some work at the agency's request.\nThis is the first formal usage-policy change to follow.` },
+          { label: `Detail 2`, text: `How far the ban goes\n\nIt applies to every customer, with no exception for vetted security professionals in the Cyber Verification Program.\nAnthropic says under 0.006% of Opus sessions will be affected.\nBlocked requests are flagged as "cryptanalysis".\nLearning published cryptography, using encryption and fixing code bugs stay allowed.\nBut the company admits overlapping math research, like number theory, could be blocked by mistake.\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.reuters.com/legal/litigation/anthropic-bars-claude-use-new-methods-break-encryption-2026-12-08/` }
+        ],
+        sources: [ { label: `Reuters · Anthropic bars Claude use for new methods to break encryption`, url: `https://www.reuters.com/legal/litigation/anthropic-bars-claude-use-new-methods-break-encryption-2026-12-08/` } ]
+      }
+    },
+    {
       id: "digest-nb3-1209", cat: "justin", time: "04:02", date: "2026-12-09",
       ko: {
         title: `이미지를 레이어로 쪼개서 고치는 시대가 왔다`,
