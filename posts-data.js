@@ -1,5 +1,38 @@
     var POSTS = [
     {
+      id: "nvidia-secret-deal-1208", cat: "breaking", time: "09:23", date: "2026-12-08", origin_time: "2026-12-08 06:23",
+      ko: {
+        title: `엔비디아, 베이징과 비밀 합의 드러나`,
+        summary: `CBS 보도로 엔비디아의 2020년 멜라녹스 인수 당시 베이징과 맺은 비공개 합의의 실체가 드러났다. 핵심 기술의 미국 이전을 막는 조항이 있었고, 투자자들에겐 3년 넘게 알리지 않았다. 이 네트워킹 기술이 딥시크 V3 훈련에 쓰이며 미국의 수출통제를 우회했다는 의혹이 커지고 있다. 하원이 공개한 183쪽 속기록으로 의회 조사도 새 국면에 들어갔다.`,
+        source: `TechCrunch·CBS News`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 엔비디아, 베이징과 비밀 합의 드러나 (후속)\n\nCBS 보도로 2020년 멜라녹스 인수 때 베이징과 맺은 비공개 합의의 실체가 드러났다\n핵심 기술의 미국 이전을 막는 조항이 있었고, 투자자들에겐 3년 넘게 알리지 않았다\n이 네트워킹 기술이 딥시크 V3 훈련에 쓰이며 미국의 수출통제를 우회했다는 의혹이 커지고 있다\n\n출처: TechCrunch·CBS News\n\n하원 속기록 183쪽이 공개되면서 의회 조사도 새 국면에 들어갔다\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `심층 체인 1 · 경위`, text: `CBS 뉴스가 중국 기업·정부 서류를 검토해 보도한 내용이다\n엔비디아는 2020년 이스라엘 네트워킹 기업 멜라녹스를 69억 달러에 인수했다\n중국 반독점 당국은 승인 조건 7개를 달았는데, 그중 2개는 공개되지 않았다\n비공개 조항 중 하나는 멜라녹스 핵심 기술을 미국으로 들여오지 않겠다는 내용이었다\n엔비디아 법무총괄 팀 테터는 지난주 하원 비공개 청문에서 이 합의를 인정했다` },
+          { label: `심층 체인 2 · 핵심 수치`, text: `멜라녹스 인수가는 69억 달러, 2020년 4월 완료됐다\n멜라녹스 2019년 매출 13억 달러 중 중국 비중이 3억7천200만 달러였다\n딥시크 V3는 600만 달러 미만의 훈련비로 프론티어급 성능을 냈다\n당시 딥시크는 H800 칩을 썼고, 노드마다 400G 인피니밴드 NIC 8개로 대역폭 부족을 메웠다\n하원이 공개한 테터 청문 속기록은 183쪽에 달한다` },
+          { label: `심층 체인 3 · 배경`, text: `이 사안은 황 CEO의 중국 관련 의혹 수사와 한 줄로 이어져 있다\n황 CEO는 지난주 하원과 상원 청문에서 12시간 넘게 증언했고, 복귀 후에도 의회 조사는 계속되고 있다\n엔비디아는 12월 4일 분기보고서 제출 기한도 놓쳤고, 내부통제 중대 결함을 인정했다\n미국은 2022년부터 고성능 칩의 중국 수출을 제한해 왔지만, 동남아 경유 등 우회 경로는 계속 지적돼 왔다\n로이터는 이달 초 메가스피드 관련 엔비디아 하드웨어 계약이 133억 달러에 달한다고 보도하기도 했다` },
+          { label: `심층 체인 4 · 왜 중요한지`, text: `이 합의가 수출통제의 구멍을 보여주는 사례라서다\n제한 대상이 아닌 저성능 칩에 멜라녹스 네트워킹을 묶으면, 사실상 고성능 시스템처럼 쓸 수 있다\n딥시크 V3가 그 방식을 썼다는 점이 확인되면서, 통제 체계 자체에 대한 의문이 커졌다\n의회에선 엔비디아의 수출통제 준수 여부를 두고 초당적 압박이 이어지고 있다\n엔비디아 주가는 10월 고점 대비 40% 넘게 빠진 상태다` },
+          { label: `심층 체인 5 · 전망`, text: `앞으로 볼 포인트는 세 가지다\n첫째, 하원이 테터 속기록을 토대로 추가 청문이나 자료 요구에 나설지다\n둘째, 상원 은행위가 추진 중인 엔비디아 이사 소환과 수출통제 법안 3건의 향방이다\n셋째, 엔비디아 10-Q 제출 기한인 12월 9일과 그 안에 담길 설명이다\n비밀 합의의 나머지 내용도 아직 다 공개되지 않았다\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/` }
+        ],
+        sources: [ { label: `TechCrunch · Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up`, url: `https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/` } ]
+      },
+      en: {
+        title: `Nvidia's secret deal with Beijing exposed`,
+        summary: `CBS News found the hidden terms of Nvidia's 2020 Mellanox deal with Beijing. One clause barred moving Mellanox's core tech to the US, and investors were not told for over three years. The same networking tech was used to train DeepSeek V3, raising questions over US export controls. A 183-page House transcript just made the inquiry harder to ignore.`,
+        source: `TechCrunch · CBS News`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Nvidia's secret deal with Beijing exposed (follow-up)\n\nCBS News found the hidden terms of Nvidia's 2020 Mellanox deal with Beijing\nOne clause barred moving Mellanox's core tech to the US, and investors were not told for over three years\nThe same networking tech was used to train DeepSeek V3, raising questions over US export controls\n\nSource: TechCrunch · CBS News\n\nA 183-page House transcript just made the inquiry harder to ignore\nDeep dive in the replies 👇` },
+          { label: `Deep dive 1 · What happened`, text: `CBS News reviewed Chinese corporate and government filings to report the story\nNvidia bought Israeli networking firm Mellanox for $6.9 billion in 2020\nChina's antitrust regulator attached seven conditions to its approval, and two were never published\nOne hidden clause said Mellanox's core technology would not be moved to the United States\nNvidia general counsel Tim Teter acknowledged the deal in a closed-door House interview last week` },
+          { label: `Deep dive 2 · Key numbers`, text: `The Mellanox deal was worth $6.9 billion and closed in April 2020\nChina made up $372 million of Mellanox's $1.3 billion in 2019 revenue\nDeepSeek V3 reached frontier-grade performance for just under $6 million in training cost\nDeepSeek trained on H800 chips, with eight 400G InfiniBand NICs per node to cover the bandwidth gap\nThe House transcript of Teter's interview runs 183 pages` },
+          { label: `Deep dive 3 · Background`, text: `This is the latest turn in the inquiry into Jensen Huang's China ties\nHuang testified for more than 12 hours before House and Senate panels last week, and the probes continue\nNvidia also missed its December 4 quarterly filing deadline and admitted material control weaknesses\nThe US has restricted high-end chip exports to China since 2022, but workarounds keep surfacing\nReuters reported this month that Megaspeed-linked Nvidia hardware contracts reached $13.3 billion` },
+          { label: `Deep dive 4 · Why it matters`, text: `It matters because the deal exposes a hole in the export-control regime\nLower-end chips plus Mellanox networking can work like a far more powerful system\nDeepSeek V3 used that setup, which is why the controls themselves are now in question\nCongress is pressing Nvidia on export-control compliance from both parties\nNvidia shares are down more than 40% from their October peak` },
+          { label: `Deep dive 5 · Outlook`, text: `Three things to watch next\nFirst, whether the House follows the 183-page transcript with more hearings or document demands\nSecond, the Senate Banking push to subpoena Nvidia directors and three export-control bills\nThird, Nvidia's delayed 10-Q, due around December 9, and what it says\nThe rest of the secret deal still has not been disclosed\n\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/` }
+        ],
+        sources: [ { label: `TechCrunch · Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up`, url: `https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/` } ]
+      }
+    },
+    {
       id: "daily-1208", cat: "daily", time: "08:09", date: "2026-12-08",
       ko: {
         title: `앤트로픽이 숨겨온 학습 곡선을 공개했다`,

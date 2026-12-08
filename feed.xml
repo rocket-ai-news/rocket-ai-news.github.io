@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:09:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:23:00 GMT</lastBuildDate>
+    <item>
+      <title>엔비디아, 베이징과 비밀 합의 드러나</title>
+      <link>https://rocket-ai-news.github.io/posts/nvidia-secret-deal-1208/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/nvidia-secret-deal-1208/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:23:00 GMT</pubDate>
+      <category>속보</category>
+      <description>CBS 보도로 엔비디아의 2020년 멜라녹스 인수 당시 베이징과 맺은 비공개 합의의 실체가 드러났다. 핵심 기술의 미국 이전을 막는 조항이 있었고, 투자자들에겐 3년 넘게 알리지 않았다. 이 네트워킹 기술이 딥시크 V3 훈련에 쓰이며 미국의 수출통제를 우회했다는 의혹이 커지고 있다. 하원이 공개한 183쪽 속기록으로 의회 조사도 새 국면에 들어갔다.</description>
+      <content:encoded><![CDATA[<p>CBS 보도로 엔비디아의 2020년 멜라녹스 인수 당시 베이징과 맺은 비공개 합의의 실체가 드러났다. 핵심 기술의 미국 이전을 막는 조항이 있었고, 투자자들에겐 3년 넘게 알리지 않았다. 이 네트워킹 기술이 딥시크 V3 훈련에 쓰이며 미국의 수출통제를 우회했다는 의혹이 커지고 있다. 하원이 공개한 183쪽 속기록으로 의회 조사도 새 국면에 들어갔다.</p>
+<p><a href="https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/">TechCrunch · Nvidia's secret deal with Beijing regulators helped Chinese AI labs catch up</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>앤트로픽이 숨겨온 학습 곡선을 공개했다</title>
       <link>https://rocket-ai-news.github.io/posts/daily-1208/</link>
