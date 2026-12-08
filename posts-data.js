@@ -1,5 +1,38 @@
     var POSTS = [
     {
+      id: "megaspeed-indictment-1209", cat: "breaking", time: "03:22", date: "2026-12-09", origin_time: "2026-12-09 02:00",
+      ko: {
+        title: `미 검찰, 메가스피드 GPU 밀수 3명 기소`,
+        summary: `미 뉴욕 남부연방검찰이 엔비디아 GPU를 중국 메가스피드로 빼돌린 혐의로 3명을 기소했다. 서버 약 25억 달러어치, B200·H200 칩이 우회 업체를 거쳐 중국으로 넘어간 혐의다. 한 명은 재판을 기다리고 있고, 두 명은 도주 중이다.`,
+        source: `미 법무부·TechCrunch`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 미 검찰, 메가스피드 GPU 밀수 3명 기소 (후속)\n\n미 뉴욕 남부연방검찰이 엔비디아 GPU를 중국 메가스피드로 빼돌린 혐의로 3명을 기소했다\n서버 약 25억 달러어치, B200·H200 칩이 우회 업체를 거쳐 중국으로 넘어간 혐의다\n한 명은 재판을 기다리고 있고, 두 명은 도주 중이다\n\n출처: 미 법무부·TechCrunch\n\n기소장엔 가짜 서버로 검사를 속인 정황까지 적혀 있다\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `심층 체인 1 · 경위`, text: `뉴욕 남부연방검찰이 12월 8일 대체 기소장을 공개했다\n피고는 슈웨이 샤오, 이시안 랴오, 루이창 3명이다\n이들은 수출통제를 어기고 엔비디아 GPU 탑재 서버를 중국으로 빼돌린 혐의를 받는다\n랴오와 창은 지난 3월 이미 기소됐고, 이번에 샤오가 추가됐다\n샤오는 메가스피드 측 서버 구매 자금을 대고 운송을 조율한 혐의를 받는다` },
+          { label: `심층 체인 2 · 핵심 수치`, text: `빼돌린 서버 규모는 약 25억 달러어치다\nB200과 H200 GPU를 탑재한 서버가 1,000대 단위로 주문됐다\n샤오가 운영하는 회사 중 하나는 중국 미사일·레이더 부품을 만든다\n최종 고객 중엔 중국 군과 연계된 기업도 포함됐다\n혐의가 인정되면 수출통제법 위반 공모만으로 최대 징역 20년이다` },
+          { label: `심층 체인 3 · 배경`, text: `메가스피드는 엔비디아 칩을 중국으로 빼돌린 의혹의 중심에 있는 싱가포르 업체다\n엔비디아는 2025년 2월 메가스피드와 거래를 중단했지만, 우회 주문은 그 뒤에도 계속됐다\n일본 회사와 동남아 업체를 앞세워 주문하고, 가짜 서버로 검사를 속인 정황이 기소장에 적혔다\n10월 NYT 보도가 나가자 랴오는 기사를 샤오에게 보냈고, 샤오는 오열 이모지로 답했다\n공범 중 한 명인 윌리 선은 이미 유죄를 인정했다` },
+          { label: `심층 체인 4 · 왜 중요한지`, text: `이 사건은 엔비디아를 둘러싼 수출통제 사가에서 가장 강력한 형사 조치다\n지금까지 나온 건 의회 청문과 10-Q 제출 지연, 비밀 합의 폭로 같은 전개였다\n이제는 법무부와 FBI가 직접 기소장을 들고나온 만큼, 수사는 형사 처벌 단계로 넘어갔다\n다만 엔비디아나 메가스피드 직원은 이번에 기소되지 않았다\n황 CEO는 목요일 하원 정보위 비공개 브리핑을 앞두고 있다` },
+          { label: `심층 체인 5 · 전망`, text: `앞으로 볼 포인트는 세 가지다\n첫째, 도주 중인 샤오와 창의 신병 확보 여부다\n둘째, 랴오의 재판에서 나올 추가 증언과 증거다\n셋째, 내일 마감인 엔비디아 10-Q에 담길 설명이다\n기소 자체는 아직 혐의 단계이며, 유죄가 확정된 건 아니다\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/` }
+        ],
+        sources: [ { label: `TechCrunch · US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed`, url: `https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/` }, { label: `US Justice Department · Three Defendants Charged In Superseding Indictment With Conspiring To Divert U.S. Technology To China`, url: `https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china` } ]
+      },
+      en: {
+        title: `US charges 3 over Megaspeed GPU smuggling`,
+        summary: `Federal prosecutors in New York charged three men with diverting Nvidia GPUs to China's Megaspeed. About $2.5 billion worth of servers with B200 and H200 chips moved through front companies. One defendant awaits trial. Two remain fugitives.`,
+        source: `US Justice Department · TechCrunch`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] US charges 3 over Megaspeed GPU smuggling (follow-up)\n\nFederal prosecutors in New York charged three men with diverting Nvidia GPUs to China's Megaspeed\nAbout $2.5 billion worth of servers with B200 and H200 chips moved through front companies\nOne defendant awaits trial. Two remain fugitives\n\nSource: US Justice Department · TechCrunch\n\nThe indictment even describes dummy servers staged to fool inspectors\nDeep dive in the replies 👇` },
+          { label: `Deep dive 1 · What happened`, text: `Federal prosecutors in New York unsealed a superseding indictment on December 8\nThe defendants are Shuwei Shao, Yih-Shyan Liaw and Ruei-Tsang Chang\nThey are accused of diverting servers with Nvidia GPUs to China in violation of export controls\nLiaw and Chang were already charged in March, and Shao was added this time\nShao allegedly financed the server purchases for Megaspeed and arranged the shipments` },
+          { label: `Deep dive 2 · Key numbers`, text: `The diverted servers were worth about $2.5 billion\nServers with B200 and H200 GPUs were ordered in batches of 1,000\nOne company Shao runs makes parts for Chinese missile and radar systems\nThe end customers included a company with ties to the Chinese military\nA conviction for conspiring to violate export controls alone carries up to 20 years in prison` },
+          { label: `Deep dive 3 · Background`, text: `Megaspeed is the Singapore firm at the center of the Nvidia chip diversion scandal\nNvidia cut off Megaspeed in February 2025, but the orders kept flowing through front companies\nJapanese and Southeast Asian firms placed the orders, and dummy servers were staged to pass inspections\nWhen the New York Times reported the story in October, Liaw sent the article to Shao, who replied with a sobbing emoji\nOne co-conspirator, Willy Sun, has already pleaded guilty` },
+          { label: `Deep dive 4 · Why it matters`, text: `This is the strongest criminal move yet in the export-control saga around Nvidia\nSo far the story has run through congressional hearings, a delayed 10-Q and a secret deal\nNow the Justice Department and the FBI have brought charges, moving the case into criminal enforcement\nNo one at Nvidia or Megaspeed was charged this time\nCEO Jensen Huang faces a classified House Intelligence briefing on Thursday` },
+          { label: `Deep dive 5 · Outlook`, text: `Three things to watch next\nFirst, whether fugitives Shao and Chang are brought into custody\nSecond, what testimony and evidence emerge in Liaw's trial\nThird, what Nvidia's 10-Q, due tomorrow, says about all of this\nThese are charges, not convictions. The defendants are presumed innocent until proven guilty\n\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/` }
+        ],
+        sources: [ { label: `TechCrunch · US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed`, url: `https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/` }, { label: `US Justice Department · Three Defendants Charged In Superseding Indictment With Conspiring To Divert U.S. Technology To China`, url: `https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china` } ]
+      }
+    },
+    {
       id: "digest-mfl-1208", cat: "justin", time: "20:04", date: "2026-12-08",
       ko: {
         title: `최고 코딩 에이전트도 AI 연구소 일의 3.4%만 통과했다`,

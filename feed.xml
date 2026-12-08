@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 11:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:22:00 GMT</lastBuildDate>
+    <item>
+      <title>미 검찰, 메가스피드 GPU 밀수 3명 기소</title>
+      <link>https://rocket-ai-news.github.io/posts/megaspeed-indictment-1209/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/megaspeed-indictment-1209/</guid>
+      <pubDate>Tue, 08 Dec 2026 18:22:00 GMT</pubDate>
+      <category>속보</category>
+      <description>미 뉴욕 남부연방검찰이 엔비디아 GPU를 중국 메가스피드로 빼돌린 혐의로 3명을 기소했다. 서버 약 25억 달러어치, B200·H200 칩이 우회 업체를 거쳐 중국으로 넘어간 혐의다. 한 명은 재판을 기다리고 있고, 두 명은 도주 중이다.</description>
+      <content:encoded><![CDATA[<p>미 뉴욕 남부연방검찰이 엔비디아 GPU를 중국 메가스피드로 빼돌린 혐의로 3명을 기소했다. 서버 약 25억 달러어치, B200·H200 칩이 우회 업체를 거쳐 중국으로 넘어간 혐의다. 한 명은 재판을 기다리고 있고, 두 명은 도주 중이다.</p>
+<p><a href="https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/">TechCrunch · US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed</a> · <a href="https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china">US Justice Department · Three Defendants Charged In Superseding Indictment With Conspiring To Divert U.S. Technology To China</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>최고 코딩 에이전트도 AI 연구소 일의 3.4%만 통과했다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-mfl-1208/</link>
