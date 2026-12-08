@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:22:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 19:02:00 GMT</lastBuildDate>
+    <item>
+      <title>이미지를 레이어로 쪼개서 고치는 시대가 왔다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-nb3-1209/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-nb3-1209/</guid>
+      <pubDate>Tue, 08 Dec 2026 19:02:00 GMT</pubDate>
+      <category>속보</category>
+      <description>구글이 이미지를 레이어로 쪼개 원하는 부분만 고치는 나노 바나나 3을 출시했다. 캔바는 디자인 AI 비서 코라를 새로 내놨고, 노리는 가족용 AI 비서 슈퍼노리를 출시했으며, 인코 AI는 추론 최적화에 4,500만 달러를 유치했다.</description>
+      <content:encoded><![CDATA[<p>구글이 이미지를 레이어로 쪼개 원하는 부분만 고치는 나노 바나나 3을 출시했다. 캔바는 디자인 AI 비서 코라를 새로 내놨고, 노리는 가족용 AI 비서 슈퍼노리를 출시했으며, 인코 AI는 추론 최적화에 4,500만 달러를 유치했다.</p>
+<p><a href="https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/">TechCrunch · Google's Nano Banana 3 adds layers to take on pro image editing</a> · <a href="https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/">TechCrunch · Canva launches Cora, a new AI assistant, after layoffs and slowing growth</a> · <a href="https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/">TechCrunch · Nori launches an AI agent to help families manage their everyday lives</a> · <a href="https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/">TechCrunch · Inco AI wants to speed up AI inference using, you guessed it, AI agents</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>미 검찰, 메가스피드 GPU 밀수 3명 기소</title>
       <link>https://rocket-ai-news.github.io/posts/megaspeed-indictment-1209/</link>

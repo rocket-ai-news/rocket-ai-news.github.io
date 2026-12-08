@@ -1,5 +1,33 @@
     var POSTS = [
     {
+      id: "digest-nb3-1209", cat: "justin", time: "04:02", date: "2026-12-09",
+      ko: {
+        title: `이미지를 레이어로 쪼개서 고치는 시대가 왔다`,
+        summary: `구글이 이미지를 레이어로 쪼개 원하는 부분만 고치는 나노 바나나 3을 출시했다. 캔바는 디자인 AI 비서 코라를 새로 내놨고, 노리는 가족용 AI 비서 슈퍼노리를 출시했으며, 인코 AI는 추론 최적화에 4,500만 달러를 유치했다.`,
+        source: `TechCrunch`,
+        blocks: [
+          { label: `대표글`, text: `이미지를 레이어로 쪼개서 고치는 시대가 왔다\n\n📌 방금 들어온 소식\n• 구글 나노 바나나 3 출시, 이미지를 레이어로 편집\n• 캔바 코라 출시, 디자인 AI 비서 새로 단장\n• 노리 슈퍼노리, 가족 일정·장보기·예약 대행\n• 인코 AI, 추론 최적화에 4,500만 달러 유치\n\n출처: 테크크런치\n\n이 네 가지 소식, 왜 눈여겨봐야 할지 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `구글 나노 바나나 3이 나왔다\n이미지를 레이어로 쪼개 원하는 부분만 고친다\n글꼴·색을 바꾸고 투명 배경도 만든다\nSVG로 내보내 텍스트를 직접 고칠 수도 있다\n제미나이 앱·구글 검색·플로우·API에서 쓴다\n지금까지 나노 바나나로 만든 이미지가 500억 장이 넘는다\n\n캔바 코라도 새로 나왔다\n포스터·웹사이트·발표 자료까지 만드는 AI 비서다\n4월 AI 개편 때 비용이 폭등해 출시를 멈췄던 자리에\n8개월을 들여 처음부터 다시 만들었다\n캔바는 비용이 90% 줄었다고 밝혔다` },
+          { label: `상세 댓글 2`, text: `노리 슈퍼노리는 가족용 AI 비서다\n일주일 식단을 짜고 장보기 목록을 인스타카트에 보낸다\n식당 예약 전화도 대신 걸어준다\n연 59.99달러 구독, 오늘 허브와 앱에 먼저 나왔다\n\n인코 AI는 시드 4,500만 달러를 유치했다\nAI 에이전트가 추론 과정을 실시간으로 다듬는다\n하루 처리량이 약 4조 토큰에 달한다\n투자금은 GPU 확충과 엔지니어 채용에 쓴다\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/\nhttps://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/\nhttps://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/` }
+        ],
+        sources: [ { label: `TechCrunch · Google's Nano Banana 3 adds layers to take on pro image editing`, url: `https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/` }, { label: `TechCrunch · Canva launches Cora, a new AI assistant, after layoffs and slowing growth`, url: `https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/` }, { label: `TechCrunch · Nori launches an AI agent to help families manage their everyday lives`, url: `https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/` }, { label: `TechCrunch · Inco AI wants to speed up AI inference using, you guessed it, AI agents`, url: `https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/` } ]
+      },
+      en: {
+        title: `Editing one layer at a time is now a thing`,
+        summary: `Google launched Nano Banana 3, which splits images into layers so you can edit one part at a time. Canva rebuilt its AI design assistant as Cora, Nori launched a family AI agent called SuperNori, and Inco AI raised $45 million to optimize inference.`,
+        source: `TechCrunch`,
+        blocks: [
+          { label: `Main post`, text: `Editing one layer at a time is now a thing\n\n📌 Just in\n• Google Nano Banana 3 edits images layer by layer\n• Canva Cora rebuilds its AI design assistant\n• Nori SuperNori runs family errands and bookings\n• Inco AI raises $45M to speed up inference\n\nSource: TechCrunch\n\nWhy these four matter, full breakdown in the replies 👇` },
+          { label: `Detail 1A`, text: `Google shipped Nano Banana 3\nIt splits an image into layers so you edit one part only\nChange fonts and colors, add transparent backgrounds\nExport SVG files and edit the text inside them\nIt works in the Gemini app, Google Search, Flow and the API\nOver 50 billion images have been made with Nano Banana so far` },
+          { label: `Detail 1B`, text: `Canva launched Cora, its new AI assistant\nIt builds posters, websites, decks and charts\nIts April AI revamp sent costs soaring and stalled the rollout\nCanva spent eight months rebuilding it from scratch\nThe company says costs fell 90 percent` },
+          { label: `Detail 2`, text: `Nori SuperNori is an AI agent for families\nIt plans a week of dinners and sends the list to Instacart\nIt can even call a restaurant to book a table\nIt costs $59.99 a year and launched today on the Hub and app\n\nInco AI raised $45 million in seed funding\nIts agents tune AI inference in real time\nIt now serves about 4 trillion tokens a day\nThe money goes to more compute and more engineers\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/\nhttps://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/\nhttps://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/` }
+        ],
+        sources: [ { label: `TechCrunch · Google's Nano Banana 3 adds layers to take on pro image editing`, url: `https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/` }, { label: `TechCrunch · Canva launches Cora, a new AI assistant, after layoffs and slowing growth`, url: `https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/` }, { label: `TechCrunch · Nori launches an AI agent to help families manage their everyday lives`, url: `https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/` }, { label: `TechCrunch · Inco AI wants to speed up AI inference using, you guessed it, AI agents`, url: `https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/` } ]
+      }
+    },
+    {
       id: "megaspeed-indictment-1209", cat: "breaking", time: "03:22", date: "2026-12-09", origin_time: "2026-12-09 02:00",
       ko: {
         title: `미 검찰, 메가스피드 GPU 밀수 3명 기소`,
