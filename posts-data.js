@@ -1,5 +1,40 @@
     var POSTS = [
     {
+      id: "nvidia-10q-filed-1210", cat: "breaking", time: "07:33", date: "2026-12-10", origin_time: "2026-12-10 06:41",
+      ko: {
+        title: `엔비디아 10-Q 제출, 황젠슨 연봉 1달러`,
+        summary: `엔비디아가 지연됐던 분기보고서 10-Q를 마감 49분 전에 SEC에 제출했다. 3분기 매출 1,158억 달러와 순이익 653억 달러는 그대로다. 내부통제 중대 결함이 확인됐고 황젠슨 CEO의 연봉은 2028 회계연도까지 1달러가 됐다.`,
+        source: `CNBC·인베스토피디아`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 엔비디아 10-Q 제출, 황젠슨 연봉 1달러\n\n엔비디아가 마감 49분을 남기고 지연됐던 분기보고서 10-Q를 SEC에 제출했습니다\n3분기 매출 1,158억 달러는 그대로, 숫자 자체는 하나도 바꾸지 않았습니다\n대신 내부통제 중대 결함과 황젠슨 CEO의 연봉 1달러가 공식 기록에 남았습니다\n\n출처: CNBC·인베스토피디아\n\n1달러 연봉 뒤에 숨은 조사와 벌금 리스크, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `심층 체인 1 · 경위`, text: `무슨 일이 있었는지부터 정리합니다\n\n엔비디아는 12월 4일 제출 기한을 넘기고 5일 연장을 받았습니다\n재무팀이 밤샘 작업 끝에 12월 9일 오후 4시 41분, 마감 49분 전에 제출했습니다\n2006년 이후 20년 만의 지연 제출입니다` },
+          { label: `심층 체인 2 · 핵심 수치`, text: `숫자로 보는 이번 제출\n\n3분기 매출 1,158억 달러, 순이익 653억 달러는 그대로입니다\n황젠슨은 사임 때 미확정 주식 약 1억 8,900만 달러를 반납했습니다\n연봉은 2028 회계연도까지 1달러, 현금 인센티브와 신규 주식도 없습니다\n임원 4명에게는 총 1,500만 달러 상당의 유지 보상 주식이 주어졌습니다\n임시 CEO였던 크레스 CFO는 현금 25만 달러와 주식 2,000만 달러를 추가로 받았습니다\n미래 약정은 5,180억 달러에 달합니다\n공급·설비용량 3,900억 달러, 시작 전 데이터센터 리스 740억 달러입니다` },
+          { label: `심층 체인 3 · 배경`, text: `왜 이렇게 됐는지, 배경입니다\n\n11월 8일 이사회가 독립 조사에 착수했습니다\n황젠슨은 11월 11일 행동강령·이해충돌 위반으로 사임했다가 11월 22일 복직했습니다\n메가스피드와 수출통제, 임원들의 관계가 조사의 중심입니다\n내부고발이 제대로 올라가지 않은 문제도 보고서에 적혔습니다` },
+          { label: `심층 체인 4 · 왜 중요한지`, text: `왜 중요한지, 세 가지입니다\n\n첫째, 나스닥 결함 통지는 피했지만 PwC의 내부통제 의견은 신뢰할 수 없게 됐습니다\n둘째, SEC·법무부·상무부·여러 주정부가 메가스피드와 수출통제를 조사 중입니다\n셋째, 대만 관련 통제 제품 선적을 재검토 중이며 벌금이 발생할 수 있고 중대할 수 있다고 밝혔습니다\n북부 캘리포니아 연방검찰이 2025년 12월 메가스피드 관련 대배심 소환장을 보낸 사실도 드러났습니다\n오픈AI 오하이오 캠퍼스에 최대 1,050억 달러의 리스·전력 보증도 보고서에 담겼습니다` },
+          { label: `심층 체인 5 · 전망`, text: `앞으로 볼 포인트입니다\n\n황젠슨은 오늘 오후 2시 하원 정보위원회 비공개 청문회에 출석합니다\n시장은 제출 자체를 안도했습니다\n주가는 2.3% 오르고 시간외에서도 1.5% 더 올랐습니다\n다만 2026년 들어 주가는 25% 빠져 있습니다\n내부통제 개선 계획이 다음 관전 포인트입니다\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.investopedia.com/nvidia-s-third-quarter-sec-filing-is-here-but-the-pressure-isn-t-gone-nvda-stock-huang-12360152` }
+        ],
+        sources: [ { label: `Investopedia · Nvidia's Third-Quarter SEC Filing Is Here—But the Pressure Isn't Gone`, url: `https://www.investopedia.com/nvidia-s-third-quarter-sec-filing-is-here-but-the-pressure-isn-t-gone-nvda-stock-huang-12360152` }, { label: `TechCrunch · Nvidia has reduced CEO Jensen Huang's salary to $1`, url: `https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/` } ]
+      },
+      en: {
+        title: `Nvidia files delayed 10-Q, Huang takes $1 salary`,
+        summary: `Nvidia filed its delayed quarterly report with 49 minutes to spare. Q3 revenue of $115.8 billion and net income of $65.3 billion are unchanged. Material control weaknesses were confirmed, and CEO Jensen Huang's salary is $1 through fiscal 2028.`,
+        source: `CNBC · Investopedia`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Nvidia files delayed 10-Q, Huang takes $1 salary\n\nNvidia filed its delayed quarterly report with 49 minutes to spare\nQ3 revenue stays untouched at $115.8 billion, not a single number changed\nBut material control weaknesses and a $1 salary for Jensen Huang are now on the official record\n\nSource: CNBC, Investopedia\n\nWhat the $1 salary hides about probes and fines, deep dive in the replies 👇` },
+          { label: `Deep dive 1 · What happened`, text: `How it unfolded\n\nNvidia missed its December 4 deadline and took a five-day extension\nIts finance team worked overnight and filed at 4:41 p.m. on December 9, 49 minutes before the cutoff\nIt is the first late quarterly filing since 2006` },
+          { label: `Deep dive 2A · Key numbers`, text: `The numbers behind the filing\n\nQ3 revenue of $115.8 billion and net income of $65.3 billion are unchanged\nHuang forfeited about $189 million in unvested equity when he resigned\nHis base salary is $1 through fiscal 2028, with no cash incentives or new equity\nFour executives share $15 million in retention stock awards\nInterim CEO Colette Kress also got a $250,000 cash stipend and $20 million in stock` },
+          { label: `Deep dive 2B · Key numbers`, text: `Future commitments reach $518 billion\n\nThat includes $390 billion for supply and capacity and $74 billion in data center leases not yet started` },
+          { label: `Deep dive 3 · Background`, text: `How we got here\n\nThe board opened an independent investigation on November 8\nHuang resigned on November 11 over code of conduct and conflict of interest violations, then returned on November 22\nMegaspeed, export controls and executive relationships sit at the center of the probe\nThe filing also says whistleblower reports were not escalated properly` },
+          { label: `Deep dive 4A · Why it matters`, text: `Why it matters, in three points\n\nFirst, Nvidia dodged a Nasdaq deficiency notice, but PwC's internal control opinion can no longer be relied on\nSecond, the SEC, the Justice Department, Commerce and several states are investigating Megaspeed and export controls\nThird, Nvidia is reviewing controlled product shipments tied to Taiwan and admits fines are possible and could be material` },
+          { label: `Deep dive 4B · Why it matters`, text: `A Northern California grand jury subpoena on Megaspeed from December 2025 also surfaced\nThe filing also carries up to $105 billion in lease and power guarantees for OpenAI's Ohio campus` },
+          { label: `Deep dive 5 · Outlook`, text: `What to watch next\n\nHuang testifies at a classified House Intelligence Committee hearing today at 2 p.m. ET\nThe market took the filing itself as relief\nShares rose 2.3% and added about 1.5% more after hours\nBut the stock is still down about 25% in 2026\nThe internal control remediation plan is the next thing to watch\n\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.investopedia.com/nvidia-s-third-quarter-sec-filing-is-here-but-the-pressure-isn-t-gone-nvda-stock-huang-12360152` }
+        ],
+        sources: [ { label: `Investopedia · Nvidia's Third-Quarter SEC Filing Is Here—But the Pressure Isn't Gone`, url: `https://www.investopedia.com/nvidia-s-third-quarter-sec-filing-is-here-but-the-pressure-isn-t-gone-nvda-stock-huang-12360152` }, { label: `TechCrunch · Nvidia has reduced CEO Jensen Huang's salary to $1`, url: `https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/` } ]
+      }
+    },
+    {
       id: "digest-muse-messenger-1210", cat: "justin", time: "04:03", date: "2026-12-10", origin_time: "2026-12-10 02:50",
       ko: {
         title: `메타 AI 에이전트 뮤즈, 메신저로 들어간다`,

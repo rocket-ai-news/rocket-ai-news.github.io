@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 09 Dec 2026 19:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 22:33:00 GMT</lastBuildDate>
+    <item>
+      <title>엔비디아 10-Q 제출, 황젠슨 연봉 1달러</title>
+      <link>https://rocket-ai-news.github.io/posts/nvidia-10q-filed-1210/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/nvidia-10q-filed-1210/</guid>
+      <pubDate>Wed, 09 Dec 2026 22:33:00 GMT</pubDate>
+      <category>속보</category>
+      <description>엔비디아가 지연됐던 분기보고서 10-Q를 마감 49분 전에 SEC에 제출했다. 3분기 매출 1,158억 달러와 순이익 653억 달러는 그대로다. 내부통제 중대 결함이 확인됐고 황젠슨 CEO의 연봉은 2028 회계연도까지 1달러가 됐다.</description>
+      <content:encoded><![CDATA[<p>엔비디아가 지연됐던 분기보고서 10-Q를 마감 49분 전에 SEC에 제출했다. 3분기 매출 1,158억 달러와 순이익 653억 달러는 그대로다. 내부통제 중대 결함이 확인됐고 황젠슨 CEO의 연봉은 2028 회계연도까지 1달러가 됐다.</p>
+<p><a href="https://www.investopedia.com/nvidia-s-third-quarter-sec-filing-is-here-but-the-pressure-isn-t-gone-nvda-stock-huang-12360152">Investopedia · Nvidia's Third-Quarter SEC Filing Is Here—But the Pressure Isn't Gone</a> · <a href="https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/">TechCrunch · Nvidia has reduced CEO Jensen Huang's salary to $1</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>메타 AI 에이전트 뮤즈, 메신저로 들어간다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-muse-messenger-1210/</link>
