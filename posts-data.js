@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "fallback-gemini-minis-1210", cat: "justin", time: "03:44", date: "2026-12-10",
+      ko: {
+        title: `구글, 제미나이 에이전트 전 세계로 확대`,
+        summary: `구글이 업무용 제미나이 에이전트를 전 세계 기업으로 확대하고, 반복 업무를 맡는 AI 동료 '미니스'를 공개했다. 팀 미니스는 자기 이메일과 드라이브 계정까지 가진 진짜 동료처럼 일하고, 클로드 오푸스 5.5와 소네트 5.5를 제미나이 에이전트 안에서 쓸 수 있으며 오픈AI 모델도 다음 주 프리뷰로 들어온다.`,
+        source: `구글`,
+        blocks: [
+          { label: `대표글`, text: `구글, 제미나이 에이전트 전 세계로 확대\n미니스라는 AI 동료까지 내놨다\n\n구글이 업무용 제미나이 에이전트를 전 세계 기업에 확대한다\n온보딩, 주간 보고서 같은 반복 업무를 맡는 '미니스'가 새로 나왔다\n팀 미니스는 자기 이메일과 드라이브 계정까지 가진 진짜 동료처럼 일한다\n\n출처: 구글\n\n클로드와 오픈AI 모델까지 구글 안에서 쓴다는데, 자세한 건 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `미니스는 두 종류다\n개인 미니스는 내 업무만 돕는 나만의 확장판이다\n팀 미니스는 팀 전체의 일을 이어받는 공유 동료다\n코드 없이 만들 수 있고, 온보딩이나 출시 준비 같은 반복 업무를 맡는다` },
+          { label: `상세 댓글 2`, text: `눈에 띄는 건 모델 선택이다\n관리자 설정으로 클로드 오푸스 5.5와 소네트 5.5를 오늘부터 쓸 수 있다\n오픈AI 모델은 다음 주 프리뷰로 들어온다\n구글 클라우드는 세 회사의 최상위 폐쇄형 모델을 한 플랫폼에 담은 유일한 하이퍼스케일러가 된다\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/` }
+        ],
+        sources: [ { label: `Google · Gemini agent for business expands globally`, url: `https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/` } ]
+      },
+      en: {
+        title: `Google takes its Gemini agent global`,
+        summary: `Google is expanding its Gemini agent for business to companies worldwide and unveiled AI coworkers called 'minis' for repeat work. Team minis get their own email and Drive accounts like real colleagues, Claude Opus 5.5 and Sonnet 5.5 can now run inside the Gemini agent, and OpenAI models arrive in preview next week.`,
+        source: `Google`,
+        blocks: [
+          { label: `Main post`, text: `Google takes its Gemini agent global\nAnd gives it AI coworkers called Minis\n\nGoogle is expanding its Gemini agent for business to companies worldwide\nNew 'minis' take on repeat work like onboarding and weekly pipeline reports\nTeam minis get their own Workspace accounts, inboxes and Drive, like new hires\n\nSource: Google\n\nClaude and OpenAI models run inside Google's agent too, full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `Minis come in two kinds\nPersonal minis are private extensions of your own workflow\nTeam minis are shared coworkers that handle handoffs across teammates and systems\nNo code needed, and Logitech is already onboarding them like new teammates` },
+          { label: `Detail 2`, text: `The twist is model choice\nAdmins can switch on Claude Opus 5.5 and Sonnet 5.5 inside the Gemini agent today\nOpenAI models arrive in preview next week\nGoogle Cloud says it will be the only hyperscaler with all three leading closed models on one platform\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/` }
+        ],
+        sources: [ { label: `Google · Gemini agent for business expands globally`, url: `https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/` } ]
+      }
+    },
+    {
       id: "digest-australia-1209", cat: "justin", time: "20:05", date: "2026-12-09",
       ko: {
         title: `호주 최대 마트, AI 해킹에 온라인 쇼핑 멈췄다`,
