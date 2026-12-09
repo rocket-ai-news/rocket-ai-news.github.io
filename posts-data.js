@@ -1,5 +1,34 @@
     var POSTS = [
     {
+      id: "daily-1210", cat: "daily", time: "08:10", date: "2026-12-10", origin_time: "2026-12-09 20:00",
+      ko: {
+        title: `클로드, 수학 난제 20개 풀었다는 주장`,
+        summary: `앤트로픽 수학 연구자 알포게가 클로드로 수론 난제 20개를 풀었다고 주장했다. 브로드컴은 AI 칩 매출이 245% 급증한 4분기 실적을 냈고, 미 국무부는 대사관 결제 시스템이 침해돼 중단됐다. 뉴욕주는 클로드로 낡은 규제 516건을 정리 대상으로 골랐다.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `대표글`, text: `클로드가 수학 난제 20개를 풀었다는 주장이 나왔다\n\n📌 오늘의 AI 요약\n• 클로드, 수학 난제 20개 해결 주장\n• 브로드컴 AI 칩 매출 245% 급증\n• 미 국무부 결제 시스템, 해킹에 중단\n• 뉴욕주, AI로 낡은 규제 516건 정리\n\n⚡ 한 줄 뉴스\n• 렉시피나, 미 연방법 전부 린으로 옮겼다\n• 전 X 제품 책임자, 봇 차단 스타트업 공개\n• 리플렉션, 공장 로봇 팔용 모델 RM-1 공개\n\n출처: The Rundown AI\n\n수학계가 왜 술렁이는지, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `클로드, 수학 난제 20개 해결 주장\n앤트로픽 수학 연구자 레벤트 알포게가 동료와 클로드로 수론 난제를 풀었다고 밝혔다.\n리만 가설 증명 며칠 뒤 나온 주장이다.\n500대 난제 목록 7위 포함 20개가 해결된다고 한다.\n폴란드 수학자는 현대 수론에서 가장 중요한 날이라고 평했다.\n다만 증명은 아직 공개되지 않아 검증이 남았다.\n\n브로드컴, AI 칩 매출 245% 급증\n4분기 매출 354억 달러로 1년 새 97% 늘었다.\nAI 반도체 매출은 223억 달러로 245% 급증했다.\n다음 분기 가이던스는 매출 387억 달러, AI 칩 260억 달러다.\n자사주 200억 달러 매입도 새로 승인했다.` },
+          { label: `상세 댓글 2`, text: `미 국무부, 대사관 결제 시스템 중단\n미 국무부가 대사관 결제 시스템 SHIFTS를 침해 뒤 중단했다.\n외교관 주거·교통·급여를 처리하는 시스템이다.\nCIA·FBI·국방부 해외 인력 결제까지 맡는다.\n침해는 약 2주 전 발생했고 12월 7일 기준 중단 상태였다.\nAI 해킹 도구 ARTEX와의 관련은 아직 확인되지 않았다.\n\n뉴욕주, AI로 낡은 규제 516건 정리\n뉴욕주가 클로드와 스탠퍼드 STARA로 주 법규 1,800만 단어를 훑었다.\n42개 기관의 규제 371건과 수수료 145건을 정리 대상으로 골랐다.\n전보로 연락하라는 규정 같은 낡은 조항이 포함됐다.\n연간 500만 시간 절약을 기대한다.\n최종 결정은 사람이 내렸고 각 개정은 정식 절차를 밟는다.\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.therundown.ai/articles/google-new-banana-brings-editing-to-the-forefront\nhttps://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html\nhttps://www.governor.ny.gov/news/cutting-red-tape-governor-hochul-announces-over-500-reforms-part-nation-leading-regulatory` }
+        ],
+        sources: [ { label: `The Rundown AI · Google's new Banana brings editing to the forefront`, url: `https://www.therundown.ai/articles/google-new-banana-brings-editing-to-the-forefront` }, { label: `PR Newswire · Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend`, url: `https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html` }, { label: `Governor of New York · Cutting Red Tape: Governor Hochul Announces Over 500 Reforms as Part of Nation-Leading Regulatory Reset Effort`, url: `https://www.governor.ny.gov/news/cutting-red-tape-governor-hochul-announces-over-500-reforms-part-nation-leading-regulatory` } ]
+      },
+      en: {
+        title: `Claude reportedly cracked 20 math problems`,
+        summary: `Anthropic math researcher Levent Alpöge says he solved 20 number theory problems with Claude. Broadcom reported Q4 AI chip revenue up 245%, the State Department shut its embassy payments system after a breach, and New York flagged 516 outdated rules for reform with Claude's help.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `Main post`, text: `Claude reportedly cracked 20 math problems\n\n📌 Today's AI Roundup\n• Claude claims 20 number theory breakthroughs\n• Broadcom AI chip sales jump 245%\n• State Dept shuts payments system after breach\n• New York uses AI to flag 516 outdated rules\n\n⚡ In other news\n• Lexifina puts all US federal law into Lean\n• Ex-X product chief unveils bot-blocking startup\n• Reflection unveils RM-1 for factory robot arms\n\nSource: The Rundown AI\n\nWhy mathematicians are buzzing, full breakdown in the replies 👇` },
+          { label: `Detail 1A`, text: `Claude claims 20 number theory breakthroughs\nAnthropic math researcher Levent Alpöge says he and a colleague solved number theory problems with Claude.\nThe claim came days after his Riemann hypothesis proof.\nIt would settle 20 problems, including No. 7 on a list of the 500 biggest.\nA Polish mathematician called it the most significant day in modern number theory.\nBut no proofs are public yet, so verification is still pending.` },
+          { label: `Detail 1B`, text: `Broadcom AI chip sales jump 245%\nQ4 revenue hit $35.4 billion, up 97% in a year.\nAI semiconductor revenue reached $22.3 billion, up 245%.\nNext quarter guidance is $38.7 billion in revenue and $26 billion in AI chips.\nBroadcom also approved a $20 billion buyback.` },
+          { label: `Detail 2A`, text: `State Dept shuts payments system after breach\nThe State Department took its embassy payments system SHIFTS offline after a breach.\nIt handles housing, transport and payroll for diplomats abroad.\nIt also processes payments for CIA, FBI and Pentagon staff overseas.\nThe breach happened about two weeks earlier, and the system was still down on Dec. 7.\nNo link to the AI hacking tool ARTEX has been established.` },
+          { label: `Detail 2B`, text: `New York uses AI to flag 516 outdated rules\nNew York used Claude and Stanford's STARA to scan 18 million words of state rules.\nIt flagged 371 regulations and 145 fees across 42 agencies for reform.\nOutdated items include rules telling people to contact agencies by telegraph.\nThe state expects to save 5 million hours a year.\nHumans made the final calls, and each change goes through formal rulemaking.\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.therundown.ai/articles/google-new-banana-brings-editing-to-the-forefront\nhttps://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html\nhttps://www.governor.ny.gov/news/cutting-red-tape-governor-hochul-announces-over-500-reforms-part-nation-leading-regulatory` }
+        ],
+        sources: [ { label: `The Rundown AI · Google's new Banana brings editing to the forefront`, url: `https://www.therundown.ai/articles/google-new-banana-brings-editing-to-the-forefront` }, { label: `PR Newswire · Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend`, url: `https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html` }, { label: `Governor of New York · Cutting Red Tape: Governor Hochul Announces Over 500 Reforms as Part of Nation-Leading Regulatory Reset Effort`, url: `https://www.governor.ny.gov/news/cutting-red-tape-governor-hochul-announces-over-500-reforms-part-nation-leading-regulatory` } ]
+      }
+    },
+    {
       id: "nvidia-10q-filed-1210", cat: "breaking", time: "07:33", date: "2026-12-10", origin_time: "2026-12-10 06:41",
       ko: {
         title: `엔비디아 10-Q 제출, 황젠슨 연봉 1달러`,

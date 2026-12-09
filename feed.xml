@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 09 Dec 2026 22:33:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 23:10:00 GMT</lastBuildDate>
+    <item>
+      <title>클로드, 수학 난제 20개 풀었다는 주장</title>
+      <link>https://rocket-ai-news.github.io/posts/daily-1210/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/daily-1210/</guid>
+      <pubDate>Wed, 09 Dec 2026 23:10:00 GMT</pubDate>
+      <category>요약</category>
+      <description>앤트로픽 수학 연구자 알포게가 클로드로 수론 난제 20개를 풀었다고 주장했다. 브로드컴은 AI 칩 매출이 245% 급증한 4분기 실적을 냈고, 미 국무부는 대사관 결제 시스템이 침해돼 중단됐다. 뉴욕주는 클로드로 낡은 규제 516건을 정리 대상으로 골랐다.</description>
+      <content:encoded><![CDATA[<p>앤트로픽 수학 연구자 알포게가 클로드로 수론 난제 20개를 풀었다고 주장했다. 브로드컴은 AI 칩 매출이 245% 급증한 4분기 실적을 냈고, 미 국무부는 대사관 결제 시스템이 침해돼 중단됐다. 뉴욕주는 클로드로 낡은 규제 516건을 정리 대상으로 골랐다.</p>
+<p><a href="https://www.therundown.ai/articles/google-new-banana-brings-editing-to-the-forefront">The Rundown AI · Google's new Banana brings editing to the forefront</a> · <a href="https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html">PR Newswire · Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend</a> · <a href="https://www.governor.ny.gov/news/cutting-red-tape-governor-hochul-announces-over-500-reforms-part-nation-leading-regulatory">Governor of New York · Cutting Red Tape: Governor Hochul Announces Over 500 Reforms as Part of Nation-Leading Regulatory Reset Effort</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>엔비디아 10-Q 제출, 황젠슨 연봉 1달러</title>
       <link>https://rocket-ai-news.github.io/posts/nvidia-10q-filed-1210/</link>
