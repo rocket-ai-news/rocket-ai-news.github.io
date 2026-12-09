@@ -1,5 +1,38 @@
     var POSTS = [
     {
+      id: "samsung-modexus-followup-1209", cat: "breaking", time: "13:21", date: "2026-12-09", origin_time: "2026-12-09 08:10",
+      ko: {
+        title: `삼성, 모덱서스 145억 달러 인수 확정 (후속)`,
+        summary: `삼성전자가 미국 데이터센터 냉각업체 모덱서스 인수를 위한 최종 합의에 서명했다. 주 당 267.35달러 전액 현금, 지분 가치 약 145억 달러 규모로, 성사되면 삼성 사상 최대 인수가 된다. 양사 이사회가 만장일치로 승인했고, 2027년 중반 완료가 목표다.`,
+        source: `Samsung Newsroom`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 삼성, 모덱서스 145억 달러 인수 확정 (후속)\n\n삼성전자가 미국 데이터센터 냉각업체 모덱서스 인수를 확정했다.\n주 당 267.35달러 전액 현금, 지분 가치 약 145억 달러 규모다.\n양사 이사회가 만장일치로 승인했고, 2027년 중반 완료가 목표다.\n\n출처: Samsung Newsroom\n\n협상 보도 5일 만의 최종 합의, 삼성 사상 최대 인수다.\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `심층 체인 1 · 경위`, text: `12월 5일, 블룸버그는 삼성이 모덱서스 인수를 위한 최종 협상에 들어갔다고 보도했다.\n발표는 이르면 다음 주, 최종 합의는 아직 아니라는 단서가 붙었다.\n나흘 뒤인 12월 9일 오전, 삼성전자는 글로벌 뉴스룸을 통해 최종 합의 서명을 공식 발표했다.\n모덱서스도 같은 날 보도자료를 내고 확정 계약을 알렸다.\n양사 이사회가 만장일치로 승인한 확정 계약이다.` },
+          { label: `심층 체인 2 · 핵심 수치`, text: `주 당 인수가는 267.35달러, 전액 현금이다.\n지분 가치는 약 145억 달러, 기업 가치는 약 150억 달러다.\n11월 13일 협상 보도 전 주가 대비 152% 프리미엄이다.\n소식 직후 시간외 거래에서 66% 뛰었던 주가는 이제 확정 가격을 받았다.\n성사되면 2017년 하만 80억 달러를 넘어 삼성 사상 최대 인수이자 한국 기업 사상 최대 해외 인수가 된다.` },
+          { label: `심층 체인 3 · 배경`, text: `모덱서스는 지난달 모딘에서 사명을 바꾼 1916년 설립 열관리 기업이다.\n10월 자동차 부문을 분사해 데이터센터 냉각에 집중하고 있다.\n9월 마감 분기 데이터센터 매출은 전년보다 두 배 가까이 늘었고, 전체 매출의 약 43%를 차지한다.\n11월 투자자의 날에는 2029년까지 데이터센터 매출 45억~65억 달러 목표를 내놨다.\n직원 9천 명 이상, 10개국 29개 제조 거점을 둔 회사다.` },
+          { label: `심층 체인 4 · 왜 중요한지`, text: `AI 데이터센터의 병목은 이제 칩이 아니라 열이다.\n전력 밀도가 치솟으면서 냉각이 전략 자산이 됐다.\n삼성은 지난해 유럽 플랙트그룹(15억 유로)에 이어 북미 모덱서스를 사며 글로벌 냉각 사업을 완성한다.\n노태문 사장은 AI 인프라의 지속적인 확장을 거론하며 냉각 강화가 삼성의 미래 성장에 필수라고 밝혔다.` },
+          { label: `심층 체인 5 · 전망`, text: `첫 관전 포인트는 모덱서스 주주 승인이다.\n발행 주식의 3분의 2 이상 찬성이 필요하고, 각국 당국 심사도 남았다.\n거래는 2027년 중반 완료가 목표이며, 모덱서스는 현 경영진 체제로 독립 자회사로 남는다.\n인수가 끝나면 삼성은 반도체·냉각을 아우르는 AI 인프라 기업으로 한 단계 커진다.\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth` }
+        ],
+        sources: [ { label: `Samsung Newsroom · Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth`, url: `https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth` }, { label: `Reuters · Samsung Electronics to buy Modexus Solutions for $14.5 billion`, url: `https://www.reuters.com/legal/transactional/samsung-electronics-buy-modexus-solutions-145-billion-2026-12-08/` } ]
+      },
+      en: {
+        title: `Samsung seals $14.5B Modexus deal (follow-up)`,
+        summary: `Samsung has signed a definitive deal to buy US data center cooling maker Modexus for about $14.5 billion in cash at $267.35 per share. It would be Samsung's largest acquisition ever. Both boards approved it unanimously, with closing targeted for mid-2027.`,
+        source: `Samsung Newsroom`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Samsung seals $14.5B Modexus deal (follow-up)\n\nSamsung has signed a definitive deal to buy US data center cooling maker Modexus.\nIt will pay $267.35 per share in cash, an equity value of about $14.5 billion.\nBoth boards approved it unanimously, with closing targeted for mid-2027.\n\nSource: Samsung Newsroom\n\nThe final agreement comes five days after the talks were reported, and it is Samsung's biggest deal ever.\nDeep dive in the replies 👇` },
+          { label: `Deep dive 1 · What happened`, text: `On December 5, Bloomberg reported Samsung was in final talks to buy Modexus.\nAn announcement could come as early as next week, but no deal was final yet.\nFour days later, Samsung confirmed the signed agreement through its global newsroom.\nModexus issued its own release the same day.\nIt is a definitive agreement, unanimously approved by both boards.` },
+          { label: `Deep dive 2 · Key numbers`, text: `The price is $267.35 per share, all in cash.\nEquity value is about $14.5 billion, enterprise value about $15 billion.\nThat is a 152% premium to the share price before the talks leaked on November 13.\nShares had jumped 66% in after-hours trading on the report.\nIt tops Samsung's $8 billion Harman deal in 2017 as its largest acquisition ever.` },
+          { label: `Deep dive 3 · Background`, text: `Modexus is the former Modine Manufacturing, renamed in November.\nFounded in 1916, it spun off its auto business in October to focus on data centers.\nData center revenue nearly doubled in the quarter ended in September, about 43% of sales.\nAt its investor day in November, it targeted $4.5-6.5 billion in data center revenue by fiscal 2029.\nIt has more than 9,000 employees and 29 manufacturing sites across 10 countries.` },
+          { label: `Deep dive 4 · Why it matters`, text: `The bottleneck in AI data centers is no longer just chips. It is heat.\nAs power density climbs, cooling has become a strategic asset.\nSamsung bought FlaktGroup in Europe last year for 1.5 billion euros, and now adds Modexus in North America.\nCEO TM Roh said AI infrastructure is poised for sustained expansion, and cooling is essential for Samsung's future growth.` },
+          { label: `Deep dive 5 · Outlook`, text: `First watchpoint: Modexus shareholder approval.\nMore than two-thirds of outstanding shares must vote yes, and regulators in several countries must clear it.\nClosing is targeted for mid-2027, and Modexus will stay a standalone subsidiary under its current management.\nOnce done, Samsung becomes a broader AI infrastructure player, spanning chips and cooling.\n\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source comment`, text: `Source 👇\nhttps://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth` }
+        ],
+        sources: [ { label: `Samsung Newsroom · Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth`, url: `https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth` }, { label: `Reuters · Samsung Electronics to buy Modexus Solutions for $14.5 billion`, url: `https://www.reuters.com/legal/transactional/samsung-electronics-buy-modexus-solutions-145-billion-2026-12-08/` } ]
+      }
+    },
+    {
       id: "digest-nyt-1209", cat: "justin", time: "12:01", date: "2026-12-09", origin_time: "2026-12-08 23:01",
       ko: {
         title: `뉴욕타임스, 그록 만든 SpaceXAI를 고소했다`,

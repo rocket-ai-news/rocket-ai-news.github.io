@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 09 Dec 2026 03:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 04:21:00 GMT</lastBuildDate>
+    <item>
+      <title>삼성, 모덱서스 145억 달러 인수 확정 (후속)</title>
+      <link>https://rocket-ai-news.github.io/posts/samsung-modexus-followup-1209/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/samsung-modexus-followup-1209/</guid>
+      <pubDate>Wed, 09 Dec 2026 04:21:00 GMT</pubDate>
+      <category>속보</category>
+      <description>삼성전자가 미국 데이터센터 냉각업체 모덱서스 인수를 위한 최종 합의에 서명했다. 주 당 267.35달러 전액 현금, 지분 가치 약 145억 달러 규모로, 성사되면 삼성 사상 최대 인수가 된다. 양사 이사회가 만장일치로 승인했고, 2027년 중반 완료가 목표다.</description>
+      <content:encoded><![CDATA[<p>삼성전자가 미국 데이터센터 냉각업체 모덱서스 인수를 위한 최종 합의에 서명했다. 주 당 267.35달러 전액 현금, 지분 가치 약 145억 달러 규모로, 성사되면 삼성 사상 최대 인수가 된다. 양사 이사회가 만장일치로 승인했고, 2027년 중반 완료가 목표다.</p>
+<p><a href="https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth">Samsung Newsroom · Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth</a> · <a href="https://www.reuters.com/legal/transactional/samsung-electronics-buy-modexus-solutions-145-billion-2026-12-08/">Reuters · Samsung Electronics to buy Modexus Solutions for $14.5 billion</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>뉴욕타임스, 그록 만든 SpaceXAI를 고소했다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-nyt-1209/</link>
