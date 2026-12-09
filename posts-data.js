@@ -14,7 +14,7 @@
           { label: `심층 체인 5 · 전망`, text: `앞으로 볼 포인트입니다\n\n황젠슨은 오늘 오후 2시 하원 정보위원회 비공개 청문회에 출석합니다\n시장은 제출 자체를 안도했습니다\n주가는 2.3% 오르고 시간외에서도 1.5% 더 올랐습니다\n다만 2026년 들어 주가는 25% 빠져 있습니다\n내부통제 개선 계획이 다음 관전 포인트입니다\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
           { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.investopedia.com/nvidia-s-third-quarter-sec-filing-is-here-but-the-pressure-isn-t-gone-nvda-stock-huang-12360152` }
         ],
-        sources: [ { label: `Investopedia · Nvidia's Third-Quarter SEC Filing Is Here—But the Pressure Isn't Gone`, url: `https://www.investopedia.com/nvidia-s-third-quarter-sec-filing-is-here-but-the-pressure-isn-t-gone-nvda-stock-huang-12360152` }, { label: `TechCrunch · Nvidia has reduced CEO Jensen Huang's salary to $1`, url: `https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/` } ]
+        sources: [ { label: `Investopedia · Nvidia's Third-Quarter SEC Filing Is Here-But the Pressure Isn't Gone`, url: `https://www.investopedia.com/nvidia-s-third-quarter-sec-filing-is-here-but-the-pressure-isn-t-gone-nvda-stock-huang-12360152` }, { label: `TechCrunch · Nvidia has reduced CEO Jensen Huang's salary to $1`, url: `https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/` } ]
       },
       en: {
         title: `Nvidia files delayed 10-Q, Huang takes $1 salary`,
@@ -31,7 +31,7 @@
           { label: `Deep dive 5 · Outlook`, text: `What to watch next\n\nHuang testifies at a classified House Intelligence Committee hearing today at 2 p.m. ET\nThe market took the filing itself as relief\nShares rose 2.3% and added about 1.5% more after hours\nBut the stock is still down about 25% in 2026\nThe internal control remediation plan is the next thing to watch\n\nRocket AI, delivering AI news at rocket speed 🚀` },
           { label: `Source`, text: `Source 👇\nhttps://www.investopedia.com/nvidia-s-third-quarter-sec-filing-is-here-but-the-pressure-isn-t-gone-nvda-stock-huang-12360152` }
         ],
-        sources: [ { label: `Investopedia · Nvidia's Third-Quarter SEC Filing Is Here—But the Pressure Isn't Gone`, url: `https://www.investopedia.com/nvidia-s-third-quarter-sec-filing-is-here-but-the-pressure-isn-t-gone-nvda-stock-huang-12360152` }, { label: `TechCrunch · Nvidia has reduced CEO Jensen Huang's salary to $1`, url: `https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/` } ]
+        sources: [ { label: `Investopedia · Nvidia's Third-Quarter SEC Filing Is Here-But the Pressure Isn't Gone`, url: `https://www.investopedia.com/nvidia-s-third-quarter-sec-filing-is-here-but-the-pressure-isn-t-gone-nvda-stock-huang-12360152` }, { label: `TechCrunch · Nvidia has reduced CEO Jensen Huang's salary to $1`, url: `https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/` } ]
       }
     },
     {
