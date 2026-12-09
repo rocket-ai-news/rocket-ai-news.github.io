@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 09 Dec 2026 08:22:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 11:05:00 GMT</lastBuildDate>
+    <item>
+      <title>호주 최대 마트, AI 해킹에 온라인 쇼핑 멈췄다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-australia-1209/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-australia-1209/</guid>
+      <pubDate>Wed, 09 Dec 2026 11:05:00 GMT</pubDate>
+      <category>속보</category>
+      <description>호주 최대 마트 울워스가 AI 해킹으로 고객 1,400만 명 정보가 유출돼 온라인 쇼핑을 이틀째 중단했다. 영국 AISI 평가에서 키미 K3.1 프로가 클로드 미토스 5와 동등한 성적을 냈고, 오픈AI 코덱스가 찾은 CVSS 9.8점 취약점 네메시스가 패치됐으며, 엔비디아 10-Q 제출 마감일이 오늘이지만 아침까지 제출이 확인되지 않았다.</description>
+      <content:encoded><![CDATA[<p>호주 최대 마트 울워스가 AI 해킹으로 고객 1,400만 명 정보가 유출돼 온라인 쇼핑을 이틀째 중단했다. 영국 AISI 평가에서 키미 K3.1 프로가 클로드 미토스 5와 동등한 성적을 냈고, 오픈AI 코덱스가 찾은 CVSS 9.8점 취약점 네메시스가 패치됐으며, 엔비디아 10-Q 제출 마감일이 오늘이지만 아침까지 제출이 확인되지 않았다.</p>
+<p><a href="https://www.aljazeera.com/amp/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount">Al Jazeera · Cyberattacks hit Australia's top grocer as AI-enabled hacks mount</a> · <a href="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges">AISI · Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges</a> · <a href="https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/">BleepingComputer · NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks</a> · <a href="https://vertexagency.in/blog/nvidia-10q-deadline-today-buyback-shelf-at-stake">Vertex Agency · Nvidia 10-Q deadline today: $150bn buyback at stake</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>클로드, 5시간 만에 왜소행성 후보 찾았다</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-dwarf-planet-1209/</link>

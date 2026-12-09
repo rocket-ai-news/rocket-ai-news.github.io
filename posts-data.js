@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "digest-australia-1209", cat: "justin", time: "20:05", date: "2026-12-09",
+      ko: {
+        title: `호주 최대 마트, AI 해킹에 온라인 쇼핑 멈췄다`,
+        summary: `호주 최대 마트 울워스가 AI 해킹으로 고객 1,400만 명 정보가 유출돼 온라인 쇼핑을 이틀째 중단했다. 영국 AISI 평가에서 키미 K3.1 프로가 클로드 미토스 5와 동등한 성적을 냈고, 오픈AI 코덱스가 찾은 CVSS 9.8점 취약점 네메시스가 패치됐으며, 엔비디아 10-Q 제출 마감일이 오늘이지만 아침까지 제출이 확인되지 않았다.`,
+        source: `Al Jazeera`,
+        blocks: [
+          { label: `대표글`, text: `호주 최대 마트, AI 해킹에 온라인 쇼핑 멈췄다\n\n📌 방금 들어온 소식\n• 호주 울워스 1,400만 명 유출, 온라인 중단\n• 키미, 클로드와 사이버 대결서 동등 판정\n• 코덱스가 찾은 9.8점 취약점, MS 패치\n• 엔비디아 10-Q, 오늘 마감인데 아직 미제출\n\n출처: 알자지라, AISI 외\n\nAI 보안 소식이 쏟아진 하루\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `울워스가 일주일 새 두 번 털렸다\n고객 1,400만 명 정보가 새고\n온라인 쇼핑은 이틀째 멈췄다\n호주 우체국도 500만 명 유출됐다\n\n키미 K3.1 프로는 영국 AISI 평가에서\n클로드 미토스 5와 동등한 성적\n기업망 침투 10번 중 3번 성공\n성공 1회 비용은 약 42달러` },
+          { label: `상세 댓글 2`, text: `코덱스가 찾은 네메시스 취약점은\nCVSS 9.8점, 로그인 없이 코드 실행\nMS가 12월 8일 패치했고 PoC도 공개됐다\n\n엔비디아 10-Q 제출 마감은 오늘\n아침까지 제출 확인이 안 됐다\n못 내면 나스닥 결함 통지, 자사주 매입 제한\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.aljazeera.com/amp/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount\nhttps://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges\nhttps://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/` }
+        ],
+        sources: [ { label: `Al Jazeera · Cyberattacks hit Australia's top grocer as AI-enabled hacks mount`, url: `https://www.aljazeera.com/amp/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount` }, { label: `AISI · Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges`, url: `https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges` }, { label: `BleepingComputer · NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks`, url: `https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/` }, { label: `Vertex Agency · Nvidia 10-Q deadline today: $150bn buyback at stake`, url: `https://vertexagency.in/blog/nvidia-10q-deadline-today-buyback-shelf-at-stake` } ]
+      },
+      en: {
+        title: `Australia's biggest grocer halts online shopping after AI-led hack`,
+        summary: `Australia's biggest grocer Woolworths shut online shopping for a second day after an AI-enabled hack exposed 14 million customer records. In the UK AISI's cyber-range tests, Kimi K3.1 Pro matched Claude Mythos 5, Microsoft patched the CVSS 9.8 NemesIIS flaw Codex helped find, and Nvidia's 10-Q deadline arrives today with no filing confirmed by Wednesday morning.`,
+        source: `Al Jazeera`,
+        blocks: [
+          { label: `Main post`, text: `Australia's biggest grocer shut online shopping after an AI-led hack\n\n📌 Just in\n• Woolworths breach hits 14M, online shopping halted\n• Kimi matches Claude in AISI cyber ranges\n• Codex-found 9.8 flaw patched by Microsoft\n• Nvidia 10-Q due today, still not filed\n\nSource: Al Jazeera, AISI and more\n\nA day packed with AI security news\nFull breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `Woolworths was hit twice in under a week\n14 million customer records were exposed\nOnline shopping has been down for two days\nAustralia Post lost data on 5 million customers\n\nKimi K3.1 Pro matched Claude Mythos 5\nin the UK AISI cyber-range tests\n3 of 10 full breaches on a corporate network\nEach success cost about $42 in API spend` },
+          { label: `Detail 2`, text: `The NemesIIS flaw Codex helped find\nscores 9.8, code runs with no login\nMicrosoft patched it on Dec 8\nA public proof of concept is already out\n\nNvidia's 10-Q is due today\nNo filing had appeared by Wednesday morning\nA miss brings a Nasdaq notice\nand limits buybacks and capital raising\n\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.aljazeera.com/amp/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount\nhttps://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges\nhttps://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/` }
+        ],
+        sources: [ { label: `Al Jazeera · Cyberattacks hit Australia's top grocer as AI-enabled hacks mount`, url: `https://www.aljazeera.com/amp/news/2026/12/9/cyberattacks-hit-australias-top-grocer-as-ai-enabled-hacks-mount` }, { label: `AISI · Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges`, url: `https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges` }, { label: `BleepingComputer · NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks`, url: `https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/` }, { label: `Vertex Agency · Nvidia 10-Q deadline today: $150bn buyback at stake`, url: `https://vertexagency.in/blog/nvidia-10q-deadline-today-buyback-shelf-at-stake` } ]
+      }
+    },
+    {
       id: "fallback-dwarf-planet-1209", cat: "justin", time: "17:22", date: "2026-12-09",
       ko: {
         title: `클로드, 5시간 만에 왜소행성 후보 찾았다`,
