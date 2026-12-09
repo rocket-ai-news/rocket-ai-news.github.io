@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 09 Dec 2026 18:44:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 19:03:00 GMT</lastBuildDate>
+    <item>
+      <title>메타 AI 에이전트 뮤즈, 메신저로 들어간다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-muse-messenger-1210/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-muse-messenger-1210/</guid>
+      <pubDate>Wed, 09 Dec 2026 19:03:00 GMT</pubDate>
+      <category>속보</category>
+      <description>메타의 AI 에이전트 뮤즈가 인스타그램 DM에 이어 메신저와 페이스북 채팅으로 확대됐다. 챗GPT는 2년 연속 미국 아이폰 무료 앱 1위를 지켰고 제미나이는 10위에서 2위로 뛰었다. 기업용 바이브 코딩 스타트업 헤라클레스는 4,100만 달러를, AI 에이전트 전용 전화번호를 만드는 에이전트폰은 450만 달러를 유치했다.</description>
+      <content:encoded><![CDATA[<p>메타의 AI 에이전트 뮤즈가 인스타그램 DM에 이어 메신저와 페이스북 채팅으로 확대됐다. 챗GPT는 2년 연속 미국 아이폰 무료 앱 1위를 지켰고 제미나이는 10위에서 2위로 뛰었다. 기업용 바이브 코딩 스타트업 헤라클레스는 4,100만 달러를, AI 에이전트 전용 전화번호를 만드는 에이전트폰은 450만 달러를 유치했다.</p>
+<p><a href="https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/">TechCrunch · As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger</a> · <a href="https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/">TechCrunch · ChatGPT is once again Apple's most downloaded free iPhone app in the US</a> · <a href="https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/">TechCrunch · Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses</a> · <a href="https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/">TechCrunch · AgentPhone raises $4.5M to give AI agents their own phone numbers</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>구글, 제미나이 에이전트 전 세계로 확대</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-gemini-minis-1210/</link>

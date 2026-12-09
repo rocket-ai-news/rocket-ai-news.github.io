@@ -1,5 +1,34 @@
     var POSTS = [
     {
+      id: "digest-muse-messenger-1210", cat: "justin", time: "04:03", date: "2026-12-10", origin_time: "2026-12-10 02:50",
+      ko: {
+        title: `메타 AI 에이전트 뮤즈, 메신저로 들어간다`,
+        summary: `메타의 AI 에이전트 뮤즈가 인스타그램 DM에 이어 메신저와 페이스북 채팅으로 확대됐다. 챗GPT는 2년 연속 미국 아이폰 무료 앱 1위를 지켰고 제미나이는 10위에서 2위로 뛰었다. 기업용 바이브 코딩 스타트업 헤라클레스는 4,100만 달러를, AI 에이전트 전용 전화번호를 만드는 에이전트폰은 450만 달러를 유치했다.`,
+        source: `TechCrunch`,
+        blocks: [
+          { label: `대표글`, text: `메타 AI 에이전트 뮤즈, 메신저로 들어간다\n\n📌 방금 들어온 소식\n• 메타 뮤즈, 메신저·페이스북 채팅에 상륙\n• 챗GPT, 2년 연속 미 아이폰 무료 앱 1위\n• 헤라클레스, 기업용 바이브 코딩 4,100만 달러 유치\n• 에이전트폰, AI 에이전트 전화번호에 450만 달러\n\n출처: TechCrunch\n\n메신저 채팅창이 AI 에이전트 전쟁터가 됐다\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `메타 뮤즈가 메신저에 들어간다\n지난달 인스타그램 DM에 이어\n페이스북과 메신저 채팅에서도 쓸 수 있다\n왓츠앱까지 합치면 메타 메신저 3종을 전부 장악한 셈이다\n이용자는 1,000만 명을 넘었고\n가장 많이 쓰는 기능은 쇼핑이다\n저커버그는 규모가 커지면 수익이 날 거라 보고\n10억 명 이상에게 서비스할 인프라를 짓고 있다\n\n챗GPT는 2년 연속 미국 아이폰 무료 앱 1위다\n2위는 제미나이로 작년 10위에서 8계단 뛰었다\n틱톡·왓츠앱·스레드를 제치고\nAI 챗봇 둘이 무료 앱 1·2위를 차지했다` },
+          { label: `상세 댓글 2`, text: `헤라클레스는 기업용 바이브 코딩 스타트업이다\n피그를 아마존에 판 브렌던 포크가 세웠다\n제너럴 캐털리스트 주도로 시리즈 A 4,100만 달러를 유치했다\n제조·건설·물류 기업이 CRM·ERP를 직접 만들게 한다\n고객사 한 곳은 견적 23만 달러짜리 시스템을 두 달 만에 직접 지었다\n연 매출은 1월 100만 달러에서 11월 수천만 달러로 뛰었다\n\n에이전트폰은 AI 에이전트 전용 전화번호다\n사람 도움 없이 에이전트가 스스로 번호를 개설한다\n문자·왓츠앱·전화까지 한 API로 연결한다\n4월 출시 후 하루 통화·문자 100만 건을 넘겼다\n시드 450만 달러를 유치했고\n고객 7,500곳 중 4분의 1이 유료다\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/\nhttps://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/\nhttps://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/` }
+        ],
+        sources: [ { label: `TechCrunch · As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger`, url: `https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/` }, { label: `TechCrunch · ChatGPT is once again Apple's most downloaded free iPhone app in the US`, url: `https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/` }, { label: `TechCrunch · Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses`, url: `https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/` }, { label: `TechCrunch · AgentPhone raises $4.5M to give AI agents their own phone numbers`, url: `https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/` } ]
+      },
+      en: {
+        title: `Meta's AI agent Muse is coming to Messenger`,
+        summary: `Meta's AI agent Muse is expanding from Instagram DMs into Messenger and Facebook chats. ChatGPT kept the top free iPhone app spot in the US for a second year while Gemini jumped from tenth to second. Business vibe-coding startup Hercules raised $41M, and AgentPhone, which gives AI agents their own phone numbers, raised $4.5M.`,
+        source: `TechCrunch`,
+        blocks: [
+          { label: `Main post`, text: `Meta's AI agent Muse is coming to Messenger\n\n📌 Just in\n• Meta Muse lands in Messenger and Facebook chats\n• ChatGPT tops US free iPhone apps for 2nd year\n• Hercules raises $41M for business vibe coding\n• AgentPhone gives AI agents phone numbers, $4.5M\n\nSource: TechCrunch\n\nMessenger is now the newest front in the AI agent war\nFull breakdown in the replies 👇` },
+          { label: `Detail 1A`, text: `Meta's Muse is moving into Messenger\nIt arrived in Instagram DMs last month\nNow it works in Facebook and Messenger chats too\nWith WhatsApp already covered, Muse spans all three Meta messaging apps\nMore than 10 million people already use it\nShopping is the most popular activity so far\nZuckerberg says it will turn profitable at scale\nMeta is building capacity to serve over a billion people` },
+          { label: `Detail 1B`, text: `ChatGPT is the top free iPhone app in the US again\nIt is the second year in a row at number one\nGemini jumped from tenth last year to second\nAI chatbots now outrank TikTok, WhatsApp and Threads` },
+          { label: `Detail 2A`, text: `Hercules brings vibe coding to business software\nFounder Brendan Falk sold Fig to Amazon in 2023 at age 25\nIt raised a $41M Series A led by General Catalyst\nIt targets manufacturers, builders and logistics firms\nThey build their own CRM and ERP systems with AI\nOne freight firm built its ERP in two months instead of paying a $230,000 quote\nAnnualized revenue grew from about $1M in January to tens of millions in November` },
+          { label: `Detail 2B`, text: `AgentPhone gives AI agents their own phone numbers\nAgents can sign up for a number with no human in the loop\nIt connects calls, SMS, WhatsApp and iMessage through one API\nAgents now make over a million calls and texts a day\nThe startup raised $4.5M in seed funding\nIt has 7,500 customers, about a quarter of them paying\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/\nhttps://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/\nhttps://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/` }
+        ],
+        sources: [ { label: `TechCrunch · As Google launches its AI agent 'minis,' Meta's Muse comes to Messenger`, url: `https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/` }, { label: `TechCrunch · ChatGPT is once again Apple's most downloaded free iPhone app in the US`, url: `https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/` }, { label: `TechCrunch · Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses`, url: `https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/` }, { label: `TechCrunch · AgentPhone raises $4.5M to give AI agents their own phone numbers`, url: `https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/` } ]
+      }
+    },
+    {
       id: "fallback-gemini-minis-1210", cat: "justin", time: "03:44", date: "2026-12-10",
       ko: {
         title: `구글, 제미나이 에이전트 전 세계로 확대`,
