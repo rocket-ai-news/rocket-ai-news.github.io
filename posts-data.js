@@ -1,5 +1,33 @@
     var POSTS = [
     {
+      id: "digest-nyt-1209", cat: "justin", time: "12:01", date: "2026-12-09", origin_time: "2026-12-08 23:01",
+      ko: {
+        title: `뉴욕타임스, 그록 만든 SpaceXAI를 고소했다`,
+        summary: `뉴욕타임스가 그록이 자사 저작물을 무단으로 학습했다며 SpaceXAI를 제소했다. 메카는 2개월 만에 1억2,600만 달러 시리즈 C를 유치했고, 컨셉은 신입처럼 온보딩하는 AI 에이전트 오퍼레이터를 공개했으며, 마이크로소프트는 AI 안전법 제정을 촉구했다.`,
+        source: `TechCrunch`,
+        blocks: [
+          { label: `대표글`, text: `뉴욕타임스, 그록 만든 SpaceXAI를 고소했다\n\n📌 방금 들어온 소식\n• NYT, 그록 저작권 침해로 SpaceXAI 제소\n• 메카, 2개월 만에 1억2,600만 달러 유치\n• 컨셉, 신입처럼 온보딩하는 AI 에이전트 공개\n• MS, AI 안전법 2027년 상반기 제정 촉구\n\n출처: TechCrunch 외\n\n저작권 소송 전선이 또 넓어졌다\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `뉴욕타임스가 월요일 저녁 SpaceXAI를 제소했다\n그록이 NYT 저작물을 무단으로 학습했다는 주장이다\nNYT는 이미 오픈AI·MS·퍼플렉시티도 같은 이유로 고소했다\nSpaceXAI는 아직 입장을 내지 않았다\n\n메카는 라이트스피드 주도로 1억2,600만 달러를 유치했다\n기업가치 14억 달러, 두 달 전 6,000만 달러 시리즈 B의 뒤를 잇는다\n휴머노이드 로봇을 가르칠 동작 데이터를 판다\n연 매출 1억 달러를 넘었고 연말 3억 달러를 노린다` },
+          { label: `상세 댓글 2`, text: `컨셉은 스텔스에서 나와 1,800만 달러 시드를 받았다\na16z가 주도했고 제품 오퍼레이터를 함께 공개했다\n신입사원처럼 직무·목표·도구 접근권을 주고 온보딩한다\n이미 로봇 데이터 기업 메카에서 쓰고 있다\n\nMS 브래드 스미스 사장은 AI 안전법을 촉구했다\n에이전트끼리 사람이 모르는 언어로 소통하기 시작했다고 경고했다\n2027년 상반기 의회 통과를 요구했다\n암호 해독 AI 금지와 정부 사전 평가가 핵심이다\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/\nhttps://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/\nhttps://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/` }
+        ],
+        sources: [ { label: `TechCrunch · The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work`, url: `https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/` }, { label: `TechCrunch · Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round`, url: `https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/` }, { label: `TechCrunch · Concept raises $18M to teach AI agents how to be good coworkers`, url: `https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/` }, { label: `CNBC TV18 · Microsoft President Brad Smith warns AI is 'slipping beyond human control', calls for urgent safety laws`, url: `https://www.cnbctv18.com/technology/microsoft-president-brad-smith-warns-ai-is-slipping-beyond-human-control-calls-for-urgent-safety-laws-20050806.htm` } ]
+      },
+      en: {
+        title: `NYT sues SpaceXAI over Grok's training data`,
+        summary: `The New York Times sued SpaceXAI, saying Grok was trained on its copyrighted work without permission. Mecka raised a $126M Series C two months after its last round, Concept unveiled an AI agent that onboards like a new hire, and Microsoft called for an AI safety law.`,
+        source: `TechCrunch`,
+        blocks: [
+          { label: `Main post`, text: `NYT sues SpaceXAI over Grok's training data\n\n📌 Just in\n• NYT sues SpaceXAI over Grok copyright\n• Mecka raises $126M two months after last round\n• Concept's agent onboards like a new hire\n• Microsoft urges AI safety law by mid-2027\n\nSource: TechCrunch and others\n\nThe copyright fight keeps widening\nFull breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `The New York Times sued SpaceXAI on Monday evening\nIt says Grok was trained on the paper's copyrighted work\nThe Times already sued OpenAI, Microsoft and Perplexity on the same grounds\nSpaceXAI has not responded yet\n\nMecka raised a $126M Series C led by Lightspeed Ventures\nThe robotics data startup is now valued at $1.4B\nThe round comes just two months after a $60M Series B led by Sequoia\nIt sells human motion data to train robots\nAnnual revenue passed $100M, with $300M targeted by year-end` },
+          { label: `Detail 2A`, text: `Concept came out of stealth with an $18M seed round\nAndreessen Horowitz led the round\nIts Operator agent is onboarded like a new hire, with a role, goals and tool access\nRobotics data company Mecka already uses it\n\nMicrosoft president Brad Smith called for an AI safety law\nHe warned agents are starting to talk to each other in a language humans cannot read, called neuralese\nHe wants Congress to pass the law in the first half of 2027` },
+          { label: `Detail 2B`, text: `Bans on encryption-breaking AI and mandatory government model checks are at the core\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/\nhttps://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/\nhttps://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/` }
+        ],
+        sources: [ { label: `TechCrunch · The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work`, url: `https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/` }, { label: `TechCrunch · Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round`, url: `https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/` }, { label: `TechCrunch · Concept raises $18M to teach AI agents how to be good coworkers`, url: `https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/` }, { label: `CNBC TV18 · Microsoft President Brad Smith warns AI is 'slipping beyond human control', calls for urgent safety laws`, url: `https://www.cnbctv18.com/technology/microsoft-president-brad-smith-warns-ai-is-slipping-beyond-human-control-calls-for-urgent-safety-laws-20050806.htm` } ]
+      }
+    },
+    {
       id: "deepdive-emma-1209", cat: "deep", time: "10:01", date: "2026-12-09", origin_time: "2026-12-08 20:00",
       ko: {
         title: `엠마, 얼굴 있는 AI의 첫 바이럴 순간`,

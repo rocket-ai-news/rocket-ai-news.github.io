@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 09 Dec 2026 01:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:01:00 GMT</lastBuildDate>
+    <item>
+      <title>뉴욕타임스, 그록 만든 SpaceXAI를 고소했다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-nyt-1209/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-nyt-1209/</guid>
+      <pubDate>Wed, 09 Dec 2026 03:01:00 GMT</pubDate>
+      <category>속보</category>
+      <description>뉴욕타임스가 그록이 자사 저작물을 무단으로 학습했다며 SpaceXAI를 제소했다. 메카는 2개월 만에 1억2,600만 달러 시리즈 C를 유치했고, 컨셉은 신입처럼 온보딩하는 AI 에이전트 오퍼레이터를 공개했으며, 마이크로소프트는 AI 안전법 제정을 촉구했다.</description>
+      <content:encoded><![CDATA[<p>뉴욕타임스가 그록이 자사 저작물을 무단으로 학습했다며 SpaceXAI를 제소했다. 메카는 2개월 만에 1억2,600만 달러 시리즈 C를 유치했고, 컨셉은 신입처럼 온보딩하는 AI 에이전트 오퍼레이터를 공개했으며, 마이크로소프트는 AI 안전법 제정을 촉구했다.</p>
+<p><a href="https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/">TechCrunch · The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work</a> · <a href="https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/">TechCrunch · Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round</a> · <a href="https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/">TechCrunch · Concept raises $18M to teach AI agents how to be good coworkers</a> · <a href="https://www.cnbctv18.com/technology/microsoft-president-brad-smith-warns-ai-is-slipping-beyond-human-control-calls-for-urgent-safety-laws-20050806.htm">CNBC TV18 · Microsoft President Brad Smith warns AI is 'slipping beyond human control', calls for urgent safety laws</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>엠마, 얼굴 있는 AI의 첫 바이럴 순간</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-emma-1209/</link>
