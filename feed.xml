@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 09 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 08:22:00 GMT</lastBuildDate>
+    <item>
+      <title>클로드, 5시간 만에 왜소행성 후보 찾았다</title>
+      <link>https://rocket-ai-news.github.io/posts/fallback-dwarf-planet-1209/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/fallback-dwarf-planet-1209/</guid>
+      <pubDate>Wed, 09 Dec 2026 08:22:00 GMT</pubDate>
+      <category>속보</category>
+      <description>토론토대 박사과정생이 클로드 페이블 5.2에 제9행성을 찾아달라고 하자, 5시간도 안 돼 NASA TESS 망원경 사진에서 새로운 왜소행성 후보를 찾아냈다. 지름 700~900km로 명왕성의 3분의 1 크기이며, MIT 연구팀도 같은 천체를 독자적으로 찾아 TESS TNO-2로 명명했다.</description>
+      <content:encoded><![CDATA[<p>토론토대 박사과정생이 클로드 페이블 5.2에 제9행성을 찾아달라고 하자, 5시간도 안 돼 NASA TESS 망원경 사진에서 새로운 왜소행성 후보를 찾아냈다. 지름 700~900km로 명왕성의 3분의 1 크기이며, MIT 연구팀도 같은 천체를 독자적으로 찾아 TESS TNO-2로 명명했다.</p>
+<p><a href="https://www.reuters.com/science/claude-helped-find-dwarf-planet-candidate-anthropic-says-2026-12-09/">Reuters · Claude helped find dwarf planet candidate, Anthropic says</a> · <a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data">Anthropic · Using Claude to find a new dwarf planet candidate in public telescope data</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>육·해·공 무인체계를 하나의 AI로 묶는다</title>
       <link>https://rocket-ai-news.github.io/posts/korea-ncai-1209/</link>

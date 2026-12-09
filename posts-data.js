@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "fallback-dwarf-planet-1209", cat: "justin", time: "17:22", date: "2026-12-09",
+      ko: {
+        title: `클로드, 5시간 만에 왜소행성 후보 찾았다`,
+        summary: `토론토대 박사과정생이 클로드 페이블 5.2에 제9행성을 찾아달라고 하자, 5시간도 안 돼 NASA TESS 망원경 사진에서 새로운 왜소행성 후보를 찾아냈다. 지름 700~900km로 명왕성의 3분의 1 크기이며, MIT 연구팀도 같은 천체를 독자적으로 찾아 TESS TNO-2로 명명했다.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `대표글`, text: `클로드, 5시간 만에 왜소행성 후보 찾았다\n\n📌 방금 들어온 소식\n• 클로드 페이블 5.2, 5시간 만에 왜소행성 후보 발견\n\n출처: 로이터\n\n10년 넘게 사진 속에 숨어 있던 천체, 어떻게 찾았을까. 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `박사과정생 놀런 코블리슈케는 은하를 연구하는 천체물리학 박사과정생이다.\n11월 초 클로드 페이블 5.2가 나오자 제9행성을 찾아달라는 프롬프트를 던졌다.\n클로드는 공개된 NASA TESS 망원경 사진에서 시프트 앤 스택 기법용 소프트웨어를 직접 짰다.\n별빛을 지우는 데 가장 많은 공을 들였고, 은하수 별이 빽빽한 북쪽 하늘을 골라 한 조각마다 최대 2만 5,000가지 경로를 시도했다.` },
+          { label: `상세 댓글 2`, text: `후보 천체는 2019년 12월 TESS 사진에서 처음 포착됐고, 2022년과 2023년 사진에서도 다른 위치에 나타났다.\n판스타스 2010~2014년 사진과 일본 스바루 망원경 관측까지 예측 위치와 일치했다.\n우연히 같은 시기 MIT 연구팀도 TESS 8년 치를 훑어 해왕성 너머 천체 11개를 찾았고, 그중 TESS TNO-2가 같은 천체였다.\n코블리슈케는 MIT 논문 공동저자로 합류했다.\n공개된 사진첩 속에 아직 못 찾은 발견이 얼마나 더 있을지, 이제 AI가 뒤지기 시작했다.\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.reuters.com/science/claude-helped-find-dwarf-planet-candidate-anthropic-says-2026-12-09/` }
+        ],
+        sources: [ { label: `Reuters · Claude helped find dwarf planet candidate, Anthropic says`, url: `https://www.reuters.com/science/claude-helped-find-dwarf-planet-candidate-anthropic-says-2026-12-09/` }, { label: `Anthropic · Using Claude to find a new dwarf planet candidate in public telescope data`, url: `https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data` } ]
+      },
+      en: {
+        title: `Claude found a dwarf planet candidate in under 5 hours`,
+        summary: `A Toronto PhD student asked Claude Fable 5.2 to find Planet Nine. In under five hours it flagged a new dwarf planet candidate in NASA TESS images instead. The object is 700 to 900 km across, about a third the size of Pluto, and an MIT team independently found the same object, TESS TNO-2.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `Main post`, text: `Claude found a dwarf planet candidate in under 5 hours\n\n📌 Just in\n• Claude Fable 5.2 finds a dwarf planet candidate in under 5 hours\n\nSource: Reuters\n\nHow did it spot a world hidden in photos for over a decade? Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `Nolan Koblischke, a Toronto astrophysics PhD student who studies galaxies, gave Claude the job when Fable 5.2 came out in early November.\nClaude wrote its own shift-and-stack software to comb public NASA TESS images, spending most of its effort removing background starlight.\nIt aimed at the crowded northern Milky Way band, a part of the sky big searches had mostly skipped, trying up to 25,000 possible paths per patch of sky.` },
+          { label: `Detail 2`, text: `The candidate first showed up in TESS images from December 2019, then again in 2022 and 2023 at different positions.\nPan-STARRS images from 2010 to 2014 and a Subaru Telescope observation in Hawaii matched the predicted position.\nIn parallel, an MIT team scanning eight years of TESS images found 11 objects beyond Neptune, and one of them, TESS TNO-2, was the same object.\nKoblischke joined their paper as a co-author.\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.reuters.com/science/claude-helped-find-dwarf-planet-candidate-anthropic-says-2026-12-09/` }
+        ],
+        sources: [ { label: `Reuters · Claude helped find dwarf planet candidate, Anthropic says`, url: `https://www.reuters.com/science/claude-helped-find-dwarf-planet-candidate-anthropic-says-2026-12-09/` }, { label: `Anthropic · Using Claude to find a new dwarf planet candidate in public telescope data`, url: `https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data` } ]
+      }
+    },
+    {
       id: "korea-ncai-1209", cat: "korea", time: "16:00", date: "2026-12-09", origin_time: "2026-12-09 14:30",
       ko: {
         title: `육·해·공 무인체계를 하나의 AI로 묶는다`,
