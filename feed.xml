@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 23:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 01:01:00 GMT</lastBuildDate>
+    <item>
+      <title>엠마, 얼굴 있는 AI의 첫 바이럴 순간</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-emma-1209/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-emma-1209/</guid>
+      <pubDate>Wed, 09 Dec 2026 01:01:00 GMT</pubDate>
+      <category>심층</category>
+      <description>뉴언스 랩스의 실시간 AI 아바타 엠마가 공개 한 달 만에 샤크의 인스타그램까지 올랐다. 카이 세나트 생방송과 A 100번 글리치로 바이럴했고, 밑단의 눕플렉스 1.0은 듣기와 말하기를 동시에 처리해 응답 타이밍이 사람과 89% 일치한다고 회사는 말한다. 초상권 논란과 한계까지 11개 댓글로 풀었다.</description>
+      <content:encoded><![CDATA[<p>뉴언스 랩스의 실시간 AI 아바타 엠마가 공개 한 달 만에 샤크의 인스타그램까지 올랐다. 카이 세나트 생방송과 A 100번 글리치로 바이럴했고, 밑단의 눕플렉스 1.0은 듣기와 말하기를 동시에 처리해 응답 타이밍이 사람과 89% 일치한다고 회사는 말한다. 초상권 논란과 한계까지 11개 댓글로 풀었다.</p>
+<p><a href="https://www.therundown.ai/articles/real-time-ai-avatar-has-a-shaq-sized-moment">The Rundown AI</a> · <a href="https://home.nuancelabs.ai/press/nuance-labs-series-a-release">Nuance Labs</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>샤크와 대화한 AI 아바타, 한 달 만에 바이럴</title>
       <link>https://rocket-ai-news.github.io/posts/daily-1209/</link>

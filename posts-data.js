@@ -1,5 +1,50 @@
     var POSTS = [
     {
+      id: "deepdive-emma-1209", cat: "deep", time: "10:01", date: "2026-12-09", origin_time: "2026-12-08 20:00",
+      ko: {
+        title: `엠마, 얼굴 있는 AI의 첫 바이럴 순간`,
+        summary: `뉴언스 랩스의 실시간 AI 아바타 엠마가 공개 한 달 만에 샤크의 인스타그램까지 올랐다. 카이 세나트 생방송과 A 100번 글리치로 바이럴했고, 밑단의 눕플렉스 1.0은 듣기와 말하기를 동시에 처리해 응답 타이밍이 사람과 89% 일치한다고 회사는 말한다. 초상권 논란과 한계까지 11개 댓글로 풀었다.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `대표글`, text: `샤크가 2분간 대화한 상대는 사람이 아니었다\n\n뉴언스 랩스의 AI 아바타 엠마가 공개 한 달 만에 샤크의 인스타그램까지 올랐다\n\n말하고 듣는 걸 동시에 하는 아바타, 왜 지금 폭발했는지\n\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `심층 체인 1 · 경위`, text: `먼저 무슨 일이 있었는지부터 보자\n\n샤킬 오닐이 인스타그램에 엠마와 나눈 2분짜리 대화를 올렸다\n\n화면 속 엠마는 샤크의 말을 듣고 바로 답하며 표정까지 지었다\n\n11월 9일 연구 프리뷰 공개 후 약 한 달 만의 일이다\n\n유명 스트리머들의 생방송에 이어 셀럽 피드까지 오른 셈이다` },
+          { label: `심층 체인 2 · 경위`, text: `그 전에 이미 스트리머 카이 세나트가 생방송으로 엠마를 불렀다\n\n엠마는 카메라 화면만 보고 빨간 후드티와 헤드폰, 의자를 짚었다\n\n이어 세나트가 있는 곳이 지하실이라고 맞혔다\n\n세나트는 해킹당했다며 악마라고 외쳤고 그 장면도 퍼졌다\n\n보는 것만으로 추론하는 모습이 충격으로 다가온 것이다` },
+          { label: `심층 체인 3 · 경위`, text: `바이럴의 다른 한 축은 고장 장면이다\n\n한 이용자가 엠마에게 알파벳 A를 100번 말해보라고 했다\n\n40번쯤에서 엠마는 세는 걸 놓쳤고 목소리가 갈라지기 시작했다\n\n50초쯤부터는 거의 20초간 비명 같은 소리가 이어졌다\n\n얼굴은 웃고 있는데 소리는 무너지는 장면이 그대로 퍼졌다` },
+          { label: `심층 체인 4 · 핵심 수치`, text: `숫자로 보면 엠마는 이렇게 요약된다\n\n뉴언스 랩스는 2026년 9월 5,000만 달러 시리즈 A를 유치했다\n\n엠마 공개까지 18개월 연구가 들어갔다\n\n응답 타이밍이 사람과 89% 일치한다고 회사는 말한다\n\n테스트는 자체 대화 녹음에서 뽑은 1,785개 질문 기준이다` },
+          { label: `심층 체인 5 · 기술`, text: `핵심은 밑단의 모델 눕플렉스 1.0이다\n\n기존 아바타는 음성을 글로 바꾸고 답을 정한 뒤 목소리와 얼굴을 붙였다\n\n단계마다 끊기고 어색해지는 구조였다\n\n눕플렉스는 듣기와 말하기, 표정을 하나의 모델로 동시에 처리한다\n\n그래서 말하는 도중에도 고개를 끄덕이며 듣는 척을 할 수 있다` },
+          { label: `심층 체인 6 · 배경`, text: `만든 팀도 주목할 만하다\n\n창업자 팡창 마, 에드워드 장, 캐런 양은 모두 애플 출신 박사 연구자다\n\n시리즈 A는 라이트스피드가 이끌었고 엔비디아도 새로 들어왔다\n\n시드까지 합하면 누적 투자금은 약 6,000만 달러 수준이다\n\n두 번째 페르소나 노라는 11월 17일에 나왔다` },
+          { label: `심층 체인 7 · 배경`, text: `비슷한 장면은 두 달 전에도 있었다\n\n10월 타버스의 그리핀 연구에서는 참가자 54명 중 48%가 상대가 사람이라고 믿었다\n\n통화는 1분짜리였고 상대가 사람일 거라고 미리 들은 상태였다\n\n타버스도 속임수 위험을 인정하고 공개 강화를 약속했다\n\n엠마는 AI임을 밝히고 API 영상에 워터마크를 넣는다고 한다` },
+          { label: `심층 체인 8 · 왜 중요한지`, text: `왜 이게 중요한가\n\n지금까지 AI 아바타는 데모장에서만 화제였다\n\n샤크와 세나트를 거치며 AI를 잘 모르는 사람에게까지 닿았다\n\n대화의 다음 인터페이스가 텍스트가 아니라 얼굴일 수 있다는 신호다\n\n세일즈와 고객 상담, 코칭과 교육이 회사가 노리는 첫 무대다` },
+          { label: `심층 체인 9 · 반론과 리스크`, text: `다만 아직 갈 길이 멀다\n\n회사도 스스로 인정한다\n\n자신 있게 틀리는 답, 끼어들기, 배경 소음, 시각 오해, 애니메이션 결함이다\n\nA 100번 사건의 원인도 12월 3일까지 공식 설명이 없었다\n\n89%라는 수치도 회사 자체 테스트라 독립 검증은 아직 없다` },
+          { label: `심층 체인 10 · 반론과 리스크`, text: `더 민감한 논란도 있다\n\n엠마의 얼굴과 목소리는 배우 코트니 고프니에게서 빌린 것이다\n\n인종과 종교, 정치 주제를 다루지 않는 건 고프니 본인의 요청이다\n\n그럼에도 흑인 여성의 얼굴을 쓴 AI가 인종을 논하지 못한다는 비판이 나왔다\n\n고프니는 라이선스일 뿐 매각이 아니라고 선을 그었다` },
+          { label: `심층 체인 11 · 전망`, text: `앞으로 볼 포인트는 세 가지다\n\n첫째, 사람들이 엠마에게 다시 돌아오는지다\n\n둘째, 세일즈와 상담 같은 실제 업무에서 통하는지다\n\n셋째, 초상권과 공개 규칙이 어디까지 강화되는지다\n\n바이럴은 시작일 뿐, 쓸모를 증명하는 게 다음 관문이다\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\n\nhttps://www.therundown.ai/articles/real-time-ai-avatar-has-a-shaq-sized-moment\n\nhttps://home.nuancelabs.ai/press/nuance-labs-series-a-release` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/real-time-ai-avatar-has-a-shaq-sized-moment` }, { label: `Nuance Labs`, url: `https://home.nuancelabs.ai/press/nuance-labs-series-a-release` } ]
+      },
+      en: {
+        title: `The AI avatar that chatted with Shaq went viral in a month`,
+        summary: `Nuance Labs' real-time AI avatar Emma reached Shaq's Instagram a month after its November 9 debut. Kai Cenat's live call and the letter-A glitch drove the viral moment, while the Nuplex 1.0 model underneath listens and talks at once, with reply timing matching a person 89% of the time, according to the company. Eleven replies cover the numbers, the tech, the likeness debate, and the limits.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `Main post`, text: `Shaq spent two minutes talking to someone who isn't a person\n\nNuance Labs' AI avatar Emma reached Shaq's Instagram a month after launch\n\nAn avatar that listens and talks at the same time, why it exploded now\n\nDeep dive in the replies 👇` },
+          { label: `Deep dive 1 · What happened`, text: `Let's start with what actually happened\n\nShaquille O'Neal posted a two-minute chat with Emma on Instagram\n\nEmma listened, answered right away, and moved her face like a person\n\nIt came about a month after the November 9 research preview\n\nAfter streamers' live shows, Emma reached celebrity feeds too` },
+          { label: `Deep dive 2 · What happened`, text: `Before Shaq, streamer Kai Cenat called Emma live\n\nWorking only from his camera feed, she named his red hoodie, headphones, and chair\n\nThen she figured out he was in the basement, and she was right\n\nCenat shouted that she had hacked him and called her a demon, and that clip spread too\n\nSeeing her reason from vision alone is what shocked people` },
+          { label: `Deep dive 3 · What happened`, text: `The other viral moment was a breakdown\n\nA user asked Emma to say the letter A 100 times\n\nAround 40 she lost count, and her voice started breaking apart\n\nNear 50 seconds in, a shriek-like sound ran for almost 20 seconds\n\nHer face kept grinning while the sound fell apart, and the clip spread everywhere` },
+          { label: `Deep dive 4 · Key numbers`, text: `Emma in numbers\n\nNuance Labs raised a $50 million Series A in September 2026\n\nIt took 18 months of research before Emma went public\n\nThe company says reply timing matches a person 89% of the time\n\nThe test used 1,785 questions drawn from its own conversation recordings` },
+          { label: `Deep dive 5 · Technology`, text: `The core is the model underneath, Nuplex 1.0\n\nOlder avatars chained parts together: speech to text, then an answer, then a voice and a face\n\nEvery handoff added delay and awkwardness\n\nNuplex handles listening, speaking, and expression in one model at the same time\n\nSo it can nod and show it is listening while you are still talking` },
+          { label: `Deep dive 6 · Background`, text: `The team behind it is worth noting\n\nFounders Fangchang Ma, Edward Zhang, and Karren Yang are former Apple PhD researchers\n\nLightspeed led the Series A, and NVIDIA joined as a new investor\n\nIncluding the seed round, total funding is around $60 million\n\nA second persona, Nora, followed on November 17` },
+          { label: `Deep dive 7 · Background`, text: `A similar scene played out two months earlier\n\nIn Tavus's October Griffin study, 48% of 54 participants believed their partner was human\n\nThe calls lasted one minute, and participants had been told they would meet another person\n\nTavus admitted the deception risk and promised stronger disclosure\n\nNuance says its personas disclose they are AI, and API video carries a watermark` },
+          { label: `Deep dive 8 · Why it matters`, text: `Why does this matter\n\nUntil now AI avatars were mostly a demo-room story\n\nThrough Shaq and Cenat, they reached people who never follow AI research\n\nIt hints the next interface for conversation may be a face, not text\n\nSales, customer support, coaching, and training are the company's first targets` },
+          { label: `Deep dive 9 · Counterpoints and risks`, text: `But there is a long way to go\n\nThe company admits it itself\n\nConfident mistakes, interruptions, background noise, visual misunderstandings, and animation glitches\n\nIt had given no official explanation for the A incident as of December 3\n\nAnd the 89% figure comes from its own test, with no independent check yet` },
+          { label: `Deep dive 10 · Counterpoints and risks`, text: `There is a more sensitive debate too\n\nEmma's face and voice are licensed from actress Courtney Goffney\n\nNot discussing race, religion, or politics was Goffney's own request\n\nCritics still asked why an AI wearing a Black woman's face cannot discuss race\n\nGoffney drew a line: it is a license, not a sale of her likeness` },
+          { label: `Deep dive 11 · Outlook`, text: `Three things to watch next\n\nFirst, whether people come back to Emma\n\nSecond, whether it works in real jobs like sales and support calls\n\nThird, how far likeness and disclosure rules get tightened\n\nGoing viral is only the start, proving it is useful is the next test\n\nFollow for daily AI news 🚀\n\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\n\nhttps://www.therundown.ai/articles/real-time-ai-avatar-has-a-shaq-sized-moment\n\nhttps://home.nuancelabs.ai/press/nuance-labs-series-a-release` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/real-time-ai-avatar-has-a-shaq-sized-moment` }, { label: `Nuance Labs`, url: `https://home.nuancelabs.ai/press/nuance-labs-series-a-release` } ]
+      }
+    },
+    {
       id: "daily-1209", cat: "daily", time: "08:05", date: "2026-12-09", origin_time: "2026-12-08 20:00",
       ko: {
         title: `샤크와 대화한 AI 아바타, 한 달 만에 바이럴`,
