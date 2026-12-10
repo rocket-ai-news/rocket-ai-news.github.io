@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 18:26:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 19:03:00 GMT</lastBuildDate>
+    <item>
+      <title>인스팅트, 구글 메시지 RCS로 확장</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-instinct-1211/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-instinct-1211/</guid>
+      <pubDate>Thu, 10 Dec 2026 19:03:00 GMT</pubDate>
+      <category>속보</category>
+      <description>인스팅트가 구글과 손잡고 안드로이드 기본 문자앱 구글 메시지에 AI 에이전트를 들여왔다. RCS를 지원해 고화질 사진, 입력 표시, 읽음 확인까지 된다. 메타는 뮤즈를 어도비·허브스팟 등 업무용 앱 7곳과 연결했고, 에딧츠에 월 4.99달러 유료 요금제를 내놨다. 퍼플렉시티 팀즈메이트는 멀티플레이어로 바뀌었다.</description>
+      <content:encoded><![CDATA[<p>인스팅트가 구글과 손잡고 안드로이드 기본 문자앱 구글 메시지에 AI 에이전트를 들여왔다. RCS를 지원해 고화질 사진, 입력 표시, 읽음 확인까지 된다. 메타는 뮤즈를 어도비·허브스팟 등 업무용 앱 7곳과 연결했고, 에딧츠에 월 4.99달러 유료 요금제를 내놨다. 퍼플렉시티 팀즈메이트는 멀티플레이어로 바뀌었다.</p>
+<p><a href="https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/">TechCrunch · Instinct brings its AI agent to Google Messages with RCS support</a> · <a href="https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/">TechCrunch · Muse now integrates with Adobe, HubSpot, and more business platforms</a> · <a href="https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/">TechCrunch · Meta adds paid plan to Edits with more storage and higher AI limits</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>미 17개 주 실업시스템, AI 공격 파도</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-unemployment-1211/</link>

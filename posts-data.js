@@ -1,5 +1,33 @@
     var POSTS = [
     {
+      id: "digest-instinct-1211", cat: "justin", time: "04:03", date: "2026-12-11", origin_time: "2026-12-10 16:39",
+      ko: {
+        title: `인스팅트, 구글 메시지 RCS로 확장`,
+        summary: `인스팅트가 구글과 손잡고 안드로이드 기본 문자앱 구글 메시지에 AI 에이전트를 들여왔다. RCS를 지원해 고화질 사진, 입력 표시, 읽음 확인까지 된다. 메타는 뮤즈를 어도비·허브스팟 등 업무용 앱 7곳과 연결했고, 에딧츠에 월 4.99달러 유료 요금제를 내놨다. 퍼플렉시티 팀즈메이트는 멀티플레이어로 바뀌었다.`,
+        source: `TechCrunch`,
+        blocks: [
+          { label: `대표글`, text: `인스팅트, 안드로이드 기본 문자앱에 들어간다\n\n📌 방금 들어온 소식\n• 인스팅트, 구글 메시지 RCS로 확장\n• 메타 뮤즈, 어도비·허브스팟 연동\n• 메타 에딧츠, 월 4.99달러 유료 요금제\n• 퍼플렉시티, 팀즈메이트 멀티플레이어 출시\n\n출처: TechCrunch\n\n메시징 앱이 AI 비서의 새 격전지가 되고 있다, 자세한 건 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `인스팅트가 구글 메시지에 들어간다.\nTechCrunch 보도에 따르면 구글과 손잡고 안드로이드 기본 문자앱에 AI 에이전트를 얹었다.\nRCS를 지원해 고화질 사진, 입력 표시, 읽음 확인까지 된다.\n미국 이용자는 하루 10억 건 이상 메시지를 보낸다.\n미국부터 먼저 적용하고 글로벌 확대는 곧 시작한다.\n아이메시지, 왓츠앱, SMS, 텔레그램, 이메일에 이어 양대 기본 문자앱을 모두 품었다.\n\n메타 뮤즈는 업무용 앱 7곳과 새로 연결된다.\n어도비, 에어테이블, 거스토, 후트스위트, 허브스팟, 제로, 젠데스크다.\n쇼피파이, 슬랙에 이어 마케팅, 회계, 고객지원까지 품었다.\n메타 원 프로 요금제에서도 뮤즈 테스트를 시작한다.` },
+          { label: `상세 댓글 2`, text: `메타 에딧츠에 월 4.99달러 유료 요금제가 생긴다.\n200GB 저장공간과 AI 기능 사용 한도 상향이 핵심이다.\n무료 에딧츠 클라우드는 10GB를 준다.\n캡컷과 맞붙는 숏폼 편집 앱 경쟁이 치열해지고 있다.\n\n퍼플렉시티 팀즈메이트가 멀티플레이어가 됐다.\n동료와 여러 AI 에이전트가 같은 프로젝트에서 파일을 공유한다.\n슬랙 채널에 팀즈메이트를 초대해 함께 일할 수도 있다.\n웹에서 맥스 구독자부터 쓸 수 있고 모바일은 곧 나온다.\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/\nhttps://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/\nhttps://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/` }
+        ],
+        sources: [ { label: `TechCrunch · Instinct brings its AI agent to Google Messages with RCS support`, url: `https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/` }, { label: `TechCrunch · Muse now integrates with Adobe, HubSpot, and more business platforms`, url: `https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/` }, { label: `TechCrunch · Meta adds paid plan to Edits with more storage and higher AI limits`, url: `https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/` } ]
+      },
+      en: {
+        title: `Instinct comes to Google Messages via RCS`,
+        summary: `Instinct partnered with Google to bring its AI agent to Android's default texting app, Google Messages, with RCS support. Meta connected Muse to seven more business apps including Adobe and HubSpot, and launched a $4.99 per month Edits Plus plan. Perplexity Teammates went multiplayer.`,
+        source: `TechCrunch`,
+        blocks: [
+          { label: `Main post`, text: `Instinct moves into Android's default texting app\n\n📌 Just in\n• Instinct brings its AI agent to Google Messages\n• Meta Muse adds Adobe, HubSpot integrations\n• Meta Edits gets a $4.99 Plus plan\n• Perplexity Teammates go multiplayer\n\nSource: TechCrunch\n\nMessaging apps are becoming the new battleground for AI assistants. Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `Instinct is coming to Google Messages.\nTechCrunch reports Instinct partnered with Google to bring its AI agent to Android's default messaging app, with RCS support.\nRCS brings high-res photos, typing indicators and read receipts.\nUS users send over 1 billion messages a day on the app.\nRollout starts in the US, with global support coming soon.\nAfter iMessage, WhatsApp, SMS, Telegram and email, Instinct now covers both default texting apps.` },
+          { label: `Detail 2`, text: `Meta Muse now connects to seven more business tools.\nAdobe, Airtable, Gusto, Hootsuite, HubSpot, Xero and Zendesk join Shopify and Slack.\nThe integrations span marketing, accounting, payroll and customer support.\nMeta is also testing Muse inside eligible Meta One professional plans.` },
+          { label: `Detail 3`, text: `Meta Edits is getting a $4.99 per month Plus plan.\nIt adds 200GB of storage and higher limits for AI features.\nA free Edits Cloud tier includes 10GB.\n\nPerplexity Teammates now work in multiplayer.\nColleagues and several AI agents share files in one Project.\nA Teammate can also join a Slack channel to work together.\nIt is live on the web for Max subscribers, with mobile coming soon.\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/\nhttps://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/\nhttps://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/` }
+        ],
+        sources: [ { label: `TechCrunch · Instinct brings its AI agent to Google Messages with RCS support`, url: `https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/` }, { label: `TechCrunch · Muse now integrates with Adobe, HubSpot, and more business platforms`, url: `https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/` }, { label: `TechCrunch · Meta adds paid plan to Edits with more storage and higher AI limits`, url: `https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/` } ]
+      }
+    },
+    {
       id: "fallback-unemployment-1211", cat: "justin", time: "03:26", date: "2026-12-11", origin_time: "2026-12-10 11:23",
       ko: {
         title: `미 17개 주 실업시스템, AI 공격 파도`,
