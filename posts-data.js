@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "korea-muse-1210", cat: "korea", time: "16:00", date: "2026-12-10", origin_time: "2026-12-10 14:56",
+      ko: {
+        title: `메타 뮤즈, 오늘 한국에 상륙했다`,
+        summary: `메타의 개인 AI 에이전트 뮤즈가 오늘 한국에 상륙했다. 11번가, 무신사 등 국내 서비스 10곳과 바로 연동한다. 정부의 전 국민 무료 AI 서비스 모두의 AI는 14일 공개 행사를 열고 15일 정식 출시된다.`,
+        source: `AI타임스·뉴데일리·전자신문`,
+        blocks: [
+          { label: `대표글`, text: `메타 뮤즈, 오늘 한국에 상륙했다\n\n📌 오늘의 국내 AI 소식\n• 메타 뮤즈 한국 출시, 11번가·무신사 연동\n• 모두의 AI 14일 공개, 15일 정식 출시\n• SKT, A.X K2 경량화 첫 응답 17.2% 단축\n• 모레·프리뉴, 국방 피지컬AI MOU 체결\n\n출처: AI타임스·뉴데일리·전자신문\n\nAI 비서 전쟁, 이제 한국이 무대다\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `메타 뮤즈, 오늘 한국 출시\n메타가 개인 AI 에이전트 뮤즈를 오늘 국내에 정식 출시했다.\n9월 미국 첫선 이후 영국, EU를 거쳐 한국까지 왔다.\n11번가, 무신사, 쏘카, 요기요 등 국내 서비스 10곳과 바로 연동한다.\n인스타그램에 저장한 맛집으로 나들이 계획도 짜준다.` },
+          { label: `상세 댓글 2`, text: `모두의 AI, 14일 공개 행사\n정부의 전 국민 무료 AI 서비스 모두의 AI가 14일 공개 행사를 연다.\n서울 광진구 파이팩토리에서 SKT, KT, 카카오 CEO가 총출동한다.\n일반 국민도 부스에서 직접 시연해볼 수 있다.\n정식 출시는 15일이다.\nSKT는 에이닷올, KT는 이음큐브, 카카오는 톡톡박사로 나온다.` },
+          { label: `상세 댓글 3`, text: `SKT, A.X K2 가볍게 만들었다\nSKT가 노타와 함께 독자 모델 A.X K2를 경량화했다.\n전문가 모듈을 20% 줄였는데 첫 응답이 17.2% 빨라졌다.\n토큰 간 지연도 21.2% 줄었고 응답 품질은 그대로 유지했다.\n모두의 AI 에이닷올 운영 효율을 높이는 데 쓴다.` },
+          { label: `상세 댓글 4`, text: `모레·프리뉴, 국방 피지컬AI 손잡았다\n모레와 프리뉴가 국방·공공안전용 피지컬 AI 개발에 나섰다.\n모레의 무인이동체 협업 지능 MORIC과 프리뉴의 무인항공기를 묶는다.\n실증과 전투실험, 국내외 사업화를 함께 추진한다.\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.aitimes.com/news/articleView.html?idxno=218299` }
+        ],
+        sources: [ { label: `AI타임스 · 메타 '뮤즈' 상륙에 AI 비서 경쟁 본격화...승부는 '서비스 연동'`, url: `https://www.aitimes.com/news/articleView.html?idxno=218299` }, { label: `뉴데일리 · SKT·KT·카카오, '모두의 AI' 14일 공개 ... 국민 시연 체험까지`, url: `https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050231.html` }, { label: `전자신문 · SKT, 노타와 'A.X K2' 경량화 ...'모두의 AI' 속도 높인다`, url: `https://m.etnews.com/20261210000049` }, { label: `AI타임스 · 모레, 프리뉴와 국방·공공 분야 피지컬AI 사업 협력`, url: `https://www.aitimes.com/news/articleView.html?idxno=218289` } ]
+      },
+      en: {
+        title: `Meta's Muse lands in Korea today`,
+        summary: `Meta's personal AI agent Muse launched in Korea today, plugging straight into 10 local services including 11st and Musinsa. The government's free national AI service, Everyone's AI, holds its unveiling event on December 14 and launches officially on December 15.`,
+        source: `AI Times · NewDaily · Electronic Times`,
+        blocks: [
+          { label: `Main post`, text: `Meta's Muse lands in Korea today\n\n📌 Today's Korea AI news\n• Meta Muse launches in Korea, linked with 11st and Musinsa\n• Everyone's AI unveils Dec 14, launches officially Dec 15\n• SKT's lightweight A.X K2 cuts first response time by 17.2%\n• Moreh and Freenew sign defense physical AI MOU\n\nSource: AI Times · NewDaily · Electronic Times\n\nThe AI assistant war now has Korea as its stage\nMore in the replies 👇` },
+          { label: `Detail 1`, text: `Meta Muse launches in Korea today\nMeta officially launched its personal AI agent Muse in Korea today.\nAfter its US debut in September, it came to Korea via the UK and EU.\nIt plugs straight into 10 local services including 11st, Musinsa, SOCAR and Yogiyo.\nIt can even plan an outing around the restaurants you saved on Instagram.` },
+          { label: `Detail 2`, text: `Everyone's AI holds its unveiling event on Dec 14\nThe government's free national AI service, Everyone's AI, holds a public unveiling event on December 14.\nThe CEOs of SKT, KT and Kakao will all attend at Pie Factory in Gwangjin-gu, Seoul.\nCitizens can try live demos at the booths.\nThe official launch is on December 15.\nSKT comes with A.dot All, KT with Eum Cube, and Kakao with Toktok Baksa.` },
+          { label: `Detail 3`, text: `SKT slimmed down A.X K2\nSKT worked with Nota to make its homegrown A.X K2 model lighter.\nCutting expert modules by 20% sped up the first response by 17.2%.\nInter-token latency fell 21.2% while response quality was maintained.\nIt will be used to improve the operating efficiency of A.dot All in Everyone's AI.` },
+          { label: `Detail 4`, text: `Moreh and Freenew team up on defense physical AI\nMoreh and Freenew will develop physical AI for defense and public safety.\nThey will combine Moreh's unmanned vehicle collaboration intelligence MORIC with Freenew's unmanned aircraft.\nThey plan to pursue field demonstrations, combat experiments and commercialization at home and abroad together.\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.aitimes.com/news/articleView.html?idxno=218299` }
+        ],
+        sources: [ { label: `AI Times · Meta's 'Muse' lands, AI assistant race heats up...service integration decides the winner`, url: `https://www.aitimes.com/news/articleView.html?idxno=218299` }, { label: `NewDaily · SKT, KT, Kakao unveil 'Everyone's AI' on Dec 14 ... with public demos`, url: `https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050231.html` }, { label: `Electronic Times · SKT slims down 'A.X K2' with Nota ... speeding up 'Everyone's AI'`, url: `https://m.etnews.com/20261210000049` }, { label: `AI Times · Moreh and Freenew partner on defense and public-sector physical AI`, url: `https://www.aitimes.com/news/articleView.html?idxno=218289` } ]
+      }
+    },
+    {
       id: "breaking-cma-meta-1210", cat: "breaking", time: "15:25", date: "2026-12-10", origin_time: "2026-12-10 00:19",
       ko: {
         title: `영국, 메타 왓츠앱 조사 착수`,

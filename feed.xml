@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:25:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <item>
+      <title>메타 뮤즈, 오늘 한국에 상륙했다</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-muse-1210/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-muse-1210/</guid>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>메타의 개인 AI 에이전트 뮤즈가 오늘 한국에 상륙했다. 11번가, 무신사 등 국내 서비스 10곳과 바로 연동한다. 정부의 전 국민 무료 AI 서비스 모두의 AI는 14일 공개 행사를 열고 15일 정식 출시된다.</description>
+      <content:encoded><![CDATA[<p>메타의 개인 AI 에이전트 뮤즈가 오늘 한국에 상륙했다. 11번가, 무신사 등 국내 서비스 10곳과 바로 연동한다. 정부의 전 국민 무료 AI 서비스 모두의 AI는 14일 공개 행사를 열고 15일 정식 출시된다.</p>
+<p><a href="https://www.aitimes.com/news/articleView.html?idxno=218299">AI타임스 · 메타 '뮤즈' 상륙에 AI 비서 경쟁 본격화...승부는 '서비스 연동'</a> · <a href="https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050231.html">뉴데일리 · SKT·KT·카카오, '모두의 AI' 14일 공개 ... 국민 시연 체험까지</a> · <a href="https://m.etnews.com/20261210000049">전자신문 · SKT, 노타와 'A.X K2' 경량화 ...'모두의 AI' 속도 높인다</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218289">AI타임스 · 모레, 프리뉴와 국방·공공 분야 피지컬AI 사업 협력</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>영국, 메타 왓츠앱 조사 착수</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-cma-meta-1210/</link>
