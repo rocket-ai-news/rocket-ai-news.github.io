@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 22:24:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 23:07:00 GMT</lastBuildDate>
+    <item>
+      <title>오픈AI, 챗GPT 질문 1개의 물 사용량을 숫자로 공개</title>
+      <link>https://rocket-ai-news.github.io/posts/daily-1211/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/daily-1211/</guid>
+      <pubDate>Thu, 10 Dec 2026 23:07:00 GMT</pubDate>
+      <category>요약</category>
+      <description>오픈AI가 챗GPT 질문 1개의 물·전기 사용량을 직접 측정해 공개했다. 질문 1개에 전기 0.33Wh, 현장에서 쓰는 물은 깨알 한 알 분량인 0.002mL이다. 홀리 상원의원은 AI 데이터센터 건설을 1년 멈추는 법안을 발의했고, 클로드는 공개 망원경 자료에서 왜소행성 후보를 5시간 만에 찾아냈다.</description>
+      <content:encoded><![CDATA[<p>오픈AI가 챗GPT 질문 1개의 물·전기 사용량을 직접 측정해 공개했다. 질문 1개에 전기 0.33Wh, 현장에서 쓰는 물은 깨알 한 알 분량인 0.002mL이다. 홀리 상원의원은 AI 데이터센터 건설을 1년 멈추는 법안을 발의했고, 클로드는 공개 망원경 자료에서 왜소행성 후보를 5시간 만에 찾아냈다.</p>
+<p><a href="https://www.therundown.ai/articles/openai-tries-to-settle-the-ai-water-debate">The Rundown AI · OpenAI tries to settle the AI water debate</a> · <a href="https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf">OpenAI · Inference Water and Energy Use</a> · <a href="https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/">U.S. Senate · Hawley Introduces AI Data Center Moratorium Bill to Protect American Families</a> · <a href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data">Anthropic · Using Claude to find a new dwarf planet candidate in public telescope data</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>젠슨 황, 칩 유출 막으려 해외 AI 공급 방식 전면 개편</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-huang-ownership-1211/</link>

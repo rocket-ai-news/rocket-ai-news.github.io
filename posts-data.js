@@ -1,5 +1,35 @@
     var POSTS = [
     {
+      id: "daily-1211", cat: "daily", time: "08:07", date: "2026-12-11", origin_time: "2026-12-10 20:00",
+      ko: {
+        title: `오픈AI, 챗GPT 질문 1개의 물 사용량을 숫자로 공개`,
+        summary: `오픈AI가 챗GPT 질문 1개의 물·전기 사용량을 직접 측정해 공개했다. 질문 1개에 전기 0.33Wh, 현장에서 쓰는 물은 깨알 한 알 분량인 0.002mL이다. 홀리 상원의원은 AI 데이터센터 건설을 1년 멈추는 법안을 발의했고, 클로드는 공개 망원경 자료에서 왜소행성 후보를 5시간 만에 찾아냈다.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `대표글`, text: `오픈AI, 챗GPT 질문 1개의 물 사용량을 숫자로 공개했다\n\n📌 오늘의 AI 요약\n• 챗GPT 질문 1개, 물은 깨알 한 알 분량\n• 홀리 의원, AI 데이터센터 1년 중단 법안 발의\n• 클로드, 왜소행성 후보를 5시간 만에 찾았다\n\n⚡ 한 줄 뉴스\n• 퍼펙트, 창업 61일 만에 시드 7,000만 달러\n• 일레븐랩스, 회의록 쓰는 ElevenAI 공개\n• JP모건, 주가 예측용 자체 모델 팀 신설\n• 앤트로픽, 클로드 창작물 공유 페이지 공개\n\n출처: The Rundown AI\n\n숫자로 보는 AI의 환경 비용, 궁금하지 않으세요?\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `챗GPT 질문 1개, 물은 깨알 한 알 분량\n오픈AI가 챗GPT와 코덱스 질문 1개의 물·전기 사용량을 직접 측정한 보고서를 냈다.\n중앙값 기준 질문 1개에 전기 0.33Wh, TV 15초 켠 것과 같다.\n데이터센터 현장에서 쓰는 물은 0.002mL, 깨알 한 알 분량이다.\n발전 과정에서 간접으로 쓰는 물은 0.91mL, 찻숟가락 5분의 1이다.\n이산화탄소는 0.15g, 자동차로 60cm 간 것과 같다.` },
+          { label: `상세 댓글 2`, text: `3~7월, 질문 1개당 전기 27%·현장 물 49% 감소\n3월에서 7월 사이 질문 1개당 전기는 27%, 현장 물 사용량은 49% 줄었다.\n소프트웨어 효율 개선 덕분이다.\n다만 7월 한 달 스냅샷이고, 추론 용량의 4분의 1 이상만 측정했고 학습은 제외됐다.\n오픈AI 자체 측정이라는 점도 감안해야 한다.\n\n홀리 의원, AI 데이터센터 1년 중단 법안 발의\n홀리 공화당 상원의원이 AI 데이터센터 모라토리엄 법안을 발의했다.\n신규 건설과 기존 시설 증설을 1년 멈추는 내용이다.\n단 요금 인상 금지 등 5개 조건을 충족하면 예외로 짓는다.\n토지 강제수용 보상은 시세의 150%, 인센티브 공개와 주민 의견 수렴도 조건이다.\n공화당 상원의원의 첫 모라토리엄 법안이지만 통과 가능성은 낮다는 평가다.` },
+          { label: `상세 댓글 3`, text: `클로드, 왜소행성 후보를 5시간 만에 찾았다\n토론토대 박사과정생이 클로드 페이블 5.2로 왜소행성 후보를 찾았다.\n공개 망원경 자료를 5시간 분석해 해왕성 바깥 천체를 발견했다.\n지름 700~900km로 명왕성의 3분의 1 크기, 가장 멀 때는 명왕성의 2배 거리다.\nMIT 팀도 같은 천체를 병행 발견해 공동 논문 저자가 됐다.\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.therundown.ai/articles/openai-tries-to-settle-the-ai-water-debate\nhttps://cdn.openai.com/pdf/inference-energy-and-water-use.pdf\nhttps://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/\nhttps://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data` }
+        ],
+        sources: [ { label: `The Rundown AI · OpenAI tries to settle the AI water debate`, url: `https://www.therundown.ai/articles/openai-tries-to-settle-the-ai-water-debate` }, { label: `OpenAI · Inference Water and Energy Use`, url: `https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf` }, { label: `U.S. Senate · Hawley Introduces AI Data Center Moratorium Bill to Protect American Families`, url: `https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/` }, { label: `Anthropic · Using Claude to find a new dwarf planet candidate in public telescope data`, url: `https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data` } ]
+      },
+      en: {
+        title: `OpenAI revealed ChatGPT's water and energy use`,
+        summary: `OpenAI measured the water and electricity behind a single ChatGPT query and published the numbers: 0.33 Wh of electricity and 0.002 mL of onsite water per median query. Senator Josh Hawley introduced a bill to pause AI data center construction for a year, and Claude found a dwarf planet candidate in about five hours.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `Main post`, text: `OpenAI revealed ChatGPT's water and energy use\n\n📌 Today's AI Roundup\n• One ChatGPT query, a sesame seed of water\n• Hawley bill pauses AI data centers for a year\n• Claude found a dwarf planet in 5 hours\n\n⚡ In other news\n• Perfect: $70M seed 61 days after founding\n• ElevenLabs unveiled ElevenAI notetaker\n• JPMorgan building own price-forecasting models\n• Anthropic launched Explore for Claude\n\nSource: The Rundown AI\n\nAI's environmental cost, in numbers?\nFull breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `One ChatGPT query, a sesame seed of water\nOpenAI measured the water and electricity behind a single ChatGPT or Codex query.\nThe median query uses 0.33 Wh of electricity, about 15 seconds of TV watching.\nOnsite water use is 0.002 mL, about the volume of a sesame seed.\nIndirect water use from power generation is 0.91 mL, a fifth of a teaspoon.\nCO2 emissions are 0.15 g, about 2 feet of driving a gas car.` },
+          { label: `Detail 2A`, text: `Energy per query fell 27% from March to July\nFrom March to July, energy per query fell 27% and onsite water use fell 49%.\nSoftware efficiency gains drove most of the improvement.\nBut this is a July snapshot only, covering just over a quarter of inference capacity.\nTraining is excluded, and these are OpenAI's own numbers.` },
+          { label: `Detail 2B`, text: `Hawley bill pauses AI data centers for a year\nSenator Josh Hawley introduced a bill to pause AI data center construction for a year.\nNew builds and upgrades would stop unless five conditions are met.\nThey include no rate increases for residents, 150% pay for eminent domain takings, community input, disclosure of incentives, and a ban on NDAs.\nIt is the first moratorium bill from a Senate Republican, but passage looks unlikely.` },
+          { label: `Detail 3`, text: `Claude found a dwarf planet in 5 hours\nA University of Toronto PhD student found a dwarf planet candidate with Claude Fable 5.2.\nHe analyzed public telescope archives for about five hours.\nThe object is 700 to 900 km across, about a third of Pluto's diameter.\nAt its farthest, it sits nearly twice as far from the Sun as Pluto.\nAn MIT team found the same object in parallel, and he joined their paper as a co-author.\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.therundown.ai/articles/openai-tries-to-settle-the-ai-water-debate\nhttps://cdn.openai.com/pdf/inference-energy-and-water-use.pdf\nhttps://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/\nhttps://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data` }
+        ],
+        sources: [ { label: `The Rundown AI · OpenAI tries to settle the AI water debate`, url: `https://www.therundown.ai/articles/openai-tries-to-settle-the-ai-water-debate` }, { label: `OpenAI · Inference Water and Energy Use`, url: `https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf` }, { label: `U.S. Senate · Hawley Introduces AI Data Center Moratorium Bill to Protect American Families`, url: `https://www.hawley.senate.gov/hawley-introduces-ai-data-center-moratorium-bill-to-protect-american-families/` }, { label: `Anthropic · Using Claude to find a new dwarf planet candidate in public telescope data`, url: `https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data` } ]
+      }
+    },
+    {
       id: "breaking-huang-ownership-1211", cat: "breaking", time: "07:24", date: "2026-12-11", origin_time: "2026-12-11 06:28",
       ko: {
         title: `젠슨 황, 칩 유출 막으려 해외 AI 공급 방식 전면 개편`,
