@@ -1,5 +1,38 @@
     var POSTS = [
     {
+      id: "breaking-deepseek-ipo-1210", cat: "breaking", time: "23:25", date: "2026-12-10",
+      ko: {
+        title: `딥시크, 2500억 달러 IPO 추진`,
+        summary: `로이터 단독 보도에 따르면 딥시크가 약 2500억 달러 기업가치로 상장을 추진하고 있다. 2027년 2월 6일까지 상하이 상장 신청서를 낼 계획이다. 기업가치는 6월 첫 외부 조달 때 약 520억 달러, 10월 조달 뒤 900억 달러를 넘었다. 성사되면 중국 AI 기업으로는 손꼽히는 대형 IPO다.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 딥시크, 2500억 달러 IPO 추진\n\n로이터 보도에 따르면 딥시크가 약 2500억 달러 기업가치로 상장을 추진하고 있다.\n2027년 2월 6일까지 상하이 상장 신청서를 낼 계획이다.\n성사되면 두 달 전 900억 달러에서 3배 가까이 뛰는 셈이다.\n\n출처: Reuters` },
+          { label: `심층 분석 1`, text: `로이터 단독 보도다.\n소식통 2명에 따르면 딥시크는 약 2500억 달러 기업가치로 IPO를 추진하고 있다.\n2027년 2월 6일, 음력 설 연휴 시작에 맞춰 상하이 상장 신청서를 낼 계획이다.\n딥시크는 로이터 논평 요청에 답하지 않았다.\n일정과 기업가치는 아직 확정되지 않았고 시장 상황에 따라 바뀔 수 있다.` },
+          { label: `심층 분석 2`, text: `기업가치 흐름이 가파르다.\n6월 첫 외부 자금조달 때는 약 520억 달러였다.\n10월 조달을 마친 뒤에는 900억 달러를 넘었다.\n2500억 달러면 두 달 만에 3배 가까이 뛰는 셈이다.\n8월 출시한 V4 Pro는 V4 Flash보다 몇 배 비싼 가격으로 프리미엄 전환을 노리고 있다.` },
+          { label: `심층 분석 3`, text: `딥시크는 2025년 1월 R1 공개로 전 세계 기술·금융 시장을 뒤흔들었다.\n미국 최고 시스템에 맞먹는 성능을 훨씬 저렴한 비용으로 구현했다는 평가였다.\n이후 중국의 대표 AI 기업으로 부상했다.\n다만 미국의 새 칩 수출 통제와 증류 단속이 중국 AI 개발을 압박하는 가운데 추진되는 상장이다.` },
+          { label: `심층 분석 4`, text: `성사되면 중국 AI 기업으로는 손꼽히는 대형 IPO다.\n상하이 커촹반(STAR Market) 데뷔 목표는 2027년 중반이다.\n미중 기술 패권 경쟁 속 중국 AI의 자금 조달력과 자립 노선을 보여주는 시험대다.\n소식통은 가격 인상과 기관 채택 확대가 매출 성장을 이끌 것으로 본다고 전했다.` },
+          { label: `심층 분석 5`, text: `관건은 심사 속도와 시장 상황이다.\n신속 심사가 기대되지만 미국 규제가 더 강화되면 일정이 밀릴 수 있다.\n첫 확인 포인트는 2027년 2월 6일 신청서 제출 여부다.` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/` }
+        ],
+        sources: [ { label: `Reuters · DeepSeek weighs $250 billion IPO valuation, filing by early February, people say`, url: `https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/` } ]
+      },
+      en: {
+        title: `DeepSeek eyes $250B IPO`,
+        summary: `DeepSeek is seeking a valuation of around $250 billion in an IPO, according to a Reuters exclusive. It aims to file for a Shanghai listing by February 6, 2027. Its valuation was around $52 billion in June and over $90 billion in October. If it happens, it would be one of the largest IPOs ever by a Chinese AI company.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] DeepSeek eyes $250B IPO\n\nDeepSeek is seeking a valuation of around $250 billion in an IPO, according to Reuters.\nIt aims to file for a Shanghai listing by February 6, 2027.\nThat would be nearly triple its $90 billion valuation from just two months ago.\n\nSource: Reuters` },
+          { label: `Deep dive 1`, text: `This is a Reuters exclusive.\nTwo people with knowledge of the matter say DeepSeek is seeking a valuation of around $250 billion in an IPO.\nIt aims to file for a Shanghai listing by February 6, 2027, as the Lunar New Year holiday begins.\nDeepSeek did not respond to a Reuters request for comment.\nThe timetable and the valuation are not final and could still change with market conditions.` },
+          { label: `Deep dive 2`, text: `The valuation path has been steep.\nIn June, its first external funding round valued it at around $52 billion.\nAfter a round that closed in October, it was valued at over $90 billion.\n$250 billion would be nearly triple that in just two months.\nIts V4 Pro model, released in August, is priced several times higher than V4 Flash as it chases a premium market.` },
+          { label: `Deep dive 3`, text: `DeepSeek shook global tech and financial markets in January 2025 with its R1 model.\nIt was seen as matching leading US systems at a fraction of the cost.\nSince then it has become China's flagship AI company.\nBut the IPO push comes as new US chip export controls and a crackdown on distillation squeeze Chinese AI development.` },
+          { label: `Deep dive 4`, text: `If it happens, this would be one of the largest IPOs ever by a Chinese AI company.\nThe target debut is on Shanghai's Nasdaq-style STAR Market around mid-2027.\nIt is a test of Chinese AI's fundraising power and self-reliance in the US-China tech race.\nSources say price hikes and growing institutional adoption should boost revenue growth.` },
+          { label: `Deep dive 5`, text: `The key variables are the review speed and market conditions.\nA fast regulatory review is expected, but tougher US rules could push the timetable back.\nThe first checkpoint is whether the filing lands by February 6, 2027.` },
+          { label: `Source`, text: `Source 👇\nhttps://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/` }
+        ],
+        sources: [ { label: `Reuters · DeepSeek weighs $250 billion IPO valuation, filing by early February, people say`, url: `https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/` } ]
+      }
+    },
+    {
       id: "digest-energy-1210", cat: "justin", time: "20:07", date: "2026-12-10",
       ko: {
         title: `챗GPT 질문 한 번에 물 0.002mL, 전기 0.33Wh`,
