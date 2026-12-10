@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 04:23:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:25:00 GMT</lastBuildDate>
+    <item>
+      <title>영국, 메타 왓츠앱 조사 착수</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-cma-meta-1210/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-cma-meta-1210/</guid>
+      <pubDate>Thu, 10 Dec 2026 06:25:00 GMT</pubDate>
+      <category>속보</category>
+      <description>영국 경쟁시장청 CMA가 메타의 경쟁법 위반 혐의 조사에 착수했다. 메타가 자사 AI 에이전트 뮤즈를 왓츠앱에 앞세우면서 경쟁사 에이전트의 접근을 막았다는 혐의다. CMA는 조사 중에도 경쟁사 접근을 막지 못하게 하는 임시 조치를 긴급 검토하고 있다.</description>
+      <content:encoded><![CDATA[<p>영국 경쟁시장청 CMA가 메타의 경쟁법 위반 혐의 조사에 착수했다. 메타가 자사 AI 에이전트 뮤즈를 왓츠앱에 앞세우면서 경쟁사 에이전트의 접근을 막았다는 혐의다. CMA는 조사 중에도 경쟁사 접근을 막지 못하게 하는 임시 조치를 긴급 검토하고 있다.</p>
+<p><a href="https://www.reuters.com/world/uk-investigates-meta-over-alleged-curbs-rival-ai-assistants-whatsapp-2026-12-09/">Reuters · UK investigates Meta over alleged curbs on rival AI assistants on WhatsApp</a> · <a href="https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk">GOV.UK · Suspected abuse of a dominant position by Meta in relation to its treatment of third-party AI assistants and agents on its WhatsApp platform in the UK</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>엔비디아 지원 네오클라우드, AI 캠퍼스 공사 멈췄다</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-nscale-1210/</link>

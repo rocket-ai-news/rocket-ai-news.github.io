@@ -1,5 +1,38 @@
     var POSTS = [
     {
+      id: "breaking-cma-meta-1210", cat: "breaking", time: "15:25", date: "2026-12-10", origin_time: "2026-12-10 00:19",
+      ko: {
+        title: `영국, 메타 왓츠앱 조사 착수`,
+        summary: `영국 경쟁시장청 CMA가 메타의 경쟁법 위반 혐의 조사에 착수했다. 메타가 자사 AI 에이전트 뮤즈를 왓츠앱에 앞세우면서 경쟁사 에이전트의 접근을 막았다는 혐의다. CMA는 조사 중에도 경쟁사 접근을 막지 못하게 하는 임시 조치를 긴급 검토하고 있다.`,
+        source: `로이터·CMA`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 영국, 메타 왓츠앱 조사 착수\n\n영국 경쟁당국 CMA가 메타를 정식 조사한다.\n자사 AI 에이전트 뮤즈는 왓츠앱에 앞세우면서 경쟁사 에이전트의 접근을 막았다는 혐의다.\nCMA는 조사 중에도 경쟁사 접근을 막지 못하게 하는 임시 조치를 검토하고 있다.\n\n출처: 영국 CMA·로이터\n\n메타의 반박과 임시 조치의 향방, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `심층 체인 1 · 경위`, text: `무슨 일이 있었는지부터 정리하면, 12월 9일 영국 경쟁시장청 CMA가 경쟁법 위반 혐의 조사에 착수했다.\n메타가 11월 23일 영국에서 AI 에이전트 뮤즈를 왓츠앱에 출시하면서, 경쟁사 에이전트 일부의 기존 접근을 거둬들이고 새 접근을 막았다는 게 조사 대상이다.` },
+          { label: `심층 체인 2 · 핵심 수치`, text: `핵심은 두 가지다.\n첫째, 혐의는 경쟁법 제2장, 시장 지배적 지위 남용이다.\n둘째, CMA는 임시 조치를 긴급 사안으로 검토 중이다.\n부과되면 메타는 조사 기간 내내 경쟁사 에이전트에 이전 조건 그대로 접근을 허용해야 한다.\n다만 아직 위법 판정은 없다.` },
+          { label: `심층 체인 3 · 배경`, text: `배경도 있다.\n메타는 올해 1월부터 왓츠앱에서 범용 AI 어시스턴트의 접근을 제한해 왔다.\n유럽연합도 지난 6월 비슷한 맥락에서 접근 복원을 명령한 바 있다.\n이번 영국 조사는 그 흐름이 각국 규제 당국으로 번지는 모습이다.` },
+          { label: `심층 체인 4 · 왜 중요한지`, text: `왜 중요한지 짚어보자.\nAI 에이전트 경쟁의 출발선에서 플랫폼 문지기가 자사 제품만 앞세우면, 소비자는 선택권을 잃고 경쟁은 출발부터 기울 수 있다.\nCMA 청장 세라 카델은 서비스가 시장에 처음 나오는 결정적 순간에 경쟁이 약해질 수 있다고 했다.` },
+          { label: `심층 체인 5 · 전망`, text: `앞으로 볼 건 임시 조치 부과 여부와 시기다.\nCMA는 메타의 소명과 피해 제3자의 증거를 본 뒤 결정한다.\n메타는 왓츠앱 비즈니스 API에 개입할 이유가 없다고 반박했다.\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.reuters.com/world/uk-investigates-meta-over-alleged-curbs-rival-ai-assistants-whatsapp-2026-12-09/` }
+        ],
+        sources: [ { label: `Reuters · UK investigates Meta over alleged curbs on rival AI assistants on WhatsApp`, url: `https://www.reuters.com/world/uk-investigates-meta-over-alleged-curbs-rival-ai-assistants-whatsapp-2026-12-09/` }, { label: `GOV.UK · Suspected abuse of a dominant position by Meta in relation to its treatment of third-party AI assistants and agents on its WhatsApp platform in the UK`, url: `https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk` } ]
+      },
+      en: {
+        title: `UK opens probe into Meta over WhatsApp AI agents`,
+        summary: `Britain's competition watchdog has opened a formal investigation into Meta. It suspects Meta blocked rival AI agents from WhatsApp while pushing its own agent, Muse, front and center. The CMA is also urgently weighing interim measures to keep rival access open during the probe.`,
+        source: `Reuters · CMA`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] UK opens probe into Meta over WhatsApp AI agents\n\nBritain's competition watchdog has opened a formal investigation into Meta.\nIt suspects Meta blocked rival AI agents from WhatsApp while pushing its own agent, Muse, front and center.\nThe CMA is also weighing interim measures to keep rival access open during the probe.\n\nSource: UK CMA, Reuters\n\nMeta's response and what happens next, deep dive in the replies 👇` },
+          { label: `Deep dive 1 · What happened`, text: `First, what happened.\nOn December 9, the UK Competition and Markets Authority opened an investigation into suspected competition law breaches by Meta.\nThe case centers on Meta launching its AI agent Muse on WhatsApp in the UK on November 23, while pulling back existing access for some rival agents and blocking new access.` },
+          { label: `Deep dive 2 · Key points`, text: `Two things matter most.\nFirst, the charge is abuse of a dominant position under Chapter II of the Competition Act 1998.\nSecond, the CMA is urgently considering interim measures.\nIf imposed, Meta would have to let rival agents operate on the previous terms for as long as the probe runs.\nNo finding of a breach has been made yet.` },
+          { label: `Deep dive 3 · Background`, text: `Some background.\nMeta has restricted general purpose AI assistants on WhatsApp since January this year.\nThe European Union ordered similar access restored back in June.\nThe UK case shows that scrutiny is now spreading to national regulators.` },
+          { label: `Deep dive 4 · Why it matters`, text: `Why it matters.\nAt the starting line of the AI agent race, a platform gatekeeper favoring its own product can tilt competition before it begins.\nCMA chief executive Sarah Cardell said competition could weaken at the critical moment these services first come to market.` },
+          { label: `Deep dive 5 · Outlook`, text: `What to watch next is whether interim measures are imposed, and when.\nThe CMA will hear Meta's representations and evidence from affected third parties first.\nMeta says there is no reason for the CMA to intervene in the WhatsApp Business API.\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.reuters.com/world/uk-investigates-meta-over-alleged-curbs-rival-ai-assistants-whatsapp-2026-12-09/` }
+        ],
+        sources: [ { label: `Reuters · UK investigates Meta over alleged curbs on rival AI assistants on WhatsApp`, url: `https://www.reuters.com/world/uk-investigates-meta-over-alleged-curbs-rival-ai-assistants-whatsapp-2026-12-09/` }, { label: `GOV.UK · Suspected abuse of a dominant position by Meta in relation to its treatment of third-party AI assistants and agents on its WhatsApp platform in the UK`, url: `https://www.gov.uk/cma-cases/suspected-abuse-of-a-dominant-position-by-meta-in-relation-to-its-treatment-of-third-party-ai-assistants-and-agents-on-its-whatsapp-platform-in-the-uk` } ]
+      }
+    },
+    {
       id: "fallback-nscale-1210", cat: "justin", time: "13:23", date: "2026-12-10",
       ko: {
         title: `엔비디아 지원 네오클라우드, AI 캠퍼스 공사 멈췄다`,
