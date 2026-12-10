@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "fallback-unemployment-1211", cat: "justin", time: "03:26", date: "2026-12-11", origin_time: "2026-12-10 11:23",
+      ko: {
+        title: `미 17개 주 실업시스템, AI 공격 파도`,
+        summary: `AP 보도에 따르면 지난 6일간 최소 17개 주 실업보험 시스템이 AI 공격을 받았다. 최소 7개 주가 포털을 오프라인으로 전환했고, 수요일 저녁 기준 9개 주 사이트가 접속 불가 상태였다. 다만 AI 귀속은 익명 관계자 1명의 전언으로, 노동부와 주정부는 아직 공개 확인하지 않았다.`,
+        source: `AP`,
+        blocks: [
+          { label: `대표글`, text: `미 17개 주 실업시스템, AI 공격 파도\n\n지난 6일간 최소 17개 주 실업보험 시스템이 AI 공격을 받았다\n최소 7개 주가 포털을 오프라인으로 전환했다\n사망자 명의 청구와 계좌정보 변경 시도가 급증했다\n\n출처: AP\n\n주 정부 시스템이 노리는 이유가 있습니다\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `수요일 저녁 기준 9개 주 사이트가 접속 불가 상태였습니다\n캔자스, 메릴랜드, 미주리, 뉴저지, 펜실베이니아, 사우스캐롤라이나, 사우스다코타, 텍사스, 위스콘신입니다\n위스콘신은 청구자 정보 보호를 위해 포털을 일시 중단했고, 청구는 계속 처리 중입니다` },
+          { label: `상세 댓글 2`, text: `주목할 점은 AI 귀속이 아직 확정된 사실이 아니라는 겁니다\nAP 보도에 따르면 익명의 주정부 관계자 1명이 전한 내용이고, 노동부와 주정부는 AI 사용을 공개 확인하지 않았습니다\n다만 지난달 캐나다 정부와 영국 연금부, CIA 비분류 시스템 공격도 AI 도구가 연관된 것으로 보도됐습니다\n정부 시스템을 노리는 AI 공격이 잇따르고 있습니다\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.wvlt.tv/2026/12/10/ai-attacks-hit-least-17-states-unemployment-systems-source-says/` }
+        ],
+        sources: [ { label: `AP · AI attacks hit at least 17 states' unemployment systems, source says`, url: `https://www.wvlt.tv/2026/12/10/ai-attacks-hit-least-17-states-unemployment-systems-source-says/` } ]
+      },
+      en: {
+        title: `AI attacks hit unemployment systems in 17 US states`,
+        summary: `AI attacks hit unemployment insurance systems in at least 17 US states over six days, AP reports. At least seven states took their portals offline, and sites were down in nine states on Wednesday evening. The AI link rests on one anonymous official, and neither the Labor Department nor the states have publicly confirmed it.`,
+        source: `AP`,
+        blocks: [
+          { label: `Main post`, text: `AI attacks hit unemployment systems in 17 US states\n\nAI attacks hit unemployment insurance systems in at least 17 US states over six days\nAt least seven states took their portals offline\nClaims filed under dead people's names and changes to bank details spiked\n\nSource: AP\n\nGovernment systems are now in the crosshairs. Here's why\nFull breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `As of Wednesday evening, sites were down in nine states\nKansas, Maryland, Missouri, New Jersey, Pennsylvania, South Carolina, South Dakota, Texas and Wisconsin\nWisconsin took its portal offline to protect claimants' information, while claims kept being processed` },
+          { label: `Detail 2`, text: `One caution: the AI link is not confirmed fact yet\nAP reports it from one anonymous state official, and neither the Labor Department nor the states have publicly confirmed AI was used\nBut last month, attacks on Canada's government, Britain's pensions department and an unclassified CIA system were also linked to AI tools\nAI attacks on government systems are becoming a pattern\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.wvlt.tv/2026/12/10/ai-attacks-hit-least-17-states-unemployment-systems-source-says/` }
+        ],
+        sources: [ { label: `AP · AI attacks hit at least 17 states' unemployment systems, source says`, url: `https://www.wvlt.tv/2026/12/10/ai-attacks-hit-least-17-states-unemployment-systems-source-says/` } ]
+      }
+    },
+    {
       id: "breaking-deepseek-ipo-1210", cat: "breaking", time: "23:25", date: "2026-12-10",
       ko: {
         title: `딥시크, 2500억 달러 IPO 추진`,

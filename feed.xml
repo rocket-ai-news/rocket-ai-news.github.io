@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 14:25:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 18:26:00 GMT</lastBuildDate>
+    <item>
+      <title>미 17개 주 실업시스템, AI 공격 파도</title>
+      <link>https://rocket-ai-news.github.io/posts/fallback-unemployment-1211/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/fallback-unemployment-1211/</guid>
+      <pubDate>Thu, 10 Dec 2026 18:26:00 GMT</pubDate>
+      <category>속보</category>
+      <description>AP 보도에 따르면 지난 6일간 최소 17개 주 실업보험 시스템이 AI 공격을 받았다. 최소 7개 주가 포털을 오프라인으로 전환했고, 수요일 저녁 기준 9개 주 사이트가 접속 불가 상태였다. 다만 AI 귀속은 익명 관계자 1명의 전언으로, 노동부와 주정부는 아직 공개 확인하지 않았다.</description>
+      <content:encoded><![CDATA[<p>AP 보도에 따르면 지난 6일간 최소 17개 주 실업보험 시스템이 AI 공격을 받았다. 최소 7개 주가 포털을 오프라인으로 전환했고, 수요일 저녁 기준 9개 주 사이트가 접속 불가 상태였다. 다만 AI 귀속은 익명 관계자 1명의 전언으로, 노동부와 주정부는 아직 공개 확인하지 않았다.</p>
+<p><a href="https://www.wvlt.tv/2026/12/10/ai-attacks-hit-least-17-states-unemployment-systems-source-says/">AP · AI attacks hit at least 17 states' unemployment systems, source says</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>딥시크, 2500억 달러 IPO 추진</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-deepseek-ipo-1210/</link>
