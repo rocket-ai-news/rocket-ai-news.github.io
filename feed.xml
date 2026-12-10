@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 19:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:24:00 GMT</lastBuildDate>
+    <item>
+      <title>황젠슨, 칩 유출 막으려 해외 AI 공급 방식 전면 개편</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-huang-ownership-1211/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-huang-ownership-1211/</guid>
+      <pubDate>Thu, 10 Dec 2026 22:24:00 GMT</pubDate>
+      <category>속보</category>
+      <description>황젠슨 CEO가 하원 정보위원회 비공개 청문회에서 엔비디아 칩의 중국 유출을 인정하고 해외 AI 공급 방식을 전면 개편하겠다고 밝혔다. 해외 지역 클라우드 업체에는 완제품 AI 시스템을 공급하되 소유권은 엔비디아가 끝까지 유지한다. 최신 칩 베라 루빈부터 즉시 적용된다.</description>
+      <content:encoded><![CDATA[<p>황젠슨 CEO가 하원 정보위원회 비공개 청문회에서 엔비디아 칩의 중국 유출을 인정하고 해외 AI 공급 방식을 전면 개편하겠다고 밝혔다. 해외 지역 클라우드 업체에는 완제품 AI 시스템을 공급하되 소유권은 엔비디아가 끝까지 유지한다. 최신 칩 베라 루빈부터 즉시 적용된다.</p>
+<p><a href="https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing">The Verge · Jensen Huang says Nvidia will 'retain ownership' of AI cloud systems to combat chip smuggling</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>인스팅트, 구글 메시지 RCS로 확장</title>
       <link>https://rocket-ai-news.github.io/posts/digest-instinct-1211/</link>

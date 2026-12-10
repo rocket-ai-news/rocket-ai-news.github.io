@@ -1,5 +1,38 @@
     var POSTS = [
     {
+      id: "breaking-huang-ownership-1211", cat: "breaking", time: "07:24", date: "2026-12-11", origin_time: "2026-12-11 06:28",
+      ko: {
+        title: `황젠슨, 칩 유출 막으려 해외 AI 공급 방식 전면 개편`,
+        summary: `황젠슨 CEO가 하원 정보위원회 비공개 청문회에서 엔비디아 칩의 중국 유출을 인정하고 해외 AI 공급 방식을 전면 개편하겠다고 밝혔다. 해외 지역 클라우드 업체에는 완제품 AI 시스템을 공급하되 소유권은 엔비디아가 끝까지 유지한다. 최신 칩 베라 루빈부터 즉시 적용된다.`,
+        source: `The Verge·로이터`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 황젠슨, 칩 유출 막으려 해외 AI 공급 방식 전면 개편\n\n엔비디아가 해외 클라우드 업체에 파는 AI 시스템의 소유권을 앞으로는 넘기지 않기로 했습니다\n최신 칩 베라 루빈부터 즉시 적용되고, 실물 점검과 최종 사용자 공개도 의무화됩니다\n황젠슨 CEO는 준비 발언에서 엔비디아 칩의 중국 유출을 인정했습니다\n\n출처: The Verge·로이터\n\n메가스피드 기소와 10-Q 제출에 이은 세 번째 전개, 무엇이 달라졌는지 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `심층 체인 1 · 경위`, text: `무슨 일이 있었는지부터 정리합니다\n\n12월 10일 오후 2시, 황젠슨이 하원 정보위원회 비공개 청문회에 출석했습니다\n10일 만의 세 번째 의회 출석, 약 3시간 동안 비공개로 진행됐습니다\n청문회는 기록도 공개 발표도 없이 끝났고, 준비 발언이 유일한 공개 기록입니다` },
+          { label: `심층 체인 2 · 핵심 내용`, text: `새 공급 방식의 핵심은 소유권 유지입니다\n\n엔비디아는 해외 지역 클라우드 업체에 완제품 AI 시스템을 공급하되 소유권은 끝까지 유지합니다\n팔지 않으니 되팔 수도 없습니다\n최신 칩 베라 루빈은 이미 양산 중이며 이 방식이 아니면 지역 클라우드에 공급하지 않습니다\n정기 실물 점검, GPU 위치 확인 소프트웨어, 최종 사용자 공개와 상무부 라이선스 확인이 함께 적용됩니다` },
+          { label: `심층 체인 3 · 배경`, text: `왜 이렇게 됐는지, 배경입니다\n\n황젠슨은 11월 11일 사임했다가 11일 만에 복직했습니다\n메가스피드가 엔비디아 칩을 중국으로 빼돌렸다는 혐의로 연방 검찰에 기소됐습니다\n12월 9일 제출된 10-Q에는 내부통제 중대 결함과 황젠슨 연봉 1달러가 기록됐습니다\n의회에서는 칩 보안법 등 수출통제 강화 법안 3건이 추진 중입니다` },
+          { label: `심층 체인 4 · 왜 중요한지`, text: `왜 중요한지, 세 가지입니다\n\n첫째, 세계 최대 AI 칩 회사가 해외 판매 방식을 통째로 바꿨습니다\n둘째, 최신 칩 베라 루빈부터 적용돼 네오클라우드 업계 전체에 영향을 줍니다\n셋째, 의회가 기업 자율이 아니라 법으로 통제하려는 흐름과 맞물립니다\n하원 정보위 간사는 유출을 국가정보 차원의 참사라고 불렀습니다` },
+          { label: `심층 체인 5 · 전망`, text: `앞으로 볼 포인트입니다\n\n이 방식이 다른 해외 고객과 기존 블랙웰 물량까지 번질지가 관전 포인트입니다\n상무부·정보기관과의 협의 결과와 칩 보안법 표결 일정도 함께 봐야 합니다\n주가는 10-Q 제출 당일 장 초반 약 4% 빠졌습니다\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing` }
+        ],
+        sources: [ { label: `The Verge · Jensen Huang says Nvidia will 'retain ownership' of AI cloud systems to combat chip smuggling`, url: `https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing` } ]
+      },
+      en: {
+        title: `Huang overhauls Nvidia's overseas AI supply to stop chip diversion`,
+        summary: `CEO Jensen Huang told the House Intelligence Committee that Nvidia will retain ownership of the AI systems it sells to overseas cloud providers, starting immediately with its newest chip, Vera Rubin. In prepared remarks he admitted Nvidia chips have been diverted to China.`,
+        source: `The Verge · Reuters`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Huang overhauls Nvidia's overseas AI supply to stop chip diversion\n\nNvidia will keep ownership of the AI systems it sells to overseas cloud providers\nThe new rule starts immediately with its newest chip, Vera Rubin, with physical inspections and end-user disclosure\nCEO Jensen Huang admitted in prepared remarks that Nvidia chips have been diverted to China\n\nSource: The Verge, Reuters\n\nThe third twist after the Megaspeed indictment and the 10-Q filing, deep dive in the replies 👇` },
+          { label: `Deep dive 1 · What happened`, text: `How it unfolded\n\nHuang appeared before the House Intelligence Committee at 2 p.m. on December 10\nHis third appearance before Congress in about ten days, in a classified session lasting about three hours\nNo transcript or public readout was released, so his prepared remarks are the only public record` },
+          { label: `Deep dive 2 · Key points`, text: `The core of the new model is ownership\n\nNvidia will supply complete AI systems to regional cloud providers but keep ownership for their entire useful life\nIf providers do not own the systems, they cannot resell them\nVera Rubin, already in volume production, will reach regional clouds only under this rule\nPeriodic physical inspections, GPU location checks, end-user disclosure and Commerce licenses apply together` },
+          { label: `Deep dive 3 · Background`, text: `The background\n\nHuang resigned on November 11 and returned eleven days later\nFederal prosecutors charged Megaspeed with funneling Nvidia chips to China\nThe 10-Q filed on December 9 recorded material control weaknesses and a $1 salary for Huang\nCongress is now advancing three bills to tighten chip export controls` },
+          { label: `Deep dive 4 · Why it matters`, text: `Why it matters, in three points\n\nFirst, the world's largest AI chipmaker is changing how it sells abroad\nSecond, the rule starts with Vera Rubin and reaches the whole neocloud industry\nThird, it comes as Congress moves from trusting companies to legislating controls\nThe committee's top Democrat called the diversion a catastrophic counterintelligence failure` },
+          { label: `Deep dive 5 · Outlook`, text: `What to watch next\n\nWhether the model spreads to other overseas customers and existing Blackwell systems\nThe outcome of talks with the Commerce Department and the intelligence community, and the schedule for the chip security bills\nNvidia shares fell about 4% in early trading on the day the 10-Q was filed\n\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing` }
+        ],
+        sources: [ { label: `The Verge · Jensen Huang says Nvidia will 'retain ownership' of AI cloud systems to combat chip smuggling`, url: `https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing` } ]
+      }
+    },
+    {
       id: "digest-instinct-1211", cat: "justin", time: "04:03", date: "2026-12-11", origin_time: "2026-12-10 16:39",
       ko: {
         title: `인스팅트, 구글 메시지 RCS로 확장`,
