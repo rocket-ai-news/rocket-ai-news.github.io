@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 03:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 04:23:00 GMT</lastBuildDate>
+    <item>
+      <title>엔비디아 지원 네오클라우드, AI 캠퍼스 공사 멈췄다</title>
+      <link>https://rocket-ai-news.github.io/posts/fallback-nscale-1210/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/fallback-nscale-1210/</guid>
+      <pubDate>Thu, 10 Dec 2026 04:23:00 GMT</pubDate>
+      <category>속보</category>
+      <description>엔비디아 지원 네오클라우드 엔스케일이 웨스트버지니아 모나크 AI 캠퍼스 공사를 단계적으로 중단했다. 전체 자금조달이 끝나지 않은 탓이다. 앤트로픽과 450억 달러 임대 계약이 걸린 캠퍼스라 네오클라우드 자금조달 심사가 본격화되는 신호로 읽힌다.</description>
+      <content:encoded><![CDATA[<p>엔비디아 지원 네오클라우드 엔스케일이 웨스트버지니아 모나크 AI 캠퍼스 공사를 단계적으로 중단했다. 전체 자금조달이 끝나지 않은 탓이다. 앤트로픽과 450억 달러 임대 계약이 걸린 캠퍼스라 네오클라우드 자금조달 심사가 본격화되는 신호로 읽힌다.</p>
+<p><a href="https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/">Reuters · Nscale to temporarily pause work at West Virginia AI campus over financing delays</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>AI 에이전트용 검색 엑사, 5억 달러 유치에 가치 70억 달러</title>
       <link>https://rocket-ai-news.github.io/posts/digest-exa-1210/</link>

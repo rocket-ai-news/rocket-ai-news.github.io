@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "fallback-nscale-1210", cat: "justin", time: "13:23", date: "2026-12-10",
+      ko: {
+        title: `엔비디아 지원 네오클라우드, AI 캠퍼스 공사 멈췄다`,
+        summary: `엔비디아 지원 네오클라우드 엔스케일이 웨스트버지니아 모나크 AI 캠퍼스 공사를 단계적으로 중단했다. 전체 자금조달이 끝나지 않은 탓이다. 앤트로픽과 450억 달러 임대 계약이 걸린 캠퍼스라 네오클라우드 자금조달 심사가 본격화되는 신호로 읽힌다.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `대표글`, text: `엔비디아 지원 네오클라우드, AI 캠퍼스 공사 멈췄다\n\n엔스케일이 웨스트버지니아 모나크 캠퍼스 공사를 단계적으로 중단한다\n자금 조달이 아직 끝나지 않아서다\n투자자들이 빚으로 짓는 AI 인프라를 다시 보기 시작했다\n\n출처: Reuters\n\n왜 하필 이 캠퍼스인지, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `이 캠퍼스는 앤트로픽과 450억 달러 규모의 컴퓨팅 임대 계약이 걸린 곳이다\n8월에 맺은 계약으로 앤트로픽이 이 캠퍼스의 AI 연산력을 빌리기로 했다\n공사는 단번에 멈추는 게 아니라 단계적으로 줄인다\n자금 조달이 끝나면 재개한다는 게 회사 설명이다` },
+          { label: `상세 댓글 2`, text: `네오클라우드 자금줄이 갈리는 중이다\n코어위브는 전날 30억 달러 조달을 마감해 2027년까지 수주잔고 자금을 확보했다\n반면 엔스케일은 350억 달러 규모 미국 상장도 2027년으로 미루는 방안을 검토 중이라는 보도도 나왔다\nAI 인프라 붐이 돈줄 심사로 넘어가는 신호일 수 있다\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/` }
+        ],
+        sources: [ { label: `Reuters · Nscale to temporarily pause work at West Virginia AI campus over financing delays`, url: `https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/` } ]
+      },
+      en: {
+        title: `Nvidia-backed neocloud halts work on its AI campus`,
+        summary: `Nvidia-backed neocloud Nscale is ramping down construction at its Monarch AI campus in West Virginia, with full financing not yet secured. The campus carries a $45 billion Anthropic rental deal, making the pause a sign that neocloud financing is under real scrutiny.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `Main post`, text: `Nvidia-backed neocloud halts work on its AI campus\n\nNscale is ramping down construction at its Monarch campus in West Virginia\nFull financing for the project is not yet secured\nInvestors are taking a harder look at debt-fuelled AI infrastructure\n\nSource: Reuters\n\nWhy this campus matters, full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `Anthropic has $45 billion riding on this campus\nIn August it struck a deal to rent AI computing power from the West Virginia site\nWork pauses in stages, not all at once\nNscale says construction resumes once financing closes, expected in Q1 2027` },
+          { label: `Detail 2`, text: `The neocloud funding split is widening\nCoreWeave closed a $3 billion raise the day before, funding its backlog through 2027\nNscale is also weighing delaying its planned $35 billion US listing to 2027\nThe AI infrastructure boom is entering its financing test\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/` }
+        ],
+        sources: [ { label: `Reuters · Nscale to temporarily pause work at West Virginia AI campus over financing delays`, url: `https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/` } ]
+      }
+    },
+    {
       id: "digest-exa-1210", cat: "justin", time: "12:03", date: "2026-12-10", origin_time: "2026-12-10 04:11",
       ko: {
         title: `AI 에이전트용 검색 엑사, 5억 달러 유치에 가치 70억 달러`,
