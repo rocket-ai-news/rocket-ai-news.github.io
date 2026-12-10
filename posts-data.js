@@ -1,5 +1,33 @@
     var POSTS = [
     {
+      id: "digest-exa-1210", cat: "justin", time: "12:03", date: "2026-12-10", origin_time: "2026-12-10 04:11",
+      ko: {
+        title: `AI 에이전트용 검색 엑사, 5억 달러 유치에 가치 70억 달러`,
+        summary: `엑사가 AI 에이전트용 검색에 5억 달러를 유치해 기업가치 70억 달러를 인정받았다. 발카이는 AI 신약 개발로 기업가치 15억 달러, 클로드는 동료 아티팩트를 공유하는 Explore를 내놨고, 시티델과 램프 연구는 AI 토큰 지출 정체를 보여줬다.`,
+        source: `TechCrunch`,
+        blocks: [
+          { label: `대표글`, text: `AI 에이전트용 검색 엑사, 5억 달러 유치에 가치 70억 달러\n\n📌 방금 들어온 소식\n• 엑사, AI 에이전트용 검색에 5억 달러 유치\n• 발카이, AI 신약 개발 기업가치 15억 달러\n• 클로드 Explore 출시, 동료 아티팩트 공유\n• AI 토큰 지출 정체, 제본스 역설 흔들려\n\n출처: TechCrunch\n\n에이전트 시대의 검색 판도가 바뀌고 있어요\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `엑사는 AI 에이전트용 검색 스타트업이에요\n시리즈 D 5억 달러를 유치했고 기업가치는 70억 달러\n7개월 전 시리즈 C 기업가치 22억 달러의 3배가 넘었어요\n연 매출 1억 달러를 넘겼고 최근 3년 매년 10배씩 컸어요\n개발자 100만 명, 기업 8천 곳이 쓰고 있어요\n커서와 코그니션 같은 AI 기업도 고객이에요\n\n발카이는 AI 신약 개발 스타트업이에요\n시리즈 B로 기업가치 15억 달러를 인정받았어요\n누적 유치액은 2억 5천만 달러가 넘었어요\n세쿼이아와 a16z, 인덱스가 투자했고 인덱스가 주도했어요\n애브비와 바슈롬이 고객이에요` },
+          { label: `상세 댓글 2`, text: `클로드에 Explore 페이지가 생겼어요\n동료가 만든 아티팩트를 찾아 내 일에 맞게 쓸 수 있어요\n대시보드와 계산기, 업무 추적기 같은 걸 공유해요\n팀과 엔터프라이즈 요금제 전용이고 베타로 나왔어요\nEU와 영국에서는 아직 쓸 수 없어요\n\n제본스 역설에도 금이 가고 있어요\n7월 말부터 토큰 사용량은 89% 늘었는데 지출은 그대로예요\n토큰 단가가 47% 떨어졌기 때문이에요\n11월 오픈AI 지출은 6.2% 줄고 앤트로픽은 5.5% 늘었어요\n도입 1년 차 지출 증가율은 월 23.6%에서 18개월 차 6.8%로 떨어졌어요\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/\nhttps://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/\nhttps://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/` }
+        ],
+        sources: [ { label: `TechCrunch · AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months`, url: `https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/` }, { label: `TechCrunch · AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z`, url: `https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/` }, { label: `TechCrunch · Claude's new explore page will let you find artifacts created by your colleagues`, url: `https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/` }, { label: `TechCrunch · AI's Jevons paradox may be losing steam`, url: `https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/` } ]
+      },
+      en: {
+        title: `Exa raises $500M for AI agent search at $7B`,
+        summary: `Exa raised a $500M Series D at a $7B valuation for search built for AI agents. Valkai hit a $1.5B valuation in AI drug discovery, Claude launched Explore for sharing artifacts, and Citadel Securities and Ramp research shows AI token spending has stalled.`,
+        source: `TechCrunch`,
+        blocks: [
+          { label: `Main post`, text: `Exa, the search engine for AI agents, raises $500M at a $7B valuation\n\n📌 Just in\n• Exa raises $500M for AI agent search at $7B\n• Valkai hits $1.5B valuation in AI drug discovery\n• Claude launches Explore to share artifacts\n• AI token spending stalls as Jevons paradox wobbles\n\nSource: TechCrunch\n\nThe search race for the agent era is heating up\nFull breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `Exa builds search for AI agents\nIt raised a $500M Series D at a $7B valuation\nThat is over 3x its $2.2B Series C seven months ago\nARR passed $100M, growing 10x in each of the last three years\nOne million developers and 8,000 companies use it\nCustomers include Cursor and Cognition\n\nValkai builds AI for drug discovery\nIts Series B values it at $1.5B, with over $250M raised in total\nSequoia, a16z and Index backed it, with Index leading\nAbbVie and Bausch + Lomb are customers` },
+          { label: `Detail 2A`, text: `Claude got an Explore page\nIt lets teams find artifacts colleagues made and adapt them\nDashboards, calculators and task trackers can be shared\nIt is in beta on web and desktop for Team and Enterprise plans\nIt is not available in the EU or the UK yet` },
+          { label: `Detail 2B`, text: `The Jevons paradox is showing cracks\nToken use is up 89% since late July, but spending is flat\nThe average price per token fell 47% as competition cut prices\nIn November, OpenAI spend fell 6.2% while Anthropic rose 5.5%\nSpending growth slows from 23.6% a month in year one to 6.8% by month 18\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/\nhttps://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/\nhttps://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/` }
+        ],
+        sources: [ { label: `TechCrunch · AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months`, url: `https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/` }, { label: `TechCrunch · AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z`, url: `https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/` }, { label: `TechCrunch · Claude's new explore page will let you find artifacts created by your colleagues`, url: `https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/` }, { label: `TechCrunch · AI's Jevons paradox may be losing steam`, url: `https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/` } ]
+      }
+    },
+    {
       id: "deepdive-abc-1210", cat: "deep", time: "10:11", date: "2026-12-10", origin_time: "2026-12-08 08:21",
       ko: {
         title: `클로드, 수론 난제 8개 풀었다는 주장`,

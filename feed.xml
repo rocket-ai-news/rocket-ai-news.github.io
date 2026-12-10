@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 01:11:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 03:03:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 에이전트용 검색 엑사, 5억 달러 유치에 가치 70억 달러</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-exa-1210/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-exa-1210/</guid>
+      <pubDate>Thu, 10 Dec 2026 03:03:00 GMT</pubDate>
+      <category>속보</category>
+      <description>엑사가 AI 에이전트용 검색에 5억 달러를 유치해 기업가치 70억 달러를 인정받았다. 발카이는 AI 신약 개발로 기업가치 15억 달러, 클로드는 동료 아티팩트를 공유하는 Explore를 내놨고, 시티델과 램프 연구는 AI 토큰 지출 정체를 보여줬다.</description>
+      <content:encoded><![CDATA[<p>엑사가 AI 에이전트용 검색에 5억 달러를 유치해 기업가치 70억 달러를 인정받았다. 발카이는 AI 신약 개발로 기업가치 15억 달러, 클로드는 동료 아티팩트를 공유하는 Explore를 내놨고, 시티델과 램프 연구는 AI 토큰 지출 정체를 보여줬다.</p>
+<p><a href="https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/">TechCrunch · AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months</a> · <a href="https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/">TechCrunch · AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z</a> · <a href="https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/">TechCrunch · Claude's new explore page will let you find artifacts created by your colleagues</a> · <a href="https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/">TechCrunch · AI's Jevons paradox may be losing steam</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>클로드, 수론 난제 8개 풀었다는 주장</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-abc-1210/</link>
