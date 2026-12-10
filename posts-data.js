@@ -1,5 +1,34 @@
     var POSTS = [
     {
+      id: "digest-energy-1210", cat: "justin", time: "20:07", date: "2026-12-10",
+      ko: {
+        title: `챗GPT 질문 한 번에 물 0.002mL, 전기 0.33Wh`,
+        summary: `오픈AI가 챗GPT 질문 1회당 자원 사용량을 처음 공개했다. 중앙값은 전기 0.33Wh, 물 0.002mL. 챗GPT는 폭력 집착 대화에 경고와 24시간 정지를 도입했고, 미드저니 V9가 기본 모델이 됐으며, 월드 메카닉스가 로봇 AI 해석에 3천만 달러를 유치했다.`,
+        source: `OpenAI·The Verge·Midjourney·TechCrunch`,
+        blocks: [
+          { label: `대표글`, text: `챗GPT 질문 한 번에 물 0.002mL, 전기 0.33Wh\n\n📌 방금 들어온 소식\n• 오픈AI, 챗GPT 질문 1회 자원 사용량 첫 공개\n• 챗GPT, 폭력 집착 대화에 경고·종료·24시간 정지\n• 미드저니 V9 기본 모델로, 사고 모드·4K 업스케일\n• 월드 메카닉스, 로봇 AI 속 들여다보기에 3천만 달러\n\n출처: OpenAI·The Verge·Midjourney·TechCrunch\n\n숫자 뒤에 숨은 함정, 한 번에 정리했어요\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `오픈AI가 7월 실제 요청을 재서 내놓은 첫 수치예요.\n중앙값은 전기 0.33Wh, 물 0.002mL, TV 15초·깨 한 알 분량이에요.\n평균은 전기 2.9Wh, 물 0.97mL로 9배 가까이 뛰어요.\n긴 코딩·에이전트 작업 소수가 평균을 끌어올린 거예요.\n3~7월 평균 전기 27%, 물 49% 줄었지만 총량은 이용자 수에 달렸어요.\n훈련·API는 빠졌고 발전용 물까지 치면 중앙값 0.91mL예요.\n\n챗GPT는 폭력에 집착하는 대화에 이제 경고부터 해요.\n대화가 끝나고 계정은 24시간 멈출 수 있어요.\n문샷과 함께 만든 장치로, 테스트에서 위험 메시지가 43% 줄었어요.\n전문가 검토 계정의 약 60%는 더 일찍 개입을 받았을 거예요.\n폭력 자체를 말하는 건 대상이 아니고, 반복되는 집착이 기준이에요.` },
+          { label: `상세 댓글 2`, text: `미드저니 V9가 이제 기본 모델이에요.\n프롬프트가 4배 길어지고, 치는 동안 그림이 미리 보여요.\n어려운 작업용 사고 모드와 4K 업스케일러가 새로 들어왔어요.\n문단 길이 글자도 이미지 안에 제대로 쓸 수 있어요.\n벤치마크는 아직 없고 HD 1장 GPU 시간은 2분으로 늘었어요.\n\n월드 메카닉스는 로봇 AI의 속을 들여다보는 회사예요.\na16z 주도로 프리시드 3천만 달러를 유치했어요.\n방향 같은 개념이 60차원 초구로 저장된다는 걸 찾았어요.\n수술 로봇이 동맥을 잊지 않는지 내부 표상으로 확인할 수 있어요.\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://openai.com/index/how-much-water-and-electricity-does-ai-use\nhttps://www.midjourney.com/updates\nhttps://www.aionpulse.com/news/article/01M9E8E1ZDSQ177TS2EMTAZXTE/` }
+        ],
+        sources: [ { label: `OpenAI · How much water and electricity does AI use?`, url: `https://openai.com/index/how-much-water-and-electricity-does-ai-use` }, { label: `Midjourney · Updates`, url: `https://www.midjourney.com/updates` }, { label: `AION Pulse · OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm`, url: `https://www.aionpulse.com/news/article/01M9E8E1ZDSQ177TS2EMTAZXTE/` } ]
+      },
+      en: {
+        title: `One ChatGPT question costs 0.33Wh and 0.002mL of water`,
+        summary: `OpenAI published its first measured resource cost for a single ChatGPT query: a median of 0.33Wh of electricity and 0.002mL of water. ChatGPT added violence safeguards with 24-hour pauses, Midjourney V9 became the default model, and World Mechanics raised $30M to interpret robot AI.`,
+        source: `OpenAI, The Verge, Midjourney, TechCrunch`,
+        blocks: [
+          { label: `Main post`, text: `One ChatGPT question costs 0.33Wh and 0.002mL of water\n\n📌 Just in\n• OpenAI puts a number on one ChatGPT query\n• ChatGPT adds violence safeguards, 24h pauses\n• Midjourney V9 becomes default, adds 4K upscaling\n• World Mechanics raises $30M to open up robot AI\n\nSource: OpenAI, The Verge, Midjourney, TechCrunch\n\nThe numbers hide a catch, and we unpacked it\nFull breakdown in the replies 👇` },
+          { label: `Detail 1A`, text: `OpenAI measured real July requests and published its first numbers.\nThe median query uses 0.33Wh of electricity and 0.002mL of water.\nThat is about 15 seconds of TV and a sesame-seed drop of water.\nThe average is 2.9Wh and 0.97mL, nearly 9 times higher.\nA small share of long coding and agent jobs pulls the mean up.\nFrom March to July, average electricity fell 27% and water 49%.\nTraining and API traffic are excluded, and grid water adds 0.91mL at the median.` },
+          { label: `Detail 1B`, text: `ChatGPT now warns users who fixate on violence.\nChats can be ended, and accounts paused for 24 hours.\nBuilt with Moonshot, the safeguards cut risky messages by 43% in testing.\nAbout 60% of accounts later reviewed by experts would have been caught earlier.\nTalking about violence is not a trigger, repeated fixation is.` },
+          { label: `Detail 2A`, text: `Midjourney V9 is now the default model.\nPrompts can be four times longer, with live previews as you type.\nA Thinking mode and a 4K upscaler are new.\nIt can now render paragraph-length text inside images.\nNo benchmarks yet, and one HD image costs 2 GPU minutes, up from 1.3.` },
+          { label: `Detail 2B`, text: `World Mechanics opens up the AI inside robots.\nIt raised a $30M pre-seed led by a16z.\nThe team found direction stored as a 60-dimensional hypersphere.\nIt can check whether a surgical robot still tracks a hidden artery.\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://openai.com/index/how-much-water-and-electricity-does-ai-use\nhttps://www.midjourney.com/updates\nhttps://www.aionpulse.com/news/article/01M9E8E1ZDSQ177TS2EMTAZXTE/` }
+        ],
+        sources: [ { label: `OpenAI · How much water and electricity does AI use?`, url: `https://openai.com/index/how-much-water-and-electricity-does-ai-use` }, { label: `Midjourney · Updates`, url: `https://www.midjourney.com/updates` }, { label: `AION Pulse · OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm`, url: `https://www.aionpulse.com/news/article/01M9E8E1ZDSQ177TS2EMTAZXTE/` } ]
+      }
+    },
+    {
       id: "korea-muse-1210", cat: "korea", time: "16:00", date: "2026-12-10", origin_time: "2026-12-10 14:56",
       ko: {
         title: `메타 뮤즈, 오늘 한국에 상륙했다`,

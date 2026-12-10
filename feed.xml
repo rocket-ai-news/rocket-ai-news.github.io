@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:07:00 GMT</lastBuildDate>
+    <item>
+      <title>챗GPT 질문 한 번에 물 0.002mL, 전기 0.33Wh</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-energy-1210/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-energy-1210/</guid>
+      <pubDate>Thu, 10 Dec 2026 11:07:00 GMT</pubDate>
+      <category>속보</category>
+      <description>오픈AI가 챗GPT 질문 1회당 자원 사용량을 처음 공개했다. 중앙값은 전기 0.33Wh, 물 0.002mL. 챗GPT는 폭력 집착 대화에 경고와 24시간 정지를 도입했고, 미드저니 V9가 기본 모델이 됐으며, 월드 메카닉스가 로봇 AI 해석에 3천만 달러를 유치했다.</description>
+      <content:encoded><![CDATA[<p>오픈AI가 챗GPT 질문 1회당 자원 사용량을 처음 공개했다. 중앙값은 전기 0.33Wh, 물 0.002mL. 챗GPT는 폭력 집착 대화에 경고와 24시간 정지를 도입했고, 미드저니 V9가 기본 모델이 됐으며, 월드 메카닉스가 로봇 AI 해석에 3천만 달러를 유치했다.</p>
+<p><a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use">OpenAI · How much water and electricity does AI use?</a> · <a href="https://www.midjourney.com/updates">Midjourney · Updates</a> · <a href="https://www.aionpulse.com/news/article/01M9E8E1ZDSQ177TS2EMTAZXTE/">AION Pulse · OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>메타 뮤즈, 오늘 한국에 상륙했다</title>
       <link>https://rocket-ai-news.github.io/posts/korea-muse-1210/</link>
