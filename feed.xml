@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:10:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:11:00 GMT</lastBuildDate>
+    <item>
+      <title>클로드, 수론 난제 8개 풀었다는 주장</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-abc-1210/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-abc-1210/</guid>
+      <pubDate>Thu, 10 Dec 2026 01:11:00 GMT</pubDate>
+      <category>심층</category>
+      <description>앤트로픽 수학자 알포게가 클로드와 함께 abc 추측을 포함한 수론 난제 8개를 풀었다고 주장했다. 공개된 건 명제만 담은 Lean 파일 41개뿐이고 증명은 아직 없어, 수학계는 검증 전이라는 선을 긋고 있다.</description>
+      <content:encoded><![CDATA[<p>앤트로픽 수학자 알포게가 클로드와 함께 abc 추측을 포함한 수론 난제 8개를 풀었다고 주장했다. 공개된 건 명제만 담은 Lean 파일 41개뿐이고 증명은 아직 없어, 수학계는 검증 전이라는 선을 긋고 있다.</p>
+<p><a href="https://www.therundown.ai/articles/google-new-banana-brings-editing-to-the-forefront">The Rundown AI · Google's new Banana brings editing to the forefront</a> · <a href="https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/">Scientific American · Anthropic researcher claims to have toppled several of math's most famous problems</a> · <a href="https://alpo.ge/statements_only.tar.gz">Levent Alpöge · statements_only.tar.gz</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>클로드, 수학 난제 20개 풀었다는 주장</title>
       <link>https://rocket-ai-news.github.io/posts/daily-1210/</link>

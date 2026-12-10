@@ -1,5 +1,48 @@
     var POSTS = [
     {
+      id: "deepdive-abc-1210", cat: "deep", time: "10:11", date: "2026-12-10", origin_time: "2026-12-08 08:21",
+      ko: {
+        title: `클로드, 수론 난제 8개 풀었다는 주장`,
+        summary: `앤트로픽 수학자 알포게가 클로드와 함께 abc 추측을 포함한 수론 난제 8개를 풀었다고 주장했다. 공개된 건 명제만 담은 Lean 파일 41개뿐이고 증명은 아직 없어, 수학계는 검증 전이라는 선을 긋고 있다.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `대표글`, text: `리만 가설 푼 지 17일 만\n클로드가 이번엔 수론 난제 8개를 한 번에 풀었다고 합니다\n\n목록 맨 앞엔 1985년부터 풀리지 않은 abc 추측\n그런데 증명은 아직 한 줄도 공개되지 않았습니다\n\n주장과 사실, 어디까지 왔는지\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `심층 분석 1`, text: `무슨 일이 있었는지부터 정리하면\n\n12월 7일 오후 3시 21분(태평양 시간)\n앤트로픽 수학자 레벤트 알포게가 X에 글을 올렸습니다\n\n"GRH 며칠 뒤, 익명의 동료와\n클로드를 무겁게 써서 다음을 얻었다"\n\n리만 가설 증명을 발표한 11월 20일로부터\n17일 만의 일입니다` },
+          { label: `심층 분석 2`, text: `알포게가 올린 목록은 8개 항목입니다\n\n1. abc 추측\n2. 효과적 로스 정리\n3. 효과적 모르델 추측\n4. 보야타 추측\n5. 효과적 질버-핑크 추측\n6. 절대 슈투카 후보 정의\n7. 확장 리만 가설 새 증명\n8. 스콜렘 결정 가능성 등 따름 결과\n\n수론에서 가장 유명한 이름들이 한 줄에 섰습니다` },
+          { label: `심층 분석 3`, text: `숫자로 보면 규모가 더 잘 보입니다\n\n공개된 건 Lean 파일 41개, 7,424줄\n그 안의 증명은 전부 sorry, 즉 비어 있습니다\n\n이 주장이 맞다면 500대 난제 중 19개가 정리됩니다\nabc 추측은 그 목록에서 7위입니다\n\n효과적이라는 건 상수가 명시됐다는 뜻인데\n이 상수는 천문학적으로 커서 계산은 사실상 불가능합니다` },
+          { label: `심층 분석 4`, text: `abc 추측이 뭔지부터 짚으면\n\n1985년 오이스테를레와 마서가 낸 추측입니다\na + b = c에서 서로소인 a, b, c가\n작은 소수들로만 이뤄졌는데도\nc가 유난히 커지는 경우는 드물다는 내용입니다\n\n맞다면 페르마의 마지막 정리(큰 지수)까지\n한 번에 따라오는 열쇠입니다` },
+          { label: `심층 분석 5`, text: `abc에는 이미 한 번 소동이 있었습니다\n\n2012년 교토대 모치즈키 신이치가 증명을 주장했지만\n2018년 숄체와 스틱스의 반박 이후\n수학계 대부분이 받아들이지 않았습니다\n\n보야타 추측은 더 큰 틀입니다\nabc와 팔팅스 정리를 모두 품는 상위 명제로\n맞다면 수론의 지형 자체가 바뀝니다` },
+          { label: `심층 분석 6`, text: `알포게의 전적도 봐야 합니다\n\n10월 6일 리만 가설 증명 작업 시작\n11월 16일 완성, 11월 20일 발표\n\n증명은 린 코드 1,700만 줄\n11월 21일 Lean FRO와 Mathlib이 검증했습니다\n\n다만 사람 눈으로 읽는 증명서는 아직 없습니다\n7월엔 야코비안 추측 반례도 클로드와 찾았습니다` },
+          { label: `심층 분석 7`, text: `검증만 되면 수십 년 만의 최대 진전입니다\n\nMIT 앤드루 서덜랜드는\n"이 목록의 결과 여러 개가 올해 수학 결과 톱10에 든다"고 했습니다\n\n핵심은 하나의 정의입니다\n알포게는 "옳은 정의를 찾자 모든 게 준비됐다"고 했습니다\n\n그 정의 하나로 abc부터 보야타까지\n연쇄적으로 풀리는 구조라는 얘기입니다` },
+          { label: `심층 분석 8`, text: `다만 아직은 주장 단계입니다\n\n서덜랜드도 "증명이 나올 때까지\n미검증 주장으로 봐야 한다"고 선을 그었습니다\n\n공개된 41개 파일은 명제만 있고 증명은 없습니다\n핵심 정의도 비공개라 외부 검증이 불가능합니다\n\n알포게 본인도 숄체 팀이 먼저 도달했을 수 있다고 밝혔고\n오염을 피하려고 그쪽 연구를 안 읽었다고 했습니다` },
+          { label: `심층 분석 9`, text: `앞으로의 관전 포인트는 세 가지입니다\n\n첫째, 증명 공개 시점입니다\n알포게는 "곧 나온다"고 했고\n소문과 재현 가능성을 의식해 시간을 들였다고 했습니다\n\n둘째, 새 정의의 정체입니다\n칠레 가톨릭대 파스텐은 "정수 자체가 그림자일 새 대상"으로 추측했습니다\n\n셋째, 알포게 본인은 이번 증명이\n리만 증명보다 더 오래 남을 거라고 했습니다` },
+          { label: `심층 분석 10`, text: `정리하면, 클로드와 함께한 수학자의 주장은\n수론의 판도를 바꿀 수도 있고\n증명 없는 주장으로 끝날 수도 있습니다\n\n증명이 공개되는 순간이 분수령입니다\n그날이 오면 다시 깊게 파보겠습니다\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.therundown.ai/articles/google-new-banana-brings-editing-to-the-forefront\nhttps://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/\nhttps://alpo.ge/statements_only.tar.gz` }
+        ],
+        sources: [ { label: `The Rundown AI · Google's new Banana brings editing to the forefront`, url: `https://www.therundown.ai/articles/google-new-banana-brings-editing-to-the-forefront` }, { label: `Scientific American · Anthropic researcher claims to have toppled several of math's most famous problems`, url: `https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/` }, { label: `Levent Alpöge · statements_only.tar.gz`, url: `https://alpo.ge/statements_only.tar.gz` } ]
+      },
+      en: {
+        title: `Claude may have cracked 8 number theory problems, abc included`,
+        summary: `Anthropic mathematician Levent Alpöge says he and a colleague solved eight number theory problems with Claude, including the abc conjecture. Only theorem statements in 41 Lean files are public so far, with no proofs, so mathematicians call the claims unverified for now.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `Main post`, text: `17 days after the Riemann hypothesis\nClaude may have cracked 8 more number theory problems at once\n\nThe list opens with the abc conjecture\nunsolved since 1985\n\nBut not a single line of proof is public yet\n\nWhat is claimed, and what is actually verified\nDeep dive in the replies 👇` },
+          { label: `Deep dive 1`, text: `Here is what happened\n\nOn Dec 7 at 3:21 p.m. Pacific time\nAnthropic mathematician Levent Alpöge posted on X\n\n"A couple days after GRH\nan anonymous-for-now colleague and I obtained the following\nheavily heavily using Claude"\n\nIt came 17 days after he announced\nthe Riemann hypothesis proof on Nov 20` },
+          { label: `Deep dive 2`, text: `The list has 8 items\n\n1. abc conjecture\n2. effective Roth theorem\n3. effective Mordell conjecture\n4. Vojta's conjecture\n5. effective Zilber-Pink conjecture\n6. a candidate notion of absolute shtuki\n7. a new proof of ERH, Artin, Dedekind\n8. corollaries further afield, like Skolem decidability\n\nSome of the most famous names in number theory\nstanding in a single list` },
+          { label: `Deep dive 3`, text: `The numbers show the scale\n\nWhat is public: 41 Lean files, 7,424 lines\nEvery proof inside is "sorry", meaning missing\n\nIf the claims hold, 19 of the top 500 open problems fall\nThe abc conjecture sits at No. 7 on that list\n\n"Effective" means the constants are explicit\nbut astronomically large, so computing them is out of reach` },
+          { label: `Deep dive 4`, text: `What the abc conjecture actually says\n\nPosed in 1985 by Joseph Oesterlé and David Masser\nTake a + b = c with a, b, c sharing no factor\n\nIf a, b and c are built from small primes repeated many times\nc can only rarely be much larger than the product of those primes\n\nIf true, it would imply Fermat's Last Theorem for all large exponents` },
+          { label: `Deep dive 5`, text: `The abc conjecture has been claimed before\n\nIn 2012 Shinichi Mochizuki of Kyoto University claimed a proof\nAfter a 2018 rebuttal by Scholze and Stix\nmost of the field never accepted it\n\nVojta's conjecture is an even bigger frame\nIt would contain both abc and Faltings's theorem as special cases\nIf it holds, the map of number theory changes` },
+          { label: `Deep dive 6`, text: `Alpöge's track record matters here\n\nHe started on the Riemann hypothesis on Oct 6\nfinished Nov 16, announced it Nov 20\n\nThe proof was 17 million lines of Lean code\nVerified Nov 21 by Lean FRO and the Mathlib Initiative\n\nNo human-readable account exists yet\nIn July he also found a counterexample to the Jacobian conjecture with Claude` },
+          { label: `Deep dive 7`, text: `If verified, it would be the largest advance in number theory in decades\n\nMIT's Andrew Sutherland said several results on the list\nwould rank "among the top 10 mathematical results proved this year"\n\nThe key is a single definition\nAlpöge wrote that once "the right definition" was found\n"everything was ready"\n\nOne definition unlocking abc through Vojta in a chain\nis what makes this different from a single result` },
+          { label: `Deep dive 8`, text: `But this is still a claim, not a verified result\n\nSutherland drew the line clearly\n"Until we have proofs, these should all be regarded as unverified claims"\n\nThe 41 files state theorems only, no proofs\nThe key definition is unpublished, so outside checks are impossible\n\nAlpöge himself said Scholze's team may have been there first\nand that he avoided reading their unpublished work` },
+          { label: `Deep dive 9`, text: `Three things to watch next\n\nFirst, when the proofs appear\nAlpöge says they are coming "soon"\nafter taking time over rumor and reproduction risks\n\nSecond, what the new definition is\nHector Pasten guesses it is a new mathematical object\n"and the whole numbers as we know them are just a shadow of that"\n\nThird, Alpöge expects this proof\nto outlast his Riemann one` },
+          { label: `Deep dive 10`, text: `So the claim from a mathematician working with Claude\ncould redraw number theory\nor end as an unverified claim\n\nThe day the proofs go public is the turning point\nWe will dig in again when that day comes\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.therundown.ai/articles/google-new-banana-brings-editing-to-the-forefront\nhttps://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/\nhttps://alpo.ge/statements_only.tar.gz` }
+        ],
+        sources: [ { label: `The Rundown AI · Google's new Banana brings editing to the forefront`, url: `https://www.therundown.ai/articles/google-new-banana-brings-editing-to-the-forefront` }, { label: `Scientific American · Anthropic researcher claims to have toppled several of math's most famous problems`, url: `https://www.scientificamerican.com/article/anthropic-employee-claims-to-have-toppled-several-of-maths-most-famous-problems/` }, { label: `Levent Alpöge · statements_only.tar.gz`, url: `https://alpo.ge/statements_only.tar.gz` } ]
+      }
+    },
+    {
       id: "daily-1210", cat: "daily", time: "08:10", date: "2026-12-10", origin_time: "2026-12-09 20:00",
       ko: {
         title: `클로드, 수학 난제 20개 풀었다는 주장`,
