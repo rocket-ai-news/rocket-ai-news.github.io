@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "fallback-australia-cyber-1211", cat: "justin", time: "23:32", date: "2026-12-11",
+      ko: {
+        title: `호주, AI발 사이버공격 파도에 총리 직접 나섰다`,
+        summary: `호주 총리가 다음 주 G20에서 앤트로픽·구글·오픈AI CEO와 만난다. 호주에서는 6분마다 사이버공격이 시도되고, 최대 식료품점 울워스는 온라인이 나흘째 멈췄다. 울워스 주가는 한 주에 6.7% 빠졌다.`,
+        source: `CNA`,
+        blocks: [
+          { label: `대표글`, text: `호주, AI발 사이버공격 파도에 총리 직접 나섰다\n\n호주 총리가 다음 주 G20에서 앤트로픽·구글·오픈AI CEO와 만난다.\n호주에서는 6분마다 사이버공격이 시도되고 있다.\n최대 식료품점 울워스는 온라인이 나흘째 멈췄다.\n\n출처: CNA\n\nAI가 해킹의 속도를 바꾸고 있다, 피해 규모는 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `지난 일주일 호주를 덮친 해킹 파도는 유통·은행·의료·우정을 가리지 않았다.\n울워스·버닝스·의료기업·호주 우정이 해킹돼 수백만 명의 개인정보가 노출됐다.\n호주 최대 은행 NAB는 디도스 공격을 받았고, 정부 부처 침해 소식도 나왔다.\n울워스 온라인은 나흘째 중단, 주가는 한 주에 6.7% 빠져 시가총액 30억 호주달러 넘게 증발했다.\n재무장관은 공격 파도가 경제에 타격을 줄 수 있다고 경고했다.` },
+          { label: `상세 2`, text: `이번 회동은 아직 예고 단계다, 규제 결정이 아니다.\n다만 총리는 AI 발전이 전 세계 사이버공격 급증에 기여했다고 직접 말했다.\n호주 정부는 내년 AI 가드레일 입법을 추진한다.\n다음 주 플로리다 G20에서 글로벌 대응을 논의한다.\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.channelnewsasia.com/business/australia-pm-meet-ai-ceos-cyberattacks-threatens-economy-6708931` }
+        ],
+        sources: [ { label: `CNA · Australia PM to meet AI CEOs as cyberattack surge threatens economy`, url: `https://www.channelnewsasia.com/business/australia-pm-meet-ai-ceos-cyberattacks-threatens-economy-6708931` } ]
+      },
+      en: {
+        title: `Australia's PM takes on the AI cyberattack wave`,
+        summary: `Australia's prime minister will meet the CEOs of Anthropic, Google and OpenAI at next week's G20. Australia faces an attempted cyberattack every six minutes, and grocer Woolworths has been offline for four days. Woolworths shares fell 6.7% in a week.`,
+        source: `CNA`,
+        blocks: [
+          { label: `Main post`, text: `Australia's PM takes on the AI cyberattack wave\n\nAustralia's prime minister will meet the CEOs of Anthropic, Google and OpenAI at next week's G20.\nAustralia now faces an attempted cyberattack every six minutes.\nThe country's biggest grocer, Woolworths, has been offline for four days.\n\nSource: CNA\n\nAI is changing the speed of hacking. Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `The past week's hacking wave hit retail, banking, healthcare and postal services alike.\nWoolworths, Bunnings, healthcare firms and Australia Post were hacked, exposing personal data of millions.\nNational Australia Bank was hit by a DDoS attack, and a government department was breached.\nWoolworths' online platform has been down for four days, and its shares fell 6.7% in a week, wiping over A$3 billion off its value.\nThe treasurer warned the attacks could hurt the economy.` },
+          { label: `Detail 2`, text: `This meeting is only announced so far, not a regulatory decision.\nBut the prime minister said AI advances are contributing to the global surge in cyberattacks.\nAustralia plans to push AI guardrail legislation next year.\nThe G20 in Florida next week will discuss a global response.\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.channelnewsasia.com/business/australia-pm-meet-ai-ceos-cyberattacks-threatens-economy-6708931` }
+        ],
+        sources: [ { label: `CNA · Australia PM to meet AI CEOs as cyberattack surge threatens economy`, url: `https://www.channelnewsasia.com/business/australia-pm-meet-ai-ceos-cyberattacks-threatens-economy-6708931` } ]
+      }
+    },
+    {
       id: "digest-evening-1211", cat: "justin", time: "20:14", date: "2026-12-11",
       ko: {
         title: `앤트로픽용 8GW 데이터센터, 자금난에 멈췄다`,

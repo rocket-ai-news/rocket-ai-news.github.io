@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 11:14:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 14:32:00 GMT</lastBuildDate>
+    <item>
+      <title>호주, AI발 사이버공격 파도에 총리 직접 나섰다</title>
+      <link>https://rocket-ai-news.github.io/posts/fallback-australia-cyber-1211/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/fallback-australia-cyber-1211/</guid>
+      <pubDate>Fri, 11 Dec 2026 14:32:00 GMT</pubDate>
+      <category>속보</category>
+      <description>호주 총리가 다음 주 G20에서 앤트로픽·구글·오픈AI CEO와 만난다. 호주에서는 6분마다 사이버공격이 시도되고, 최대 식료품점 울워스는 온라인이 나흘째 멈췄다. 울워스 주가는 한 주에 6.7% 빠졌다.</description>
+      <content:encoded><![CDATA[<p>호주 총리가 다음 주 G20에서 앤트로픽·구글·오픈AI CEO와 만난다. 호주에서는 6분마다 사이버공격이 시도되고, 최대 식료품점 울워스는 온라인이 나흘째 멈췄다. 울워스 주가는 한 주에 6.7% 빠졌다.</p>
+<p><a href="https://www.channelnewsasia.com/business/australia-pm-meet-ai-ceos-cyberattacks-threatens-economy-6708931">CNA · Australia PM to meet AI CEOs as cyberattack surge threatens economy</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>앤트로픽용 8GW 데이터센터, 자금난에 멈췄다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-evening-1211/</link>
