@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 04:23:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:08:00 GMT</lastBuildDate>
+    <item>
+      <title>대우건설, 모듈러 데이터센터 사업 진출</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-modular-dc-1211/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-modular-dc-1211/</guid>
+      <pubDate>Fri, 11 Dec 2026 07:08:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>대우건설이 모듈러 데이터센터 사업에 진출했다. 전력·냉각 설비를 공장에서 미리 만들어 현장에서 조립하는 방식이다. 클라이온과 텐은 AIDC 풀스택 협력에 나섰고, 코난테크놀로지는 경남 창원에 제조AX기술센터를 열었다. 인트릭스는 AI 답변 브랜드 인용 진단 기술을 미국에 특허 출원했다.</description>
+      <content:encoded><![CDATA[<p>대우건설이 모듈러 데이터센터 사업에 진출했다. 전력·냉각 설비를 공장에서 미리 만들어 현장에서 조립하는 방식이다. 클라이온과 텐은 AIDC 풀스택 협력에 나섰고, 코난테크놀로지는 경남 창원에 제조AX기술센터를 열었다. 인트릭스는 AI 답변 브랜드 인용 진단 기술을 미국에 특허 출원했다.</p>
+<p><a href="https://www.aitimes.com/news/articleView.html?idxno=218357">AI타임스 · 대우건설, 모듈러 데이터센터 사업으로 보폭 확장</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218352">AI타임스 · 클라이온, AIDC 풀스택 사업서 GPU 운영관리 전문 텐과 맞손</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218353">AI타임스 · [게시판] 코난테크놀로지, 경남 창원에 '제조AX기술센터' 개소 등 단신</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218351">AI타임스 · 인트릭스, AI 답변 내 브랜드 인용 원인 진단 기술 미국 특허 출원</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>게티, 영국 항소심에서도 스태빌리티에 패소</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-getty-stability-1211/</link>

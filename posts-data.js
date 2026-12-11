@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "korea-modular-dc-1211", cat: "korea", time: "16:08", date: "2026-12-11", origin_time: "2026-12-11 15:17",
+      ko: {
+        title: `대우건설, 모듈러 데이터센터 사업 진출`,
+        summary: `대우건설이 모듈러 데이터센터 사업에 진출했다. 전력·냉각 설비를 공장에서 미리 만들어 현장에서 조립하는 방식이다. 클라이온과 텐은 AIDC 풀스택 협력에 나섰고, 코난테크놀로지는 경남 창원에 제조AX기술센터를 열었다. 인트릭스는 AI 답변 브랜드 인용 진단 기술을 미국에 특허 출원했다.`,
+        source: `AI타임스`,
+        blocks: [
+          { label: `대표글`, text: `대우건설이 데이터센터를 공장에서 찍어낸다\n\n📌 오늘의 국내 AI 소식\n• 대우건설, 모듈러 데이터센터 사업 진출\n• 클라이온-텐, AIDC 풀스택 협력 맞손\n• 코난테크놀로지, 경남 제조AX센터 개소\n• 인트릭스, AI 답변 인용 진단 기술 미국 특허\n\n출처: AI타임스\n\n국내 AI 인프라 경쟁이 건설 현장까지 번졌다, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `대우건설이 모듈러 데이터센터 사업에 나섰다.\n전력·냉각 설비를 공장에서 미리 만들어 현장에서 조립한다.\n이온과 손잡고 모듈 표준모델을 함께 개발한다.\n공장 제작과 현장 공사를 동시에 진행해 공기를 줄인다.\nAIDC는 발열이 커서 전력·냉각 구축 속도가 경쟁력이다.\n\n클라이온이 텐과 AIDC 풀스택 협력에 나섰다.\n텐의 GPU 운영관리 솔루션 AI펍을 국내에 공급한다.\nGPU 자원을 작업별로 나누고 유휴 자원을 자동 회수한다.\n클라이온의 AX 솔루션 3종과 묶어 운영 전 과정을 지원한다.` },
+          { label: `상세 댓글 2`, text: `코난테크놀로지가 경남 창원에 제조AX기술센터를 열었다.\n지역 제조기업의 AI 도입 컨설팅과 기술 실증을 맡는다.\n공정 데이터를 보고 적용 타당성과 효과를 검증한다.\n대학·연구기관·기업과 산학연 협력 체계도 만든다.\n\n인트릭스가 AI 답변 브랜드 인용 진단 기술을 미국에 특허 출원했다.\nAI가 특정 브랜드를 인용하지 않는 원인을 단계별로 분석한다.\n9월 국내 출원에 이어 9일 미국 특허상표청에 냈다.\n미국·일본 기업에도 같은 측정 서비스를 제공하고 있다.\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.aitimes.com/news/articleView.html?idxno=218357` }
+        ],
+        sources: [ { label: `AI타임스 · 대우건설, 모듈러 데이터센터 사업으로 보폭 확장`, url: `https://www.aitimes.com/news/articleView.html?idxno=218357` }, { label: `AI타임스 · 클라이온, AIDC 풀스택 사업서 GPU 운영관리 전문 텐과 맞손`, url: `https://www.aitimes.com/news/articleView.html?idxno=218352` }, { label: `AI타임스 · [게시판] 코난테크놀로지, 경남 창원에 '제조AX기술센터' 개소 등 단신`, url: `https://www.aitimes.com/news/articleView.html?idxno=218353` }, { label: `AI타임스 · 인트릭스, AI 답변 내 브랜드 인용 원인 진단 기술 미국 특허 출원`, url: `https://www.aitimes.com/news/articleView.html?idxno=218351` } ]
+      },
+      en: {
+        title: `Daewoo E&C enters modular data center business`,
+        summary: `Daewoo E&C is entering the modular data center business, building power and cooling equipment in a factory and assembling it on site. Clion and Ten are teaming up on a full-stack AIDC business, Conan Technology opened a manufacturing AX center in Changwon, and Intrix filed a US patent for technology that diagnoses why AI answers omit a brand.`,
+        source: `AI Times`,
+        blocks: [
+          { label: `Main post`, text: `Daewoo E&C is building data centers in a factory\n\n📌 Today's Korea AI news\n• Daewoo E&C enters modular data center business\n• Clion and Ten team up on full-stack AIDC\n• Conan Technology opens manufacturing AX center in Changwon\n• Intrix files US patent for AI answer citation diagnostics\n\nSource: AI Times\n\nKorea's AI infrastructure race has reached the construction site, more in the replies 👇` },
+          { label: `Detail 1`, text: `Daewoo E&C enters modular data centers\nDaewoo E&C is moving into the modular data center business.\nIt builds power and cooling equipment in a factory and assembles it on site.\nIt is working with Ion to develop standard module models together.\nBuilding in the factory while preparing the site cuts construction time.\nAIDC runs hot, so how fast power and cooling go up is the competitive edge.\n\nClion and Ten team up on full-stack AIDC\nClion is partnering with Ten on a full-stack AIDC business.\nIt will supply Ten's GPU operations solution AI Pub in Korea.\nAI Pub splits GPU resources by job and automatically reclaims idle capacity.\nCombined with Clion's three AX solutions, it covers the whole AI operations chain.` },
+          { label: `Detail 2`, text: `Conan Technology opens a manufacturing AX center in Changwon\nConan Technology opened a manufacturing AX technology center in Changwon, Gyeongsangnam-do.\nIt will advise local manufacturers on AI adoption and run technology trials.\nIt checks feasibility and impact using process data.\nIt is also building an industry-academia research network with local universities and institutes.\n\nIntrix files a US patent for AI answer citation diagnostics\nIntrix filed a US patent for technology that diagnoses why AI answers omit a brand.\nIt analyzes the answer generation process step by step to find what blocks a citation.\nThe filing follows a domestic patent application in September and was made with the USPTO on December 9.\nIt already offers the same measurement service to companies in the US and Japan.\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.aitimes.com/news/articleView.html?idxno=218357` }
+        ],
+        sources: [ { label: `AI Times · Daewoo E&C expands into modular data centers`, url: `https://www.aitimes.com/news/articleView.html?idxno=218357` }, { label: `AI Times · Clion and Ten partner on full-stack AIDC business`, url: `https://www.aitimes.com/news/articleView.html?idxno=218352` }, { label: `AI Times · Conan Technology opens manufacturing AX center in Changwon`, url: `https://www.aitimes.com/news/articleView.html?idxno=218353` }, { label: `AI Times · Intrix files US patent for AI answer citation diagnostics`, url: `https://www.aitimes.com/news/articleView.html?idxno=218351` } ]
+      }
+    },
+    {
       id: "fallback-getty-stability-1211", cat: "justin", time: "13:23", date: "2026-12-11", origin_time: "2026-12-10 19:30",
       ko: {
         title: `게티, 영국 항소심에서도 스태빌리티에 패소`,
