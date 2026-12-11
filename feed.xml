@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 22:36:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:20:00 GMT</lastBuildDate>
+    <item>
+      <title>타임 올해의 인물, 다리오 아모데이</title>
+      <link>https://rocket-ai-news.github.io/posts/daily-1212/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/daily-1212/</guid>
+      <pubDate>Fri, 11 Dec 2026 23:20:00 GMT</pubDate>
+      <category>요약</category>
+      <description>타임이 앤트로픽 CEO 다리오 아모데이를 2026년 올해의 인물로 뽑았다. 역대 8번째 단독 선정 기업인이고, 1조5,000억 달러 IPO는 역대 최대 규모다. 알리바바는 코드 한 장에 영상과 소리를 담는 Qwen-SVG를 공개했고, 미 하원은 오픈 AI 모델 다운로드에 신원 확인을 요구하는 TRACE 법안을 발의했다.</description>
+      <content:encoded><![CDATA[<p>타임이 앤트로픽 CEO 다리오 아모데이를 2026년 올해의 인물로 뽑았다. 역대 8번째 단독 선정 기업인이고, 1조5,000억 달러 IPO는 역대 최대 규모다. 알리바바는 코드 한 장에 영상과 소리를 담는 Qwen-SVG를 공개했고, 미 하원은 오픈 AI 모델 다운로드에 신원 확인을 요구하는 TRACE 법안을 발의했다.</p>
+<p><a href="https://www.therundown.ai/articles/anthropic-s-dario-amodei-is-time-s-person-of-the-year">The Rundown AI · Anthropic's Dario Amodei is TIME's Person of the Year</a> · <a href="https://www.alibabacloud.com/blog/qwen-svg-unified-vision-language-audio-generation-via-pure-code-representation_603875">Alibaba Cloud · Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation</a> · <a href="https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools">U.S. House · Gottheimer, Moolenaar Introduce Bipartisan Legislation to Stop Cybercriminals from Using Open Source AI Hacking Tools</a> · <a href="https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/">The Robot Report · Black Forest Labs acquires mimic robotics</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>오픈AI, GPT-6.3 아스트라 출시</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-gpt63-astra-1212/</link>
