@@ -1,5 +1,49 @@
     var POSTS = [
     {
+      id: "deepdive-openai-water-1211", cat: "deep", time: "10:04", date: "2026-12-11",
+      ko: {
+        title: `오픈AI, 챗GPT 질문 1개의 물·전기 사용량을 숫자로 공개`,
+        summary: `오픈AI가 챗GPT와 코덱스 질문 1개의 물·전기 사용량을 실측해 공개했다. 중앙값은 전기 0.33Wh, 현장 물 0.002mL이지만 평균은 9배에 달하고, 학습과 총량이 빠졌다는 비판도 나온다.`,
+        source: `OpenAI`,
+        blocks: [
+          { label: `대표글`, text: `챗GPT 질문 한 번에 물이 얼마나 들까.\n\n오픈AI가 드디어 숫자로 답했다.\n\n중앙값 기준 전기 0.33Wh, 현장 물 0.002mL.\n\n물병 한 병은 질문 25만 개 분량이다.\n\n그런데 평균은 중앙값의 9배다.\n\n작은 숫자 뒤에 숨은 진짜 이야기가 있다.\n\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `심층 분석 1`, text: `오픈AI가 12월 9일 기술 보고서 18쪽을 공개했다.\n\n챗GPT 출시 4년 만에 나온 첫 실측이다.\n\n그동안 추정치는 천차만별이었다.\n\n워싱턴포스트는 100단어 이메일 한 통에 물병 한 병, 519mL이라고 했다.\n\n구글은 자사 제미나이 기준 "다섯 방울"이라고 했다.\n\n오픈AI는 2026년 7월 한 달, 챗GPT와 코덱스의 실제 요청을 직접 측정해 답했다.` },
+          { label: `심층 분석 2`, text: `중앙값, 곧 평범한 질문 한 번의 수치부터 보자.\n\n전기는 0.33Wh, TV 15초 분량이다.\n\n데이터센터 현장 물은 0.002mL, 깨알 한 알 크기다.\n\n발전에 쓰인 물을 더하면 0.91mL, 찻숟가락 5분의 1이다.\n\n탄소는 0.15g, 자동차 60cm 주행분이다.` },
+          { label: `심층 분석 3`, text: `그런데 평균은 이야기가 다르다.\n\n평균 전기는 2.9Wh, 중앙값의 9배다.\n\n평균 현장 물은 0.97mL, 중앙값의 485배다.\n\n상위 10% 기준은 2.7Wh로 평균보다 낮다.\n\n소수의 무거운 작업이 평균을 끌어올린 탓이다.\n\n긴 코딩, 에이전트 작업이 대표적이다.` },
+          { label: `심층 분석 4`, text: `숫자를 일상으로 옮기면 감이 온다.\n\n물병 500mL은 중앙값 질문 25만 개 분량이다.\n\n샤워 한 번은 3천만 개, 미국 가정 하루 물 사용량은 1억 5,500만 개다.\n\n전자레인지 1분은 51개, 커피 한 포트 끓이기는 364개다.\n\n질문 10억 개를 합쳐도 미국 가정 TV 하루 전기의 3%가 안 된다.` },
+          { label: `심층 분석 5`, text: `이 숫자가 어떻게 나왔는지도 중요하다.\n\n7월 요청 중 0.1%를 무작위로 뽑아 서버까지 추적했다.\n\n구글 클라우드, 애저, 코어위브 3곳의 기록을 썼다.\n\n추론 용량의 4분의 1을 조금 넘는 범위다.\n\nGPU뿐 아니라 CPU, 메모리, 냉각, 유휴 장비까지 나눠 담았다.` },
+          { label: `심층 분석 6`, text: `효율은 빠르게 좋아지고 있다.\n\n3월에서 7월 사이 질문 1개당 평균 전기는 27% 줄었다.\n\n평균 현장 물은 49% 줄었다.\n\n평균 질문이 더 많은 토큰을 쓰는데도 줄었다.\n\n대부분 소프트웨어 개선 덕분이다.\n\n아래 차트는 현장 물 사용량의 월별 추이다.\n\n3월 1.91mL에서 7월 0.97mL로 떨어졌다.` },
+          { label: `심층 분석 7`, text: `왜 그동안 숫자가 엇갈렸을까.\n\n측정 범위가 달랐기 때문이다.\n\n어떤 연구는 현장 물만, 어떤 연구는 발전용 물까지 셌다.\n\n구글 제미나이는 중앙값 전기 0.24Wh, 현장 물 0.26mL로 비슷했다.\n\n미스트랄은 생애주기까지 넣어 400토큰 답변에 물 45mL, 탄소 1.14g으로 잡았다.\n\n같은 질문도 재는 자가 다르면 답이 달라진다.` },
+          { label: `심층 분석 8`, text: `이 보고서가 중요한 이유는 따로 있다.\n\n직접 물과 간접 물을 함께 공개한 업계 첫 사례다.\n\n연구자들은 "AI 개발사 중 가장 포괄적인 공개"라고 평가했다.\n\n사샤 루치오니는 "투명성의 새 기준을 세웠다"고 했다.\n\n숫자 논쟁이 추정 싸움에서 실측 검증으로 넘어가는 계기다.` },
+          { label: `심층 분석 9`, text: `다만 빠진 게 적지 않다.\n\n학습 비용은 제외됐다.\n\n최근 플래그십 모델 학습을 나누면 질문당 약 2.43Wh가 더 붙는다.\n\nAPI, 데이터센터 건설, 칩 제조도 빠졌다.\n\n총 사용량 자체도 공개하지 않았다.\n\n케탄 조시는 "질문당 수치는 전체 그림에서 눈을 돌리게 한다"고 비판했다.\n\n환경단체 클라이언트어스는 이달 초 유엔에 민원을 내기도 했다.` },
+          { label: `심층 분석 10`, text: `앞으로 볼 건 두 가지다.\n\n첫째, 총량 공개 여부다.\n\n알렉스 더프리스-가오는 "여전히 전체 발자국 규모는 모른다"고 했다.\n\n둘째, 지역 약속의 이행이다.\n\n오픈AI는 앞으로 직접 운영하는 모든 데이터센터에 맞춤 물 계획을 세우고 실제 사용량을 공개하겠다고 했다.\n\n텍사스 밀럼 카운티는 5년 안에 사용한 물보다 더 되돌리는 게 목표다.\n\n효율이 좋아져도 사용량이 늘면 총량은 는다는 제본스 역설도 남았다.\n\n작은 숫자 하나가 끝이 아니라 시작이다.\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://openai.com/index/how-much-water-and-electricity-does-ai-use\nhttps://cdn.openai.com/pdf/inference-energy-and-water-use.pdf` }
+        ],
+        sources: [ { label: `OpenAI · How much water and electricity does AI use?`, url: `https://openai.com/index/how-much-water-and-electricity-does-ai-use` }, { label: `OpenAI · Inference Water and Energy Use`, url: `https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf` } ]
+      },
+      en: {
+        title: `OpenAI puts a number on one ChatGPT question's water and power use`,
+        summary: `OpenAI measured and published the water and electricity used by one ChatGPT or Codex query. The median is 0.33Wh of power and 0.002mL of onsite water, but the average is 9 times higher, and critics note that training and total usage are missing.`,
+        source: `OpenAI`,
+        blocks: [
+          { label: `Main post`, text: `How much water does one ChatGPT question use?\n\nOpenAI finally answered with real numbers.\n\nMedian query: 0.33Wh of electricity, 0.002mL of water onsite.\n\nOne water bottle equals 250,000 median queries.\n\nBut the average is 9 times the median.\n\nThe real story hides behind the small numbers.\n\nDeep dive in the replies 👇` },
+          { label: `Deep dive 1`, text: `OpenAI published an 18-page technical report on December 9.\n\nIt is the first measurement based on real requests, four years after ChatGPT launched.\n\nUntil now, estimates were all over the place.\n\nThe Washington Post put a 100-word email at 519mL, about a bottle of water.\n\nGoogle said a typical Gemini prompt takes "five drops."\n\nOpenAI measured actual ChatGPT and Codex requests from July 2026 to settle it.` },
+          { label: `Deep dive 2`, text: `Start with the median, the typical query.\n\nElectricity: 0.33Wh, about 15 seconds of TV.\n\nOnsite water at the data center: 0.002mL, about a sesame seed.\n\nWater to generate that electricity: 0.91mL, a fifth of a teaspoon.\n\nEmissions: 0.15g of CO2e, a car driving 60cm.` },
+          { label: `Deep dive 3`, text: `The average tells a different story.\n\nAverage electricity is 2.9Wh, nine times the median.\n\nAverage onsite water is 0.97mL, 485 times the median.\n\nThe 90th percentile is 2.7Wh, lower than the average.\n\nA small share of heavy jobs pulls the average up.\n\nLong coding and agent tasks are the main drivers.` },
+          { label: `Deep dive 4`, text: `Put the numbers in everyday terms.\n\nA 500mL bottle equals 250,000 median queries.\n\nOne shower equals 30 million, a US home's daily water use 155 million.\n\nOne minute of microwave equals 51 median queries.\n\nBrewing a pot of coffee equals 364.\n\nOne billion queries use less than 3% of the electricity US home TVs use in a day.` },
+          { label: `Deep dive 5`, text: `How the numbers were made matters too.\n\nOpenAI sampled 0.1% of July requests and traced each to its servers.\n\nRecords came from Google Cloud, Azure, and CoreWeave.\n\nThat covers just over a quarter of its inference capacity.\n\nThe count includes GPUs, CPUs, memory, cooling, and idle equipment.` },
+          { label: `Deep dive 6`, text: `Efficiency is improving fast.\n\nAverage electricity per query fell 27% from March to July.\n\nAverage onsite water fell 49%.\n\nThat happened even as the average query used more tokens.\n\nMost of the gain came from software improvements.\n\nThe chart below shows monthly onsite water per query.\n\nIt fell from 1.91mL in March to 0.97mL in July.` },
+          { label: `Deep dive 7`, text: `Why did estimates disagree for so long?\n\nThey measured different things.\n\nSome counted only onsite water, others added power-generation water.\n\nGoogle's Gemini came out similar: 0.24Wh and 0.26mL per median text prompt.\n\nMistral counted the full lifecycle: 45mL of water and 1.14g of CO2e for a 400-token reply.\n\nSame question, different rulers, different answers.` },
+          { label: `Deep dive 8`, text: `Why this report matters goes beyond the numbers.\n\nIt is the industry's first disclosure of direct and indirect water together.\n\nResearchers called it the most comprehensive disclosure by any AI developer.\n\nSasha Luccioni said OpenAI "set a new bar" for transparency.\n\nThe debate moves from dueling estimates to verifiable measurement.` },
+          { label: `Deep dive 9`, text: `Still, a lot is missing.\n\nTraining is excluded.\n\nFor one recent flagship model, pretraining adds about 2.43Wh per query when spread across queries.\n\nAPI traffic, data center construction, and chip manufacturing are out too.\n\nTotal energy and water use was not disclosed at all.\n\nKetan Joshi said per-query figures are "designed to distract from the overall picture."\n\nClientEarth filed a complaint with the UN earlier this month.` },
+          { label: `Deep dive 10`, text: `Two things to watch next.\n\nFirst, whether OpenAI discloses totals.\n\nAlex de Vries-Gao said "we still don't know how big OpenAI's environmental footprint actually is."\n\nSecond, whether local promises hold.\n\nOpenAI pledged a custom water plan for every data center it owns and operates, with public reporting.\n\nIn Milam County, Texas, the goal is to become water positive within five years.` },
+          { label: `Deep dive 11`, text: `Efficiency gains can still lose to growing demand. That is the Jevons paradox.\n\nOne small number is a beginning, not an ending.\n\nFollow for daily AI news 🚀\n\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://openai.com/index/how-much-water-and-electricity-does-ai-use\nhttps://cdn.openai.com/pdf/inference-energy-and-water-use.pdf` }
+        ],
+        sources: [ { label: `OpenAI · How much water and electricity does AI use?`, url: `https://openai.com/index/how-much-water-and-electricity-does-ai-use` }, { label: `OpenAI · Inference Water and Energy Use`, url: `https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf` } ]
+      }
+    },
+    {
       id: "daily-1211", cat: "daily", time: "08:07", date: "2026-12-11", origin_time: "2026-12-10 20:00",
       ko: {
         title: `오픈AI, 챗GPT 질문 1개의 물 사용량을 숫자로 공개`,
