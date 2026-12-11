@@ -1,5 +1,34 @@
     var POSTS = [
     {
+      id: "digest-evening-1211", cat: "justin", time: "20:14", date: "2026-12-11",
+      ko: {
+        title: `앤트로픽용 8GW 데이터센터, 자금난에 멈췄다`,
+        summary: `엔스케일이 앤트로픽용 8GW 모나크 캠퍼스 공사를 자금 조달 지연으로 멈췄다. 구글 14년차 엔지니어는 AI 무기 약속 파기를 이유로 공개 사직했고, 애플 홈뷰에는 챗GPT·제미나이·클로드 음성 앱이 들어왔다. 컨덕트는 1억 달러를 유치하며 기업가치 13.5억 달러가 됐다.`,
+        source: `TechCrunch 외`,
+        blocks: [
+          { label: `대표글`, text: `앤트로픽용 8GW 데이터센터, 자금난에 멈췄다\n\n📌 방금 들어온 소식\n• 앤트로픽용 8GW 데이터센터, 자금난에 공사 중단\n• 구글 14년차 엔지니어, AI 무기 약속 파기에 공개 사직\n• 애플 홈뷰에 챗GPT·제미나이·클로드 음성 앱 등장\n• 컨덕트, 1억 달러 유치에 기업가치 13.5억 달러\n\n출처: TechCrunch 외\n\n자금이 아니라 수요가 AI 확장의 병목이 된 하루, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `엔스케일이 웨스트버지니아 모나크 캠퍼스 공사를 단계적으로 줄이기 시작했다\n8GW 규모, 앤트로픽이 최대 450억 달러어치 엔비디아 칩을 쓰기로 한 곳이다\n자금 조달이 아직 안 끝나 시장 상황이 더디다고 회사 측은 밝혔다\n2027년 1분기 조달 완료를 기대하지만, 앤트로픽은 기한을 못 지키면 계약을 해지할 수 있다\n\n구글 엔지니어 제프 클링너가 14년 만에 공개 사직했다\n자율무기용 AI를 만들지 않겠다는 약속을 구글이 깼다는 이유다\n2025년 AI 원칙에서 무기 금지 조항이 빠졌고, 올해 펜타곤 AI 공급 계약도 맺었다\n스스로 개선하는 AI를 향한 속도전이 통제 불능이라고 경고했다` },
+          { label: `상세 2`, text: `애플 홈뷰 27.3 업데이트로 챗GPT·제미나이·클로드 음성 앱이 들어왔다\n아이폰 iOS 27.3과 연결하면 카플레이 대화 앱이 홈 화면에 자동 추가된다\n음성만 되고 깨우는 말은 없어 직접 눌러야 한다\n사운드스케이프 앱 추가와 스마트록 시리 제어 수정도 함께 왔다\n\n컨덕트가 1억 달러를 유치하며 기업가치 13.5억 달러가 됐다\n6개월 전 시리즈 A 때 3억 달러의 4.5배다\n팔란티어 출신 3명이 만든 회사로, 코드 짜기 전 무엇을 바꿀지 찾는 AI다\n리오틴토·DHL·다임러트럭이 고객이다\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/\nhttps://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\nhttps://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/` }
+        ],
+        sources: [ { label: `TechCrunch · Nscale's Anthropic data center on hold as Nvidia's austerity bites`, url: `https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/` }, { label: `TechCrunch · Google engineer resigns over 'reckless pace of AI development'`, url: `https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/` }, { label: `9to5Mac · HomeView adds ChatGPT, Claude, Gemini apps with new update`, url: `https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/` }, { label: `TechCrunch · Palantir alums hit $1.35B valuation betting on what AI coding tools miss`, url: `https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/` } ]
+      },
+      en: {
+        title: `Anthropic's 8GW data center just hit pause on funding`,
+        summary: `Nscale has paused work on the 8GW Monarch campus it was building for Anthropic, citing delayed financing. A Google engineer of 14 years publicly resigned over the company's broken AI weapons pledge, Apple HomeView gained ChatGPT, Gemini and Claude voice apps, and Conduct raised $100M at a $1.35B valuation.`,
+        source: `TechCrunch and others`,
+        blocks: [
+          { label: `Main post`, text: `Anthropic's 8GW data center just hit pause on funding\n\n📌 Just in\n• Anthropic's 8GW data center halts work over financing\n• Google engineer of 14 years quits over weapons pledge\n• Apple HomeView gets ChatGPT, Gemini, Claude voice apps\n• Conduct raises $100M at a $1.35B valuation\n\nSource: TechCrunch and others\n\nFunding, not demand, is now the AI build-out bottleneck. Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `Nscale has begun a managed ramp-down at its Monarch Compute Campus in West Virginia\nThe 8GW site was set to host Nvidia chips for Anthropic, worth up to $45B\nFull financing is not yet secured, and market conditions are slowing it down\nNscale hopes to close funding in Q1 2027, but Anthropic can end the deal if deadlines slip` },
+          { label: `Detail 2`, text: `Google engineer Jeff Klingner publicly resigned after 14 years\nHe says Google broke its promise not to build AI for autonomous weapons\nThe 2025 AI principles dropped the weapons ban, and Google signed a Pentagon AI deal this year\nHe warns the race toward self-improving AI is moving faster than we can handle` },
+          { label: `Detail 3`, text: `Apple's HomeView 27.3 update brings ChatGPT, Gemini and Claude voice apps to the smart display\nPair an iPhone on iOS 27.3 and supported CarPlay conversational apps appear automatically\nVoice only, with no wake word, so you tap to talk\nA Soundscapes app and a Siri fix for smart locks come with it` },
+          { label: `Detail 4`, text: `Conduct raised $100M at a $1.35B valuation, 4.5x its $300M Series A six months ago\nFounded by three ex-Palantir executives, it finds what to change in enterprise software before coding starts\nCustomers include Rio Tinto, DHL and Daimler Truck\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/\nhttps://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\nhttps://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/` }
+        ],
+        sources: [ { label: `TechCrunch · Nscale's Anthropic data center on hold as Nvidia's austerity bites`, url: `https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/` }, { label: `TechCrunch · Google engineer resigns over 'reckless pace of AI development'`, url: `https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/` }, { label: `9to5Mac · HomeView adds ChatGPT, Claude, Gemini apps with new update`, url: `https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/` }, { label: `TechCrunch · Palantir alums hit $1.35B valuation betting on what AI coding tools miss`, url: `https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/` } ]
+      }
+    },
+    {
       id: "korea-modular-dc-1211", cat: "korea", time: "16:08", date: "2026-12-11", origin_time: "2026-12-11 15:17",
       ko: {
         title: `대우건설, 모듈러 데이터센터 사업 진출`,
