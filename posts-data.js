@@ -1,5 +1,46 @@
     var POSTS = [
     {
+      id: "breaking-gpt63-astra-1212", cat: "breaking", time: "07:36", date: "2026-12-12", origin_time: "2026-12-12 04:59",
+      ko: {
+        title: `오픈AI, GPT-6.3 아스트라 출시`,
+        summary: `오픈AI가 새 플래그십 모델 GPT-6.3 아스트라를 공개했다. 음성과 영상을 자막이나 정지화면 없이 직접 이해하고, 코덱스에서는 하루 넘게 혼자 일하는 지속 모드가 새로 생겼다. 에이전트 코딩 평가 터미널벤치 4.1에서 67.3%로 클로드 페이블 5.2와 제미나이 4 네온을 앞섰고, 작업당 비용은 페이블의 10분의 1 수준이다.`,
+        source: `OpenAI`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 오픈AI, GPT-6.3 아스트라 출시\n\n오픈AI가 새 플래그십 모델 GPT-6.3 아스트라를 공개했다\n음성과 영상을 자막이나 정지화면 없이 직접 이해하는 게 가장 큰 변화다\n코덱스에서는 하루 넘게 혼자 일하는 지속 모드도 새로 생겼다\n\n출처: OpenAI\n\nGPT-6.2 출시 한 달도 안 돼 나온 후속작, 무엇이 달라졌을까, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `심층 체인 1 · 경위`, text: `오픈AI가 현지시간 12월 11일 새 플래그십 모델 GPT-6.3 아스트라를 공개했다\n9월 GPT-6, 11월 GPT-6.2에 이은 세 번째 아스트라 모델이다\nGPT-6.2가 나온 지 한 달도 안 돼 나온 후속작이다\n오늘부터 챗GPT와 코덱스에서 순차 적용되고, API로는 gpt-6.3-astra로 쓸 수 있다\n플러스·프로·비즈니스 사용량은 6.2 대비 3배로 늘고, API 가격은 그대로 유지된다` },
+          { label: `심층 체인 2 · 핵심 수치`, text: `숫자부터 보자\n\n에이전트 코딩 평가 터미널벤치 4.1에서 67.3%로 클로드 페이블 5.2(65.8%)와 제미나이 4 네온(61.2%)을 앞섰다\n작업당 비용은 4.40달러로 페이블의 49.98달러와 비교하면 10분의 1 수준이다\n한 시간짜리 영상 이해 평가 LV벤치는 90.6%에 답변당 0.26달러, 6.2는 89.5%에 5.11달러였다\n코드 이관 평가는 89.6%로 9개 공개 벤치마크 중 7개에서 1위다` },
+          { label: `심층 체인 3 · 배경과 맥락`, text: `오픈AI가 경쟁 모델과의 비교 표를 전면에 내건 게 눈에 띈다\n터미널벤치와 코드 이관, 법률·금융 평가까지 9개 중 7개에서 1위라고 밝혔다\n로이터는 앤트로픽에 뒤처지지 않으려는 행보로 이번 출시를 전했다\n앤트로픽이 11월 기업공개와 클로드 신모델로 속도를 내는 가운데 나온 맞불이다` },
+          { label: `심층 체인 4 · 왜 중요한지`, text: `가장 큰 변화는 보고 듣는 방식이다\n\n지금까지는 음성을 자막으로 바꾸고 영상에서 정지화면을 뽑아 분석했다\n6.3은 소리를 토큰으로 직접 처리해 말투 변화와 배경 소리까지 읽는다\n영상에서는 정지화면으로는 안 보이는 미세한 움직임과 소리·동작의 연결을 파악한다\n회의 녹취나 강의 영상, 스포츠 분석처럼 영상·음성 자료를 다루는 일이 달라진다` },
+          { label: `심층 체인 5 · 안전 등급`, text: `안전 등급도 짚어야 한다\n\n오픈AI는 사이버보안 위험도를 최고 단계인 Critical, 생물·화학·자기개선은 High로 유지했다\n6.2와 같은 등급이다\n로이터는 암호를 깰 수 있다는 우려가 커지는 가운데 나온 출시라고 지적했다\n음성·영상 입력에 대한 안전 검사는 자막과 일부 프레임을 검토하는 방식으로 바꿨다` },
+          { label: `심층 체인 6 · 전망`, text: `앞으로 볼 건 실제 체감이다\n\n지속 모드는 코덱스와 Responses API에서 긴 작업을 맡는다\n수학 연구 문제 24시간 기준 78.5%, 커널 작성 76.5%를 기록했다\n다만 긴 작업이 실제로 안정적인지, 6.2 때와 달리 사용자 평가가 따라올지가 관건이다\n첫 확인 포인트는 플러스·프로 사용자의 초기 반응이다\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://openai.com/index/introducing-gpt-6-3-astra` }
+        ],
+        sources: [
+          { label: `OpenAI · Introducing GPT-6.3 Astra`, url: `https://openai.com/index/introducing-gpt-6-3-astra` },
+          { label: `Reuters · OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic`, url: `https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/` }
+        ]
+      },
+      en: {
+        title: `OpenAI launches GPT-6.3 Astra`,
+        summary: `OpenAI has unveiled GPT-6.3 Astra, its new flagship model. It understands audio and video natively, without transcripts or still frames, and a new persistent mode lets it work alone for over a day in Codex. It scores 67.3% on Terminal-Bench 4.1, ahead of Claude Fable 5.2 and Gemini 4 Neon, at about a tenth of Fable's cost per task.`,
+        source: `OpenAI`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] OpenAI launches GPT-6.3 Astra\n\nOpenAI has unveiled GPT-6.3 Astra, its new flagship model\nIt understands audio and video natively, no transcripts or still frames needed\nA new persistent mode lets it work alone for over a day in Codex\n\nSource: OpenAI\n\nThe follow-up to GPT-6.2, less than a month later. What changed?\nDeep dive in the replies 👇` },
+          { label: `Deep dive 1 · What happened`, text: `OpenAI unveiled its new flagship model GPT-6.3 Astra on December 11\nIt is the third Astra model after GPT-6 in September and GPT-6.2 in November\nIt arrives less than a month after GPT-6.2\nIt is rolling out now in ChatGPT and Codex, and in the API as gpt-6.3-astra\nChatGPT Plus, Pro and Business get 3x the usage of GPT-6.2, with API prices unchanged` },
+          { label: `Deep dive 2 · Key numbers`, text: `The numbers first\n\nOn Terminal-Bench 4.1 for agentic coding, it scores 67.3%, ahead of Claude Fable 5.2 at 65.8% and Gemini 4 Neon at 61.2%\nCost per task is $4.40, about a tenth of Fable's $49.98\nOn LVBench, hour-long video understanding, it hits 90.6% at $0.26 per answer, versus 89.5% at $5.11 for GPT-6.2\nOn code migration it scores 89.6%, first in 7 of the 9 benchmarks OpenAI published` },
+          { label: `Deep dive 3 · Background`, text: `OpenAI put the head-to-head comparison front and center\nIt claims first place in 7 of 9 benchmarks it published\nReuters framed the launch as OpenAI seeking to keep pace with Anthropic\nAnthropic went public in November and has been shipping new Claude models, and this is OpenAI's answer` },
+          { label: `Deep dive 4 · Why it matters`, text: `The biggest change is how it sees and hears\n\nUntil now, models transcribed speech and pulled still frames from video\nGPT-6.3 Astra processes sound directly as tokens, catching shifts in tone and background sounds\nIn video it picks up subtle movements and matches sounds to the action on screen\nThat changes work with meeting recordings, lectures and sports footage` },
+          { label: `Deep dive 5 · Safety`, text: `The safety ratings are worth noting too\n\nOpenAI keeps cybersecurity risk at Critical, its highest level, and biological, chemical and self-improvement risks at High\nThat is the same as GPT-6.2\nReuters noted the launch comes as fears grow the technology could crack the encryption protecting computer systems\nSafety checks for audio and video now review transcripts and selected frames` },
+          { label: `Deep dive 6 · Outlook`, text: `What to watch next is how it feels in real use\n\nPersistent mode in Codex and the Responses API takes on long jobs\nGiven up to 24 hours per problem, it scored 78.5% on hard open math research, and 76.5% on KernelGen\nThe test is whether long runs stay stable, and whether users rate it better than GPT-6.2\nThe first checkpoint is early feedback from Plus and Pro users\n\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://openai.com/index/introducing-gpt-6-3-astra` }
+        ],
+        sources: [
+          { label: `OpenAI · Introducing GPT-6.3 Astra`, url: `https://openai.com/index/introducing-gpt-6-3-astra` },
+          { label: `Reuters · OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic`, url: `https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/` }
+        ]
+      }
+    },
+    {
       id: "digest-dawn-1212", cat: "justin", time: "04:25", date: "2026-12-12",
       ko: {
         title: `카르만, 로켓 히트펌프로 AI 데이터센터 냉각에 3억2천만 달러 유치`,

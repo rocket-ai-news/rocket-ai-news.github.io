@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 19:25:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 22:36:00 GMT</lastBuildDate>
+    <item>
+      <title>오픈AI, GPT-6.3 아스트라 출시</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-gpt63-astra-1212/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-gpt63-astra-1212/</guid>
+      <pubDate>Fri, 11 Dec 2026 22:36:00 GMT</pubDate>
+      <category>속보</category>
+      <description>오픈AI가 새 플래그십 모델 GPT-6.3 아스트라를 공개했다. 음성과 영상을 자막이나 정지화면 없이 직접 이해하고, 코덱스에서는 하루 넘게 혼자 일하는 지속 모드가 새로 생겼다. 에이전트 코딩 평가 터미널벤치 4.1에서 67.3%로 클로드 페이블 5.2와 제미나이 4 네온을 앞섰고, 작업당 비용은 페이블의 10분의 1 수준이다.</description>
+      <content:encoded><![CDATA[<p>오픈AI가 새 플래그십 모델 GPT-6.3 아스트라를 공개했다. 음성과 영상을 자막이나 정지화면 없이 직접 이해하고, 코덱스에서는 하루 넘게 혼자 일하는 지속 모드가 새로 생겼다. 에이전트 코딩 평가 터미널벤치 4.1에서 67.3%로 클로드 페이블 5.2와 제미나이 4 네온을 앞섰고, 작업당 비용은 페이블의 10분의 1 수준이다.</p>
+<p><a href="https://openai.com/index/introducing-gpt-6-3-astra">OpenAI · Introducing GPT-6.3 Astra</a> · <a href="https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/">Reuters · OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>카르만, 로켓 히트펌프로 AI 데이터센터 냉각에 3억2천만 달러 유치</title>
       <link>https://rocket-ai-news.github.io/posts/digest-dawn-1212/</link>
