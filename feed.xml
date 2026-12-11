@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 14:32:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 19:25:00 GMT</lastBuildDate>
+    <item>
+      <title>카르만, 로켓 히트펌프로 AI 데이터센터 냉각에 3억2천만 달러 유치</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-dawn-1212/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-dawn-1212/</guid>
+      <pubDate>Fri, 11 Dec 2026 19:25:00 GMT</pubDate>
+      <category>속보</category>
+      <description>카르만인더스트리스가 로켓 엔진 기술 기반 히트펌프로 AI 데이터센터를 식히는 사업에 시리즈 B 3억2천만 달러를 유치했다. 미 정부와 AI 기업들은 프론티어 AI 국유화 방안을 논의 중이고, 크롬 제미나이는 저장한 스킬을 자동으로 적용하기 시작했다.</description>
+      <content:encoded><![CDATA[<p>카르만인더스트리스가 로켓 엔진 기술 기반 히트펌프로 AI 데이터센터를 식히는 사업에 시리즈 B 3억2천만 달러를 유치했다. 미 정부와 AI 기업들은 프론티어 AI 국유화 방안을 논의 중이고, 크롬 제미나이는 저장한 스킬을 자동으로 적용하기 시작했다.</p>
+<p><a href="https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/">TechCrunch · SpaceX-inspired heat pump startup raises $320M to cool data centers</a> · <a href="https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/">TechCrunch · Sex, drugs, and security clearances: The trouble with nationalizing AI</a> · <a href="https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/">TechCrunch · Gemini in Chrome can now automatically apply saved AI skills</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>호주, AI발 사이버공격 파도에 총리 직접 나섰다</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-australia-cyber-1211/</link>

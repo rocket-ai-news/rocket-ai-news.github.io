@@ -1,5 +1,41 @@
     var POSTS = [
     {
+      id: "digest-dawn-1212", cat: "justin", time: "04:25", date: "2026-12-12",
+      ko: {
+        title: `카르만, 로켓 히트펌프로 AI 데이터센터 냉각에 3억2천만 달러 유치`,
+        summary: `카르만인더스트리스가 로켓 엔진 기술 기반 히트펌프로 AI 데이터센터를 식히는 사업에 시리즈 B 3억2천만 달러를 유치했다. 미 정부와 AI 기업들은 프론티어 AI 국유화 방안을 논의 중이고, 크롬 제미나이는 저장한 스킬을 자동으로 적용하기 시작했다.`,
+        source: `TechCrunch`,
+        blocks: [
+          { label: `대표글`, text: `AI 데이터센터 냉각은 이제 로켓 엔진 기술이 맡는다\n\n📌 방금 들어온 소식\n• 카르만, 데이터센터 냉각에 3억2천만 달러 유치\n• 미 정부·AI 기업, AI 국유화 논의 시작\n• 크롬 제미나이, 저장한 스킬 자동 적용\n\n출처: TechCrunch\n\n세 소식, 숫자와 배경까지 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `카르만인더스트리스가 시리즈 B 3억2천만 달러를 유치했다\n기업가치는 16억 달러, 2년 전 프리시드 400만 달러에서 출발했다\n로켓 엔진 터보머시너리 기반 히트펌프, 열처리장치 HPU가 핵심이다\nHPU 1대가 10MW 열을 옮기고 기존 칠러 5대를 대체한다\n전력은 10% 덜 쓰고 물은 전혀 쓰지 않는다\n냉매는 이산화탄소, 누출돼도 기존 냉매보다 기후 부담이 작다\n구글·마이크로소프트·제인스트리트도 투자에 참여했다\n자금은 LA 인근 토런스 공장 기가웍스-1 건설에 쓴다\n2027년 여름 첫 상용 출하, 이미 3GW 넘는 수요가 쌓였다` },
+          { label: `상세 2`, text: `미 정부와 AI 기업들이 AI 국유화 방안을 논의 중이다\n액시오스 보도, 프론티어 연구를 국가기밀로 다루는 방안 등이 거론된다\n국가안보 인력을 기업 안에 두거나 최첨단 모델 배포 전 연방 승인을 받는 방식도 있다\n문제는 일선 연구자 다수가 보안심사를 받기 어렵다는 점이다\n중국 등 외국 출생 연구자가 많고 비시민권자는 심사 자체가 어렵다\n논의 배경은 젠슨 황 스캔들 이후 커진 외국 해킹·스파이 우려다\n\n크롬 제미나이는 저장한 스킬을 이제 알아서 적용한다\n글쓰기 방식 스킬을 저장해두면 이메일 초안에 자동으로 반영한다\n가족 식단 제한 스킬은 맞지 않는 레시피를 미리 알려준다\n대화로 스킬을 만들고 참고 파일도 함께 넣을 수 있다\n스킬별 자동 적용을 켜고 끌 수 있고 직접 실행도 가능하다\n데스크톱 크롬 이용자에게 전 지역·언어로 순차 적용 중이다\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/\nhttps://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/\nhttps://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/` }
+        ],
+        sources: [
+          { label: `TechCrunch · SpaceX-inspired heat pump startup raises $320M to cool data centers`, url: `https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/` },
+          { label: `TechCrunch · Sex, drugs, and security clearances: The trouble with nationalizing AI`, url: `https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/` },
+          { label: `TechCrunch · Gemini in Chrome can now automatically apply saved AI skills`, url: `https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/` }
+        ]
+      },
+      en: {
+        title: `Karman raises $320M to cool AI data centers with rocket-engine heat pumps`,
+        summary: `Karman Industries raised a $320M Series B at a $1.6B valuation for its rocket-engine heat pumps that cool AI data centers. US officials and AI companies are discussing nationalizing frontier AI, and Gemini in Chrome now applies saved skills automatically.`,
+        source: `TechCrunch`,
+        blocks: [
+          { label: `Main post`, text: `Rocket-engine tech is now cooling AI data centers\n\n📌 Just in\n• Karman raises $320M to cool data centers\n• US weighs nationalizing frontier AI\n• Gemini in Chrome auto-applies saved skills\n\nSource: TechCrunch\n\nNumbers and context in the replies 👇` },
+          { label: `Detail 1`, text: `Karman Industries raised a $320M Series B\nThe round values it at $1.6B, up from a $4M pre-seed two years ago\nIts HPU is a heat pump built on rocket-engine turbomachinery\nOne HPU moves 10MW of heat and replaces five conventional chillers\nIt uses 10% less power and no water, with carbon dioxide as the working fluid\nGoogle, Microsoft and Jane Street joined the round\nThe money builds the Gigawerx-1 factory near Los Angeles\nFirst units ship in summer 2027, with over 3GW of demand lined up` },
+          { label: `Detail 2`, text: `US officials and top AI companies are discussing nationalizing AI\nAxios reports ideas include treating frontier research as a national security secret\nOther options are embedding security staff inside companies or requiring federal approval before deploying top models\nMany top researchers would not qualify for security clearance\nMany were born abroad, and most non-citizens cannot get clearance\nThe talks follow Jensen Huang's scandal and growing fears of foreign hacking` },
+          { label: `Detail 3`, text: `Gemini in Chrome can now apply your saved skills automatically\nSkills are reusable instructions that teach Gemini to do a task your way\nSave a writing style once and Gemini drafts emails in your voice\nA skill with family food restrictions flags recipes that will not work\nAuto-use can be toggled per skill, and you can still run any skill yourself\nRolling out to Chrome desktop users now\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/\nhttps://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/\nhttps://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/` }
+        ],
+        sources: [
+          { label: `TechCrunch · SpaceX-inspired heat pump startup raises $320M to cool data centers`, url: `https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/` },
+          { label: `TechCrunch · Sex, drugs, and security clearances: The trouble with nationalizing AI`, url: `https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/` },
+          { label: `TechCrunch · Gemini in Chrome can now automatically apply saved AI skills`, url: `https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/` }
+        ]
+      }
+    },
+    {
       id: "fallback-australia-cyber-1211", cat: "justin", time: "23:32", date: "2026-12-11",
       ko: {
         title: `호주, AI발 사이버공격 파도에 총리 직접 나섰다`,
