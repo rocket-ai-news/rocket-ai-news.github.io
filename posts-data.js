@@ -1,5 +1,33 @@
     var POSTS = [
     {
+      id: "digest-duet-1211", cat: "justin", time: "12:02", date: "2026-12-11",
+      ko: {
+        title: `클로드 듀엣, 대기 명단 없이 150개국에 풀렸다`,
+        summary: `앤트로픽이 클로드 듀엣을 연구 프리뷰에서 꺼내 150개국 이상 유료 구독자에게 대기 명단 없이 열었다. 오픈AI는 GPT-5와 o3 계열 6개 모델을 API에서 내리고 챗GPT 음성을 GPT-라이브 하나로 합쳤다. 구글은 8시간 녹음을 받아쓰는 제미나이 트랜스크라이브 1을 공개했다.`,
+        source: `9to5Mac·The Decoder`,
+        blocks: [
+          { label: `대표글`, text: `클로드 듀엣, 대기 명단 없이 150개국에 풀렸다\n\n📌 방금 들어온 소식\n• 클로드 듀엣 정식 출시, 150개국 대기 명단 해제\n• 오픈AI, GPT-5·o3 API 종료하고 음성은 GPT-라이브로\n• 구글, 8시간 받아쓰는 제미나이 트랜스크라이브 1 공개\n• 인스팅트, 구글 메시지 RCS로 안드로이드 기본 앱 진입\n\n출처: Anthropic·OpenAI·Google\n오늘 나온 네 가지 소식, 어떤 게 가장 궁금하세요?\n댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `클로드 듀엣이 연구 프리뷰를 끝냈다\n10월 첫 공개 때는 대기 명단이 필요했는데\n이제는 Pro·Max·Ultra·Team 구독자면 바로 쓸 수 있다\n이메일과 캘린더를 연결해 두면\n시키지 않아도 일을 찾아서 해 둔다\n승인 요청은 전보다 3분의 1 줄었고\n결제나 삭제 같은 위험한 일은 여전히 묻는다\n유럽은 아직 제외, iOS·안드로이드·Mac·웹에서 된다` },
+          { label: `상세 댓글 2`, text: `오픈AI는 오늘 구형 모델 6개를 API에서 내렸다\nGPT-5와 o3 계열이 대상이고\n대체재는 GPT-6.2 솔 등 새 모델이다\n챗GPT 음성도 표준·고급 모드가 사라지고\nGPT-라이브 하나로 합쳐진다\n말하면서 끊을 수 있는 방식이라\n음성 사용량은 GPT-라이브 출시 뒤 거의 2배가 됐다\n구글은 받아쓰기 모델 2종을 내놨다\n녹음 8시간을 한 번에 받아쓰고 오류율은 2.2%\n인스팅트는 구글 메시지에도 들어갔다\n미국 하루 10억 건이 오가는 기본 앱이다\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/\nhttps://aitoolsrecap.com/Blog/openai-retires-gpt-5-o3-api-models\nhttps://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/` }
+        ],
+        sources: [ { label: `9to5Mac · Claude Duet drops waitlist, expands to more than 150 countries`, url: `https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/` }, { label: `AIToolsRecap · GPT-5 and o3 Leave the OpenAI API Today`, url: `https://aitoolsrecap.com/Blog/openai-retires-gpt-5-o3-api-models` }, { label: `The Decoder · Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors`, url: `https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/` }, { label: `TechCrunch · Instinct brings its AI agent to Google Messages with RCS support`, url: `https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/` } ]
+      },
+      en: {
+        title: `Claude Duet just went wide: 150+ countries, no waitlist`,
+        summary: `Anthropic took Claude Duet out of research preview and opened it to paid subscribers in more than 150 countries with no waitlist. OpenAI retired six GPT-5 and o3 models from its API and merged ChatGPT voice into GPT-Live. Google unveiled Gemini Transcribe 1, which transcribes up to eight hours of audio.`,
+        source: `9to5Mac · The Decoder`,
+        blocks: [
+          { label: `Main post`, text: `Claude Duet just went wide: 150+ countries, no waitlist\n\n📌 Just in\n• Claude Duet goes live in 150+ countries, waitlist gone\n• OpenAI retires GPT-5 and o3 APIs, voice moves to GPT-Live\n• Google unveils Gemini Transcribe 1 for 8-hour audio\n• Instinct brings its agent to Google Messages with RCS\n\nSource: Anthropic, OpenAI, Google\nWhich one caught your eye?\nFull breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `Claude Duet is out of research preview\nIt launched in October behind a waitlist\nNow Pro, Max, Ultra and Team subscribers can use it right away\nConnect your email and calendar and it picks up tasks on its own\nIt asks for approval about a third less often than before\nPayments and deletions still need a manual yes\nEurope is not included yet\nIt runs on iOS, Android, Mac and the web` },
+          { label: `Detail 2A`, text: `OpenAI pulled six older models from its API today\nThe GPT-5 and o3 families are gone\nThe named replacements are the GPT-6.2 Sol line and siblings\nChatGPT voice also merges into one mode\nStandard and Advanced voice are retired, GPT-Live remains\nIt listens and speaks at the same time, so you can interrupt it\nVoice use nearly doubled since GPT-Live arrived in July` },
+          { label: `Detail 2B`, text: `Google shipped two transcription models\nTranscribe 1 handles 8 hours of audio at a 2.2% error rate\nInstinct joined Google Messages with RCS support\nThat is the default app for a billion messages a day in the US\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/\nhttps://aitoolsrecap.com/Blog/openai-retires-gpt-5-o3-api-models\nhttps://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/` }
+        ],
+        sources: [ { label: `9to5Mac · Claude Duet drops waitlist, expands to more than 150 countries`, url: `https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/` }, { label: `AIToolsRecap · GPT-5 and o3 Leave the OpenAI API Today`, url: `https://aitoolsrecap.com/Blog/openai-retires-gpt-5-o3-api-models` }, { label: `The Decoder · Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors`, url: `https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/` }, { label: `TechCrunch · Instinct brings its AI agent to Google Messages with RCS support`, url: `https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/` } ]
+      }
+    },
+    {
       id: "deepdive-openai-water-1211", cat: "deep", time: "10:04", date: "2026-12-11",
       ko: {
         title: `오픈AI, 챗GPT 질문 1개의 물·전기 사용량을 숫자로 공개`,

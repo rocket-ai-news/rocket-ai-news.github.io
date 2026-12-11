@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 01:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 03:02:00 GMT</lastBuildDate>
+    <item>
+      <title>클로드 듀엣, 대기 명단 없이 150개국에 풀렸다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-duet-1211/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-duet-1211/</guid>
+      <pubDate>Fri, 11 Dec 2026 03:02:00 GMT</pubDate>
+      <category>속보</category>
+      <description>앤트로픽이 클로드 듀엣을 연구 프리뷰에서 꺼내 150개국 이상 유료 구독자에게 대기 명단 없이 열었다. 오픈AI는 GPT-5와 o3 계열 6개 모델을 API에서 내리고 챗GPT 음성을 GPT-라이브 하나로 합쳤다. 구글은 8시간 녹음을 받아쓰는 제미나이 트랜스크라이브 1을 공개했다.</description>
+      <content:encoded><![CDATA[<p>앤트로픽이 클로드 듀엣을 연구 프리뷰에서 꺼내 150개국 이상 유료 구독자에게 대기 명단 없이 열었다. 오픈AI는 GPT-5와 o3 계열 6개 모델을 API에서 내리고 챗GPT 음성을 GPT-라이브 하나로 합쳤다. 구글은 8시간 녹음을 받아쓰는 제미나이 트랜스크라이브 1을 공개했다.</p>
+<p><a href="https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/">9to5Mac · Claude Duet drops waitlist, expands to more than 150 countries</a> · <a href="https://aitoolsrecap.com/Blog/openai-retires-gpt-5-o3-api-models">AIToolsRecap · GPT-5 and o3 Leave the OpenAI API Today</a> · <a href="https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/">The Decoder · Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors</a> · <a href="https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/">TechCrunch · Instinct brings its AI agent to Google Messages with RCS support</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>오픈AI, 챗GPT 질문 1개의 물·전기 사용량을 숫자로 공개</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-openai-water-1211/</link>
