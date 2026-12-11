@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 23:07:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:04:00 GMT</lastBuildDate>
+    <item>
+      <title>오픈AI, 챗GPT 질문 1개의 물·전기 사용량을 숫자로 공개</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-openai-water-1211/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-openai-water-1211/</guid>
+      <pubDate>Fri, 11 Dec 2026 01:04:00 GMT</pubDate>
+      <category>심층</category>
+      <description>오픈AI가 챗GPT와 코덱스 질문 1개의 물·전기 사용량을 실측해 공개했다. 중앙값은 전기 0.33Wh, 현장 물 0.002mL이지만 평균은 9배에 달하고, 학습과 총량이 빠졌다는 비판도 나온다.</description>
+      <content:encoded><![CDATA[<p>오픈AI가 챗GPT와 코덱스 질문 1개의 물·전기 사용량을 실측해 공개했다. 중앙값은 전기 0.33Wh, 현장 물 0.002mL이지만 평균은 9배에 달하고, 학습과 총량이 빠졌다는 비판도 나온다.</p>
+<p><a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use">OpenAI · How much water and electricity does AI use?</a> · <a href="https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf">OpenAI · Inference Water and Energy Use</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>오픈AI, 챗GPT 질문 1개의 물 사용량을 숫자로 공개</title>
       <link>https://rocket-ai-news.github.io/posts/daily-1211/</link>
