@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "fallback-getty-stability-1211", cat: "justin", time: "13:23", date: "2026-12-11", origin_time: "2026-12-10 19:30",
+      ko: {
+        title: `게티, 영국 항소심에서도 스태빌리티에 패소`,
+        summary: `게티이미지스가 스태빌리티AI를 상대로 낸 영국 항소심에서 패소했다. 영국 항소법원은 스테이블 디퓨전의 모델 가중치가 게티 사진의 복제물이 아니라고 만장일치로 판단했다. 다만 사진을 학습용으로 복사하는 행위의 적법성은 이번 판결에서 다루지 않았다.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `대표글`, text: `게티, 영국 항소심에서도 스태빌리티에 패소\n\n영국 항소법원이 게티이미지스의 항소를 12월 10일 만장일치로 기각했다.\nAI 이미지 생성기 스테이블 디퓨전의 모델 가중치는 게티 사진의 복제물이 아니라는 판단이다.\n학습용 이미지 복제 자체의 적법성은 이번 판결에서 다루지 않았다.\n\n출처: Reuters\n\nAI 저작권 분쟁의 분수령이 될 판결, 그 의미는 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `게티는 2023년 1월 스태빌리티AI를 제소했다.\n수백만 장의 사진을 무단으로 긁어 스테이블 디퓨전을 학습시켰다는 주장이다.\n2025년 11월 고등법원도 게티의 2차 저작권 침해 주장을 기각했고, 항소법원이 이를 확정했다.\n아널드 판사가 주심을 맡았고, 재판관 3명 전원 일치였다.\n심리(11월 11~12일) 후 28일 만에 판결이 나왔다.\n당초 2027년 봄·여름으로 예상됐던 것보다 훨씬 빨랐다.` },
+          { label: `상세 댓글 2`, text: `법원은 두 가지 이유로 기각했다.\n첫째, 다운로드된 모델 가중치는 '물건'이 아니라 무형의 정보다.\n둘째, 복제물이 되려면 사진의 전부나 상당 부분을 실제로 담고 있어야 하는데, 가중치는 사진을 담고 있지 않다.\n다만 판결은 이 사건의 사실관계에 한정된다.\n사진을 학습용으로 복사하는 행위 자체가 적법한지는 이번에 판단하지 않았다.\n게티는 2025년 6월 그 주장을 이미 취하했다.\nAI 저작권 소송의 향방을 가를 참고 판례가 하나 더 쌓였다.\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.reuters.com/world/getty-images-loses-appeal-uk-lawsuit-over-ai-image-generator-2026-12-10/` }
+        ],
+        sources: [ { label: `Reuters · Getty Images loses appeal in UK lawsuit over AI image generator`, url: `https://www.reuters.com/world/getty-images-loses-appeal-uk-lawsuit-over-ai-image-generator-2026-12-10/` } ]
+      },
+      en: {
+        title: `Getty loses UK appeal against Stability AI`,
+        summary: `The UK Court of Appeal unanimously dismissed Getty Images' appeal against Stability AI. Stable Diffusion's model weights are not copies of Getty's photos, the court ruled. Whether copying images to train AI is lawful was not decided in this ruling.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `Main post`, text: `Getty loses UK appeal against Stability AI\n\nThe UK Court of Appeal unanimously dismissed Getty Images' appeal on December 10.\nStable Diffusion's model weights are not copies of Getty's photos, the court ruled.\nWhether copying images to train AI is lawful was not decided in this ruling.\n\nSource: Reuters\n\nA turning point for AI copyright battles, full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `Getty sued Stability AI in January 2023.\nIt alleged Stability scraped millions of its photos to train Stable Diffusion.\nThe High Court rejected Getty's secondary copyright claim in November 2025, and the Court of Appeal has now upheld that.\nLord Justice Arnold wrote the lead judgment, with all three judges agreeing.\nThe ruling came just 28 days after the November 11-12 hearing.\nThat is far sooner than the spring or summer of 2027 many had expected.` },
+          { label: `Detail 2`, text: `The court dismissed the appeal on two grounds.\nFirst, downloaded model weights are intangible information, not a tangible "article".\nSecond, an infringing copy must contain the whole or a substantial part of the work, and the weights contain no photos.\nThe ruling is limited to this case's facts.\nIt does not decide whether copying images for training is lawful.\nGetty had already dropped that claim in June 2025.\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://www.reuters.com/world/getty-images-loses-appeal-uk-lawsuit-over-ai-image-generator-2026-12-10/` }
+        ],
+        sources: [ { label: `Reuters · Getty Images loses appeal in UK lawsuit over AI image generator`, url: `https://www.reuters.com/world/getty-images-loses-appeal-uk-lawsuit-over-ai-image-generator-2026-12-10/` } ]
+      }
+    },
+    {
       id: "digest-duet-1211", cat: "justin", time: "12:02", date: "2026-12-11",
       ko: {
         title: `클로드 듀엣, 대기 명단 없이 150개국에 풀렸다`,

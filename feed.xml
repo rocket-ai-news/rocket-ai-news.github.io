@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 03:02:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 04:23:00 GMT</lastBuildDate>
+    <item>
+      <title>게티, 영국 항소심에서도 스태빌리티에 패소</title>
+      <link>https://rocket-ai-news.github.io/posts/fallback-getty-stability-1211/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/fallback-getty-stability-1211/</guid>
+      <pubDate>Fri, 11 Dec 2026 04:23:00 GMT</pubDate>
+      <category>속보</category>
+      <description>게티이미지스가 스태빌리티AI를 상대로 낸 영국 항소심에서 패소했다. 영국 항소법원은 스테이블 디퓨전의 모델 가중치가 게티 사진의 복제물이 아니라고 만장일치로 판단했다. 다만 사진을 학습용으로 복사하는 행위의 적법성은 이번 판결에서 다루지 않았다.</description>
+      <content:encoded><![CDATA[<p>게티이미지스가 스태빌리티AI를 상대로 낸 영국 항소심에서 패소했다. 영국 항소법원은 스테이블 디퓨전의 모델 가중치가 게티 사진의 복제물이 아니라고 만장일치로 판단했다. 다만 사진을 학습용으로 복사하는 행위의 적법성은 이번 판결에서 다루지 않았다.</p>
+<p><a href="https://www.reuters.com/world/getty-images-loses-appeal-uk-lawsuit-over-ai-image-generator-2026-12-10/">Reuters · Getty Images loses appeal in UK lawsuit over AI image generator</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>클로드 듀엣, 대기 명단 없이 150개국에 풀렸다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-duet-1211/</link>
