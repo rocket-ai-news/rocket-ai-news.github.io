@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "tool-list-1213", cat: "tool", time: "08:00", date: "2026-12-13",
+      ko: {
+        title: `저장해두고 하나씩 써먹는 AI 도구 6개`,
+        summary: `회의 기록부터 자동화, 테스트, 이미지까지, 최근 나온 AI 도구 6개를 골랐다. Yogurt, Claude Meetings, Gemini 맥 앱, TestSprite 4.0, Next Gen Zaps, Images 2.6이다.`,
+        source: `각 도구 공식 페이지`,
+        blocks: [
+          { label: `Yogurt`, text: `무료 오픈소스 회의 노트 앱이다.\n마이크와 통화 소리를 내 컴퓨터에서 녹음하고 전사, 요약까지 한다.\n줌, 팀즈, 미트 화자 이름도 구분한다.\n회의 녹음을 남의 서버에 올리기 싫을 때 쓴다.` },
+          { label: `Claude Meetings`, text: `클로드가 구글 미트에 참가자로 들어온다.\n회의 중 기록하고, 질문에 답하고, 문서와 슬라이드도 만든다.\n팀, 엔터프라이즈 요금제 베타다.` },
+          { label: `Gemini 맥 앱`, text: `채팅으로 답만 하는 게 아니라 맥에서 직접 일한다.\n파일, 데스크톱 앱, 웹사이트를 오가며 작업을 끝낸다.\n유료 구글 AI 요금제와 애플 실리콘 맥이 필요하다.` },
+          { label: `TestSprite 4.0`, text: `말로 설명하거나 명세, 티켓을 주면 테스트를 만든다.\n실행 중인 웹앱을 실제 브라우저에서 눌러보고 돌린다.\n실패 중 진짜 버그가 뭔지도 가려준다.\n무료 플랜은 월 150크레딧이다.` },
+          { label: `Next Gen Zaps`, text: `자동화를 단계별로 조립하지 않아도 된다.\n원하는 흐름을 말로 설명하면 에이전트가 재피어 자동화를 만든다.\n무료 플랜은 월 100작업이다.` },
+          { label: `Images 2.6`, text: `챗GPT, 코덱스, API에 들어간 새 이미지 모델이다.\n이전보다 50% 빠르다고 오픈AI는 밝혔다.\nGIF도 만들 수 있어 마스코트나 제품 컷을 움직인다.\n편집해도 캐릭터와 브랜드 디테일이 유지되는 게 핵심이다.` }
+        ],
+        sources: [ { label: `UC Strategies`, url: `https://ucstrategies.com/news/new-ai-tools-december-2026/` } ]
+      },
+      en: {
+        title: `Save these 6 AI tools and try them one by one`,
+        summary: `Six recently launched AI tools, from meeting notes to automation, testing and images: Yogurt, Claude Meetings, Gemini for Mac, TestSprite 4.0, Next Gen Zaps and Images 2.6.`,
+        source: `Each tool's official page`,
+        blocks: [
+          { label: `Yogurt`, text: `A free, open-source meeting notes app.\nIt records your mic and call audio, then transcribes and summarises on your computer.\nIt names speakers from Zoom, Teams and Meet.` },
+          { label: `Claude Meetings`, text: `Claude joins Google Meet as a visible participant.\nIt takes notes, answers questions live, and builds docs and slides on request.\nBeta on Team and Enterprise plans.` },
+          { label: `Gemini for Mac`, text: `It does not just answer in chat. It works on your Mac.\nIt carries out tasks across files, desktop apps and websites.\nNeeds a paid Google AI plan and an Apple Silicon Mac.` },
+          { label: `TestSprite 4.0`, text: `Describe what the app should do, or hand it a spec or ticket.\nIt opens the running web app in a real browser and runs tests.\nIt also reports which failures are real bugs.\nThe free plan includes 150 credits a month.` },
+          { label: `Next Gen Zaps`, text: `No more assembling automations step by step.\nDescribe the workflow and an agent builds the Zapier automation.\nThe free plan covers 100 tasks a month.` },
+          { label: `Images 2.6`, text: `The new image model in ChatGPT, Codex and the API.\nOpenAI says it is 50% faster than before.\nIt can now make GIFs, for a mascot or looping product shot.\nCharacters stay consistent across edits.` }
+        ],
+        sources: [ { label: `UC Strategies`, url: `https://ucstrategies.com/news/new-ai-tools-december-2026/` } ]
+      }
+    },
+    {
       id: "fallback-tracebit-1213", cat: "justin", time: "07:21", date: "2026-12-13", origin_time: "2026-12-12 10:16",
       ko: {
         title: `AI 해커를 테트리스로 낚았다`,

@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 22:21:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 23:00:00 GMT</lastBuildDate>
+    <item>
+      <title>저장해두고 하나씩 써먹는 AI 도구 6개</title>
+      <link>https://rocket-ai-news.github.io/posts/tool-list-1213/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/tool-list-1213/</guid>
+      <pubDate>Sat, 12 Dec 2026 23:00:00 GMT</pubDate>
+      <category>도구 소개</category>
+      <description>회의 기록부터 자동화, 테스트, 이미지까지, 최근 나온 AI 도구 6개를 골랐다. Yogurt, Claude Meetings, Gemini 맥 앱, TestSprite 4.0, Next Gen Zaps, Images 2.6이다.</description>
+      <content:encoded><![CDATA[<p>회의 기록부터 자동화, 테스트, 이미지까지, 최근 나온 AI 도구 6개를 골랐다. Yogurt, Claude Meetings, Gemini 맥 앱, TestSprite 4.0, Next Gen Zaps, Images 2.6이다.</p>
+<p><a href="https://ucstrategies.com/news/new-ai-tools-december-2026/">UC Strategies</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>AI 해커를 테트리스로 낚았다</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-tracebit-1213/</link>
