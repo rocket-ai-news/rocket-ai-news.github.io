@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 10:20:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 11:00:00 GMT</lastBuildDate>
+    <item>
+      <title>앤트로픽 창업자, 미국 아이 2,000만 명에게 주식을 나눠준다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-evening-1212/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-evening-1212/</guid>
+      <pubDate>Sat, 12 Dec 2026 11:00:00 GMT</pubDate>
+      <category>속보</category>
+      <description>앤트로픽 공동창업자 톰 브라운 부부가 약 24억 달러어치 주식을 2022~2026년 태어난 미국 아이 약 2,000만 명에게 기부한다. 메릴랜드는 AI 사이버공격에 미국 첫 주지사 비상사태를 선포했고, 스페이스X는 콜로서스 발전소에 64피트 방음벽을 세운다. 클라우드플레어는 추론 엔진 인파이어를 오픈소스로 공개했다.</description>
+      <content:encoded><![CDATA[<p>앤트로픽 공동창업자 톰 브라운 부부가 약 24억 달러어치 주식을 2022~2026년 태어난 미국 아이 약 2,000만 명에게 기부한다. 메릴랜드는 AI 사이버공격에 미국 첫 주지사 비상사태를 선포했고, 스페이스X는 콜로서스 발전소에 64피트 방음벽을 세운다. 클라우드플레어는 추론 엔진 인파이어를 오픈소스로 공개했다.</p>
+<p><a href="https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/">TechCrunch · Anthropic co-founder Tom Brown is giving kids a piece of the AI boom</a> · <a href="https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc">메릴랜드 주지사실 · Governor Moore declares state emergency to protect Marylanders against recent AI-driven cyber incidents</a> · <a href="https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/">TechCrunch · SpaceX is building a 64-foot wall around its data centers. Will it stop complaints?</a> · <a href="https://blog.cloudflare.com/open-sourcing-infire/">Cloudflare · Open-sourcing Infire</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>이미지 AI 회사가 로봇 회사를 통째로 샀다</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-bfl-mimic-1212/</link>

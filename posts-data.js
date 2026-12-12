@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "digest-evening-1212", cat: "justin", time: "20:00", date: "2026-12-12", origin_time: "2026-12-11 18:35",
+      ko: {
+        title: `앤트로픽 창업자, 미국 아이 2,000만 명에게 주식을 나눠준다`,
+        summary: `앤트로픽 공동창업자 톰 브라운 부부가 약 24억 달러어치 주식을 2022~2026년 태어난 미국 아이 약 2,000만 명에게 기부한다. 메릴랜드는 AI 사이버공격에 미국 첫 주지사 비상사태를 선포했고, 스페이스X는 콜로서스 발전소에 64피트 방음벽을 세운다. 클라우드플레어는 추론 엔진 인파이어를 오픈소스로 공개했다.`,
+        source: `TechCrunch, 메릴랜드 주지사실 외`,
+        blocks: [
+          { label: `대표글`, text: `앤트로픽 창업자, 미국 아이 2,000만 명에게 주식을 나눠준다\n\n📌 방금 들어온 소식\n• 톰 브라운 부부, 약 24억 달러어치 주식 기부\n• 메릴랜드, AI 사이버공격에 첫 비상사태 선포\n• 스페이스X, 데이터센터 소음에 6층 높이 방음벽\n• 클라우드플레어, 추론 엔진 인파이어를 오픈소스로\n\n출처: TechCrunch, 메릴랜드 주지사실` },
+          { label: `상세 1`, text: `앤트로픽 공동창업자 톰 브라운 부부가 개인 주식을 기부한다.\n2022년부터 2026년 사이 태어난 미국 아이가 대상이다.\n연 약 360만 명씩, 모두 약 2,000만 명 규모다.\n트럼프 계좌로 1인당 주식 1주를 받는 구조다.\n기부 규모는 약 24억 달러, 보유 주식의 약 8%다.\n받은 주식은 원칙적으로 5년 또는 17세가 되는 해까지 보유한다.\n\n메릴랜드 주지사 웨스 무어가 비상사태를 선포했다.\nAI 기반 사이버공격 물결에 대한 미국 첫 주지사 조치다.\n실업보험 포털 BEACON은 데이터 보호를 위해 오프라인이다.\n신규 신청과 주간 인증이 멈췄고 복구 시점은 미정이다.\n주방위군 사이버 인력이 대응에 투입됐다.` },
+          { label: `상세 2`, text: `스페이스X가 콜로서스 데이터센터 발전소에 방음벽을 세운다.\n높이 64피트, 약 6층 건물 높이고 1월 말 가동 목표다.\n이웃들은 1년 넘게 거의 끊이지 않는 소음에 소송을 냈다.\n벽은 소음을 줄여도 대기오염은 막지 못한다.\nMIT 분석으로는 질소산화물이 시간당 870kg, 기준의 19배다.\n\n클라우드플레어가 러스트 추론 엔진 인파이어를 공개했다.\n아파치 2.0 라이선스의 참고 구현으로 내놓았다.\nH200 8장 벤치마크에서 프리필 최대 약 44% 빨랐다.\n디코드는 SGLang보다 최대 약 14% 빨랐다.\n다만 새 모델 배포에는 쓰지 않겠다고 밝혔다.` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/\nhttps://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc\nhttps://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/\nhttps://blog.cloudflare.com/open-sourcing-infire/` }
+        ],
+        sources: [ { label: `TechCrunch · Anthropic co-founder Tom Brown is giving kids a piece of the AI boom`, url: `https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/` }, { label: `메릴랜드 주지사실 · Governor Moore declares state emergency to protect Marylanders against recent AI-driven cyber incidents`, url: `https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc` }, { label: `TechCrunch · SpaceX is building a 64-foot wall around its data centers. Will it stop complaints?`, url: `https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/` }, { label: `Cloudflare · Open-sourcing Infire`, url: `https://blog.cloudflare.com/open-sourcing-infire/` } ]
+      },
+      en: {
+        title: `An Anthropic founder is giving stock to nearly 20M US kids`,
+        summary: `Anthropic co-founder Tom Brown and his wife will gift about $2.4B in stock to nearly 20 million US kids born 2022 to 2026. Maryland declared the first governor-level emergency over AI cyberattacks, SpaceX is building a 64-foot wall around its Colossus power plant, and Cloudflare open-sourced its Infire inference engine.`,
+        source: `TechCrunch, Maryland Governor's Office and others`,
+        blocks: [
+          { label: `Main post`, text: `An Anthropic founder is giving stock to nearly 20M US kids\n\n📌 Just in\n• Tom Brown and wife gift about $2.4B in stock\n• Maryland declares first AI cyber emergency\n• SpaceX builds a six-story wall for data center noise\n• Cloudflare open-sources its Infire engine\n\nSource: TechCrunch, Maryland Governor's Office\n\nA stock gift, an emergency, a wall and open source.` },
+          { label: `Detail 1`, text: `Anthropic co-founder Tom Brown and wife Michelle will gift personal stock.\nIt covers US kids born 2022 to 2026, nearly 20 million.\nEach gets a share through a Trump Account.\nThe gift is about $2.4B, roughly 8% of his shares.\n\nMaryland Governor Wes Moore declared an emergency.\nHe is the first governor to act over this AI cyber wave.\nThe BEACON unemployment portal stays offline.\nClaims are paused, with no restore time given.` },
+          { label: `Detail 2`, text: `SpaceX will wall off its Colossus power plant.\nAt 64 feet, about six stories, it targets late January.\nNeighbors sued over near-constant noise for over a year.\nMIT found nitrogen oxide at 870kg an hour, 19x expected.\n\nCloudflare open-sourced Infire, its Rust inference engine.\nApache 2.0 reference code, not for new deployments.\nOn eight H200s, prefill ran up to 44% faster than SGLang.\nDecode ran up to 14% faster.` },
+          { label: `Source`, text: `Source 👇\nhttps://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/\nhttps://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc\nhttps://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/\nhttps://blog.cloudflare.com/open-sourcing-infire/` }
+        ],
+        sources: [ { label: `TechCrunch · Anthropic co-founder Tom Brown is giving kids a piece of the AI boom`, url: `https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/` }, { label: `Maryland Governor's Office · Governor Moore declares state emergency to protect Marylanders against recent AI-driven cyber incidents`, url: `https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc` }, { label: `TechCrunch · SpaceX is building a 64-foot wall around its data centers. Will it stop complaints?`, url: `https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/` }, { label: `Cloudflare · Open-sourcing Infire`, url: `https://blog.cloudflare.com/open-sourcing-infire/` } ]
+      }
+    },
+    {
       id: "fallback-bfl-mimic-1212", cat: "justin", time: "19:20", date: "2026-12-12", origin_time: "2026-12-10 17:00",
       ko: {
         title: `이미지 AI 회사가 로봇 회사를 통째로 샀다`,
