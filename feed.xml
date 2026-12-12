@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:01:00 GMT</lastBuildDate>
+    <item>
+      <title>배달 1건에 20센트, 접히는 로봇이 샐러드를 날랐다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-noon-1212/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-noon-1212/</guid>
+      <pubDate>Sat, 12 Dec 2026 03:01:00 GMT</pubDate>
+      <category>속보</category>
+      <description>하이퍼랩스가 배달 1건 20센트에 고객 배달비 0원을 내세운 접히는 배달 로봇 루봇을 공개했다. 구글 SynthID 탐지기는 C2PA 콘텐츠 자격증명까지 확인하기 시작했고, 딜라이트풀AI는 실패한 실험 기록을 훈련 환경으로 바꾸는 사업으로 시드 1,250만 달러를 유치했으며, 오픈페이스는 오픈 모델을 비트토렌트로 영구 보관하는 아카이브를 열었다.</description>
+      <content:encoded><![CDATA[<p>하이퍼랩스가 배달 1건 20센트에 고객 배달비 0원을 내세운 접히는 배달 로봇 루봇을 공개했다. 구글 SynthID 탐지기는 C2PA 콘텐츠 자격증명까지 확인하기 시작했고, 딜라이트풀AI는 실패한 실험 기록을 훈련 환경으로 바꾸는 사업으로 시드 1,250만 달러를 유치했으며, 오픈페이스는 오픈 모델을 비트토렌트로 영구 보관하는 아카이브를 열었다.</p>
+<p><a href="https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/">TechCrunch · Zoox co-founder's newest project is a shape-shifting delivery robot</a> · <a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/">Google · SynthID Detector adds C2PA content credentials</a> · <a href="https://www.unite.ai/delightful-ai-raises-12-5m-seed-to-turn-private-records-into-ai-training/">Unite.AI · Delightful AI Raises $12.5M Seed to Turn Private Records Into AI Training</a> · <a href="https://openface.co/">OpenFace · The Permanent Archive for Open-Source AI</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>타임 올해의 인물은 왜 하필 다리오 아모데이였을까</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-amodei-time-1212/</link>

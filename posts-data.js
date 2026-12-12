@@ -1,5 +1,42 @@
     var POSTS = [
     {
+      id: "digest-noon-1212", cat: "justin", time: "12:01", date: "2026-12-12",
+      ko: {
+        title: `배달 1건에 20센트, 접히는 로봇이 샐러드를 날랐다`,
+        summary: `하이퍼랩스가 배달 1건 20센트에 고객 배달비 0원을 내세운 접히는 배달 로봇 루봇을 공개했다. 구글 SynthID 탐지기는 C2PA 콘텐츠 자격증명까지 확인하기 시작했고, 딜라이트풀AI는 실패한 실험 기록을 훈련 환경으로 바꾸는 사업으로 시드 1,250만 달러를 유치했으며, 오픈페이스는 오픈 모델을 비트토렌트로 영구 보관하는 아카이브를 열었다.`,
+        source: `TechCrunch, Google`,
+        blocks: [
+          { label: `대표글`, text: `배달 1건에 20센트, 접히는 로봇이 샐러드를 날랐다\n\n📌 방금 들어온 소식\n• 하이퍼랩스 루봇, 배달비 0원 접히는 로봇 공개\n• 구글 SynthID, C2PA 자격증명까지 한 번에 확인\n• 딜라이트풀AI, 실패 기록으로 훈련…1,250만 달러\n• 오픈페이스, 오픈 모델을 비트토렌트로 영구 보관\n\n출처: TechCrunch, Google\n\n로봇·출처 확인·훈련 데이터·보존까지, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `주크스 공동창업자 팀 켄틀리클레이의 하이퍼랩스가 루봇을 공개했다.\n샌프란시스코 행사에서 로봇이 샐러드를 테이블까지 날랐다.\n배달 1건 비용은 약 20센트, 고객 배달비는 0원이라고 한다.\n식당은 플랫폼 수수료 10%만 내고 팁은 식당 직원이 받는다.\n도로·인도·실내를 모두 다니고 최고 속도는 시속 40km다.\n10kg까지 싣고 10시간 달리며, 음성 명령으로 큰 바퀴 모양으로 접힌다.\n독일 쾰른에서 40대를 조립 중이고 내년 미국 도시에서 시범 운영한다.\n\n구글 SynthID 탐지기가 C2PA 콘텐츠 자격증명까지 확인한다.\n이미지·영상·소리를 올리면 워터마크와 제작 이력을 한곳에서 본다.\n오픈AI·엔비디아·카카오·애플에 헤이젠까지 파트너가 늘었다.\n구글 클라우드 Verify AI API도 이미지용으로 정식 출시됐다.` },
+          { label: `상세 2`, text: `딜라이트풀AI가 시드 1,250만 달러를 유치하고 모습을 드러냈다.\n공개되지 않은 과학·임상 기록을 AI 훈련 환경으로 바꾼다.\n실패한 실험과 지침에 안 맞는 환자 사례가 핵심 재료다.\n연구·의료 기관 50곳 넘게 참여했고 전문가 채점망도 연다.\n다만 벤치마크 결과는 아직 공개되지 않았다.\n\n오픈페이스는 오픈 모델을 영구 보관하는 아카이브다.\n중앙 저장소 없이 비트토렌트와 웹시드로 파일을 나눈다.\n모든 블록을 SHA-256으로 검증하고 누구나 미러를 돌릴 수 있다.\nMIT 라이선스 비영리 프로젝트로, 허깅페이스 주소 그대로 쓸 수 있다.\n\n매일 AI 소식 받고 싶으면 팔로우 해주세요 🚀\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/\nhttps://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/\nhttps://www.unite.ai/delightful-ai-raises-12-5m-seed-to-turn-private-records-into-ai-training/` }
+        ],
+        sources: [
+          { label: `TechCrunch · Zoox co-founder's newest project is a shape-shifting delivery robot`, url: `https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/` },
+          { label: `Google · SynthID Detector adds C2PA content credentials`, url: `https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/` },
+          { label: `Unite.AI · Delightful AI Raises $12.5M Seed to Turn Private Records Into AI Training`, url: `https://www.unite.ai/delightful-ai-raises-12-5m-seed-to-turn-private-records-into-ai-training/` },
+          { label: `OpenFace · The Permanent Archive for Open-Source AI`, url: `https://openface.co/` }
+        ]
+      },
+      en: {
+        title: `20 cents a delivery, and the robot folds into a wheel`,
+        summary: `Hyprlabs unveiled Roobot, a folding delivery robot it says costs 20 cents per delivery with no customer delivery fee. Google's SynthID Detector now checks C2PA Content Credentials, Delightful AI raised a $12.5M seed to turn failed experiments into training worlds, and OpenFace launched a BitTorrent archive for open models.`,
+        source: `TechCrunch, Google`,
+        blocks: [
+          { label: `Main post`, text: `20 cents a delivery, and the robot folds into a wheel\n\n📌 Just in\n• Hyprlabs Roobot: free delivery, folds flat\n• Google SynthID now checks C2PA credentials too\n• Delightful AI trains on failed experiments, $12.5M\n• OpenFace archives open models over BitTorrent\n\nSource: TechCrunch, Google\n\nRobots, provenance, training data and preservation. Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `Hyprlabs, from Zoox co-founder Tim Kentley-Klay, unveiled Roobot.\nIt delivered a salad in San Francisco.\nAt 20 cents a delivery, customers pay no fee.\nRestaurants pay 10%, tips go to staff.\nRoads, sidewalks, indoors, up to 25 mph.\n22 pounds, 10 hours, folds into a wheel by voice.\n40 units are being built in Cologne for a US pilot.\n\nGoogle SynthID Detector now checks C2PA credentials.\nUpload media to see watermarks and edit history.\nPartners: OpenAI, NVIDIA, Kakao, Apple, HeyGen.` },
+          { label: `Detail 2`, text: `Delightful AI raised a $12.5M seed round.\nIt turns unpublished science and clinical records into training worlds.\nFailed experiments and odd patient cases are the core.\nOver 50 organizations engaged, experts grade it.\nNo benchmarks published yet.\n\nOpenFace archives open models.\nNo central storage, files spread via BitTorrent.\nEvery block SHA-256 verified, anyone can mirror.\nMIT-licensed, Hugging Face compatible.\n\nFollow for daily AI news 🚀\nRocket AI, delivering AI news at rocket speed 🚀` },
+          { label: `Source`, text: `Source 👇\nhttps://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/\nhttps://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/\nhttps://www.unite.ai/delightful-ai-raises-12-5m-seed-to-turn-private-records-into-ai-training/` }
+        ],
+        sources: [
+          { label: `TechCrunch · Zoox co-founder's newest project is a shape-shifting delivery robot`, url: `https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/` },
+          { label: `Google · SynthID Detector adds C2PA content credentials`, url: `https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/` },
+          { label: `Unite.AI · Delightful AI Raises $12.5M Seed to Turn Private Records Into AI Training`, url: `https://www.unite.ai/delightful-ai-raises-12-5m-seed-to-turn-private-records-into-ai-training/` },
+          { label: `OpenFace · The Permanent Archive for Open-Source AI`, url: `https://openface.co/` }
+        ]
+      }
+    },
+    {
       id: "deepdive-amodei-time-1212", cat: "deep", time: "10:00", date: "2026-12-12", origin_time: "2026-12-12 01:16",
       ko: {
         title: `타임 올해의 인물은 왜 하필 다리오 아모데이였을까`,
