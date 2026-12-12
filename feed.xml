@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:00:00 GMT</lastBuildDate>
+    <item>
+      <title>이번 주 AI 뉴스 TOP 5</title>
+      <link>https://rocket-ai-news.github.io/posts/top5-2026-12-12/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/top5-2026-12-12/</guid>
+      <pubDate>Sat, 12 Dec 2026 10:00:00 GMT</pubDate>
+      <category>요약</category>
+      <description>1위는 소리와 영상을 직접 처리하는 오픈AI의 GPT-6.3 아스트라 출시, 2위는 약 2500억 달러 기업가치로 상하이 상장을 추진하는 딥시크, 3위는 기업가치 합의 실패로 무산된 테슬라·스페이스X 합병(약 3조 4천억 달러 규모)이다. 4위는 타임이 앤트로픽 CEO 다리오 아모데이를 올해의 인물로 선정한 소식, 5위는 블루 오리진이 창립 26년 만에 첫 외부 자금 100억 달러 넘게 유치한 소식이다.</description>
+      <content:encoded><![CDATA[<p>1위는 소리와 영상을 직접 처리하는 오픈AI의 GPT-6.3 아스트라 출시, 2위는 약 2500억 달러 기업가치로 상하이 상장을 추진하는 딥시크, 3위는 기업가치 합의 실패로 무산된 테슬라·스페이스X 합병(약 3조 4천억 달러 규모)이다. 4위는 타임이 앤트로픽 CEO 다리오 아모데이를 올해의 인물로 선정한 소식, 5위는 블루 오리진이 창립 26년 만에 첫 외부 자금 100억 달러 넘게 유치한 소식이다.</p>
+<p><a href="https://openai.com/index/introducing-gpt-6-3-astra">OpenAI · Introducing GPT-6.3 Astra</a> · <a href="https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/">Reuters · DeepSeek weighs $250 billion IPO valuation</a> · <a href="https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/">Reuters · Tesla, SpaceX end merger talks</a> · <a href="https://www.koreatimes.co.kr/world/20261212/anthropic-ceo-dario-amodei-named-times-person-of-the-year">Korea Times · Anthropic CEO Dario Amodei named TIME Person of the Year</a> · <a href="https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a">Blue Origin · Raises more than $10 billion in Series A</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>네이버 버드, 이르면 다음 주 출시</title>
       <link>https://rocket-ai-news.github.io/posts/korea-naver-bird-1212/</link>

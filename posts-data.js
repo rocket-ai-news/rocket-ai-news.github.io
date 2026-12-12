@@ -1,5 +1,48 @@
     var POSTS = [
     {
+      id: "top5-2026-12-12", cat: "top5", time: "19:00", date: "2026-12-12",
+      ko: {
+        title: `이번 주 AI 뉴스 TOP 5`,
+        summary: `1위는 소리와 영상을 직접 처리하는 오픈AI의 GPT-6.3 아스트라 출시, 2위는 약 2500억 달러 기업가치로 상하이 상장을 추진하는 딥시크, 3위는 기업가치 합의 실패로 무산된 테슬라·스페이스X 합병(약 3조 4천억 달러 규모)이다. 4위는 타임이 앤트로픽 CEO 다리오 아모데이를 올해의 인물로 선정한 소식, 5위는 블루 오리진이 창립 26년 만에 첫 외부 자금 100억 달러 넘게 유치한 소식이다.`,
+        source: `OpenAI, Reuters, TIME 등`,
+        blocks: [
+          { label: `대표글`, text: `이번 주 1위는 듣고 보는 새 모델이 가져갔어요\n\n🏆 이번 주 AI 뉴스 TOP 5\n1위 오픈AI, GPT-6.3 아스트라 출시\n2위 딥시크, 2500억 달러 IPO 추진\n3위 테슬라·스페이스X 합병 결렬, 3.4조 달러 무산\n4위 타임 올해의 인물, 다리오 아모데이\n5위 블루 오리진, 첫 외부 자금 100억 달러 유치` },
+          { label: `상세 1 · 오픈AI`, text: `1위 오픈AI, GPT-6.3 아스트라 출시\n소리를 토큰으로 직접 처리해 말투와 배경 소리까지 읽고, 영상에서는 미세한 움직임까지 파악해요.\n터미널벤치 4.1에서 67.3%로 앞섰고 작업당 비용은 4.40달러예요.` },
+          { label: `상세 2 · 딥시크`, text: `2위 딥시크, 2500억 달러 IPO 추진\n로이터 보도에 따르면 약 2500억 달러 기업가치로 상하이 상장을 추진해요.\n두 달 전 900억 달러에서 3배 가까이 뛰는 규모예요.` },
+          { label: `상세 3 · 테슬라·스페이스X`, text: `3위 테슬라·스페이스X 합병 결렬\n기업가치 평가에서 합의에 실패해 특별위원회를 해산했어요.\n합치면 약 3조 4천억 달러, 사상 최대 합병이 될 거래였어요.` },
+          { label: `상세 4 · 타임 올해의 인물`, text: `4위 타임 올해의 인물, 다리오 아모데이\n타임이 앤트로픽 CEO를 2026년 올해의 인물로 뽑았어요.\n역대 8번째 단독 선정 기업인이고, 1조5,000억 달러 IPO는 역대 최대 규모예요.` },
+          { label: `상세 5 · 블루 오리진`, text: `5위 블루 오리진, 첫 외부 자금 100억 달러 유치\n창립 26년 만에 100억 달러 넘게 유치했고 기업가치는 1,400억 달러를 넘겼어요.\n아마존·엔비디아·오픈AI도 참여해 궤도 데이터센터 경쟁이 본격화됐어요.` }
+        ],
+        sources: [
+          { label: `OpenAI · Introducing GPT-6.3 Astra`, url: `https://openai.com/index/introducing-gpt-6-3-astra` },
+          { label: `Reuters · DeepSeek weighs $250 billion IPO valuation`, url: `https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/` },
+          { label: `Reuters · Tesla, SpaceX end merger talks`, url: `https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/` },
+          { label: `Korea Times · Anthropic CEO Dario Amodei named TIME Person of the Year`, url: `https://www.koreatimes.co.kr/world/20261212/anthropic-ceo-dario-amodei-named-times-person-of-the-year` },
+          { label: `Blue Origin · Raises more than $10 billion in Series A`, url: `https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a` }
+        ]
+      },
+      en: {
+        title: `AI News TOP 5 of the Week`,
+        summary: `No. 1 is OpenAI's GPT-6.3 Astra, which processes audio and video directly. No. 2 is DeepSeek pursuing a Shanghai listing at about a $250 billion valuation, and No. 3 is the collapsed Tesla-SpaceX merger, a deal worth about $3.4 trillion that died over valuation. No. 4 is TIME naming Anthropic CEO Dario Amodei Person of the Year, and No. 5 is Blue Origin raising over $10 billion in its first outside funding after 26 years.`,
+        source: `OpenAI, Reuters, TIME`,
+        blocks: [
+          { label: `Main post`, text: `This week's No. 1 is a model that hears and sees\n\n🏆 AI News TOP 5 of the Week\n1. OpenAI launches GPT-6.3 Astra\n2. DeepSeek eyes a $250B IPO\n3. Tesla-SpaceX merger collapses, $3.4T deal dead\n4. TIME Person of the Year: Dario Amodei\n5. Blue Origin raises first outside funding, $10B+` },
+          { label: `Detail 1 · OpenAI`, text: `1. OpenAI launches GPT-6.3 Astra\nIt processes audio as tokens, reading tone and background sound, and catches subtle motion in video.\nIt scored 67.3% on Terminal-Bench 4.1 at $4.40 per task.` },
+          { label: `Detail 2 · DeepSeek`, text: `2. DeepSeek eyes a $250B IPO\nReuters reports DeepSeek is pursuing a Shanghai listing at about a $250 billion valuation.\nThat is nearly triple the $90 billion level from two months ago.` },
+          { label: `Detail 3 · Tesla-SpaceX`, text: `3. Tesla-SpaceX merger collapses\nThe companies failed to agree on valuation and dissolved the special committee.\nCombined, it would have been about $3.4 trillion, the largest merger ever.` },
+          { label: `Detail 4 · TIME Person of the Year`, text: `4. TIME Person of the Year: Dario Amodei\nTIME named the Anthropic CEO its 2026 Person of the Year.\nHe is the 8th solo businessperson chosen, with a $1.5 trillion IPO ahead.` },
+          { label: `Detail 5 · Blue Origin`, text: `5. Blue Origin raises first outside funding, $10B+\nAfter 26 years, it raised over $10 billion at a valuation above $140 billion.\nAmazon, Nvidia and OpenAI joined, heating up the orbital data center race.` }
+        ],
+        sources: [
+          { label: `OpenAI · Introducing GPT-6.3 Astra`, url: `https://openai.com/index/introducing-gpt-6-3-astra` },
+          { label: `Reuters · DeepSeek weighs $250 billion IPO valuation`, url: `https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/` },
+          { label: `Reuters · Tesla, SpaceX end merger talks`, url: `https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/` },
+          { label: `Korea Times · Anthropic CEO Dario Amodei named TIME Person of the Year`, url: `https://www.koreatimes.co.kr/world/20261212/anthropic-ceo-dario-amodei-named-times-person-of-the-year` },
+          { label: `Blue Origin · Raises more than $10 billion in Series A`, url: `https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a` }
+        ]
+      }
+    },
+    {
       id: "korea-naver-bird-1212", cat: "korea", time: "16:00", date: "2026-12-12", origin_time: "2026-12-11 16:14",
       ko: {
         title: `네이버 버드, 이르면 다음 주 출시`,
