@@ -1,5 +1,46 @@
     var POSTS = [
     {
+      id: "deepdive-amodei-time-1212", cat: "deep", time: "10:00", date: "2026-12-12", origin_time: "2026-12-12 01:16",
+      ko: {
+        title: `타임 올해의 인물은 왜 하필 다리오 아모데이였을까`,
+        summary: `타임이 앤트로픽 CEO 다리오 아모데이를 2026년 올해의 인물로 단독 선정했다. 1조5,000억 달러 상장, 펜타곤 대립, 초기 투자자의 인류 파멸 경고까지, 선정의 이유와 모순을 짚는다.`,
+        source: `AP`,
+        blocks: [
+          { label: `대표글`, text: `타임 올해의 인물은 왜 하필 다리오 아모데이였을까\n\n작년엔 "AI의 설계자들"이 단체로 받았다.\n올해는 앤트로픽 CEO 혼자다.\n타임은 그를 "이 어지러운 순간을 만든 사람"이라 불렀다.\n\n칭찬만은 아니다. 초기 투자자는 인류 파멸을 경고했다.\n선정의 이유와 그 이면의 모순` },
+          { label: `심층 분석 1`, text: `타임이 12월 10일 앤트로픽 CEO 다리오 아모데이(43)를 2026년 올해의 인물로 발표했다.\n\n편집장 샘 제이콥스는 선정 이유를 이렇게 적었다.\n"새로운 형태의 지능을 개척하고, 이 새 시대의 약속과 위험에 목소리를 냈으며, 시대를 가르는 경주를 이끌었다."\n\n올해의 인물은 상이 아니다.\n좋든 나쁘든 그해 세상을 가장 많이 바꾼 사람을 뽑는 자리다.` },
+          { label: `심층 분석 2`, text: `숫자로 보면 선정이 이해된다.\n\n앤트로픽은 11월 19일 기업가치 1조5,000억 달러로 상장했다.\n조달액은 약 810억 달러, 역대급 규모다.\n상장 첫날 종가 기준 시가총액은 1조2,700억 달러였다.\n\n아모데이 개인 자산은 타임 추산 약 280억 달러다.\n창업 6년도 안 된 회사가 만든 숫자다.` },
+          { label: `심층 분석 3`, text: `상장은 직원 5,300명 이상의 인생도 바꿨다.\n\n타임에 따르면 순자산 1억 달러를 넘는 앤트로픽 직원이 로스앤젤레스 전체의 그런 부자보다 많다.\n직원 전체의 부는 미국 빈곤층 3분의 1의 부보다 크다고 타임은 전했다.\n\n일부 직원은 스스로를 "포스트 이코노믹", 돈 걱정이 끝난 사람이라 부른다.\nAI의 과실이 누구에게 가는지를 보여주는 장면이다.` },
+          { label: `심층 분석 4`, text: `아모데이는 프린스턴대에서 생물물리학 박사를 받았다.\n오픈AI 연구 부사장으로 대규모 언어모델 개발을 이끌었다.\n\n2021년 여동생 다니엘라 등과 앤트로픽을 세웠다.\n안전을 전면에 내건 연구소가 출발점이었다.\n\n그런데 지금은 업계 선두에서 경주를 이끄는 회사가 됐다.\n이 간극이 이번 프로필의 핵심이다.` },
+          { label: `심층 분석 5`, text: `올해 앤트로픽은 펜타곤과 정면으로 부딪혔다.\n\n2월, 자율 무기 표적과 국내 감시에 쓰지 못하게 한 안전장치를 풀라는 요구를 거부했다.\n트럼프 행정부는 거래 중단을 선언했고, 펜타곤은 앤트로픽을 공급망 블랙리스트에 올렸다.\n법정 다툼으로 번졌다.\n\n모델을 파는 회사가 사용 조건을 두고 정부와 싸운 것이다.` },
+          { label: `심층 분석 6`, text: `작년 올해의 인물은 젠슨 황, 샘 올트먼, 일론 머스크 등이 함께 받은 "AI의 설계자들"이었다.\n올해는 아모데이 혼자다.\n\n타임의 판단은 이렇다.\n올해의 큰 이야기는 계속 AI로, 그리고 놀랍도록 자주 아모데이에게로 돌아왔다.\n\nAI가 산업을 넘어 국방, 정책, 자본시장의 중심이 됐다는 선언이기도 하다.` },
+          { label: `심층 분석 7`, text: `프로필은 찬사만 담지 않았다.\n타임은 정부, 투자자, 경쟁사, 전현직 직원 등 40명 이상을 인터뷰했다.\n\n초기 투자를 이끈 얀 탈린은 이렇게 말했다.\n앤트로픽은 "인류의 파멸로 이어질 가능성이 높은" 초지능 경주의 선두에 서 있다.\n\n안전을 말하며 속도를 내는 모순을 내부에서 지적한 것이다.` },
+          { label: `심층 분석 8`, text: `선정 자체에도 그림자가 있다.\n\n타임 소유주 마크 베니오프는 세일즈포스 창업자다.\n세일즈포스의 벤처 부문은 앤트로픽 투자자이기도 하다.\n타임은 이 관계를 기사 1,100단어쯤 지나서야 밝혔다.\n\n선정이 틀렸다는 뜻은 아니다.\n다만 독자가 알아야 할 정보가 늦게 나왔다는 지적은 피하기 어렵다.` },
+          { label: `심층 분석 9`, text: `아모데이는 경주를 멈출 수 없다는 입장이다.\n\n그는 타임에 이렇게 말했다.\n"우리는 조심할 책임이 있고, 제대로 해낼 책임이 있으며, 무슨 일이 벌어지는지 세상에 알릴 책임이 있다."\n\n앞날에 대해서는 "한동안은 더 나빠질 것"이라면서도, 그 너머에는 "근본적으로 더 나은 세상"이 있다고 했다.\n속도 조절은 업계 전체에 같은 규칙이 걸릴 때만 가능하다는 게 그의 조건이다.` },
+          { label: `심층 분석 10`, text: `관전 포인트는 세 가지다.\n\n첫째, 1월 민주당이 양원을 장악하면 의회에서 AI 규제 논의가 본격화할 것으로 아모데이는 본다.\n둘째, 펜타곤 블랙리스트 소송의 결론이다.\n셋째, 상장 이후에도 안전 서약이 실적 압박을 견디는지다.\n\n올해의 인물은 축하가 아니라 기록이다.\n2027년 이 기록이 어떻게 읽힐지가 진짜 이야기다.` }
+        ],
+        sources: [ { label: `AP · Anthropic CEO Dario Amodei named Time's Person of the Year`, url: `https://www.koreatimes.co.kr/world/20261212/anthropic-ceo-dario-amodei-named-times-person-of-the-year` } ]
+      },
+      en: {
+        title: `Why TIME picked Dario Amodei as Person of the Year`,
+        summary: `TIME named Anthropic CEO Dario Amodei its 2026 Person of the Year, alone this time. A $1.5 trillion IPO, a Pentagon fight, and an early backer's warning about humanity's destruction frame the pick.`,
+        source: `AP`,
+        blocks: [
+          { label: `Main post`, text: `Why did TIME pick Dario Amodei, of all people?\n\nLast year the title went to the "Architects of AI" as a group.\nThis year the Anthropic CEO stands alone.\nTIME called him "the author of this dizzying moment."\n\nIt is not pure praise. An early backer warned of humanity's destruction.\nThe reasoning, and the contradiction behind it.` },
+          { label: `Deep dive 1`, text: `TIME named Anthropic CEO Dario Amodei, 43, its 2026 Person of the Year on December 10.\n\nEditor-in-chief Sam Jacobs wrote the citation.\n"For pioneering a new form of intelligence, for giving voice to the promise and the risks of this new age, and for leading an epoch-defining race."\n\nThe title is not an award.\nIt marks whoever shaped the year most, for better or worse.` },
+          { label: `Deep dive 2`, text: `The numbers explain the pick.\n\nAnthropic went public on November 19 at a $1.5 trillion valuation.\nIt raised about $81 billion, a record-scale offering.\nIts market value at the first close was $1.27 trillion.\n\nTIME estimates Amodei's personal fortune at about $28 billion.\nAll from a company founded less than six years ago.` },
+          { label: `Deep dive 3`, text: `The listing also changed life for more than 5,300 employees.\n\nTIME reported that Anthropic has more staff worth over $100 million than the entire city of Los Angeles.\nTogether, employees hold more wealth than the poorest third of Americans.\n\nSome now call themselves "post-economic."\nIt is a snapshot of who captures AI's gains.` },
+          { label: `Deep dive 4`, text: `Amodei holds a Princeton doctorate in biophysics.\nAt OpenAI he was vice president of research, leading large language model work.\n\nIn 2021 he co-founded Anthropic with his sister Daniela and others.\nIt began as a lab built around safety.\n\nNow it leads the race from the front.\nThat gap is the heart of TIME's profile.` },
+          { label: `Deep dive 5`, text: `This year Anthropic also fought the Pentagon head-on.\n\nIn February it refused to drop safeguards against autonomous weapons targeting and domestic surveillance.\nThe Trump administration cut ties, and the Pentagon put Anthropic on a supply chain blacklist.\nThe fight moved to court.\n\nA model company fought its own government over conditions of use.` },
+          { label: `Deep dive 6`, text: `Last year's title went jointly to the "Architects of AI," including Jensen Huang, Sam Altman and Elon Musk.\nThis year Amodei stands alone.\n\nTIME's logic is simple.\nThe year's biggest stories kept leading back to AI, and remarkably often to Amodei himself.\n\nIt is also a declaration that AI now sits at the center of defense, policy and capital markets.` },
+          { label: `Deep dive 7`, text: `The profile is not a tribute.\nTIME interviewed more than 40 people across government, investors, rivals and current and former staff.\n\nJaan Tallinn, who led Anthropic's earliest round, put it bluntly.\nThe lab leads a race "that will likely result in the destruction of humanity."\n\nThe contradiction, preaching safety while accelerating, is named from inside.` },
+          { label: `Deep dive 8`, text: `The pick itself carries a shadow.\n\nTIME owner Marc Benioff founded Salesforce.\nSalesforce's venture arm is an Anthropic investor.\nTIME disclosed that relationship about 1,100 words into the feature.\n\nThat does not make the choice wrong.\nBut readers deserved that context earlier, and critics noticed.` },
+          { label: `Deep dive 9`, text: `Amodei's answer is that the race cannot simply stop.\n\nHe told TIME: "We have a responsibility to be careful, and we have a responsibility to get this right, and we have a responsibility to tell the rest of the world what's happening."\n\nThings will "get worse for a bit," he said, but beyond that lies a world "fundamentally better."\nHis condition: any slowdown must bind the whole industry.` },
+          { label: `Deep dive 10`, text: `Three things to watch.\n\nFirst, Congress. Amodei expects serious AI legislation once Democrats control both chambers in January.\nSecond, the Pentagon blacklist lawsuit.\nThird, whether safety pledges survive post-IPO earnings pressure.\n\nPerson of the Year is a record, not a celebration.\nHow that record reads in 2027 is the real story.` }
+        ],
+        sources: [ { label: `AP · Anthropic CEO Dario Amodei named Time's Person of the Year`, url: `https://www.koreatimes.co.kr/world/20261212/anthropic-ceo-dario-amodei-named-times-person-of-the-year` } ]
+      }
+    },
+    {
       id: "fallback-quantum-export-1212", cat: "justin", time: "09:33", date: "2026-12-12",
       ko: {
         title: `미국, 양자컴퓨터 냉각장치까지 전 세계 수출 허가제로 묶었다`,

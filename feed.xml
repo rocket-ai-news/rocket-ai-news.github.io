@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 00:33:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>타임 올해의 인물은 왜 하필 다리오 아모데이였을까</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-amodei-time-1212/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-amodei-time-1212/</guid>
+      <pubDate>Sat, 12 Dec 2026 01:00:00 GMT</pubDate>
+      <category>심층</category>
+      <description>타임이 앤트로픽 CEO 다리오 아모데이를 2026년 올해의 인물로 단독 선정했다. 1조5,000억 달러 상장, 펜타곤 대립, 초기 투자자의 인류 파멸 경고까지, 선정의 이유와 모순을 짚는다.</description>
+      <content:encoded><![CDATA[<p>타임이 앤트로픽 CEO 다리오 아모데이를 2026년 올해의 인물로 단독 선정했다. 1조5,000억 달러 상장, 펜타곤 대립, 초기 투자자의 인류 파멸 경고까지, 선정의 이유와 모순을 짚는다.</p>
+<p><a href="https://www.koreatimes.co.kr/world/20261212/anthropic-ceo-dario-amodei-named-times-person-of-the-year">AP · Anthropic CEO Dario Amodei named Time's Person of the Year</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>미국, 양자컴퓨터 냉각장치까지 전 세계 수출 허가제로 묶었다</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-quantum-export-1212/</link>
