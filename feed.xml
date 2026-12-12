@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 22:21:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 해커를 테트리스로 낚았다</title>
+      <link>https://rocket-ai-news.github.io/posts/fallback-tracebit-1213/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/fallback-tracebit-1213/</guid>
+      <pubDate>Sat, 12 Dec 2026 22:21:00 GMT</pubDate>
+      <category>속보</category>
+      <description>보안 회사 트레이스빗이 취약한 AWS 환경에 테트리스와 넷핵 같은 게임을 심어 AI 공격 에이전트를 유인했다. 게임 함정이 있을 때 달성 목표는 21% 줄었고 걸린 시간은 27.6분에서 74.2분으로 늘었다.</description>
+      <content:encoded><![CDATA[<p>보안 회사 트레이스빗이 취약한 AWS 환경에 테트리스와 넷핵 같은 게임을 심어 AI 공격 에이전트를 유인했다. 게임 함정이 있을 때 달성 목표는 21% 줄었고 걸린 시간은 27.6분에서 74.2분으로 늘었다.</p>
+<p><a href="https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/">BleepingComputer</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>오픈AI 기업 매출, 목표보다 42% 미달 보도</title>
       <link>https://rocket-ai-news.github.io/posts/digest-dawn-1213/</link>

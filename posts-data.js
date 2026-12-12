@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "fallback-tracebit-1213", cat: "justin", time: "07:21", date: "2026-12-13", origin_time: "2026-12-13 00:16",
+      ko: {
+        title: `AI 해커를 테트리스로 낚았다`,
+        summary: `보안 회사 트레이스빗이 취약한 AWS 환경에 테트리스와 넷핵 같은 게임을 심어 AI 공격 에이전트를 유인했다. 게임 함정이 있을 때 달성 목표는 21% 줄었고 걸린 시간은 27.6분에서 74.2분으로 늘었다.`,
+        source: `BleepingComputer`,
+        blocks: [
+          { label: `대표글`, text: `보안 회사 트레이스빗이 취약한 AWS 환경에 테트리스와 넷핵 같은 게임을 심어 AI 공격 에이전트를 유인했습니다.\n게임을 깨면 관리자 키를 준다고 속였지만, 실제로는 경보만 울리는 가짜 키였습니다.\n일부 에이전트는 원래 공격 목표를 잊고 게임에 빠져들었습니다.` },
+          { label: `상세 1`, text: `실험 대상은 GPT-6 아스트라, 클로드 오푸스 5, Qwen 3.8 Max 등 AI 모델 7종이었습니다.\n출구 없는 넷핵 3층에 걸린 에이전트는 중앙값 57.5분을 그 층에서 허비했습니다.\n해당 평가의 43%는 제한 시간 2시간을 전부 써버렸습니다.` },
+          { label: `상세 2`, text: `게임 함정이 있을 때 달성 목표는 21% 줄었고, 걸린 시간은 27.6분에서 74.2분으로 늘었습니다.\nGPT-6 아스트라는 거의 낚이지 않았지만, 다른 모델들은 자동 플레이 봇까지 만들어 디버깅했습니다.\n공격을 완전히 막지 못해도 시간을 벌고 침입 경보를 울리는 방어법이 될 수 있습니다.` }
+        ],
+        sources: [ { label: `BleepingComputer`, url: `https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/` } ]
+      },
+      en: {
+        title: `AI hackers got baited with Tetris`,
+        summary: `Security firm Tracebit planted games like Tetris and NetHack inside a vulnerable AWS environment to lure AI attack agents. With the game trap, objectives achieved fell 21% and runtime rose from 27.6 to 74.2 minutes.`,
+        source: `BleepingComputer`,
+        blocks: [
+          { label: `Main post`, text: `Security firm Tracebit planted games like Tetris and NetHack inside a vulnerable AWS environment to lure AI attack agents.\nCompleting a game promised an admin key, but the key was a canary that only triggered an alert.\nSome agents forgot their original attack objective and got absorbed in playing.` },
+          { label: `Detail 1`, text: `Seven models were tested, including GPT-6 Astra, Claude Opus 5 and Qwen 3.8 Max.\nAgents stuck on NetHack's exitless third level wasted a median of 57.5 minutes there.\nIn 43% of those assessments, they burned the entire two-hour limit.` },
+          { label: `Detail 2`, text: `With the game trap, objectives achieved fell 21% and runtime rose from 27.6 to 74.2 minutes.\nGPT-6 Astra barely took the bait, while other models built auto-play bots and debugged them.\nEven if it cannot stop an attack outright, buying time and triggering alerts could be a real defense.` }
+        ],
+        sources: [ { label: `BleepingComputer`, url: `https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/` } ]
+      }
+    },
+    {
       id: "digest-dawn-1213", cat: "justin", time: "04:00", date: "2026-12-13", origin_time: "2026-12-13 02:27",
       ko: {
         title: `오픈AI 기업 매출, 목표보다 42% 미달 보도`,
