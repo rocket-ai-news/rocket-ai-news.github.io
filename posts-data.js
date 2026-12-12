@@ -1,6 +1,6 @@
     var POSTS = [
     {
-      id: "fallback-tracebit-1213", cat: "justin", time: "07:21", date: "2026-12-13", origin_time: "2026-12-13 00:16",
+      id: "fallback-tracebit-1213", cat: "justin", time: "07:21", date: "2026-12-13", origin_time: "2026-12-12 10:16",
       ko: {
         title: `AI 해커를 테트리스로 낚았다`,
         summary: `보안 회사 트레이스빗이 취약한 AWS 환경에 테트리스와 넷핵 같은 게임을 심어 AI 공격 에이전트를 유인했다. 게임 함정이 있을 때 달성 목표는 21% 줄었고 걸린 시간은 27.6분에서 74.2분으로 늘었다.`,
