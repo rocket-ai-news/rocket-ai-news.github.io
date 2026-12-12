@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "korea-naver-bird-1212", cat: "korea", time: "16:00", date: "2026-12-12", origin_time: "2026-12-11 16:14",
+      ko: {
+        title: `네이버 버드, 이르면 다음 주 출시`,
+        summary: `네이버가 개인형 AI 에이전트 버드를 별도 앱으로 이르면 다음 주 출시한다. 쇼핑·예약·지도·페이를 자체 API로 연결한다. 정부는 국가직무능력표준 초안을 AI가 쓰고 전문가가 승인하는 체계를 추진하고, 씽크풀은 질문마다 차트와 표를 만들어 답하는 주식 투자 AI 챗봇 AI PB Pro를 선보였으며, 국세청은 AI 검색을 탑재한 홈택스 앱을 개통했다.`,
+        source: `AI타임스, 전자신문`,
+        blocks: [
+          { label: `대표글`, text: `네이버 AI 에이전트 이름은 '버드', 이르면 다음 주 나옵니다\n\n📌 오늘의 국내 AI 소식\n• 네이버 버드, 쇼핑·예약·페이 연결해 이르면 다음 주 출시\n• 정부, 국가직무능력표준 초안을 AI가 쓰고 전문가가 승인\n• 씽크풀 AI PB Pro, 질문마다 차트·표 만들어 답한다\n• 홈택스 앱, 세법 용어 몰라도 일상말로 AI 검색\n\n출처: AI타임스, 전자신문` },
+          { label: `상세 댓글 1`, text: `네이버 버드, 별도 앱으로 이르면 다음 주 출시\n쇼핑·플레이스·예약·지도·페이를 자체 API로 연결합니다.\n외부 서비스 작업용 컴퓨터 사용형 에이전트(CUA)도 적용합니다.\n피클·닷츠·뮤즈에 모두의 AI 3종까지, 국내 에이전트 경쟁이 본격화됐습니다.\n\n정부, 국가직무능력표준(NCS) 개발에 AI 도입 추진\n채용공고·논문·법령을 바탕으로 AI가 초안을 씁니다.\n핵심 단계마다 전문가가 검토하고 승인합니다.\n5월부터 11월까지 연구해 일부 분야 시범 적용까지 마쳤습니다.` },
+          { label: `상세 댓글 2`, text: `씽크풀, 주식 투자 AI 챗봇 'AI PB Pro' 출시\n시세·수급·재무·공시·리포트·뉴스 데이터로 답합니다.\n질문에 맞춰 차트와 표를 골라 화면을 새로 구성합니다.\n키움증권 AI 투자 챗봇에 쓴 자체 엔진이 기반입니다.\n\n국세청 홈택스 앱, AI 검색 탑재해 개통\n세법 용어를 몰라도 일상 언어로 물으면 관련 서비스를 찾습니다.\n음성 검색과 AI 요약 답변도 제공합니다.\n메뉴는 460여 개로 정리하고 개인별 세무 일정을 먼저 안내합니다.` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.etnews.com/20261211000326` }
+        ],
+        sources: [ { label: `전자신문 · 네이버 AI 에이전트 이름은 '버드'…이르면 다음 주 출격`, url: `https://www.etnews.com/20261211000326` }, { label: `AI타임스 · 정부, 국가직무능력표준 개발에 AI 활용 추진…전문가가 검토·승인`, url: `https://www.aitimes.com/news/articleView.html?idxno=218326` }, { label: `전자신문 · 씽크풀, 주식 투자 AI 챗봇 'AI PB Pro' 출시`, url: `https://m.etnews.com/20261211000087` }, { label: `AI타임스 · 국세청, AI 검색 장착한 '홈택스' 앱 개통`, url: `https://www.aitimes.com/news/articleView.html?idxno=218297` } ]
+      },
+      en: {
+        title: `Naver Bird to launch as early as next week`,
+        summary: `Naver will launch its personal AI agent Bird as a standalone app as early as next week, connecting shopping, reservations, maps and payments through its own APIs. The government is moving to have AI draft national competency standards for expert approval, ThinkPool launched a stock investment AI chatbot that builds charts and tables per question, and the tax agency opened a Hometax app with AI search.`,
+        source: `AI Times, ETNews`,
+        blocks: [
+          { label: `Main post`, text: `Naver's AI agent is called Bird, arriving as early as next week\n\n📌 Today's Korea AI news\n• Naver Bird connects shopping, reservations and payments, launching as early as next week\n• Government to have AI draft competency standards, experts approve\n• ThinkPool AI PB Pro builds charts and tables for each question\n• Hometax app searches by everyday words, no tax terms needed\n\nSource: AI Times, ETNews` },
+          { label: `Detail 1`, text: `Naver Bird launches as a standalone app as early as next week.\nIt connects shopping, places, reservations, maps and Naver Pay through Naver's own APIs.\nA computer-use agent (CUA) handles tasks on external services.\nWith Pickle, Dots, Muse and three government-backed agents, Korea's agent race is on.\n\nThe government is bringing AI into national competency standards (NCS).\nAI drafts from job postings, papers and laws.\nExperts review and approve at each key stage.\nResearch ran from May to November, with pilots in some fields.` },
+          { label: `Detail 2`, text: `ThinkPool launched its stock investment AI chatbot, AI PB Pro.\nIt answers from price, supply, financial, disclosure, report and news data.\nIt picks charts and tables per question and rebuilds the answer screen.\nThe engine is the one behind Kiwoom Securities' AI investment chatbot.\n\nThe National Tax Service opened its revamped Hometax app with AI search.\nAsk in everyday words and AI finds the right tax service.\nVoice search and AI summary answers are included.\nMenus were trimmed to about 460, with personal tax schedules shown first.` },
+          { label: `Source`, text: `Source 👇\nhttps://www.etnews.com/20261211000326` }
+        ],
+        sources: [ { label: `ETNews · Naver AI agent named Bird, launching as early as next week`, url: `https://www.etnews.com/20261211000326` }, { label: `AI Times · Government to use AI for national competency standards, experts review and approve`, url: `https://www.aitimes.com/news/articleView.html?idxno=218326` }, { label: `ETNews · ThinkPool launches stock investment AI chatbot AI PB Pro`, url: `https://m.etnews.com/20261211000087` }, { label: `AI Times · Tax agency opens Hometax app with AI search`, url: `https://www.aitimes.com/news/articleView.html?idxno=218297` } ]
+      }
+    },
+    {
       id: "digest-noon-1212", cat: "justin", time: "12:01", date: "2026-12-12",
       ko: {
         title: `배달 1건에 20센트, 접히는 로봇이 샐러드를 날랐다`,

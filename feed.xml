@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 03:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <item>
+      <title>네이버 버드, 이르면 다음 주 출시</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-naver-bird-1212/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-naver-bird-1212/</guid>
+      <pubDate>Sat, 12 Dec 2026 07:00:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>네이버가 개인형 AI 에이전트 버드를 별도 앱으로 이르면 다음 주 출시한다. 쇼핑·예약·지도·페이를 자체 API로 연결한다. 정부는 국가직무능력표준 초안을 AI가 쓰고 전문가가 승인하는 체계를 추진하고, 씽크풀은 질문마다 차트와 표를 만들어 답하는 주식 투자 AI 챗봇 AI PB Pro를 선보였으며, 국세청은 AI 검색을 탑재한 홈택스 앱을 개통했다.</description>
+      <content:encoded><![CDATA[<p>네이버가 개인형 AI 에이전트 버드를 별도 앱으로 이르면 다음 주 출시한다. 쇼핑·예약·지도·페이를 자체 API로 연결한다. 정부는 국가직무능력표준 초안을 AI가 쓰고 전문가가 승인하는 체계를 추진하고, 씽크풀은 질문마다 차트와 표를 만들어 답하는 주식 투자 AI 챗봇 AI PB Pro를 선보였으며, 국세청은 AI 검색을 탑재한 홈택스 앱을 개통했다.</p>
+<p><a href="https://www.etnews.com/20261211000326">전자신문 · 네이버 AI 에이전트 이름은 '버드'…이르면 다음 주 출격</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218326">AI타임스 · 정부, 국가직무능력표준 개발에 AI 활용 추진…전문가가 검토·승인</a> · <a href="https://m.etnews.com/20261211000087">전자신문 · 씽크풀, 주식 투자 AI 챗봇 'AI PB Pro' 출시</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218297">AI타임스 · 국세청, AI 검색 장착한 '홈택스' 앱 개통</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>배달 1건에 20센트, 접히는 로봇이 샐러드를 날랐다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-noon-1212/</link>
