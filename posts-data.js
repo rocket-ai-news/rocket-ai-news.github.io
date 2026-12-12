@@ -1,5 +1,53 @@
     var POSTS = [
     {
+      id: "fallback-quantum-export-1212", cat: "justin", time: "09:33", date: "2026-12-12",
+      ko: {
+        title: `미국, 양자컴퓨터 냉각장치까지 전 세계 수출 허가제로 묶었다`,
+        summary: `미 상무부가 대형 헬륨 냉각장치, 극저온 설계 소프트웨어 등 양자·반도체 핵심 기술 4종에 전 세계 어디로 보내든 수출 허가를 요구한다. 동맹국행도 건별 심사 대상이다. 임시 최종 규칙은 12월 15일 연방관보에 실린다.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `대표글`, text: `미국, 양자컴퓨터 냉각장치까지 전 세계 수출 허가제로 묶었다
+
+미 상무부가 양자·반도체 핵심 기술 4종에 전 세계 어디로 보내든 수출 허가를 요구하기로 했다.
+대형 헬륨 냉각장치와 극저온 설계 소프트웨어가 대상이다.
+군사급 암호까지 뚫을 양자컴퓨터를 막겠다는 취지다.
+
+중국만 막는 게 아니라 동맹국행도 허가가 필요하다는 게 핵심이에요.` },
+          { label: `상세 1`, text: `대상은 네 가지다.
+대형 헬륨 냉각장치, 극저온 전자 설계 자동화(Cryo-ECAD) 소프트웨어, 초안정 공진기, 후면 전력 공급(BSPD) 소프트웨어와 기술이다.
+상무부 산업안보국은 헬륨 냉각장치가 암호를 깰 수 있는 양자컴퓨터의 막대한 냉각 수요를 채울 수 있다고 밝혔다.
+통제 목록에 새 분류 4개를 추가하고 기존 4개를 고쳤다.` },
+          { label: `상세 2`, text: `전면 금지는 아니다.
+어느 나라로 보내든 허가를 신청해 건별 심사를 받아야 한다.
+임시 최종 규칙은 12월 15일 연방관보에 실려 시행된다.
+AI 칩에 이어 양자컴퓨터의 부품과 설계 도구까지 병목을 잠그는 흐름이다.` }
+        ],
+        sources: [ { label: `Reuters · US to impose export licensing requirement on some quantum, semiconductor technology`, url: `https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/` } ]
+      },
+      en: {
+        title: `The US just put quantum computer cooling gear under worldwide export licenses`,
+        summary: `The Commerce Department will require a license to export four critical quantum and semiconductor technologies to any destination, including large helium refrigeration systems and cryogenic design software. Shipments to allies get case-by-case review. The interim final rule is set for Federal Register publication on Dec 15.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `Main post`, text: `The US just put quantum computer cooling gear under worldwide export licenses
+
+The Commerce Department will require a license to export four critical quantum and semiconductor technologies anywhere in the world.
+Large helium refrigeration systems and cryogenic design software are on the list.
+The goal is to block quantum computers that could break military-grade encryption.
+
+This is not just about China. Even shipments to allies need approval.` },
+          { label: `Detail 1`, text: `The four categories are large helium refrigeration systems, cryogenic electronic design automation (Cryo-ECAD) software, ultra-stable resonator cavities, and backside power delivery (BSPD) software and technology.
+The Bureau of Industry and Security said helium systems can meet the massive cooling needs of cryptographically relevant quantum computers.
+The rule adds four new classifications and revises four existing ones.` },
+          { label: `Detail 2`, text: `This is not an outright ban.
+Exporters must apply for a license for every destination and face case-by-case review.
+The interim final rule is set for Federal Register publication on Dec 15.
+After AI chips, Washington is now locking down the parts and design tools behind quantum computers.` }
+        ],
+        sources: [ { label: `Reuters · US to impose export licensing requirement on some quantum, semiconductor technology`, url: `https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/` } ]
+      }
+    },
+    {
       id: "daily-1212", cat: "daily", time: "08:20", date: "2026-12-12", origin_time: "2026-12-11 20:00",
       ko: {
         title: `타임 올해의 인물, 다리오 아모데이`,

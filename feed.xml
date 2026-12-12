@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:20:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:33:00 GMT</lastBuildDate>
+    <item>
+      <title>미국, 양자컴퓨터 냉각장치까지 전 세계 수출 허가제로 묶었다</title>
+      <link>https://rocket-ai-news.github.io/posts/fallback-quantum-export-1212/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/fallback-quantum-export-1212/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:33:00 GMT</pubDate>
+      <category>속보</category>
+      <description>미 상무부가 대형 헬륨 냉각장치, 극저온 설계 소프트웨어 등 양자·반도체 핵심 기술 4종에 전 세계 어디로 보내든 수출 허가를 요구한다. 동맹국행도 건별 심사 대상이다. 임시 최종 규칙은 12월 15일 연방관보에 실린다.</description>
+      <content:encoded><![CDATA[<p>미 상무부가 대형 헬륨 냉각장치, 극저온 설계 소프트웨어 등 양자·반도체 핵심 기술 4종에 전 세계 어디로 보내든 수출 허가를 요구한다. 동맹국행도 건별 심사 대상이다. 임시 최종 규칙은 12월 15일 연방관보에 실린다.</p>
+<p><a href="https://www.reuters.com/technology/us-impose-export-licensing-requirement-some-quantum-semiconductor-technology-2026-12-11/">Reuters · US to impose export licensing requirement on some quantum, semiconductor technology</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>타임 올해의 인물, 다리오 아모데이</title>
       <link>https://rocket-ai-news.github.io/posts/daily-1212/</link>
