@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 10:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 10:20:00 GMT</lastBuildDate>
+    <item>
+      <title>이미지 AI 회사가 로봇 회사를 통째로 샀다</title>
+      <link>https://rocket-ai-news.github.io/posts/fallback-bfl-mimic-1212/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/fallback-bfl-mimic-1212/</guid>
+      <pubDate>Sat, 12 Dec 2026 10:20:00 GMT</pubDate>
+      <category>속보</category>
+      <description>FLUX 이미지·영상 모델을 만드는 블랙포레스트랩스가 취리히 로봇 스타트업 미믹 로보틱스를 9자리 달러 규모로 인수했다. 회사 측은 유럽 로봇 스타트업 인수 중 최대라고 밝혔고, 미믹 직원 60명 이상이 합류해 전체 인원은 175명을 넘는다.</description>
+      <content:encoded><![CDATA[<p>FLUX 이미지·영상 모델을 만드는 블랙포레스트랩스가 취리히 로봇 스타트업 미믹 로보틱스를 9자리 달러 규모로 인수했다. 회사 측은 유럽 로봇 스타트업 인수 중 최대라고 밝혔고, 미믹 직원 60명 이상이 합류해 전체 인원은 175명을 넘는다.</p>
+<p><a href="https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html">GlobeNewswire · Black Forest Labs acquires mimic robotics to unite frontier AI research and real-world robot deployment</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>이번 주 AI 뉴스 TOP 5</title>
       <link>https://rocket-ai-news.github.io/posts/top5-2026-12-12/</link>

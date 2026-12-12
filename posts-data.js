@@ -1,5 +1,44 @@
     var POSTS = [
     {
+      id: "fallback-bfl-mimic-1212", cat: "justin", time: "19:20", date: "2026-12-12", origin_time: "2026-12-10 17:00",
+      ko: {
+        title: `이미지 AI 회사가 로봇 회사를 통째로 샀다`,
+        summary: `FLUX 이미지·영상 모델을 만드는 블랙포레스트랩스가 취리히 로봇 스타트업 미믹 로보틱스를 9자리 달러 규모로 인수했다. 회사 측은 유럽 로봇 스타트업 인수 중 최대라고 밝혔고, 미믹 직원 60명 이상이 합류해 전체 인원은 175명을 넘는다.`,
+        source: `GlobeNewswire`,
+        blocks: [
+          { label: `대표글`, text: `FLUX 이미지·영상 모델을 만드는 블랙포레스트랩스가 취리히 로봇 스타트업 미믹 로보틱스를 인수했습니다.
+금액은 공개하지 않았지만 9자리 달러, 즉 1억 달러 이상 규모입니다.
+회사 측은 유럽 로봇 스타트업 인수 중 최대라고 밝혔습니다.` },
+          { label: `상세 1`, text: `미믹 직원 60명 이상이 전부 합류해 전체 인원은 175명을 넘습니다.
+ETH 취리히, MIT, 스탠퍼드 연구자와 구글 딥마인드, 테슬라 옵티머스 출신이 포함됐습니다.
+새 조직 이름은 블랙포레스트랩스 로보틱스입니다.
+취리히는 프라이부르크, 샌프란시스코에 이은 세 번째 거점이 됩니다.` },
+          { label: `상세 2`, text: `두 회사는 이미 아우디 공장에서 로봇을 테스트했고, BMW 공장 작업에서는 성공률 99% 이상을 기록했다고 밝혔습니다.
+사람이 손으로 보여주는 짧은 영상만으로 새 작업을 배우는 방식이 핵심입니다.
+이미지 생성과 로봇 제어를 하나의 월드 모델로 묶겠다는 베팅입니다.` }
+        ],
+        sources: [ { label: `GlobeNewswire · Black Forest Labs acquires mimic robotics to unite frontier AI research and real-world robot deployment`, url: `https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html` } ]
+      },
+      en: {
+        title: `An image AI lab just bought a robot company outright`,
+        summary: `Black Forest Labs, maker of the FLUX image and video models, has acquired Zurich robotics startup mimic robotics in a nine-figure deal, calling it Europe's largest acquisition of a robotics startup. More than 60 mimic employees are joining, taking headcount past 175.`,
+        source: `GlobeNewswire`,
+        blocks: [
+          { label: `Main post`, text: `Black Forest Labs, maker of the FLUX image and video models, has acquired Zurich robotics startup mimic robotics.
+The price was not disclosed, but the deal is nine figures, meaning over $100 million.
+The company calls it Europe's largest acquisition of a robotics startup.` },
+          { label: `Detail 1`, text: `More than 60 mimic employees are joining, taking total headcount past 175.
+The team includes researchers from ETH Zurich, MIT and Stanford, plus leaders from Google DeepMind and Tesla Optimus.
+The new unit is called Black Forest Labs Robotics.
+Zurich becomes the third hub after Freiburg and San Francisco.` },
+          { label: `Detail 2`, text: `The pair already tested robots at Audi, and say FLUX-mimic topped 99% success on BMW factory tasks.
+The key trick is learning a new task from a short video of a person demonstrating it by hand.
+It is a bet that image generation and robot control belong in one world model.` }
+        ],
+        sources: [ { label: `GlobeNewswire · Black Forest Labs acquires mimic robotics to unite frontier AI research and real-world robot deployment`, url: `https://www.globenewswire.com/news-release/2026/12/10/3418852/0/en/black-forest-labs-acquires-mimic-robotics-to-unite-frontier-ai-research-and-real-world-robot-deployment.html` } ]
+      }
+    },
+    {
       id: "top5-2026-12-12", cat: "top5", time: "19:00", date: "2026-12-12",
       ko: {
         title: `이번 주 AI 뉴스 TOP 5`,
