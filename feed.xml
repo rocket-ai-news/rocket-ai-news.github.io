@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 11:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <item>
+      <title>오픈AI 기업 매출, 목표보다 42% 미달 보도</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-dawn-1213/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-dawn-1213/</guid>
+      <pubDate>Sat, 12 Dec 2026 19:00:00 GMT</pubDate>
+      <category>속보</category>
+      <description>오픈AI가 11월 기업용 제품 매출 목표를 42% 못 채웠다는 보도가 나왔다. 화웨이 어센드 AI 컴퓨팅 제품 출하량은 올해 100만 대를 넘었고, 앤트로픽은 자동 AI 연구개발 위험 등급을 올리며 다음 모델 사전학습을 1월로 미뤘다. 런레이어는 기업용 AI 에이전트 보안으로 9,000만 달러를 유치했다.</description>
+      <content:encoded><![CDATA[<p>오픈AI가 11월 기업용 제품 매출 목표를 42% 못 채웠다는 보도가 나왔다. 화웨이 어센드 AI 컴퓨팅 제품 출하량은 올해 100만 대를 넘었고, 앤트로픽은 자동 AI 연구개발 위험 등급을 올리며 다음 모델 사전학습을 1월로 미뤘다. 런레이어는 기업용 AI 에이전트 보안으로 9,000만 달러를 유치했다.</p>
+<p><a href="https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/">TechCrunch · OpenAI reportedly sees major revenue slowdown</a> · <a href="https://www.moneycontrol.com/news/business/huawei-says-ascend-shipments-topped-1-million-beat-expectations-14102198.html/amp">Moneycontrol/Bloomberg · Huawei says Ascend shipments topped 1 million, beat expectations</a> · <a href="https://aiweekly.co/alerts/anthropic-lifts-misalignment-risk-to-low-delays-pretraining">AI Weekly · Anthropic lifts misalignment risk to low, delays pretraining</a> · <a href="https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/">TechCrunch · Runlayer nabs $90M from Iconiq, Satya Nadella and Mustafa Suleyman</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>앤트로픽 창업자, 미국 아이 2,000만 명에게 주식을 나눠준다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-evening-1212/</link>

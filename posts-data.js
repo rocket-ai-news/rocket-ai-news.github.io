@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-dawn-1213", cat: "justin", time: "04:00", date: "2026-12-13", origin_time: "2026-12-13 02:27",
+      ko: {
+        title: `오픈AI 기업 매출, 목표보다 42% 미달 보도`,
+        summary: `오픈AI가 11월 기업용 제품 매출 목표를 42% 못 채웠다는 보도가 나왔다. 화웨이 어센드 AI 컴퓨팅 제품 출하량은 올해 100만 대를 넘었고, 앤트로픽은 자동 AI 연구개발 위험 등급을 올리며 다음 모델 사전학습을 1월로 미뤘다. 런레이어는 기업용 AI 에이전트 보안으로 9,000만 달러를 유치했다.`,
+        source: `TechCrunch, Bloomberg 외`,
+        blocks: [
+          { label: `대표글`, text: `오픈AI 기업 매출, 목표보다 42%나 모자랐다는 보도가 나왔습니다\n\n📌 방금 들어온 소식\n• 오픈AI, 11월 기업 매출 목표 42% 미달 보도\n• 화웨이 어센드, 올해 출하 100만 대 돌파\n• 앤트로픽, 위험 등급 올리고 다음 모델 학습 연기\n• 런레이어, 나델라 등이 참여한 9,000만 달러 유치\n\n출처: TechCrunch, Bloomberg` },
+          { label: `상세 1`, text: `오픈AI는 11월 대부분의 매출 목표를 놓쳤다고 월스트리트저널이 보도했습니다.\n기업용 제품 매출은 목표보다 42% 모자랐습니다.\n기업 고객 매출은 전월 대비 1% 늘어나는 데 그쳤고, 소비자 사업은 6% 늘었습니다.\n\n화웨이 어센드 AI 컴퓨팅 제품 출하량은 올해 100만 대를 넘었습니다.\n쉬즈쥔 순환회장은 어센드 매출이 5년 안에 10배로 늘 것으로 봤습니다.\n화웨이 전체 사업 규모도 올해 처음 1조 위안을 넘을 전망입니다.` },
+          { label: `상세 2`, text: `앤트로픽은 자동 AI 연구개발의 파국적 위험 등급을 낮음에서 불확실로 올렸습니다.\n내부 모델 Model 7이 그 배경으로 지목됐습니다.\n다음 프런티어 모델 사전학습은 1월로 미루고, 새 모델을 연구에 쓰기 전 14일 대기 기간도 시험합니다.\n\n런레이어는 기업용 AI 에이전트 보안으로 9,000만 달러를 유치했습니다.\n기업가치는 8억5,000만 달러로 평가됐습니다.\n마이크로소프트 사티아 나델라와 무스타파 술레이만이 개인 투자자로 참여했습니다.` }
+        ],
+        sources: [ { label: `TechCrunch · OpenAI reportedly sees major revenue slowdown`, url: `https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/` }, { label: `Moneycontrol/Bloomberg · Huawei says Ascend shipments topped 1 million, beat expectations`, url: `https://www.moneycontrol.com/news/business/huawei-says-ascend-shipments-topped-1-million-beat-expectations-14102198.html/amp` }, { label: `AI Weekly · Anthropic lifts misalignment risk to low, delays pretraining`, url: `https://aiweekly.co/alerts/anthropic-lifts-misalignment-risk-to-low-delays-pretraining` }, { label: `TechCrunch · Runlayer nabs $90M from Iconiq, Satya Nadella and Mustafa Suleyman`, url: `https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/` } ]
+      },
+      en: {
+        title: `OpenAI reportedly missed its enterprise revenue target by 42%`,
+        summary: `OpenAI reportedly missed its November enterprise revenue target by 42%. Huawei shipped more than 1 million Ascend AI computing products in 2026, and Anthropic raised its automated AI R&D risk rating while delaying next pretraining to January. Runlayer raised $90M for enterprise AI agent security.`,
+        source: `TechCrunch, Bloomberg and others`,
+        blocks: [
+          { label: `Main post`, text: `OpenAI reportedly missed its enterprise revenue target by 42%\n\n📌 Just in\n• OpenAI reportedly missed November enterprise target by 42%\n• Huawei Ascend shipments topped 1 million in 2026\n• Anthropic raised a risk rating and delayed next training\n• Runlayer raised $90M with Nadella among backers\n\nSource: TechCrunch, Bloomberg` },
+          { label: `Detail 1`, text: `OpenAI missed most of its November revenue targets, the Wall Street Journal reported.\nEnterprise product sales fell 42% short of target.\nCorporate sales grew just 1% month over month, while consumer sales grew 6%.\n\nHuawei shipped more than 1 million Ascend AI computing products in 2026.\nRotating Chairman Eric Xu expects Ascend sales to grow tenfold in five years.\nHuawei's overall business scale is also set to pass 1 trillion yuan for the first time.` },
+          { label: `Detail 2`, text: `Anthropic raised automated AI R&D catastrophic risk from low to uncertain, citing internal Model 7.\nNext frontier pretraining is delayed to January.\nA 14-day wait before new models enter research is also being trialled.\n\nRunlayer raised $90 million for enterprise AI agent security.\nThe round valued it at $850 million.\nMicrosoft CEO Satya Nadella and AI chief Mustafa Suleyman joined as personal investors.` }
+        ],
+        sources: [ { label: `TechCrunch · OpenAI reportedly sees major revenue slowdown`, url: `https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/` }, { label: `Moneycontrol/Bloomberg · Huawei says Ascend shipments topped 1 million, beat expectations`, url: `https://www.moneycontrol.com/news/business/huawei-says-ascend-shipments-topped-1-million-beat-expectations-14102198.html/amp` }, { label: `AI Weekly · Anthropic lifts misalignment risk to low, delays pretraining`, url: `https://aiweekly.co/alerts/anthropic-lifts-misalignment-risk-to-low-delays-pretraining` }, { label: `TechCrunch · Runlayer nabs $90M from Iconiq, Satya Nadella and Mustafa Suleyman`, url: `https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/` } ]
+      }
+    },
+    {
       id: "digest-evening-1212", cat: "justin", time: "20:00", date: "2026-12-12", origin_time: "2026-12-11 18:35",
       ko: {
         title: `앤트로픽 창업자, 미국 아이 2,000만 명에게 주식을 나눠준다`,
