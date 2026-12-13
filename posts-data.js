@@ -1,5 +1,38 @@
     var POSTS = [
     {
+      id: "deepdive-openai-revenue-1213", cat: "deep", time: "10:00", date: "2026-12-13",
+      ko: {
+        title: `오픈AI 기업 매출 42% 미달, 핵심 고객 지출 95% 급감`,
+        summary: `월스트리트저널이 확인한 내부 수치에서 오픈AI 기업용 제품 매출은 11월 목표보다 42% 뒤처졌고, 깃허브·제인스트리트·오픈라우터의 GPT-6.2 아스트라 지출은 95% 줄었다. 모델 출시 한 번이 분기 실적을 흔드는 구조를 짚는다.`,
+        source: `The Wall Street Journal`,
+        blocks: [
+          { label: `경위`, text: `월스트리트저널이 오픈AI 내부 수치를 확인해 보도했습니다.\n11월 오픈AI는 소비자 구독부터 기업 판매까지 거의 모든 부문에서 4분기 목표에 못 미쳤습니다.\n기업용 제품 매출은 내부 목표보다 42% 뒤처졌습니다.` },
+          { label: `핵심 수치`, text: `기업 고객 매출은 10월에서 11월로 1% 늘어나는 데 그쳤습니다.\n소비자 사업은 6% 늘었고, 전체 성장률은 3%였습니다.\n기업 사업은 11월 전체 매출의 절반가량이며 대부분 API 매출입니다.\n소비자 매출의 절반 이상은 월 20달러짜리 챗GPT 플러스 구독에서 나옵니다.` },
+          { label: `핵심 고객`, text: `깃허브, 제인스트리트, 오픈라우터 3곳은 출시 약 2주 뒤 GPT-6.2 아스트라 프리미엄 버전에 전작 출시 직후보다 95% 적게 썼습니다.\n이 감소분만으로 아스트라 매출 부족분의 절반가량이 설명됩니다.\n샘 올트먼 CEO도 일부 사용자가 이 모델을 다루기 어렵다고 느꼈다고 인정했습니다.` },
+          { label: `배경`, text: `오픈라우터 데이터에서는 구글이 제미나이 4 네온을 내놓은 뒤 오픈AI가 점유율을 내준 정황이 보입니다.\n연초 가격 인하도 매출 성장 속도를 늦춘 요인으로 꼽혔습니다.\n큰손 고객은 설정 하나 바꾸듯 공급자를 갈아탈 수 있습니다.` },
+          { label: `왜 중요한지`, text: `오픈AI는 2030년 말까지 약 7,500억 달러 규모의 컴퓨팅 계약을 맺어둔 상태입니다.\n지난주 둔화 보도가 나오자 오라클과 코어위브 등 연결된 기업 주가까지 흔들렸습니다.\n오픈AI의 매출 속도가 AI 생태계 전체의 체온계가 된 겁니다.` },
+          { label: `반론`, text: `오픈AI 대변인은 3분기에 기업 매출 런레이트가 두 배가 됐고, 소비자 사업이 역대 가장 빠르게 크는 광고 플랫폼을 만들고 있다고 반박했습니다.\n연환산 매출 약 500억 달러라는 규모 자체도 여전히 이례적입니다.\n목표가 워낙 공격적이었을 가능성도 배제할 수 없습니다.` },
+          { label: `전망`, text: `오픈AI는 금요일 GPT-6.3 아스트라를 내놓고 플러스, 프로, 비즈니스 구독자 사용량을 추가 비용 없이 3배로 늘렸습니다.\n관전 포인트는 12월 숫자입니다.\n핵심 고객의 지출이 돌아오는지, 광고 매출 목표 미달 약 20%가 좁혀지는지가 핵심입니다.` }
+        ],
+        sources: [ { label: `The Wall Street Journal`, url: `https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98` } ]
+      },
+      en: {
+        title: `OpenAI enterprise revenue 42% short, key-customer spend down 95%`,
+        summary: `Internal figures reviewed by The Wall Street Journal show OpenAI's business product ran 42% behind its November target, while GitHub, Jane Street and OpenRouter cut GPT-6.2 Astra spending by 95%. One launch can swing a whole quarter.`,
+        source: `The Wall Street Journal`,
+        blocks: [
+          { label: `What happened`, text: `The Wall Street Journal reviewed OpenAI's internal figures.\nIn November, OpenAI trailed its fourth-quarter targets in nearly every segment, from consumer subscriptions to enterprise sales.\nIts business product ran 42% behind the internal goal.` },
+          { label: `Key numbers`, text: `Sales to corporate customers grew just 1% from October to November.\nThe consumer business grew 6%, for an overall rate of 3%.\nEnterprise made up roughly half of November revenue, mostly API sales.\nMore than half of consumer revenue came from the $20-a-month ChatGPT Plus plan.` },
+          { label: `Key customers`, text: `Nearly two weeks after launch, GitHub, Jane Street and OpenRouter were collectively spending 95% less on the premium GPT-6.2 Astra than on its predecessor at the same point.\nThat drop alone accounted for roughly half of Astra's revenue shortfall.\nCEO Sam Altman acknowledged some users found the model difficult to work with.` },
+          { label: `Background`, text: `OpenRouter data suggests OpenAI lost share to Google after Gemini 4 Neon arrived, undoing some summer gains.\nPrice cuts introduced earlier in the year also slowed revenue growth.\nTop spenders can switch model providers at a moment's notice.` },
+          { label: `Why it matters`, text: `OpenAI has signed roughly $750 billion in computing contracts through the end of the decade.\nLast week's stall report triggered selloffs in linked names like Oracle and CoreWeave.\nOpenAI's growth rate has become a thermometer for the whole AI ecosystem.` },
+          { label: `Counterpoint`, text: `An OpenAI spokesman said business revenue run rate doubled in the third quarter and its consumer arm is enabling the fastest-growing ads platform in history.\nAnnualized revenue near $50 billion is still an unusual scale.\nThe internal targets may simply have been very aggressive.` },
+          { label: `Outlook`, text: `OpenAI shipped GPT-6.3 Astra on Friday and tripled usage for Plus, Pro and Business subscribers at no added cost.\nDecember's numbers are the test.\nWatch whether key customers return and whether the roughly 20% advertising shortfall narrows.` }
+        ],
+        sources: [ { label: `The Wall Street Journal`, url: `https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98` } ]
+      }
+    },
+    {
       id: "tool-list-1213", cat: "tool", time: "08:00", date: "2026-12-13",
       ko: {
         title: `저장해두고 하나씩 써먹는 AI 도구 6개`,

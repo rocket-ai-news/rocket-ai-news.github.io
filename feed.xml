@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 12 Dec 2026 23:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>오픈AI 기업 매출 42% 미달, 핵심 고객 지출 95% 급감</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-openai-revenue-1213/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-openai-revenue-1213/</guid>
+      <pubDate>Sun, 13 Dec 2026 01:00:00 GMT</pubDate>
+      <category>심층</category>
+      <description>월스트리트저널이 확인한 내부 수치에서 오픈AI 기업용 제품 매출은 11월 목표보다 42% 뒤처졌고, 깃허브·제인스트리트·오픈라우터의 GPT-6.2 아스트라 지출은 95% 줄었다. 모델 출시 한 번이 분기 실적을 흔드는 구조를 짚는다.</description>
+      <content:encoded><![CDATA[<p>월스트리트저널이 확인한 내부 수치에서 오픈AI 기업용 제품 매출은 11월 목표보다 42% 뒤처졌고, 깃허브·제인스트리트·오픈라우터의 GPT-6.2 아스트라 지출은 95% 줄었다. 모델 출시 한 번이 분기 실적을 흔드는 구조를 짚는다.</p>
+<p><a href="https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98">The Wall Street Journal</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>저장해두고 하나씩 써먹는 AI 도구 6개</title>
       <link>https://rocket-ai-news.github.io/posts/tool-list-1213/</link>
