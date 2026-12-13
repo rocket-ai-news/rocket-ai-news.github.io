@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 13 Dec 2026 18:24:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <item>
+      <title>오늘부터 왓츠앱에서 쫓겨나는 AI 에이전트가 있습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-dawn-1214/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-dawn-1214/</guid>
+      <pubDate>Sun, 13 Dec 2026 19:00:00 GMT</pubDate>
+      <category>속보</category>
+      <description>개인 AI 에이전트 인스팅트가 메타의 제한으로 오늘부터 왓츠앱을 떠나 전용 앱으로 옮겨간다. 캘리포니아 주지사는 위험한 AI를 긴급 차단하는 지침을 만들라는 행정명령을 냈지만, 실제 권한은 입법이 필요하다. 앤트로픽 클로드 듀엣은 대기 명단을 없애고 150개국 넘게 확대됐다. 구글은 제미나이 노트북에서 환각이 93% 줄었다고 밝혔으나 자체 평가 수치다.</description>
+      <content:encoded><![CDATA[<p>개인 AI 에이전트 인스팅트가 메타의 제한으로 오늘부터 왓츠앱을 떠나 전용 앱으로 옮겨간다. 캘리포니아 주지사는 위험한 AI를 긴급 차단하는 지침을 만들라는 행정명령을 냈지만, 실제 권한은 입법이 필요하다. 앤트로픽 클로드 듀엣은 대기 명단을 없애고 150개국 넘게 확대됐다. 구글은 제미나이 노트북에서 환각이 93% 줄었다고 밝혔으나 자체 평가 수치다.</p>
+<p><a href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/">TechCrunch · AI agent Instinct rolls out its own app ahead of WhatsApp removal</a> · <a href="https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/">Governor of California · Executive order advancing an emergency shutoff</a> · <a href="https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/">9to5Mac · Claude Duet drops waitlist, expands to more than 150 countries</a> · <a href="https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/">Google · Quality and speed upgrades in Gemini Notebook</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>AI가 3주 만에 파이어폭스 버그 146개를 찾았습니다</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-mozilla-firefox-1214/</link>

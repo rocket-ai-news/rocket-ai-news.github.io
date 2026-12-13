@@ -1,5 +1,40 @@
     var POSTS = [
     {
+      id: "digest-dawn-1214", cat: "justin", time: "04:00", date: "2026-12-14", origin_time: "2026-12-11 00:00",
+      ko: {
+        title: `오늘부터 왓츠앱에서 쫓겨나는 AI 에이전트가 있습니다`,
+        summary: `개인 AI 에이전트 인스팅트가 메타의 제한으로 오늘부터 왓츠앱을 떠나 전용 앱으로 옮겨간다. 캘리포니아 주지사는 위험한 AI를 긴급 차단하는 지침을 만들라는 행정명령을 냈지만, 실제 권한은 입법이 필요하다. 앤트로픽 클로드 듀엣은 대기 명단을 없애고 150개국 넘게 확대됐다. 구글은 제미나이 노트북에서 환각이 93% 줄었다고 밝혔으나 자체 평가 수치다.`,
+        source: `TechCrunch, 캘리포니아 주지사실 외`,
+        blocks: [
+          { label: `대표글`, text: `오늘부터 왓츠앱에서 쫓겨나는 AI 에이전트가 있습니다\n\n📌 방금 들어온 소식\n• 인스팅트, 오늘 왓츠앱 차단 시작, 전용 앱으로 이동\n• 캘리포니아, 위험한 AI 긴급 차단 절차 준비 명령\n• 클로드 듀엣, 대기 명단 없애고 150개국 넘게 확대\n• 제미나이 노트북, 환각 93% 줄었다는 구글 측정\n\n출처: TechCrunch, 캘리포니아 주지사실` },
+          { label: `상세 1`, text: `개인 AI 에이전트 인스팅트가 오늘 12월 14일부터 왓츠앱에서 빠집니다.\n메타가 개인 비서의 왓츠앱 사용을 제한하기로 했기 때문입니다.\n규제 당국이 개입한 유럽과 브라질, 튀르키예에서는 계속 쓸 수 있습니다.\n대신 미국 RCS 문자와 안드로이드 전용 앱, 텔레그램과 시그널로 옮겨갑니다.\n아이폰 앱은 아직 초기 체험 단계입니다.\n\n캘리포니아 개빈 뉴섬 주지사는 11일 행정명령을 냈습니다.\n위험한 AI를 긴급히 끌 수 있는 위험 억제 지침을 만들라는 내용입니다.\n스스로 후계 모델을 설계하는 재귀적 자기개선의 공개 지표도 정합니다.\n다만 이 명령만으로 모델을 끄는 권한이 생기지는 않습니다.\n실제 권한은 주 의회가 법을 통과시켜야 생깁니다.` },
+          { label: `상세 2`, text: `앤트로픽 클로드 듀엣은 연구 미리보기를 벗어났습니다.\n프로와 맥스, 울트라, 팀 요금제에서 대기 명단 없이 열렸습니다.\n지원 국가는 150곳이 넘고 유럽경제지역과 영국, 스위스는 아직 빠졌습니다.\n이메일과 일정을 확인해 시키지 않아도 일을 시작하는 에이전트입니다.\n승인 요청은 전보다 약 3분의 1 줄었다고 앤트로픽은 밝혔습니다.\n\n구글 제미나이 노트북 채팅에 제미나이 4가 들어갔습니다.\n구글 자체 평가에서 환각이 93% 줄고 인용 빈도는 21% 늘었습니다.\n답변 속도는 13%, 복잡한 질문은 33% 넘게 빨라졌다고 합니다.\n웹 검색을 완전히 끄는 스위치는 모든 사용자에게 열렸습니다.\n다만 수치는 구글 내부 평가 기준이라 독립 검증은 아직 없습니다.` }
+        ],
+        sources: [
+          { label: `TechCrunch · AI agent Instinct rolls out its own app ahead of WhatsApp removal`, url: `https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/` },
+          { label: `Governor of California · Executive order advancing an emergency shutoff`, url: `https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/` },
+          { label: `9to5Mac · Claude Duet drops waitlist, expands to more than 150 countries`, url: `https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/` },
+          { label: `Google · Quality and speed upgrades in Gemini Notebook`, url: `https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/` }
+        ]
+      },
+      en: {
+        title: `An AI agent gets kicked off WhatsApp starting today`,
+        summary: `The personal AI agent Instinct leaves WhatsApp today after Meta's restriction and moves to its own app. California's governor ordered agencies to draft emergency AI shutoff guidance, though real shutdown power needs a state law. Anthropic's Claude Duet dropped its waitlist and expanded to 150+ countries. Google says Gemini Notebook hallucinations fell 93%, based on its own tests.`,
+        source: `TechCrunch, California Governor's Office and others`,
+        blocks: [
+          { label: `Main post`, text: `An AI agent gets kicked off WhatsApp starting today\n\n📌 Just in\n• Instinct leaves WhatsApp today, moves to its own app\n• California orders prep for an emergency AI shutoff\n• Claude Duet drops its waitlist in 150+ countries\n• Gemini Notebook hallucinations down 93%, Google says\n\nSource: TechCrunch, California Governor's Office` },
+          { label: `Detail 1`, text: `Instinct leaves WhatsApp today, December 14.\nMeta is restricting personal assistants on WhatsApp.\nIt stays in Europe, Brazil and Turkey after regulator action.\nUsers move to US RCS, an Android app, Telegram and Signal.\nThe iPhone app is in early access.\n\nGovernor Gavin Newsom signed an order on December 11.\nAgencies must draft emergency AI shutoff rules.\nThey will define metrics for recursive self-improvement.\nThe order alone grants no shutdown power.\nThat still needs a state law.` },
+          { label: `Detail 2`, text: `Claude Duet is out of research preview.\nFour paid plans get it, no waitlist.\n150+ countries; EEA, UK and Switzerland are next.\nIt checks email and calendar, starting tasks itself.\nApproval requests fell by about a third.\n\nGemini 4 now powers Gemini Notebook chat.\nGoogle tests show hallucinations down 93%.\nCitations rose 21%; answers run 13% faster.\nComplex queries: over 33% faster.\nA web search off switch is open to all.` }
+        ],
+        sources: [
+          { label: `TechCrunch · AI agent Instinct rolls out its own app ahead of WhatsApp removal`, url: `https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/` },
+          { label: `Governor of California · Executive order advancing an emergency shutoff`, url: `https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/` },
+          { label: `9to5Mac · Claude Duet drops waitlist, expands to more than 150 countries`, url: `https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/` },
+          { label: `Google · Quality and speed upgrades in Gemini Notebook`, url: `https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/` }
+        ]
+      }
+    },
+    {
       id: "fallback-mozilla-firefox-1214", cat: "justin", time: "03:24", date: "2026-12-14", origin_time: "2026-12-11 00:00",
       ko: {
         title: `AI가 3주 만에 파이어폭스 버그 146개를 찾았습니다`,
