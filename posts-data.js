@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "fallback-molmo3-1213", cat: "justin", time: "15:21", date: "2026-12-13", origin_time: "2026-12-03 00:00",
+      ko: {
+        title: `사진 속 거리까지 재는 AI가 나왔습니다`,
+        summary: `앨런인스티튜트(Ai2)가 3D 공간을 이해하는 오픈 비전 모델 몰모 3를 공개했다. 거리 추정 정확도는 83.0으로 제미나이 4 아르곤의 62.0을 크게 앞섰다.`,
+        source: `Ai2`,
+        blocks: [
+          { label: `대표글`, text: `앨런인스티튜트(Ai2)가 3D 공간을 이해하는 오픈 비전 모델 몰모 3를 공개했습니다.\n사진 한 장에서 물체까지의 거리와 표면이 향한 방향을 추정합니다.\n다른 각도에서 찍은 사진 속 같은 지점도 찾아냅니다.` },
+          { label: `상세 1`, text: `몰모 3는 4B와 8B 두 가지 크기로 나왔고, 가중치와 학습 데이터, 코드까지 전부 공개됐습니다.\n두 지점 사이 거리를 재는 평가에서는 76.0%를 맞혀 제미나이 4 아르곤의 58.3%를 앞섰습니다.\n사진 속 물건을 어떻게 잡고 움직여야 하는지 점과 화살표로 표시하는 기능도 들어갔습니다.` },
+          { label: `상세 2`, text: `로봇 조작 평가에서도 공간 감각이 필요한 과제에서 비슷한 크기의 큐웬 모델보다 앞섰습니다.\n사진을 설명하는 AI에서 공간을 재는 AI로 넘어가면 로봇과 증강현실이 먼저 달라집니다.\n작은 오픈 모델이 거대 API 모델을 이긴 영역이 생겼다는 점이 핵심입니다.` }
+        ],
+        sources: [ { label: `Ai2`, url: `https://allenai.org/blog/molmo3` } ]
+      },
+      en: {
+        title: `An AI that measures distance inside a photo`,
+        summary: `The Allen Institute for AI (Ai2) has released Molmo 3, an open vision model that understands 3D space. Its depth score hit 83.0, far ahead of Gemini 4 Argon's 62.0.`,
+        source: `Ai2`,
+        blocks: [
+          { label: `Main post`, text: `The Allen Institute for AI (Ai2) has released Molmo 3, an open vision model that understands 3D space.\nFrom a single photo it estimates how far away objects are and which way surfaces face.\nIt can also find the same point across photos taken from different angles.` },
+          { label: `Detail 1`, text: `Molmo 3 comes in 4B and 8B sizes, with weights, training data and code all released openly.\nOn measuring the distance between two points, it scored 76.0%, ahead of Gemini 4 Argon's 58.3%.\nIt can also mark how to grip and move an object in a photo with points and arrows.` },
+          { label: `Detail 2`, text: `In robot manipulation tests, it beat similarly sized Qwen models on tasks that need spatial sense.\nMoving from describing photos to measuring space changes robotics and augmented reality first.\nThe key point: a small open model now beats giant API models in one clear area.` }
+        ],
+        sources: [ { label: `Ai2`, url: `https://allenai.org/blog/molmo3` } ]
+      }
+    },
+    {
       id: "digest-noon-1213", cat: "justin", time: "12:00", date: "2026-12-13", origin_time: "2026-12-13 05:50",
       ko: {
         title: `구글, 머코어 작업 중단 보도`,

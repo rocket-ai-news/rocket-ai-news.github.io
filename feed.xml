@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 13 Dec 2026 03:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 06:21:00 GMT</lastBuildDate>
+    <item>
+      <title>사진 속 거리까지 재는 AI가 나왔습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/fallback-molmo3-1213/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/fallback-molmo3-1213/</guid>
+      <pubDate>Sun, 13 Dec 2026 06:21:00 GMT</pubDate>
+      <category>속보</category>
+      <description>앨런인스티튜트(Ai2)가 3D 공간을 이해하는 오픈 비전 모델 몰모 3를 공개했다. 거리 추정 정확도는 83.0으로 제미나이 4 아르곤의 62.0을 크게 앞섰다.</description>
+      <content:encoded><![CDATA[<p>앨런인스티튜트(Ai2)가 3D 공간을 이해하는 오픈 비전 모델 몰모 3를 공개했다. 거리 추정 정확도는 83.0으로 제미나이 4 아르곤의 62.0을 크게 앞섰다.</p>
+<p><a href="https://allenai.org/blog/molmo3">Ai2</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>구글, 머코어 작업 중단 보도</title>
       <link>https://rocket-ai-news.github.io/posts/digest-noon-1213/</link>
