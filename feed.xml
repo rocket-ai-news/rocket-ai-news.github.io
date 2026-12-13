@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 13 Dec 2026 06:21:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <item>
+      <title>삼성전자, 리벨리온에 2억 달러 투자 검토 보도</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-samsung-rebellions-1213/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-samsung-rebellions-1213/</guid>
+      <pubDate>Sun, 13 Dec 2026 07:00:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>삼성전자가 국내 AI 반도체 설계 기업 리벨리온에 약 2억 달러 투자를 검토한다는 보도가 나왔다. '모두의 AI'는 15일 출시를 앞두고 있고, 기업 70%가 AI에 투자하지만 수익이 비용을 넘는 곳은 9.1%뿐이라는 조사도 나왔다. SK텔레콤 초개인화 추천 논문은 NeurIPS와 CIKM에 채택됐다.</description>
+      <content:encoded><![CDATA[<p>삼성전자가 국내 AI 반도체 설계 기업 리벨리온에 약 2억 달러 투자를 검토한다는 보도가 나왔다. '모두의 AI'는 15일 출시를 앞두고 있고, 기업 70%가 AI에 투자하지만 수익이 비용을 넘는 곳은 9.1%뿐이라는 조사도 나왔다. SK텔레콤 초개인화 추천 논문은 NeurIPS와 CIKM에 채택됐다.</p>
+<p><a href="https://m.etnews.com/20261213000096">전자신문 · 삼성전자, AI 반도체 설계기업 리벨리온에 지분 투자 검토</a> · <a href="https://www.sedaily.com/article/20126013">서울경제 · 삼성전자, 리벨리온에 2억 달러 투자한다</a> · <a href="https://www.dt.co.kr/article/12100253">디지털타임스 · 모두의 AI</a> · <a href="https://m.etnews.com/20261213000089">전자신문 · 500대 기업 투자계획 조사</a> · <a href="https://m.etnews.com/20261213000010">전자신문 · SKT 초개인화</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>사진 속 거리까지 재는 AI가 나왔습니다</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-molmo3-1213/</link>

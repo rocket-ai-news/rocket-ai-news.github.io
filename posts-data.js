@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "korea-samsung-rebellions-1213", cat: "korea", time: "16:00", date: "2026-12-13", origin_time: "2026-12-13 15:31",
+      ko: {
+        title: `삼성전자, 리벨리온에 2억 달러 투자 검토 보도`,
+        summary: `삼성전자가 국내 AI 반도체 설계 기업 리벨리온에 약 2억 달러 투자를 검토한다는 보도가 나왔다. '모두의 AI'는 15일 출시를 앞두고 있고, 기업 70%가 AI에 투자하지만 수익이 비용을 넘는 곳은 9.1%뿐이라는 조사도 나왔다. SK텔레콤 초개인화 추천 논문은 NeurIPS와 CIKM에 채택됐다.`,
+        source: `전자신문, 디지털타임스, 서울경제`,
+        blocks: [
+          { label: `대표글`, text: `삼성전자가 국내 AI 칩 스타트업에 2억 달러를 넣는다는 보도가 나왔습니다\n\n📌 오늘의 국내 AI 소식\n• 삼성전자, 리벨리온에 2억 달러 투자 검토 보도\n• '모두의 AI' 15일 출시, 대통령도 이용 독려\n• 기업 70% AI 투자, 수익이 비용 넘는 곳은 9.1%\n• SKT 초개인화 추천, NeurIPS와 CIKM 동시 채택\n\n출처: 전자신문, 디지털타임스, 서울경제` },
+          { label: `상세 1`, text: `삼성전자, 리벨리온에 2억 달러 투자 검토\n서울경제는 약 2억 달러, 전자신문은 3,000억 원 안팎으로 전했습니다.\n성사되면 리벨리온 기업가치는 5조 원 안팎으로 평가됩니다.\n파운드리 협력에서 자본 제휴로 넓어지는 그림입니다.\n삼성카탈리스트펀드의 첫 국내 투자 사례가 될 수 있습니다.\n\n'모두의 AI', 15일 정식 출시를 앞두고 있습니다\nSK텔레콤 에이닷올, 카카오 톡톡박사, KT 이음큐브가 함께 나옵니다.\n이재명 대통령은 많이 쓸수록 똑똑해진다며 이용을 독려했습니다.\nKTX 예매부터 시작해 건강관리와 국세 상담으로 넓힐 계획입니다.` },
+          { label: `상세 2`, text: `기업 70%가 AI에 투자하지만 수익은 아직입니다\n한경협 조사에서 AI 투자 경험이나 계획이 있는 기업은 70.0%였습니다.\n수익이 이미 비용을 넘는 곳은 투자 경험 기업의 9.1%뿐입니다.\n손익분기점까지는 평균 2년 3개월이 걸릴 것으로 봤습니다.\n내년 투자계획을 못 세운 기업도 66.7%로 역대 최고였습니다.\n\nSKT, 초개인화 추천 논문이 두 학회에 채택됐습니다\nNeurIPS 2026에는 다른 서비스까지 추천하는 CURE가 실렸습니다.\nCIKM 2026에는 추천 정확도를 높이는 DuELRec이 채택됐습니다.\n내부 적용 결과 클릭률과 구매 전환율이 50% 이상 높아졌습니다.` }
+        ],
+        sources: [ { label: `전자신문 · 삼성전자, AI 반도체 설계기업 리벨리온에 지분 투자 검토`, url: `https://m.etnews.com/20261213000096` }, { label: `서울경제 · 삼성전자, 리벨리온에 2억 달러 투자한다`, url: `https://www.sedaily.com/article/20126013` }, { label: `디지털타임스 · 모두의 AI`, url: `https://www.dt.co.kr/article/12100253` }, { label: `전자신문 · 500대 기업 투자계획 조사`, url: `https://m.etnews.com/20261213000089` }, { label: `전자신문 · SKT 초개인화`, url: `https://m.etnews.com/20261213000010` } ]
+      },
+      en: {
+        title: `Samsung reportedly weighs $200M investment in Rebellions`,
+        summary: `Reports say Samsung Electronics is considering about $200 million in Rebellions, a Korean AI chip design company. "Everyone's AI" launches on the 15th, and a survey found 70% of companies invest in AI but only 9.1% earn more than they spend. SK Telecom's hyper-personalized recommendation papers were accepted at NeurIPS and CIKM.`,
+        source: `Electronic Times, Digital Times, Seoul Economic Daily`,
+        blocks: [
+          { label: `Main post`, text: `Reports say Samsung Electronics will put $200 million into a Korean AI chip startup\n\n📌 Today's Korea AI news\n• Samsung reportedly weighs $200M investment in Rebellions\n• "Everyone's AI" launches on the 15th, president urges use\n• 70% of firms invest in AI, only 9.1% earn more than they spend\n• SKT hyper-personalized recommendation accepted at NeurIPS and CIKM\n\nSources: Electronic Times, Digital Times, Seoul Economic Daily` },
+          { label: `Detail 1`, text: `Samsung Electronics weighs a $200M investment in Rebellions\nSeoul Economic Daily reported about $200 million, Electronic Times reported around 300 billion won.\nIf completed, Rebellions would be valued at around 5 trillion won.\nIt would widen the relationship from foundry cooperation to a capital tie-up.\nIt could be the first domestic investment by the Samsung Catalyst Fund.\n\n"Everyone's AI" is set for its official launch on the 15th\nSK Telecom's A. Dot All, Kakao's Tok Tok Baksa and KT's Eum Cube arrive together.\nPresident Lee Jae-myung urged people to use it, saying it gets smarter the more it is used.\nStarting with KTX booking, it plans to expand into health care and national tax consultation.` },
+          { label: `Detail 2`, text: `70% of companies invest in AI, but profits are not here yet\nIn a Korea Economic Research Institute survey, 70.0% of companies had AI investment experience or plans.\nOnly 9.1% of those with investment experience already earn more than they spend.\nThey expect an average of 2 years and 3 months to break even.\nCompanies unable to set next year's investment plan hit a record 66.7%.\n\nSKT's hyper-personalized recommendation papers were accepted at two conferences\nNeurIPS 2026 features CURE, which recommends even across other services.\nCIKM 2026 accepted DuELRec, which improves recommendation accuracy.\nIn internal use, click-through and purchase conversion rates rose by more than 50%.` }
+        ],
+        sources: [ { label: `Electronic Times · Samsung Electronics weighs equity investment in AI chip designer Rebellions`, url: `https://m.etnews.com/20261213000096` }, { label: `Seoul Economic Daily · Samsung Electronics to invest $200M in Rebellions`, url: `https://www.sedaily.com/article/20126013` }, { label: `Digital Times · Everyone's AI`, url: `https://www.dt.co.kr/article/12100253` }, { label: `Electronic Times · Top 500 firms investment plan survey`, url: `https://m.etnews.com/20261213000089` }, { label: `Electronic Times · SKT hyper-personalization`, url: `https://m.etnews.com/20261213000010` } ]
+      }
+    },
+    {
       id: "fallback-molmo3-1213", cat: "justin", time: "15:21", date: "2026-12-13", origin_time: "2026-12-03 00:00",
       ko: {
         title: `사진 속 거리까지 재는 AI가 나왔습니다`,
