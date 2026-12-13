@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "fallback-mozilla-firefox-1214", cat: "justin", time: "03:24", date: "2026-12-14", origin_time: "2026-12-11 00:00",
+      ko: {
+        title: `AI가 3주 만에 파이어폭스 버그 146개를 찾았습니다`,
+        summary: `모질라가 오픈AI의 GPT-6 사이버로 만든 에이전트 워크플로로 약 3주 만에 파이어폭스 버그 146개를 찾았고, 이 중 17개는 고위험 등급이었다.`,
+        source: `OpenAI`,
+        blocks: [
+          { label: `대표글`, text: `모질라가 오픈AI의 GPT-6 사이버로 에이전트 워크플로를 만들어 현재 파이어폭스 코드를 검사했습니다.\n약 3주 만에 버그 146개를 찾았고, 이 중 17개는 고위험 등급이었습니다.\n수십 년간 다듬어 온 브라우저에서 나온 결과입니다.` },
+          { label: `상세 1`, text: `검사 대상마다 에이전트에게 별도 가상머신을 주고 파이어폭스 소스와 모질라의 퍼징 도구를 쥐여줬습니다.\n발견한 버그는 실제로 브라우저를 충돌시키는 재현 사례를 통과해야 하고, 두 번째 에이전트가 유효성과 심각도를 다시 검증합니다.\n통과한 건은 패치 제안과 테스트 사례까지 붙어 엔지니어 검토로 넘어갑니다.` },
+          { label: `상세 2`, text: `2023년에 고친 고위험 버그에서 파생한 대상 198개를 훑는 변형 스캔에서는 새 버그 14개가 나왔고 3개가 고위험이었습니다.\n모질라는 전체 보안 프로그램 기준으로 2025년보다 버그를 찾고 고치는 속도가 모두 약 8배가 됐다고 밝혔습니다.\n2026년 Pwn2Own 해킹 대회에서는 파이어폭스를 뚫은 참가자가 없었습니다.` }
+        ],
+        sources: [ { label: `OpenAI`, url: `https://openai.com/business/customer-stories/mozilla-firefox-security/` } ]
+      },
+      en: {
+        title: `AI found 146 Firefox bugs in three weeks`,
+        summary: `Mozilla built an agentic workflow around OpenAI's GPT-6 Cyber and found 146 Firefox bugs in about three weeks, 17 of them high-severity.`,
+        source: `OpenAI`,
+        blocks: [
+          { label: `Main post`, text: `Mozilla built an agentic workflow around OpenAI's GPT-6 Cyber to inspect current Firefox code.\nIn about three weeks it found 146 bugs, 17 of them rated high-severity.\nThat is in a browser Mozilla has spent decades hardening.` },
+          { label: `Detail 1`, text: `Each target goes to an agent in its own virtual machine, with Firefox source code and Mozilla's fuzzing tools.\nA finding must pass a deterministic check, such as a test case that crashes Firefox, and a second agent verifies validity and severity.\nVerified findings move to engineers with a suggested patch and test case attached.` },
+          { label: `Detail 2`, text: `A variant scan over 198 targets derived from high-severity bugs fixed in 2023 found 14 new bugs, three of them high-severity.\nAcross its broader security program, Mozilla says it is finding and fixing roughly eight times as many bugs as in 2025.\nAt the 2026 Pwn2Own hacking competition, no competitor successfully compromised Firefox.` }
+        ],
+        sources: [ { label: `OpenAI`, url: `https://openai.com/business/customer-stories/mozilla-firefox-security/` } ]
+      }
+    },
+    {
       id: "digest-evening-1213", cat: "justin", time: "20:00", date: "2026-12-13", origin_time: "2026-12-11 00:00",
       ko: {
         title: `해커가 프롬프트 속 AI 키 329개를 긁어갔다`,

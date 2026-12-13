@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 13 Dec 2026 11:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 18:24:00 GMT</lastBuildDate>
+    <item>
+      <title>AI가 3주 만에 파이어폭스 버그 146개를 찾았습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/fallback-mozilla-firefox-1214/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/fallback-mozilla-firefox-1214/</guid>
+      <pubDate>Sun, 13 Dec 2026 18:24:00 GMT</pubDate>
+      <category>속보</category>
+      <description>모질라가 오픈AI의 GPT-6 사이버로 만든 에이전트 워크플로로 약 3주 만에 파이어폭스 버그 146개를 찾았고, 이 중 17개는 고위험 등급이었다.</description>
+      <content:encoded><![CDATA[<p>모질라가 오픈AI의 GPT-6 사이버로 만든 에이전트 워크플로로 약 3주 만에 파이어폭스 버그 146개를 찾았고, 이 중 17개는 고위험 등급이었다.</p>
+<p><a href="https://openai.com/business/customer-stories/mozilla-firefox-security/">OpenAI</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>해커가 프롬프트 속 AI 키 329개를 긁어갔다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-evening-1213/</link>
