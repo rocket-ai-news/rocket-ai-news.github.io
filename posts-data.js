@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-evening-1213", cat: "justin", time: "20:00", date: "2026-12-13", origin_time: "2026-12-11 00:00",
+      ko: {
+        title: `해커가 프롬프트 속 AI 키 329개를 긁어갔다`,
+        summary: `분석 도구 포스트호그가 해킹당해 프롬프트와 LLM 트레이스에 평문으로 섞인 AI 키 329개가 유출됐다. 암호학 연구자 100명 넘게가 오픈AI와 앤트로픽에 암호 해독 연구용 모델 제한을 풀어 달라는 공개서한을 보냈다. 싱킹머신랩은 인클링 2 미니 베이스 가중치를 아파치 2.0으로 공개했고, 구글 딥마인드는 알파폴드 키놈으로 세포 신호 예측 1억5천만 건을 내놓았다.`,
+        source: `PostHog, The Register 외`,
+        blocks: [
+          { label: `대표글`, text: `해커가 프롬프트 속에 섞인 AI 키 329개를 긁어갔습니다\n\n📌 방금 들어온 소식\n• 포스트호그 해킹, 평문 AI 키 329개 유출\n• 암호학자 100명 넘게, 오픈AI·앤트로픽 제한 철회 요구\n• 싱킹머신랩, 인클링 2 미니 베이스 가중치 공개\n• 딥마인드 알파폴드 키놈, 세포 신호 예측 1억5천만 건\n\n출처: PostHog, The Register` },
+          { label: `상세 1`, text: `분석 도구 포스트호그가 12월 6일부터 8일까지 해킹당했다고 공개했습니다.\n공격자는 MCP 서버 버그와 오래된 내부 엔드포인트의 SQL 인젝션을 이었습니다.\n프롬프트와 LLM 트레이스에 평문으로 섞인 AI 키 329개를 가져갔습니다.\n구글 키가 250개, 오픈AI 26개, 앤트로픽 25개였고 제공사와 함께 폐기했습니다.\n프롬프트에 키를 넣는 습관이 그대로 유출 경로가 된 사례입니다.\n\n암호학 연구자 100명 넘게가 오픈AI와 앤트로픽에 공개서한을 보냈습니다.\n두 회사가 암호 해독 연구에 모델 사용을 제한하자 방어 연구까지 막힌다는 지적입니다.\n공격자는 다른 모델을 쓸 수 있어 방어자만 느려질 수 있다고 했습니다.\n오남용을 막는 좁은 안전장치 아래 최상위 모델 접근을 요구했습니다.` },
+          { label: `상세 2`, text: `싱킹머신랩이 인클링 2 미니 베이스의 가중치를 아파치 2.0으로 공개했습니다.\n전체 264억 개, 토큰당 활성 54억 개 규모이고 체크포인트는 약 20GB입니다.\n지시 튜닝 전 베이스 모델이라 챗봇이 아니라 연구와 파인튜닝용입니다.\n안전 후훈련이 없어 그대로 서비스에 쓰지 말라고 경고했습니다.\n\n구글 딥마인드는 알파폴드 키놈으로 세포 신호 예측 1억5천만 건 넘게 공개했습니다.\n단백질을 켜고 끄는 키나아제 후보를 자리마다 순위로 매기는 모델입니다.\n사람 등 6개 종을 담았고 비영리 연구용으로 무료 공개했습니다.\n다만 모델 가중치는 공개하지 않았고 논문은 아직 심사 전 단계입니다.` }
+        ],
+        sources: [ { label: `PostHog · PostHog attack, December 2026`, url: `https://posthog.com/blog/posthog-attack-dec-2026` }, { label: `The Register · Crypto wizards beg OpenAI and Anthropic for access to latest super models`, url: `https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228` }, { label: `Thinking Machines Lab · Inkling 2 Mini Base`, url: `https://thinkingmachines.ai/news/inkling-2-mini-base/` }, { label: `Google DeepMind · AlphaFold Kinome`, url: `https://deepmind.google/blog/` } ]
+      },
+      en: {
+        title: `A hacker scraped 329 AI keys hiding inside prompts`,
+        summary: `PostHog disclosed a breach in which 329 AI keys sent in plain text inside prompts and LLM traces were stolen. Over 100 cryptographers wrote to OpenAI and Anthropic asking them to ease model limits on cryptanalysis research. Thinking Machines opened the Inkling 2 Mini Base weights under Apache 2.0, and Google DeepMind released over 150M AlphaFold Kinome cell-signal predictions.`,
+        source: `PostHog, The Register and others`,
+        blocks: [
+          { label: `Main post`, text: `A hacker scraped 329 AI keys hiding inside prompts\n\n📌 Just in\n• PostHog breach leaks 329 plain-text AI keys\n• 100+ cryptographers ask OpenAI and Anthropic to ease limits\n• Thinking Machines opens Inkling 2 Mini Base weights\n• DeepMind AlphaFold Kinome maps 150M cell signals\n\nSource: PostHog, The Register` },
+          { label: `Detail 1`, text: `PostHog disclosed a breach from December 6 to 8.\nThe attacker chained an MCP bug with SQL injection.\nThey took 329 AI keys sent in plain text in prompts and traces.\nGoogle keys were 250, OpenAI 26, Anthropic 25, now revoked.\n\nOver 100 cryptographers wrote to OpenAI and Anthropic.\nThey say limits on cryptanalysis also block defensive research.\nAttackers can use other models, so defenders may fall behind.\nThey ask for top-model access under narrow safeguards.` },
+          { label: `Detail 2`, text: `Thinking Machines opened Inkling 2 Mini Base under Apache 2.0.\nIt has 26.4B parameters, 5.4B active, about 20GB.\nA base model for research, not a chatbot.\nNo safety post-training, so no direct deployment.\n\nDeepMind released over 150M AlphaFold Kinome predictions.\nIt ranks kinases that switch proteins on and off.\nSix species, free for non-commercial research.\nWeights stay closed; the paper is a preprint.` }
+        ],
+        sources: [ { label: `PostHog · PostHog attack, December 2026`, url: `https://posthog.com/blog/posthog-attack-dec-2026` }, { label: `The Register · Crypto wizards beg OpenAI and Anthropic for access to latest super models`, url: `https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228` }, { label: `Thinking Machines Lab · Inkling 2 Mini Base`, url: `https://thinkingmachines.ai/news/inkling-2-mini-base/` }, { label: `Google DeepMind · AlphaFold Kinome`, url: `https://deepmind.google/blog/` } ]
+      }
+    },
+    {
       id: "korea-samsung-rebellions-1213", cat: "korea", time: "16:00", date: "2026-12-13", origin_time: "2026-12-13 15:31",
       ko: {
         title: `삼성전자, 리벨리온에 2억 달러 투자 검토 보도`,

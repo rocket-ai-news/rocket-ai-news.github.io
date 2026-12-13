@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 13 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 11:00:00 GMT</lastBuildDate>
+    <item>
+      <title>해커가 프롬프트 속 AI 키 329개를 긁어갔다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-evening-1213/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-evening-1213/</guid>
+      <pubDate>Sun, 13 Dec 2026 11:00:00 GMT</pubDate>
+      <category>속보</category>
+      <description>분석 도구 포스트호그가 해킹당해 프롬프트와 LLM 트레이스에 평문으로 섞인 AI 키 329개가 유출됐다. 암호학 연구자 100명 넘게가 오픈AI와 앤트로픽에 암호 해독 연구용 모델 제한을 풀어 달라는 공개서한을 보냈다. 싱킹머신랩은 인클링 2 미니 베이스 가중치를 아파치 2.0으로 공개했고, 구글 딥마인드는 알파폴드 키놈으로 세포 신호 예측 1억5천만 건을 내놓았다.</description>
+      <content:encoded><![CDATA[<p>분석 도구 포스트호그가 해킹당해 프롬프트와 LLM 트레이스에 평문으로 섞인 AI 키 329개가 유출됐다. 암호학 연구자 100명 넘게가 오픈AI와 앤트로픽에 암호 해독 연구용 모델 제한을 풀어 달라는 공개서한을 보냈다. 싱킹머신랩은 인클링 2 미니 베이스 가중치를 아파치 2.0으로 공개했고, 구글 딥마인드는 알파폴드 키놈으로 세포 신호 예측 1억5천만 건을 내놓았다.</p>
+<p><a href="https://posthog.com/blog/posthog-attack-dec-2026">PostHog · PostHog attack, December 2026</a> · <a href="https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228">The Register · Crypto wizards beg OpenAI and Anthropic for access to latest super models</a> · <a href="https://thinkingmachines.ai/news/inkling-2-mini-base/">Thinking Machines Lab · Inkling 2 Mini Base</a> · <a href="https://deepmind.google/blog/">Google DeepMind · AlphaFold Kinome</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>삼성전자, 리벨리온에 2억 달러 투자 검토 보도</title>
       <link>https://rocket-ai-news.github.io/posts/korea-samsung-rebellions-1213/</link>
