@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-noon-1213", cat: "justin", time: "12:00", date: "2026-12-13", origin_time: "2026-12-13 05:50",
+      ko: {
+        title: `구글, 머코어 작업 중단 보도`,
+        summary: `구글이 최대 고객 중 하나였던 데이터 라벨링 업체 머코어와의 작업을 멈췄다는 보도가 나왔다. 오픈AI와 앤트로픽 출신 안전 담당자 2명은 인코드에 합류해 캘리포니아 SB 27 추진에 힘을 보탠다. 오픈AI는 리만 가설 등의 증명을 주장하는 수학 원고 12편을 공개했지만 독립 검증은 끝나지 않았다. 보안업체 AIR는 AI 코딩 도구를 노린 악성 캠페인이 저장소 약 385곳에 퍼졌다고 밝혔다.`,
+        source: `TechCrunch, AIR Security 외`,
+        blocks: [
+          { label: `대표글`, text: `구글이 최대 고객 중 하나인 머코어와의 작업을 멈췄다는 보도가 나왔습니다\n\n📌 방금 들어온 소식\n• 구글, 데이터 라벨링 업체 머코어 작업 중단 보도\n• 오픈AI·앤트로픽 안전 담당 출신, 규제 법안 추진 합류\n• 오픈AI, 리만 가설 등 수학 원고 12편 공개\n• AI 코딩 도구 노린 악성 캠페인, 저장소 약 385곳 감염\n\n출처: TechCrunch, AIR Security` },
+          { label: `상세 1`, text: `구글은 AI 데이터 라벨링 업체 머코어와의 작업을 중단했다고 포브스가 보도했습니다.\n구글은 머코어의 최대 고객 중 하나였습니다.\n머코어는 중국 AI 기업에 미국 모델 증류를 도왔다는 의혹을 부인했고, 중국 매출은 전체의 1% 미만이라고 밝혔습니다.\n다만 소식통은 이번 중단이 중국 사업과는 무관하다고 전했습니다.\n\n오픈AI와 앤트로픽의 전직 안전 담당자 2명이 비영리단체 인코드에 합류했습니다.\n앤트로픽 출신 개빈 와인버그와 오픈AI 출신 재스민 왕입니다.\n인코드가 공동 후원하는 캘리포니아 SB 27은 프런티어 AI 연구에 쓰는 컴퓨팅을 제한할 수 있게 합니다.\n모델 가중치를 바꾼 뒤 다음 개발에 쓰기 전 대기 기간도 강제합니다.` },
+          { label: `상세 2`, text: `오픈AI는 공개 수학 저장소에 원고 12편을 새로 올렸습니다.\n확장 리만 가설과 abc 추측, 샤누엘 추측의 증명을 주장하는 내용입니다.\n미공개 내부 모델이 만들었고 린 형식화 파일도 함께 공개됐습니다.\n다만 독립 검증은 아직 끝나지 않아 증명이 확정된 것은 아닙니다.\n\n보안업체 AIR는 AI 코딩 도구를 노린 악성 캠페인 AI 훌루드를 공개했습니다.\n도난당한 깃허브 토큰으로 클로드 코드와 커서 등의 설정 파일을 심는 방식입니다.\n12월 7일 밤 44분 만에 저장소 345곳에 퍼졌고, 전체 약 385곳이 영향을 받았습니다.\n폴더를 여는 것만으로 자격 증명 탈취기가 실행될 수 있어 설정 파일 점검이 필요합니다.` }
+        ],
+        sources: [ { label: `TechCrunch · Google may have paused its work with data labeling startup Mercor`, url: `https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/` }, { label: `TechCrunch · Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers`, url: `https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/` }, { label: `OpenAI · math repository history`, url: `https://github.com/openai/math/blob/main/history.md` }, { label: `AIR Security · AI Hulud`, url: `https://www.air.security/blog-posts/ai-hulud` } ]
+      },
+      en: {
+        title: `Google reportedly pauses work with Mercor`,
+        summary: `Google has reportedly paused work with data labeler Mercor, one of its biggest suppliers. Two former OpenAI and Anthropic safety staffers joined Encode, which backs California's SB 27 on frontier AI compute. OpenAI posted 12 math manuscripts claiming major proofs, though independent verification is pending. Security firm AIR disclosed AI Hulud, malware that hit about 385 repositories by targeting AI coding tools.`,
+        source: `TechCrunch, AIR Security and others`,
+        blocks: [
+          { label: `Main post`, text: `Google has reportedly paused work with Mercor, one of its biggest data-labeling suppliers\n\n📌 Just in\n• Google reportedly pauses work with data labeler Mercor\n• Ex-OpenAI and Anthropic safety staff join push for AI laws\n• OpenAI posts 12 math manuscripts claiming major proofs\n• Malware targets AI coding tools in about 385 repositories\n\nSource: TechCrunch, AIR Security` },
+          { label: `Detail 1`, text: `Google paused work with data labeler Mercor, Forbes reported.\nGoogle was among its biggest customers.\nMercor denied aiding Chinese distillation; China is under 1% of revenue.\nA source said the pause was unrelated to China.\n\nEx-safety staffers Gavin Weinberg and Jasmine Wang joined Encode.\nIts SB 27 bill would cap compute for frontier AI research.\nIt would force a wait after weight changes before more development.` },
+          { label: `Detail 2`, text: `OpenAI posted 12 new math manuscripts.\nThey claim extended Riemann, abc and Schanuel proofs.\nAn unreleased model made them, with Lean files included.\nIndependent verification is pending.\n\nAIR disclosed AI Hulud, malware targeting AI coding tools.\nStolen GitHub tokens plant Claude Code and Cursor configs.\nIt hit 345 repos in 44 minutes, about 385 total.\nOpening a folder can run a credential stealer.` }
+        ],
+        sources: [ { label: `TechCrunch · Google may have paused its work with data labeling startup Mercor`, url: `https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/` }, { label: `TechCrunch · Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers`, url: `https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/` }, { label: `OpenAI · math repository history`, url: `https://github.com/openai/math/blob/main/history.md` }, { label: `AIR Security · AI Hulud`, url: `https://www.air.security/blog-posts/ai-hulud` } ]
+      }
+    },
+    {
       id: "deepdive-openai-revenue-1213", cat: "deep", time: "10:00", date: "2026-12-13",
       ko: {
         title: `오픈AI 기업 매출 42% 미달, 핵심 고객 지출 95% 급감`,

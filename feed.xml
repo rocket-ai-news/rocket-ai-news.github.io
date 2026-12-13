@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 13 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 03:00:00 GMT</lastBuildDate>
+    <item>
+      <title>구글, 머코어 작업 중단 보도</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-noon-1213/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-noon-1213/</guid>
+      <pubDate>Sun, 13 Dec 2026 03:00:00 GMT</pubDate>
+      <category>속보</category>
+      <description>구글이 최대 고객 중 하나였던 데이터 라벨링 업체 머코어와의 작업을 멈췄다는 보도가 나왔다. 오픈AI와 앤트로픽 출신 안전 담당자 2명은 인코드에 합류해 캘리포니아 SB 27 추진에 힘을 보탠다. 오픈AI는 리만 가설 등의 증명을 주장하는 수학 원고 12편을 공개했지만 독립 검증은 끝나지 않았다. 보안업체 AIR는 AI 코딩 도구를 노린 악성 캠페인이 저장소 약 385곳에 퍼졌다고 밝혔다.</description>
+      <content:encoded><![CDATA[<p>구글이 최대 고객 중 하나였던 데이터 라벨링 업체 머코어와의 작업을 멈췄다는 보도가 나왔다. 오픈AI와 앤트로픽 출신 안전 담당자 2명은 인코드에 합류해 캘리포니아 SB 27 추진에 힘을 보탠다. 오픈AI는 리만 가설 등의 증명을 주장하는 수학 원고 12편을 공개했지만 독립 검증은 끝나지 않았다. 보안업체 AIR는 AI 코딩 도구를 노린 악성 캠페인이 저장소 약 385곳에 퍼졌다고 밝혔다.</p>
+<p><a href="https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/">TechCrunch · Google may have paused its work with data labeling startup Mercor</a> · <a href="https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/">TechCrunch · Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</a> · <a href="https://github.com/openai/math/blob/main/history.md">OpenAI · math repository history</a> · <a href="https://www.air.security/blog-posts/ai-hulud">AIR Security · AI Hulud</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>오픈AI 기업 매출 42% 미달, 핵심 고객 지출 95% 급감</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-openai-revenue-1213/</link>
