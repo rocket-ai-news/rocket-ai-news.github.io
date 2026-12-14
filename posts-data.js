@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-dawn-1215", cat: "justin", time: "04:00", date: "2026-12-15", origin_time: "2026-12-15 01:38",
+      ko: {
+        title: `AI 해킹 도구가 미국 정부 시스템 80곳 넘게 노렸습니다`,
+        summary: `AI 해킹 도구 아텍스가 마이크로소프트 웹 서버 취약점을 파고들어 미국 정부 시스템 최소 80곳을 노렸고, 패치 안 된 연방 서버는 최소 1,800대로 추정됩니다. 구글은 제미나이 에이전트를 한국 포함 4개국 일반 사용자로 넓혔고, 딥시크는 MIT 라이선스의 플래시 1214를 같은 가격에 내놨습니다. 카라는 다이아몬드로 AI 칩을 식히겠다며 820만 달러를 유치했습니다.`,
+        source: `TechCrunch, VentureBeat`,
+        blocks: [
+          { label: `대표글`, text: `AI 해킹 도구가 미국 정부 시스템 80곳 넘게 노렸습니다\n\n📌 방금 들어온 소식\n• AI 해킹 도구 아텍스, 미국 정부 시스템 80곳 이상 표적\n• 구글 제미나이 에이전트, 한국 포함 4개국 일반 사용자 확대\n• 딥시크 플래시 1214, 데스크톱 조작 강화하고 가격 유지\n• 카라, 다이아몬드로 AI 칩 식히겠다며 820만 달러 유치\n\n출처: TechCrunch, VentureBeat` },
+          { label: `상세 1`, text: `마이크로소프트 웹 서버 취약점 네메시스아이아이에스가 공개됐습니다.\n로그인 정보 없이 서버를 장악할 수 있는 구멍입니다.\n긴급 패치는 12월 8일에 나왔지만 적용이 늦은 곳이 많았습니다.\n보안 업체들은 AI 해킹 도구 아텍스를 쓴 공격을 포착했습니다.\n표적은 미국 정부 시스템 최소 80곳입니다.\n로이터는 나사와 에너지부 도메인도 침해 범위에 있다고 전했습니다.\n아직 패치 안 된 연방 정부 서버는 최소 1,800대로 추정됩니다.\n\n구글은 일반 사용자용 제미나이 에이전트를 확대합니다.\n미국과 캐나다, 호주, 한국 사용자에게 순차 적용됩니다.\n지메일과 캘린더, 드라이브를 연결해 한 대화에서 일을 맡깁니다.\n업체에 직접 전화해 재고와 가격을 확인하고 예약도 잡습니다.\n휴대폰을 잠가도 작업은 계속되고 끝나면 알림이 옵니다.` },
+          { label: `상세 2`, text: `딥시크는 V4.1 플래시 1214를 공개했습니다.\n가중치는 MIT 라이선스로 풀었고 API 가격은 그대로입니다.\n비혼잡 시간 입력 100만 토큰당 0.15달러, 출력은 0.60달러입니다.\n도구를 여러 개 동시에 부르는 방식으로 속도를 끌어올렸습니다.\n터미널벤치 점수는 딥시크 측정으로 39.2%에서 61.1%로 올랐습니다.\n데스크톱 화면을 보고 앱을 조작하는 능력도 강화됐습니다.\n다만 벤치마크는 자체 측정이라 독립 검증이 필요합니다.\n\n카라가 시드 투자 820만 달러를 유치했습니다.\n칩을 감싼 구리 대신 인공 다이아몬드로 열을 빼는 방식입니다.\n다이아몬드는 구리보다 열을 약 5배 잘 전합니다.\n독립 연구에서는 열 확산판이 온도를 20도 넘게 낮췄습니다.\n다만 카라 자체 성능 데이터는 아직 공개되지 않았습니다.\n샘플 출하와 파일럿 계약은 이미 진행 중이라고 합니다.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/` }, { label: `VentureBeat`, url: `https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamond/` } ]
+      },
+      en: {
+        title: `An AI hacking tool targeted 80+ US government systems`,
+        summary: `The Artex AI hacking tool went after at least 80 US government systems through a Microsoft web server flaw, with at least 1,800 federal servers still unpatched. Google expanded its consumer Gemini agent to four countries including South Korea, and DeepSeek released the MIT-licensed Flash 1214 at the same price. Kara raised $8.2M to cool AI chips with lab-grown diamond.`,
+        source: `TechCrunch, VentureBeat`,
+        blocks: [
+          { label: `Main post`, text: `An AI hacking tool targeted 80+ US government systems\n\n📌 Just in\n• Artex AI hacking tool targets 80+ US government systems\n• Google Gemini agent expands to consumers in 4 countries\n• DeepSeek Flash 1214 adds desktop control, keeps its price\n• Kara raises $8.2M to cool AI chips with diamond\n\nSource: TechCrunch, VentureBeat` },
+          { label: `Detail 1`, text: `NemesIIS lets attackers seize Microsoft web servers, no login needed.\nA patch shipped Dec 8, but many sites lagged.\nFirms spotted Artex, an AI hacking tool, targeting 80+ US government systems.\nReuters says NASA and Energy domains were breached.\nAt least 1,800 federal servers look unpatched.\n\nGoogle expands its consumer Gemini agent to the US, Canada, Australia, and South Korea.\nIt links Gmail, Calendar, and Drive, and calls businesses for stock, prices, and bookings.` },
+          { label: `Detail 2`, text: `DeepSeek V4.1 Flash 1214 is MIT licensed, prices unchanged.\nOff-peak: $0.15 in, $0.60 out per million tokens.\nParallel tool calls cut agent waiting time.\nTerminal-Bench: 39.2% to 61.1%, self-reported.\nDesktop control improved.\n\nKara raised $8.2M to swap chip copper for lab-grown diamond.\nDiamond conducts heat about 5x better than copper.\nOne study cut temperatures by over 20 degrees.\nNo public Kara data yet.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/` }, { label: `VentureBeat`, url: `https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamond/` } ]
+      }
+    },
+    {
       id: "breaking-perplexity-1215", cat: "breaking", time: "03:22", date: "2026-12-15", origin_time: "2026-12-15 01:20",
       ko: {
         title: `퍼플렉시티, 기업가치 350억 달러로 투자 마감`,
