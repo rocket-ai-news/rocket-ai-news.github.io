@@ -1,5 +1,40 @@
     var POSTS = [
     {
+      id: "korea-modu-ai-1214", cat: "korea", time: "16:00", date: "2026-12-14", origin_time: "2026-12-14 14:10",
+      ko: {
+        title: `전 국민 무료 AI '모두의 AI' 오늘 공개, 내일 오전 10시 출시`,
+        summary: `전 국민 무료 AI 서비스 '모두의 AI'가 오늘 공개돼 내일 오전 10시 정식 출시된다. 카카오톡은 구글 AI 안경에서 음성 답장과 페이스톡을 지원하고, 운전석을 비운 레벨4 자율주행택시가 내일 서울 상암에서 첫 운행을 시작한다. 네이버는 뉴립스 2026에서 논문 8편이 채택됐다.`,
+        source: `동아일보, AI타임스, YTN, 전자신문`,
+        blocks: [
+          { label: `대표글`, text: `전 국민 무료 AI '모두의 AI'가 오늘 공개됐습니다\n\n📌 오늘의 국내 AI 소식\n• '모두의 AI' 오늘 공개, 내일 오전 10시 정식 출시\n• 카카오톡, 구글 AI 안경에서 음성 답장·페이스톡 지원\n• 운전석 비운 자율주행택시, 내일 서울 상암서 첫 운행\n• 네이버, 뉴립스 2026 논문 8편 채택\n\n출처: 동아일보, AI타임스, YTN, 전자신문` },
+          { label: `상세 1`, text: `'모두의 AI', 오늘 공개되고 내일 오전 10시에 열립니다\nSK텔레콤 에이닷올은 앱 없이 전화와 문자로 KTX 예매와 증명서 발급을 맡습니다.\nKT 이음큐브는 부동산, 금융, 복지 등 7대 생활 영역 전문 AI를 연결합니다.\n카카오 톡톡박사는 카톡 안에서 카나나와 엑사원 모델로 예약과 신청을 처리합니다.\n15일부터 30일까지 16일간 국민체험단이 정확도와 편향을 검증합니다.\n\n카카오톡이 구글 AI 안경 안으로 들어갔습니다\n지난 10일 국내 출시된 인텔리전트 아이웨어에서 카톡을 쓸 수 있습니다.\n메시지를 음성으로 듣고 말로 답장하면 텍스트로 전송됩니다.\n보이스톡과 페이스톡은 안경 다리를 탭해 받습니다.\n카카오와 구글의 지난 2월 XR 파트너십 첫 결과물입니다.` },
+          { label: `상세 2`, text: `운전석을 비운 택시가 내일 서울 상암을 달립니다\n15일 오후 2시부터 상암 DMC에서 레벨4 무인 자율주행택시가 운행됩니다.\n미국과 중국에 이어 세계 세 번째, 국내에서는 처음입니다.\n라이드플럭스가 제네시스 GV80에 자율주행 시스템을 탑재했습니다.\n평일 오전 10시부터 오후 5시까지 무료, 초기에는 조수석에 안전관리자가 탑니다.\n\n네이버, 뉴립스 2026에서 논문 8편이 채택됐습니다\nLLM 4편, 머신러닝 1편, AI 안전성 1편, 컴퓨터 비전 2편입니다.\n토큰 사용량을 줄여 답변 속도를 높이는 학습 방식이 실렸습니다.\n위험한 질문에 대한 응답 비율을 약 77% 낮춘 안전성 연구도 포함됐습니다.` }
+        ],
+        sources: [
+          { label: `동아일보 · 전화로 기차표 예매, 카톡으로 증명서 발급, 베일 벗은 '모두의 AI'`, url: `https://www.donga.com/news/Economy/article/all/20261214/135195882/1` },
+          { label: `AI타임스 · 카카오, 구글 AI 안경서 카카오톡 쓴다`, url: `https://www.aitimes.com/news/articleView.html?idxno=218400` },
+          { label: `YTN`, url: `https://www.ytn.co.kr/_ln/0103_202612140848413899` },
+          { label: `전자신문 · 네이버, 뉴립스서 AI 연구 성과 공개, 논문 8편 채택`, url: `https://www.etnews.com/20261214000081` }
+        ]
+      },
+      en: {
+        title: `Free nationwide AI "Everyone's AI" unveiled, launches tomorrow at 10 a.m.`,
+        summary: `South Korea's free nationwide AI service "Everyone's AI" was unveiled today and officially launches tomorrow at 10 a.m. KakaoTalk now supports voice replies and FaceTalk on Google's AI glasses, a driverless Level 4 taxi starts running in Seoul's Sangam tomorrow, and Naver had 8 papers accepted at NeurIPS 2026.`,
+        source: `Dong-A Ilbo, AI Times, YTN, Electronic Times`,
+        blocks: [
+          { label: `Main post`, text: `Free nationwide AI "Everyone's AI" was unveiled today\n\n📌 Today's Korea AI news\n• "Everyone's AI" unveiled today, launches tomorrow at 10 a.m.\n• KakaoTalk adds voice replies and FaceTalk on Google AI glasses\n• Driverless taxi starts in Seoul's Sangam tomorrow\n• Naver lands 8 papers at NeurIPS 2026\n\nSources: Dong-A Ilbo, AI Times, YTN, Electronic Times` },
+          { label: `Detail 1`, text: `"Everyone's AI" was unveiled today and opens tomorrow at 10 a.m.\nSK Telecom's A. Dot All handles KTX bookings and certificate issuance by phone and text, with no app.\nKT's Eum Cube connects specialist AI agents across seven areas including real estate, finance and welfare.\nKakao's Tok Tok Baksa handles bookings and applications inside KakaoTalk on the Kanana and EXAONE models.\nA 16-day public trial from the 15th to the 30th will check accuracy and bias.\n\nKakaoTalk moved into Google's AI glasses\nKakaoTalk works on Intelligent Eyewear, launched in Korea on the 10th.\nMessages are read aloud and spoken replies are sent as text.\nVoiceTalk and FaceTalk are answered by tapping the glasses' temple.\nIt is the first result of Kakao and Google's Android XR partnership from February.` },
+          { label: `Detail 2`, text: `A taxi with an empty driver's seat runs in Seoul's Sangam tomorrow\nFrom 2 p.m. on the 15th, a Level 4 driverless taxi operates around Sangam DMC.\nIt is the third such service in the world after the US and China, and the first in Korea.\nRideFlux fitted its self-driving system to a Genesis GV80.\nIt is free on weekdays from 10 a.m. to 5 p.m., with a safety manager in the passenger seat at first.\n\nNaver had 8 papers accepted at NeurIPS 2026\nFour on LLMs, one on machine learning, one on AI safety and two on computer vision.\nOne study cuts token use to speed up answers.\nA safety study lowered responses to dangerous questions by about 77%.` }
+        ],
+        sources: [
+          { label: `Dong-A Ilbo`, url: `https://www.donga.com/news/Economy/article/all/20261214/135195882/1` },
+          { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218400` },
+          { label: `YTN`, url: `https://www.ytn.co.kr/_ln/0103_202612140848413899` },
+          { label: `Electronic Times`, url: `https://www.etnews.com/20261214000081` }
+        ]
+      }
+    },
+    {
       id: "digest-noon-1214", cat: "justin", time: "12:00", date: "2026-12-14", origin_time: "2026-12-13 00:00",
       ko: {
         title: `전문가도 AI가 먼저 말하면 86% 따라갔다`,

@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 03:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <item>
+      <title>전 국민 무료 AI '모두의 AI' 오늘 공개, 내일 오전 10시 출시</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-modu-ai-1214/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-modu-ai-1214/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:00:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>전 국민 무료 AI 서비스 '모두의 AI'가 오늘 공개돼 내일 오전 10시 정식 출시된다. 카카오톡은 구글 AI 안경에서 음성 답장과 페이스톡을 지원하고, 운전석을 비운 레벨4 자율주행택시가 내일 서울 상암에서 첫 운행을 시작한다. 네이버는 뉴립스 2026에서 논문 8편이 채택됐다.</description>
+      <content:encoded><![CDATA[<p>전 국민 무료 AI 서비스 '모두의 AI'가 오늘 공개돼 내일 오전 10시 정식 출시된다. 카카오톡은 구글 AI 안경에서 음성 답장과 페이스톡을 지원하고, 운전석을 비운 레벨4 자율주행택시가 내일 서울 상암에서 첫 운행을 시작한다. 네이버는 뉴립스 2026에서 논문 8편이 채택됐다.</p>
+<p><a href="https://www.donga.com/news/Economy/article/all/20261214/135195882/1">동아일보 · 전화로 기차표 예매, 카톡으로 증명서 발급, 베일 벗은 '모두의 AI'</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218400">AI타임스 · 카카오, 구글 AI 안경서 카카오톡 쓴다</a> · <a href="https://www.ytn.co.kr/_ln/0103_202612140848413899">YTN</a> · <a href="https://www.etnews.com/20261214000081">전자신문 · 네이버, 뉴립스서 AI 연구 성과 공개, 논문 8편 채택</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>전문가도 AI가 먼저 말하면 86% 따라갔다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-noon-1214/</link>
