@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "fallback-skydive-1215", cat: "justin", time: "07:21", date: "2026-12-15", origin_time: "2026-12-15 04:38",
+      ko: {
+        title: `말하면 컴퓨터가 분당 300번 클릭합니다`,
+        summary: `오픈AI가 음성으로 컴퓨터를 조종하는 스카이다이브를 데스크톱 챗GPT 앱에 내놨다. 기존 음성 기능보다 17배 빠르고 가장 빠른 모드에서는 분당 300번 클릭하며, 프로 사용자 대상이다.`,
+        source: `TechCrunch`,
+        blocks: [
+          { label: `대표글`, text: `오픈AI가 음성으로 컴퓨터를 조종하는 스카이다이브를 데스크톱 챗GPT 앱에 내놨습니다.\n기존 음성 기능보다 17배 빠르고, 가장 빠른 모드에서는 분당 300번 클릭합니다.\n프로 사용자 대상이며 월 100달러 요금제는 주 5시간이면 한도를 다 씁니다.` },
+          { label: `상세 1`, text: `스카이다이브는 컴퓨터 사용 기능과 음성 상호작용을 낮은 지연으로 합친 것이 핵심입니다.\n오픈AI는 모델과 네트워크, 클라이언트가 모두 빨라야 한다고 설명했습니다.\n시연에서는 숫자 게임과 이메일 작성, 설명을 그림으로 그리는 작업을 음성 지시로 처리했습니다.` },
+          { label: `상세 2`, text: `실시간으로 움직이는 만큼 안전 장치도 새로 만들었습니다.\n모델 내부 활성화를 살피는 탐지기가 이상 행동을 표시하면 두 번째 추론 시스템이 검토합니다.\n손 통증이 있는 개발자와 근이영양증이 있는 영상 편집자 사례처럼 접근성 용도도 전면에 내세웠습니다.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/` } ]
+      },
+      en: {
+        title: `Speak, and your computer clicks 300 times a minute`,
+        summary: `OpenAI has launched Skydive, voice control for your computer, in the desktop ChatGPT app. It works 17 times faster than the existing Voice offering and clicks 300 times a minute in its fastest mode, for Pro users.`,
+        source: `TechCrunch`,
+        blocks: [
+          { label: `Main post`, text: `OpenAI has launched Skydive, voice control for your computer, in the desktop ChatGPT app.\nIt works 17 times faster than the existing Voice offering, and clicks 300 times a minute in its fastest mode.\nIt is for Pro users, and the $100 a month plan burns its whole allowance in 5 hours a week.` },
+          { label: `Detail 1`, text: `Skydive combines computer use and voice interaction at low latency.\nOpenAI says the model, the network and the client all have to perform at incredible speeds.\nIn the demo it played a number game, wrote an email and sketched a diagram from spoken instructions.` },
+          { label: `Detail 2`, text: `Moving in real time meant building a new safety stack.\nA probe examines the model's internal activations and flags potential misbehavior for a second reasoning system to review.\nOpenAI also fronted accessibility, from a developer with painful hands to a video editor with muscular dystrophy.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/` } ]
+      }
+    },
+    {
       id: "digest-dawn-1215", cat: "justin", time: "04:00", date: "2026-12-15", origin_time: "2026-12-15 01:38",
       ko: {
         title: `AI 해킹 도구가 미국 정부 시스템 80곳 넘게 노렸습니다`,

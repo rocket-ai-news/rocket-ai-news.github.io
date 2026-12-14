@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 22:21:00 GMT</lastBuildDate>
+    <item>
+      <title>말하면 컴퓨터가 분당 300번 클릭합니다</title>
+      <link>https://rocket-ai-news.github.io/posts/fallback-skydive-1215/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/fallback-skydive-1215/</guid>
+      <pubDate>Mon, 14 Dec 2026 22:21:00 GMT</pubDate>
+      <category>속보</category>
+      <description>오픈AI가 음성으로 컴퓨터를 조종하는 스카이다이브를 데스크톱 챗GPT 앱에 내놨다. 기존 음성 기능보다 17배 빠르고 가장 빠른 모드에서는 분당 300번 클릭하며, 프로 사용자 대상이다.</description>
+      <content:encoded><![CDATA[<p>오픈AI가 음성으로 컴퓨터를 조종하는 스카이다이브를 데스크톱 챗GPT 앱에 내놨다. 기존 음성 기능보다 17배 빠르고 가장 빠른 모드에서는 분당 300번 클릭하며, 프로 사용자 대상이다.</p>
+<p><a href="https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/">TechCrunch</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>AI 해킹 도구가 미국 정부 시스템 80곳 넘게 노렸습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-dawn-1215/</link>
