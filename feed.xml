@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 13 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>캘리포니아, AI 킬 스위치 준비 시작</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-california-killswitch-1214/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-california-killswitch-1214/</guid>
+      <pubDate>Mon, 14 Dec 2026 01:00:00 GMT</pubDate>
+      <category>심층</category>
+      <description>개빈 뉴섬 주지사가 12월 11일 행정명령으로 위험한 AI의 긴급 차단 절차와 재귀적 자기개선 상한을 미리 설계하라고 지시했다. 실제 권한은 AB 1과 SB 27 법안 통과가 필요하며, 상한 수치는 아직 비어 있다.</description>
+      <content:encoded><![CDATA[<p>개빈 뉴섬 주지사가 12월 11일 행정명령으로 위험한 AI의 긴급 차단 절차와 재귀적 자기개선 상한을 미리 설계하라고 지시했다. 실제 권한은 AB 1과 SB 27 법안 통과가 필요하며, 상한 수치는 아직 비어 있다.</p>
+<p><a href="https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/">캘리포니아 주지사실</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>오늘부터 왓츠앱에서 쫓겨나는 AI 에이전트가 있습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-dawn-1214/</link>

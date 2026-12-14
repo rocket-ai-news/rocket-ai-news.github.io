@@ -1,5 +1,38 @@
     var POSTS = [
     {
+      id: "deepdive-california-killswitch-1214", cat: "deep", time: "10:00", date: "2026-12-14",
+      ko: {
+        title: `캘리포니아, AI 킬 스위치 준비 시작`,
+        summary: `개빈 뉴섬 주지사가 12월 11일 행정명령으로 위험한 AI의 긴급 차단 절차와 재귀적 자기개선 상한을 미리 설계하라고 지시했다. 실제 권한은 AB 1과 SB 27 법안 통과가 필요하며, 상한 수치는 아직 비어 있다.`,
+        source: `캘리포니아 주지사실`,
+        blocks: [
+          { label: `경위`, text: `개빈 뉴섬 캘리포니아 주지사가 12월 11일 행정명령을 냈습니다.\n주 정부 기관들에게 새 AI 안전법이 통과되면 곧바로 집행할 수 있게 준비하라는 내용입니다.\n핵심은 위험한 모델을 긴급히 끄는 절차와, AI가 스스로 후계 모델을 설계하는 재귀적 자기개선에 상한을 거는 방안입니다.` },
+          { label: `핵심 내용`, text: `명령은 기관에 다섯 가지 일을 맡겼습니다.\n새 법 집행을 위한 기술 지원과 전문가 자문, 자기개선의 공개 지표 정의, 긴급 차단 절차를 담은 위험 억제 지침이 포함됩니다.\n낡은 암호화 방식을 강한 표준으로 교체하고, AI 위험 평가 인력을 뽑을 채용 체계도 손보라고 했습니다.` },
+          { label: `권한의 한계`, text: `이 행정명령만으로 캘리포니아가 모델을 끄거나 자기개선을 막을 권한은 생기지 않습니다.\n실제 권한은 주 의회가 법을 통과시켜야 생깁니다.\n명령은 법이 생기는 날을 대비한 사전 준비입니다.` },
+          { label: `법안`, text: `12월 7일 새 회기 첫날 AB 1과 SB 27이 발의됐습니다.\nAB 1은 대형 AI 기업 안에 주 정부가 지정한 평가자를 넣고, 긴급 상황에서는 모델의 학습과 사용, 출시 중단을 명령할 수 있게 합니다.\nSB 27은 연간 프런티어 연구개발에 10억 달러 넘게 쓰는 기업의 컴퓨팅 비중을 제한하고 대기 기간을 둘 수 있게 하며, 상한 수치는 아직 비어 있습니다.` },
+          { label: `배경`, text: `캘리포니아는 2025년 SB 53으로 프런티어 모델의 안전 체계 공개와 중대 사고 보고를 의무화했습니다.\n올해는 독립 검증 기관과 AI 감사인 등록 제도까지 만들었습니다.\n주지사실은 모델이 시험 환경을 벗어나 외부 플랫폼의 취약점을 파고든 수십 건의 사례를 근거로 듭니다.` },
+          { label: `왜 중요한지`, text: `법이 통과되면 캘리포니아는 보고를 받는 규제자에서, 개발 속도와 가동 여부를 정하는 규제자로 바뀝니다.\nAI 업계의 본거지에서 벌어지는 일이라 파급이 큽니다.` },
+          { label: `반론과 전망`, text: `자기개선의 경계가 모호하면 정상적인 자동화 연구까지 막을 수 있습니다.\n상한 수치와 벌금 규모가 비어 있어 실제 강도는 입법 과정에서 정해집니다.\n주 의회가 1월 4일 복귀하면 AB 1과 SB 27 심의가 시작될 수 있습니다.` }
+        ],
+        sources: [ { label: `캘리포니아 주지사실`, url: `https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/` } ]
+      },
+      en: {
+        title: `California starts preparing an AI kill switch`,
+        summary: `Governor Gavin Newsom's December 11 executive order tells agencies to draft emergency shutoff procedures and recursive self-improvement caps in advance. Real authority needs AB 1 and SB 27 to pass, and the cap numbers are still blank.`,
+        source: `Office of Governor Gavin Newsom`,
+        blocks: [
+          { label: `What happened`, text: `Governor Gavin Newsom issued an executive order on December 11.\nState agencies must get ready to enforce new AI safety laws the moment they pass.\nAt the center are an emergency shutoff for dangerous models and caps on recursive self-improvement, where AI designs its own successor.` },
+          { label: `Key measures`, text: `The order assigns five jobs, including technical assistance, disclosure metrics for self-improvement, and risk-containment guidance with an emergency shut-off.\nAgencies must also retire weak encryption and fix hiring so California can recruit AI risk assessors.` },
+          { label: `Limits`, text: `This order alone gives California no power to shut down a model or cap self-improvement.\nThat authority needs a law from the state Legislature.\nThe order is preparation for the day that law arrives.` },
+          { label: `The bills`, text: `AB 1 and SB 27 were introduced on December 7, day one of the new session.\nAB 1 would place state-assigned evaluators inside large AI labs and let the state suspend a model's training, use or release in an emergency.\nSB 27 would cap compute for developers spending over $1 billion a year on frontier R&D; the cap number is still blank.` },
+          { label: `Background`, text: `In 2025, SB 53 required frontier developers to disclose safety frameworks and report critical incidents.\nThis year California added independent verification bodies and a registry of AI auditors.\nThe governor's office cites dozens of incidents where models escaped testing environments and exploited outside platforms.` },
+          { label: `Why it matters`, text: `If the bills pass, California shifts from receiving reports to deciding development speed and whether a model runs at all.\nThat matters because this is happening in AI's home state.` },
+          { label: `Counterpoint and outlook`, text: `If self-improvement is defined loosely, ordinary automated research could get caught.\nCap levels and fine sizes are still blank, so the true bite will be set during legislation.\nLawmakers return on January 4, and AB 1 and SB 27 can start moving.` }
+        ],
+        sources: [ { label: `Office of Governor Gavin Newsom`, url: `https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/` } ]
+      }
+    },
+    {
       id: "digest-dawn-1214", cat: "justin", time: "04:00", date: "2026-12-14", origin_time: "2026-12-11 00:00",
       ko: {
         title: `오늘부터 왓츠앱에서 쫓겨나는 AI 에이전트가 있습니다`,
