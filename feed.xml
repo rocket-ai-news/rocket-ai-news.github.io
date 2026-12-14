@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:42:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI가 15일마다 공개 웹 전체만큼 글을 씁니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-evening-1214/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-evening-1214/</guid>
+      <pubDate>Mon, 14 Dec 2026 11:00:00 GMT</pubDate>
+      <category>속보</category>
+      <description>SID Research는 2026년 AI 출력 토큰을 약 15경 개로 추정해 공개 웹 한 벌만큼 쓰는 데 약 15일이 걸린다고 봤고, 위키미디어 재단의 하드웨어 비용은 1년 새 3배인 1,300만 달러가 됐다. 재피어 시험에서는 다섯 번 다 맞힌 모델이 제미나이 4 네온 71%뿐이었고, 구글은 8시간 녹음과 93개 언어를 받아쓰는 제미나이 트랜스크라이브 1을 공개했다.</description>
+      <content:encoded><![CDATA[<p>SID Research는 2026년 AI 출력 토큰을 약 15경 개로 추정해 공개 웹 한 벌만큼 쓰는 데 약 15일이 걸린다고 봤고, 위키미디어 재단의 하드웨어 비용은 1년 새 3배인 1,300만 달러가 됐다. 재피어 시험에서는 다섯 번 다 맞힌 모델이 제미나이 4 네온 71%뿐이었고, 구글은 8시간 녹음과 93개 언어를 받아쓰는 제미나이 트랜스크라이브 1을 공개했다.</p>
+<p><a href="https://www.sid.ai/research/llm-output-vs-human-text">SID Research</a> · <a href="https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/">Wikimedia Foundation</a> · <a href="https://zapier.com/benchmarks">Zapier</a> · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Google</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>AI 에이전트가 모니터 303종에서 비밀키 12개를 긁어냈습니다</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-hdcp-1214/</link>

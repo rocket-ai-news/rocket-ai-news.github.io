@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-evening-1214", cat: "justin", time: "20:00", date: "2026-12-14", origin_time: "2026-11-14 00:00",
+      ko: {
+        title: `AI가 15일마다 공개 웹 전체만큼 글을 씁니다`,
+        summary: `SID Research는 2026년 AI 출력 토큰을 약 15경 개로 추정해 공개 웹 한 벌만큼 쓰는 데 약 15일이 걸린다고 봤고, 위키미디어 재단의 하드웨어 비용은 1년 새 3배인 1,300만 달러가 됐다. 재피어 시험에서는 다섯 번 다 맞힌 모델이 제미나이 4 네온 71%뿐이었고, 구글은 8시간 녹음과 93개 언어를 받아쓰는 제미나이 트랜스크라이브 1을 공개했다.`,
+        source: `SID Research, Wikimedia Foundation, Zapier, Google`,
+        blocks: [
+          { label: `대표글`, text: `SID 추정으로 AI 출력이 공개 웹 전체를 15일마다 따라잡습니다.\n위키미디어는 하드웨어 비용이 1년 새 3배로 1,300만 달러가 됐습니다.\n재피어 시험에서 5번 다 맞힌 모델은 제미나이 4 네온 71%뿐이었고, 구글 제미나이 트랜스크라이브 1은 8시간 녹음과 93개 언어를 받아씁니다.` },
+          { label: `상세 1`, text: `SID Research는 2026년 AI 출력 토큰을 약 15경 개로 추정했습니다.\n검색되는 공개 웹 전체는 약 0.6경 개로 봤습니다.\n그래서 공개 웹 한 벌만큼 쓰는 데 약 15일이 걸린다는 계산입니다.\n인간이 쌓은 디지털 텍스트 전체 약 8.7경 개도 이미 넘었다고 봅니다.\n다만 중국 정부 수치와 기업 공시를 엮은 추정치입니다.\n가정을 바꾸면 15일은 62일까지 늘어날 수 있어 단정은 금물입니다.\n\n위키미디어 재단은 하드웨어 비용이 작년 12월보다 3배가 됐다고 밝혔습니다.\n연 400만에서 500만 달러이던 구매비가 올해 1,300만 달러로 뜁니다.\nAI 데이터센터가 메모리와 저장장치를 빨아들이는 탓입니다.\nAI 봇과 스크래퍼 트래픽도 서버 약 2,500대를 계속 압박합니다.\n기부로 버티는 재단이라 투자 유치로 메울 수도 없습니다.` },
+          { label: `상세 2`, text: `재피어 오토메이션벤치 1.5는 업무 100개를 모델마다 5번씩 시킵니다.\n다섯 번 다 맞아야 점수를 주는 방식입니다.\n제미나이 4 네온이 71%로 1위였고 나머지는 45%를 넘지 못했습니다.\n한 번은 맞혀도 매번 맞히는 일은 훨씬 어렵다는 뜻입니다.\n밤새 혼자 도는 자동화라면 이 반복 성공률이 진짜 실력입니다.\n\n구글은 제미나이 트랜스크라이브 1과 라이브 1을 공개했습니다.\n녹음본은 최대 8시간, 93개 언어를 단어별 시간 표시와 함께 풉니다.\n라이브 1은 88개 언어로 시끄러운 전화 통화까지 실시간으로 받아씁니다.\n전문 용어는 최대 1,000개까지 미리 알려줄 수 있습니다.\n유튜브 자동 자막과 제미나이 앱에도 이미 들어갔습니다.` }
+        ],
+        sources: [ { label: `SID Research`, url: `https://www.sid.ai/research/llm-output-vs-human-text` }, { label: `Wikimedia Foundation`, url: `https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/` }, { label: `Zapier`, url: `https://zapier.com/benchmarks` }, { label: `Google`, url: `https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/` } ]
+      },
+      en: {
+        title: `AI now writes a whole public web every 15 days`,
+        summary: `SID Research puts 2026 AI output at about 15 quadrillion tokens, one indexed public web every 15 days, while Wikimedia's hardware costs tripled in a year to $13 million. In a Zapier test only Gemini 4 Neon got tasks right five times out of five at 71%, and Google released Gemini Transcribe 1 for 8-hour audio in 93 languages.`,
+        source: `SID Research, Wikimedia Foundation, Zapier, Google`,
+        blocks: [
+          { label: `Main post`, text: `By SID's estimate, AI output matches the indexed public web every 15 days.\nWikimedia's hardware costs tripled in a year to $13 million.\nIn Zapier's test only Gemini 4 Neon cleared 45%, at 71% five-for-five, and Google's Gemini Transcribe 1 handles 8-hour audio in 93 languages.` },
+          { label: `Detail 1`, text: `SID puts 2026 AI output at about 15 quadrillion tokens.\nThe indexed public web is about 0.6 quadrillion.\nThat is one public web every 15 days.\nAI also passed all human digital text, about 8.7 quadrillion.\nBut assumptions can stretch 15 days to 62.\n\nWikimedia says hardware costs tripled since December 2025.\nPurchases jump from $4 to $5 million a year to $13 million.\nAI data centers are draining memory and storage supply.\nAI bots also strain its roughly 2,500 servers.` },
+          { label: `Detail 2`, text: `Zapier runs 100 business tasks five times each.\nA task counts only if all five runs are right.\nGemini 4 Neon leads at 71%. No other model tops 45%.\nThat repeat rate is the real skill for automation.\n\nGoogle released Gemini Transcribe 1 and Live 1.\nBatch audio: up to 8 hours, 93 languages.\nLive 1 streams 88 languages, even noisy phone calls.\nUp to 1,000 custom terms can be preloaded.` }
+        ],
+        sources: [ { label: `SID Research`, url: `https://www.sid.ai/research/llm-output-vs-human-text` }, { label: `Wikimedia Foundation`, url: `https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/` }, { label: `Zapier`, url: `https://zapier.com/benchmarks` }, { label: `Google`, url: `https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/` } ]
+      }
+    },
+    {
       id: "fallback-hdcp-1214", cat: "justin", time: "16:42", date: "2026-12-14", origin_time: "2026-12-10 00:00",
       ko: {
         title: `AI 에이전트가 모니터 303종에서 비밀키 12개를 긁어냈습니다`,
