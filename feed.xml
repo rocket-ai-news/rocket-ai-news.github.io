@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 07:42:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 에이전트가 모니터 303종에서 비밀키 12개를 긁어냈습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/fallback-hdcp-1214/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/fallback-hdcp-1214/</guid>
+      <pubDate>Mon, 14 Dec 2026 07:42:00 GMT</pubDate>
+      <category>속보</category>
+      <description>보안 연구자가 AI 에이전트에게 공개 모니터 펌웨어 814개를 전수 검사시켜, 31개 브랜드 303종에서 HDMI 복사방지 HDCP의 비밀키 12개를 찾아냈고 넷플릭스 4K 영상까지 복호화했다.</description>
+      <content:encoded><![CDATA[<p>보안 연구자가 AI 에이전트에게 공개 모니터 펌웨어 814개를 전수 검사시켜, 31개 브랜드 303종에서 HDMI 복사방지 HDCP의 비밀키 12개를 찾아냈고 넷플릭스 4K 영상까지 복호화했다.</p>
+<p><a href="https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html">Binary Ninja</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>전 국민 무료 AI '모두의 AI' 오늘 공개, 내일 오전 10시 출시</title>
       <link>https://rocket-ai-news.github.io/posts/korea-modu-ai-1214/</link>

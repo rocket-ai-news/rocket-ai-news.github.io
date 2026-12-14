@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "fallback-hdcp-1214", cat: "justin", time: "16:42", date: "2026-12-14", origin_time: "2026-12-10 00:00",
+      ko: {
+        title: `AI 에이전트가 모니터 303종에서 비밀키 12개를 긁어냈습니다`,
+        summary: `보안 연구자가 AI 에이전트에게 공개 모니터 펌웨어 814개를 전수 검사시켜, 31개 브랜드 303종에서 HDMI 복사방지 HDCP의 비밀키 12개를 찾아냈고 넷플릭스 4K 영상까지 복호화했다.`,
+        source: `Binary Ninja`,
+        blocks: [
+          { label: `대표글`, text: `보안 연구자가 AI 에이전트에게 공개 모니터 펌웨어 814개를 전수 검사시켰습니다.\n31개 브랜드 303종에서 HDMI 복사방지 HDCP의 비밀키 12개가 그대로 나왔습니다.\n삼성 71종, LG 68종이 포함됐고 넷플릭스 4K 영상까지 복호화됐습니다.` },
+          { label: `상세 1`, text: `시작은 우연이었습니다.\n모니터가 시청 내용을 몰래 수집하는지 보려다 에이전트가 펌웨어 속 HDCP 인증서와 비밀키를 발견했습니다.\n일부 키는 인증서 옆에 그대로 있었고, 일부는 같은 파일 안 상수로 풀리는 암호화 기록에 숨어 있었습니다.\n실제 판매 중인 삼성·픽시오 모니터도 유출된 신원으로 인증하는 것이 확인됐습니다.` },
+          { label: `상세 2`, text: `연구자는 중고폰을 해킹해 전 기기 공통 비밀값까지 얻고, FPGA 보드에 HDCP를 처음부터 구현해 보호 영상 복호화에 성공했습니다.\n암호 설계 자체가 깨진 게 아니라 제조사들이 키를 공개 파일에 넣어둔 것이 문제입니다.\n라이선스 기관이 키를 폐기하면 그 키를 쓰는 기존 모니터는 보호 재생을 잃을 수 있어, 폐기 목록은 아직 비어 있습니다.` }
+        ],
+        sources: [ { label: `Binary Ninja`, url: `https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html` } ]
+      },
+      en: {
+        title: `An AI agent pulled 12 secret keys from 303 monitor models`,
+        summary: `A security researcher had an AI agent sweep 814 public monitor firmware images and found 12 private keys for HDCP, HDMI copy protection, across 303 models from 31 brands, then decrypted Netflix 4K video.`,
+        source: `Binary Ninja`,
+        blocks: [
+          { label: `Main post`, text: `A security researcher had an AI agent sweep 814 public monitor firmware images.\nAcross 303 models from 31 brands, it found 12 private keys for HDCP, HDMI copy protection.\nSamsung accounts for 71 models and LG for 68, and Netflix 4K video was decrypted too.` },
+          { label: `Detail 1`, text: `It started by accident.\nWhile checking whether monitors secretly track viewing, the agent found an HDCP certificate and private key inside firmware.\nSome keys sat right next to their certificates, others hid in encrypted records unlocked by constants in the same file.\nRetail Samsung and Pixio monitors were confirmed authenticating with leaked identities.` },
+          { label: `Detail 2`, text: `The researcher also extracted a secret shared by every HDCP device from a used phone, then implemented HDCP from scratch on an FPGA board and decrypted protected video.\nThe cryptography held. Manufacturers had shipped the keys in public files.\nIf the licensing body revokes them, monitors already in homes could lose protected playback, so the revocation list is still empty.` }
+        ],
+        sources: [ { label: `Binary Ninja`, url: `https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html` } ]
+      }
+    },
+    {
       id: "korea-modu-ai-1214", cat: "korea", time: "16:00", date: "2026-12-14", origin_time: "2026-12-14 14:10",
       ko: {
         title: `전 국민 무료 AI '모두의 AI' 오늘 공개, 내일 오전 10시 출시`,
