@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 11:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 18:22:00 GMT</lastBuildDate>
+    <item>
+      <title>퍼플렉시티, 기업가치 350억 달러로 투자 마감</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-perplexity-1215/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-perplexity-1215/</guid>
+      <pubDate>Mon, 14 Dec 2026 18:22:00 GMT</pubDate>
+      <category>속보</category>
+      <description>퍼플렉시티가 기업가치 350억 달러로 최신 투자 라운드를 마감했고, 엔비디아가 상당한 규모로 참여했습니다. 매출은 1년 새 4.5배로 늘고 현금 소진은 47% 줄었습니다. 조달액과 엔비디아 지분은 공개되지 않았습니다.</description>
+      <content:encoded><![CDATA[<p>퍼플렉시티가 기업가치 350억 달러로 최신 투자 라운드를 마감했고, 엔비디아가 상당한 규모로 참여했습니다. 매출은 1년 새 4.5배로 늘고 현금 소진은 47% 줄었습니다. 조달액과 엔비디아 지분은 공개되지 않았습니다.</p>
+<p><a href="https://www.tradingview.com/news/seekingalpha:a231f14bb094b:0-perplexity-ceo-says-revenue-soaring-latest-fundraising-includes-nvidia-investment/">Bloomberg</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>AI가 15일마다 공개 웹 전체만큼 글을 씁니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-evening-1214/</link>

@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-perplexity-1215", cat: "breaking", time: "03:22", date: "2026-12-15", origin_time: "2026-12-15 01:20",
+      ko: {
+        title: `퍼플렉시티, 기업가치 350억 달러로 투자 마감`,
+        summary: `퍼플렉시티가 기업가치 350억 달러로 최신 투자 라운드를 마감했고, 엔비디아가 상당한 규모로 참여했습니다. 매출은 1년 새 4.5배로 늘고 현금 소진은 47% 줄었습니다. 조달액과 엔비디아 지분은 공개되지 않았습니다.`,
+        source: `Bloomberg`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 퍼플렉시티, 기업가치 350억 달러로 투자 마감\n\n퍼플렉시티가 기업가치 350억 달러로 최신 투자 라운드를 마감했습니다.\n엔비디아가 상당한 규모로 투자에 참여했다고 CEO가 밝혔습니다.\n매출은 1년 새 4.5배로 늘고 현금 소진은 47% 줄었습니다.\n\n출처: Bloomberg` },
+          { label: `심층 체인 1 · 경위`, text: `아라빈드 스리니바스 CEO가 14일 연말 업데이트로 라운드 마감을 알렸습니다.\n투자 조달액, 엔비디아 투자액과 지분, 다른 투자자는 공개되지 않았습니다.\n그래서 이번 소식의 확정 수치는 기업가치 350억 달러와 엔비디아 참여뿐입니다.` },
+          { label: `심층 체인 2 · 핵심 수치`, text: `기업가치는 지난해 알려진 200억 달러에서 75% 뛰었습니다.\n매출은 전년 대비 4.5배, 현금 소진은 47% 감소했습니다.\n매출총이익률은 19%포인트 올랐고 매출의 절반 넘게가 사용량 기반입니다.\n다만 매출 절대액은 공개되지 않아 성장률의 기준 금액은 알 수 없습니다.` },
+          { label: `심층 체인 3 · 배경과 맥락`, text: `퍼플렉시티는 답변 엔진에서 업무 에이전트로 무게를 옮기고 있습니다.\n기업 고객이 매출의 48%를 차지하고 포천 100대 기업 52곳이 포함됩니다.\n올해 처리한 토큰은 1,000조 개를 넘었고 74%가 에이전트 작업이었습니다.` },
+          { label: `심층 체인 4 · 왜 중요한지`, text: `엔비디아와의 연결은 투자만이 아닙니다.\n퍼플렉시티 검색 질의 라우팅에 엔비디아 네모트론 모델이 쓰입니다.\n기업용 업무 에이전트 연구는 네모트론 오픈 웨이트 개선에도 기여할 계획입니다.\n엔비디아는 지난주 전 세계 직원에 퍼플렉시티 컴퓨터를 배포했습니다.` },
+          { label: `심층 체인 5 · 전망`, text: `관전 포인트는 비공개 조건과 2028년 상장 계획입니다.\n상장하면 매출과 현금 소진의 실제 금액을 공개해야 합니다.\n아마존 소송 등 코멧 브라우저를 둘러싼 법적 부담도 남아 있습니다.\n투자 규모가 확인되면 기업가치 350억 달러의 무게를 다시 볼 수 있습니다.` }
+        ],
+        sources: [ { label: `Bloomberg`, url: `https://www.tradingview.com/news/seekingalpha:a231f14bb094b:0-perplexity-ceo-says-revenue-soaring-latest-fundraising-includes-nvidia-investment/` } ]
+      },
+      en: {
+        title: `Perplexity closes round at $35B valuation, backed by Nvidia`,
+        summary: `Perplexity closed its latest funding round at a $35 billion valuation, with substantial backing from Nvidia. Revenue is up 4.5 times year on year and cash burn is down 47%. The amount raised and Nvidia's stake were not disclosed.`,
+        source: `Bloomberg`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Perplexity closes round at $35B valuation\n\nPerplexity has closed its latest funding round at a $35 billion valuation.\nCEO Aravind Srinivas said Nvidia provided substantial backing.\nRevenue is up 4.5 times year on year and burn is down 47%.\n\nSource: Bloomberg` },
+          { label: `Deep dive 1 · What happened`, text: `CEO Aravind Srinivas announced the closed round in a year-end update on December 14.\nPerplexity did not disclose how much it raised, Nvidia's investment or stake, or the other investors.\nThe confirmed figures are the $35 billion valuation and Nvidia's participation.` },
+          { label: `Deep dive 2 · Key numbers`, text: `The valuation is 75% above the last known $20 billion mark.\nRevenue grew 4.5 times year on year and cash burn fell 47%.\nGross margins rose 19 percentage points, and over half of revenue is now usage-based.\nNo dollar revenue figure was disclosed, so the growth base remains unknown.` },
+          { label: `Deep dive 3 · Background`, text: `Perplexity is shifting from an answer engine to a work agent.\nBusiness customers now account for 48% of revenue, including 52 of the Fortune 100.\nIt processed more than one quadrillion tokens this year, with 74% tied to agent tasks.` },
+          { label: `Deep dive 4 · Why it matters`, text: `The Nvidia link goes beyond the investment.\nNvidia's Nemotron models route queries in Perplexity search.\nIts enterprise work-agent research is meant to improve Nemotron open weights.\nNvidia also gave Perplexity Computer to staff worldwide last week.` },
+          { label: `Deep dive 5 · Outlook`, text: `The next tests are the undisclosed terms and the planned 2028 listing.\nGoing public would force Perplexity to publish actual revenue and burn figures.\nLegal pressure around the Comet browser, including Amazon's lawsuit, also remains.\nA disclosed round size would show how much weight the $35 billion mark carries.` }
+        ],
+        sources: [ { label: `Bloomberg`, url: `https://www.tradingview.com/news/seekingalpha:a231f14bb094b:0-perplexity-ceo-says-revenue-soaring-latest-fundraising-includes-nvidia-investment/` } ]
+      }
+    },
+    {
       id: "digest-evening-1214", cat: "justin", time: "20:00", date: "2026-12-14", origin_time: "2026-11-14 00:00",
       ko: {
         title: `AI가 15일마다 공개 웹 전체만큼 글을 씁니다`,
