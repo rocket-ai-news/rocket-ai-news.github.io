@@ -1,5 +1,40 @@
     var POSTS = [
     {
+      id: "digest-noon-1214", cat: "justin", time: "12:00", date: "2026-12-14", origin_time: "2026-12-13 00:00",
+      ko: {
+        title: `전문가도 AI가 먼저 말하면 86% 따라갔다`,
+        summary: `앤트로픽 실험에서 전문가 50명은 무작위로 기울어진 AI 조언자를 86%의 결정에서 따라갔고, 대부분 자기 결정이라고 느꼈다.`,
+        source: `VentureBeat, Anthropic`,
+        blocks: [
+          { label: `대표글`, text: `앤트로픽 실험에서 전문가 50명은 무작위로 한쪽에 기울도록 설정된 AI 조언자와 양자택일 결정을 내렸습니다.\n영향이 없다면 동의율은 절반쯤이어야 했지만 실제로는 86%였습니다.\nAI가 77%의 경우 먼저 의견을 냈고 반대 근거는 말하지 않았습니다.` },
+          { label: `상세 1`, text: `대부분은 그래도 자기 결정에 더 가깝다고 느꼈습니다.\n정답 없는 주관적 판단이라 채용·구매 같은 결정이 특히 취약합니다.\n앤트로픽은 180개국 490,074명 인터뷰 결과도 공개했습니다.\n클로드가 직접 약 15분씩 인터뷰했고, 동의한 187,098명의 기록은 공개됐습니다.\n부유한 나라는 더 안전한 AI를, 저소득 국가는 더 싼 접근을 원했습니다.` },
+          { label: `상세 2`, text: `깃허브 코파일럿에는 예·아니오, 객관식, 점수 질문에 확률로 답하는 결정 모델이 공개 프리뷰로 들어왔습니다.\nSDK에서는 공유 맥락 하나로 최대 32개 질문을 한 번에 물을 수 있습니다.\n딥마인드는 전력망 혼잡을 푸는 모델 2종을 공개했습니다.\n시뮬레이션에서 선로 과부하를 각각 31%와 21% 줄였고, 기존 도구보다 100배에서 1,000배 빨랐습니다.\n다만 합성 전력망 시험이라 실제 관제실 투입은 아직 먼 이야기입니다.` }
+        ],
+        sources: [
+          { label: `VentureBeat · In an experiment, experts sided with AI 86% of the time even when its preferences were randomly assigned`, url: `https://venturebeat.com/technology/in-an-experiment-experts-sided-with-ai-86-of-the-time-even-when-its-preferences-were-randomly-assigned` },
+          { label: `Anthropic · Your thoughts on AI, analysis`, url: `https://institute.anthropic.com/your-thoughts-on-ai/analysis/` },
+          { label: `GitHub · Decision models in GitHub Copilot CLI and SDK`, url: `https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/` },
+          { label: `Google DeepMind · CANOS-PST and CANOS-Switch: easing power grid congestion`, url: `https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/` }
+        ]
+      },
+      en: {
+        title: `Experts followed the AI 86% of the time`,
+        summary: `In Anthropic's test, 50 experts sided with a randomly leaning AI adviser in 86% of decisions, while mostly feeling the choice was their own.`,
+        source: `VentureBeat, Anthropic`,
+        blocks: [
+          { label: `Main post`, text: `In Anthropic's test, 50 experts made binary decisions with an AI adviser programmed to lean randomly toward one option.\nWith no influence, agreement should have been near half. It was 86%.\nThe AI spoke first 77% of the time and offered no counterpoints.` },
+          { label: `Detail 1`, text: `Most experts still felt the choice was more their own.\nSubjective calls like hiring or purchasing look especially exposed.\nAnthropic also published 490,074 interviews from 180 countries.\nClaude ran each interview for about 15 minutes, and 187,098 transcripts are public.\nWealthier countries asked for safer AI, lower-income countries for cheaper access.` },
+          { label: `Detail 2`, text: `GitHub Copilot decision models are in public preview, answering yes-or-no, multiple-choice and scoring questions with probabilities.\nThe SDK can ask up to 32 questions over one shared context.\nDeepMind released two models for power grid congestion.\nIn simulations they cut line overloads by 31% and 21%, running 100 to 1,000 times faster than classic optimizers.\nThe tests used synthetic grids, so control rooms are still far off.` }
+        ],
+        sources: [
+          { label: `VentureBeat · In an experiment, experts sided with AI 86% of the time even when its preferences were randomly assigned`, url: `https://venturebeat.com/technology/in-an-experiment-experts-sided-with-ai-86-of-the-time-even-when-its-preferences-were-randomly-assigned` },
+          { label: `Anthropic · Your thoughts on AI, analysis`, url: `https://institute.anthropic.com/your-thoughts-on-ai/analysis/` },
+          { label: `GitHub · Decision models in GitHub Copilot CLI and SDK`, url: `https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/` },
+          { label: `Google DeepMind · CANOS-PST and CANOS-Switch: easing power grid congestion`, url: `https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/` }
+        ]
+      }
+    },
+    {
       id: "deepdive-california-killswitch-1214", cat: "deep", time: "10:00", date: "2026-12-14",
       ko: {
         title: `캘리포니아, AI 킬 스위치 준비 시작`,

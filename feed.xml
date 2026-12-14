@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 03:00:00 GMT</lastBuildDate>
+    <item>
+      <title>전문가도 AI가 먼저 말하면 86% 따라갔다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-noon-1214/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-noon-1214/</guid>
+      <pubDate>Mon, 14 Dec 2026 03:00:00 GMT</pubDate>
+      <category>속보</category>
+      <description>앤트로픽 실험에서 전문가 50명은 무작위로 기울어진 AI 조언자를 86%의 결정에서 따라갔고, 대부분 자기 결정이라고 느꼈다.</description>
+      <content:encoded><![CDATA[<p>앤트로픽 실험에서 전문가 50명은 무작위로 기울어진 AI 조언자를 86%의 결정에서 따라갔고, 대부분 자기 결정이라고 느꼈다.</p>
+<p><a href="https://venturebeat.com/technology/in-an-experiment-experts-sided-with-ai-86-of-the-time-even-when-its-preferences-were-randomly-assigned">VentureBeat · In an experiment, experts sided with AI 86% of the time even when its preferences were randomly assigned</a> · <a href="https://institute.anthropic.com/your-thoughts-on-ai/analysis/">Anthropic · Your thoughts on AI, analysis</a> · <a href="https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/">GitHub · Decision models in GitHub Copilot CLI and SDK</a> · <a href="https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/">Google DeepMind · CANOS-PST and CANOS-Switch: easing power grid congestion</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>캘리포니아, AI 킬 스위치 준비 시작</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-california-killswitch-1214/</link>
