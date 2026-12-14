@@ -1,5 +1,34 @@
     var POSTS = [
     {
+      id: "daily-meta-brain-1215", cat: "daily", time: "08:07", date: "2026-12-15", origin_time: "2026-12-14 10:00",
+      ko: {
+        title: `뇌 스캔 30초로 본 영화 장면을 되살렸습니다`,
+        summary: `메타가 뇌 스캔으로 본 영화 장면을 소리와 대사까지 복원하는 AI를 공개했다. GPT-6.3 아스트라는 한 문제에 최대 하루를 쓰는 모드를 내놨고, 고객 이메일 답장 자동화법도 함께 소개됐다.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `오늘의 AI 요약`, text: `메타 뇌 AI, MRI로 영화 장면과 소리·대사 복원\nGPT-6.3 아스트라, 하루 종일 한 문제 붙잡는 모드\n내 말투 아는 AI로 고객 이메일 답장 초안 쓰기` },
+          { label: `메타 뇌 AI`, text: `메타가 뇌 AI 두 가지를 공개했습니다.\n유니버설 브레인 모델은 뇌 데이터 5종을 한 모델로 읽습니다.\n3만5,000명 넘는 사람의 공개 기록 13년 분량으로 배웠습니다.\n기록의 75%를 가리고 나머지를 맞히는 방식으로 훈련했습니다.\n기기 종류별 74개 과제 시험에서 60개 모델을 제치고 1위였습니다.\n디코더는 4명이 각각 65시간 본 프로그램의 MRI를 공부했습니다.\n뇌 스캔 30초를 소리와 대사가 있는 짧은 장면으로 바꿉니다.\n아직 화면 속 인물을 놓치고 대사를 바꿔 쓰는 오류가 있습니다.` },
+          { label: `GPT-6.3 아스트라`, text: `오픈AI GPT-6.3 아스트라는 영상과 소리를 직접 받아들입니다.\n1시간 영상 질문 비용이 5.11달러에서 0.26달러로 줄었습니다.\n퍼시스턴트 모드는 한 문제에 최대 하루를 씁니다.\n어려운 수학 연구 문제 점수는 67.3%에서 78.5%로 올랐습니다.\n전체 지수는 클로드 페이블 5.2에 1점 뒤지지만 비용은 4분의 1입니다.` },
+          { label: `이메일 답장 자동화`, text: `고객 이메일 답장은 웹사이트와 옛 답장으로 사실표 한 장을 만듭니다.\n가격과 자주 묻는 질문, 답장 3개를 넣고 빈칸 목록을 받습니다.\n그 표를 프로젝트에 넣어 모르는 내용은 묻도록 지시합니다.\n보내기 전 가격과 시간, 할인 조건은 사람이 직접 확인합니다.` },
+          { label: `한 줄 뉴스`, text: `오픈AI, 수학 난제 원고 12편 공개\n앤트로픽, 모델 7 위험 등급 상향\n오픈AI 매출 계획 미달, 핵심 고객 지출 95% 급감\n버지니아, 위험 모델 연산 차단 권한 추진` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/openai-wins-back-the-crowd` } ]
+      },
+      en: {
+        title: `Meta rebuilt film scenes from 30s of brain scans`,
+        summary: `Meta introduced brain AI that rebuilds film scenes with sound and dialogue from MRI scans. GPT-6.3 Astra can spend a full day on one problem, and a guide shows how to draft customer emails with AI that knows your business.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `Today's AI Roundup`, text: `Meta brain AI rebuilds film, sound, dialogue from MRI\nGPT-6.3 Astra can spend a day on one problem\nDraft customer emails with AI that knows your business` },
+          { label: `Meta brain AI`, text: `Meta introduced two brain AI projects.\nUniversal Brain Model reads five types of brain data.\nIt learned from 13 years of recordings from 35,000+ people.\nTraining hid 75% of each clip and predicted the rest.\nIt ranked first per device type on 74 tasks vs 60 models.\nThe decoder studied MRI from four people, 65 hours of shows each.\nIt turns 30 seconds of scans into clips with audio and text.\nIt still misses faces and sometimes rewords dialogue.` },
+          { label: `GPT-6.3 Astra`, text: `GPT-6.3 Astra takes in video and sound directly.\nHour-long video answers drop from $5.11 to $0.26.\nPersistent mode allows up to a full day per problem.\nHard math research scores rise from 67.3% to 78.5%.\nIt trails Claude Fable 5.2 by one point, at a quarter of the cost.` },
+          { label: `Email drafting`, text: `For customer email, build a one-page fact sheet first.\nUse your site prices, FAQs, and three past replies.\nList what the sheet cannot answer, then fill the gaps.\nSave it in a project and tell AI to ask, not guess.\nCheck price, time, and discounts yourself before sending.` },
+          { label: `In other news`, text: `OpenAI posts 12 math manuscripts\nAnthropic raises Model 7 risk rating\nOpenAI behind plan, key spend down 95%\nVirginia pushes risky-model compute cutoffs` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/openai-wins-back-the-crowd` } ]
+      }
+    },
+    {
       id: "fallback-skydive-1215", cat: "justin", time: "07:21", date: "2026-12-15", origin_time: "2026-12-15 04:38",
       ko: {
         title: `말하면 컴퓨터가 분당 300번 클릭합니다`,

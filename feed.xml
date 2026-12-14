@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:21:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:07:00 GMT</lastBuildDate>
+    <item>
+      <title>뇌 스캔 30초로 본 영화 장면을 되살렸습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/daily-meta-brain-1215/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/daily-meta-brain-1215/</guid>
+      <pubDate>Mon, 14 Dec 2026 23:07:00 GMT</pubDate>
+      <category>요약</category>
+      <description>메타가 뇌 스캔으로 본 영화 장면을 소리와 대사까지 복원하는 AI를 공개했다. GPT-6.3 아스트라는 한 문제에 최대 하루를 쓰는 모드를 내놨고, 고객 이메일 답장 자동화법도 함께 소개됐다.</description>
+      <content:encoded><![CDATA[<p>메타가 뇌 스캔으로 본 영화 장면을 소리와 대사까지 복원하는 AI를 공개했다. GPT-6.3 아스트라는 한 문제에 최대 하루를 쓰는 모드를 내놨고, 고객 이메일 답장 자동화법도 함께 소개됐다.</p>
+<p><a href="https://www.therundown.ai/articles/openai-wins-back-the-crowd">The Rundown AI</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>말하면 컴퓨터가 분당 300번 클릭합니다</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-skydive-1215/</link>
