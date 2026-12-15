@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-nvidia-oracle-1216", cat: "breaking", time: "07:21", date: "2026-12-16",
+      ko: {
+        title: `엔비디아, 오라클에 157억 달러 금융 보도`,
+        summary: `오라클이 공개한 157억 달러 장비 금융의 공급자가 엔비디아라고 세마포가 보도했습니다. 고정금리 5.5%에 5년 상환이며 담보는 그 돈으로 사는 장비입니다. 엔비디아와 오라클은 아직 입장을 내지 않았고 로이터도 독자 확인은 못 했습니다.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 엔비디아, 오라클에 157억 달러 금융 보도\n\n오라클이 공개한 157억 달러 장비 금융의 공급자가 엔비디아라고 세마포가 보도했습니다.\n고정금리 5.5%에 5년 상환, 담보는 그 돈으로 사는 장비입니다.\n엔비디아와 오라클은 아직 입장을 내지 않았고 로이터도 독자 확인은 못 했습니다.\n\n출처: Reuters, Semafor\n\n칩을 파는 회사가 칩 살 돈까지 빌려주는 구조입니다. 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `심층 체인 1 · 경위`, text: `오라클은 월요일 실적 발표에서 공급자 금융 157억 달러를 공개했습니다.\n다만 공급자 이름은 밝히지 않았습니다.\n세마포는 사정을 아는 사람들을 인용해 그 공급자가 엔비디아라고 보도했습니다.\n계약은 젠슨 황 CEO가 복귀한 뒤 확정됐다고 합니다.` },
+          { label: `심층 체인 2 · 핵심 조건`, text: `조건은 고정금리 5.5%, 상환 기간 5년입니다.\n빌린 돈으로 산 장비가 담보로 잡힙니다.\n오라클 CFO 힐러리 맥슨은 이 금융을 꼭 써야 하는 것은 아니라고 했습니다.\n즉 필요할 때 꺼내 쓰는 약정 한도입니다.` },
+          { label: `심층 체인 3 · 배경과 맥락`, text: `아마존 쪽 조건도 함께 보도됐습니다.\n엔비디아는 아마존에 칩 대금을 거의 1년 뒤에 내도 되게 했다고 합니다.\n보통 90일 안에 받는 관행과 크게 다릅니다.\n엔비디아 분기 보고서는 투자등급 고객의 결제 기한 연장을 매출채권 증가 이유로 들었습니다.` },
+          { label: `심층 체인 4 · 왜 중요한지`, text: `왜 중요하냐면 순환 금융 우려 때문입니다.\n엔비디아는 오픈AI 투자와 네오클라우드 약정, 오하이오 데이터센터 캠퍼스 최대 1,050억 달러 보증까지 고객 자금줄에 깊이 들어가 있습니다.\n칩 판매와 고객 금융이 한 회사에 묶이면 수요의 실체를 가리기 어려워집니다.\n캐나다 중앙은행 총재도 같은 날 AI 금융 취약성이 시장 조정을 키울 수 있다고 경고했습니다.` },
+          { label: `심층 체인 5 · 전망`, text: `배경에는 미국 상무부의 원격 접속 제한 규칙이 있습니다.\n엔비디아는 해외 판매 타격을 메우려 미국 핵심 고객 주문을 지키는 중이라고 보도됐습니다.\n관전 포인트는 두 회사의 공식 확인과 오라클의 실제 인출 여부입니다.\n인출이 시작되면 엔비디아 매출채권과 오라클 부채에 그대로 찍힙니다.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/business/retail-consumer/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-2026-12-15/` } ]
+      },
+      en: {
+        title: `Nvidia behind Oracle's $15.7B financing, report says`,
+        summary: `Nvidia is the supplier behind Oracle's $15.7 billion equipment financing, Semafor reported. The facility carries a fixed 5.5% rate, five-year repayment, and the financed equipment as collateral. Neither company has commented, and Reuters could not independently verify the report.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Nvidia behind Oracle's $15.7B financing, report says\n\nNvidia is the supplier behind Oracle's $15.7 billion equipment financing, Semafor reported.\nThe facility carries a fixed 5.5% rate, five-year repayment, and the financed equipment as collateral.\nNeither company has commented, and Reuters could not independently verify the report.\n\nSource: Reuters, Semafor\n\nThe chip seller is now lending buyers the money for chips. Deep dive in the replies 👇` },
+          { label: `Deep dive 1 · What happened`, text: `Oracle disclosed the $15.7 billion supplier financing on Monday during its earnings call.\nIt did not name the supplier.\nSemafor, citing people familiar with the matter, identified that supplier as Nvidia.\nThe deal was finalized after Jensen Huang was reinstated as CEO, the report said.` },
+          { label: `Deep dive 2 · Key terms`, text: `The terms are a fixed 5.5% rate with repayment over five years.\nThe equipment bought with the borrowing serves as collateral.\nOracle CFO Hilary Maxson said the company is not required to use the facility.\nIt is a committed line Oracle can draw when it chooses.` },
+          { label: `Deep dive 3 · Background`, text: `Amazon's terms surfaced in the same report.\nNvidia gave Amazon nearly a year to pay for chips, Semafor reported.\nThat is far beyond the usual practice of collecting within about 90 days.\nNvidia's quarterly report attributed rising receivables to extended terms for some investment-grade customers.` },
+          { label: `Deep dive 4 · Why it matters`, text: `This matters because of circular financing concerns.\nNvidia already backs customers through OpenAI investments, neocloud commitments, and guarantees of up to $105 billion tied to an Ohio data-center campus.\nWhen chip sales and customer financing sit in one company, real demand gets harder to read.\nCanada's central bank governor warned the same day that AI financing vulnerabilities could amplify a market correction.` },
+          { label: `Deep dive 5 · Outlook`, text: `The backdrop is a Commerce Department rule restricting remote access to advanced chips.\nNvidia is shoring up its US order book to offset lost overseas sales, the report said.\nWatch for official confirmation from both companies and whether Oracle actually draws the line.\nDrawdowns would land directly on Nvidia receivables and Oracle debt.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/business/retail-consumer/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-2026-12-15/` } ]
+      }
+    },
+    {
       id: "digest-dawn-1216", cat: "justin", time: "04:02", date: "2026-12-16",
       ko: {
         title: `AI 에이전트로 추정되는 공격자가 서버를 6시간 붙잡고 털었습니다`,
