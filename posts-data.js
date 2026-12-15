@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-noon-1215", cat: "justin", time: "12:00", date: "2026-12-15", origin_time: "2026-12-15 08:13",
+      ko: {
+        title: `운전석이 빈 트럭이 이케아 짐을 매일 나르기 시작했습니다`,
+        summary: `코디악 AI 무인 트럭이 텍사스 고속도로에서 이케아 짐을 매일 나르기 시작했고, 오픈AI는 완전한 재귀적 자기개선을 추구하지 않겠다고 밝혔다. 클로드 기업용 오토 라우터가 베타로 열렸고 애플은 시리 리캡과 라이브 리와인드 공개를 미뤘다.`,
+        source: `TechCrunch, OpenAI, Anthropic`,
+        blocks: [
+          { label: `코디악 무인 트럭`, text: `코디악 AI의 무인 트럭이 텍사스에서 매일 짐을 나릅니다.\n댈러스와 휴스턴을 잇는 45번 고속도로 구간, 고객은 이케아이고 운전석에는 안전 요원도 없습니다.\n첫 무인 운행은 12월 5일이었고 지금은 한 대, 연말까지 다섯 대로 늘릴 계획입니다.\n이케아와 4년간 약 1,400건을 나르며 80만 마일 넘게 달렸습니다.` },
+          { label: `오픈AI 자기개선`, text: `오픈AI가 완전한 재귀적 자기개선은 추구하지 않겠다고 밝혔습니다.\nAI가 다음 세대 모델을 설계하고 훈련해 스스로 채택하는 고리를 만들지 않겠다는 것입니다.\n대규모 훈련에 넣기 전에는 담당 연구자가 근거를 설명해야 합니다.\n이해가 늦어지면 개발 속도도 늦출 수 있다는 입장입니다.` },
+          { label: `클로드 오토와 애플 시리`, text: `앤트로픽이 클로드 기업용에 오토 모델 라우터를 베타로 열었습니다.\n새 대화 첫 메시지를 읽고 하이쿠 5.5, 소네트 5.5, 오푸스 5.5 중 모델과 작업 강도를 골라줍니다.\n애플은 시리 리캡과 라이브 리와인드 공개를 미뤘습니다.\n27.3 업데이트에는 빠졌고 개발자·공개 베타에는 남아 있으며 새 날짜는 없습니다.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/` }, { label: `OpenAI`, url: `https://openai.com/index/preserving-human-understanding/` }, { label: `Anthropic`, url: `https://claude.com/resources/articles/auto-model-router` } ]
+      },
+      en: {
+        title: `An empty-cab truck now hauls IKEA freight every day`,
+        summary: `A Kodiak AI truck now hauls IKEA freight daily on a Texas highway with nobody in the cab, OpenAI says it will not pursue full recursive self-improvement, Claude Enterprise Auto routes each chat to a model in beta, and Apple delayed Siri Recap and Live Rewind.`,
+        source: `TechCrunch, OpenAI, Anthropic`,
+        blocks: [
+          { label: `Kodiak driverless trucking`, text: `A Kodiak truck hauls IKEA freight daily on Texas Interstate 45.\nDallas to Houston, nobody in the cab, no safety operator.\nFirst driverless run Dec 5, one truck now, five planned by year end.\nFour years with IKEA: nearly 1,400 loads, over 800,000 miles.` },
+          { label: `OpenAI self-improvement`, text: `OpenAI is not pursuing full recursive self-improvement.\nNo AI designing, training, and adopting successor models alone.\nA human owner must present evidence before large-scale training.\nProgress may slow to preserve human understanding.` },
+          { label: `Claude Auto and Apple Siri`, text: `Claude Enterprise Auto is in beta, reading the first message to pick Haiku 5.5, Sonnet 5.5, or Opus 5.5 and an effort level.\nThe router is free and billing follows the chosen model.\nApple delayed Siri Recap and Live Rewind, out of the 27.3 release and still in betas, with no new date given.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/` }, { label: `OpenAI`, url: `https://openai.com/index/preserving-human-understanding/` }, { label: `Anthropic`, url: `https://claude.com/resources/articles/auto-model-router` } ]
+      }
+    },
+    {
       id: "deepdive-meta-brain-1215", cat: "deep", time: "10:00", date: "2026-12-15",
       ko: {
         title: `메타 AI, 뇌 스캔 30초로 영화 장면 복원`,

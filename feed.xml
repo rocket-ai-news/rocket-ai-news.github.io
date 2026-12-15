@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 03:00:00 GMT</lastBuildDate>
+    <item>
+      <title>운전석이 빈 트럭이 이케아 짐을 매일 나르기 시작했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-noon-1215/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-noon-1215/</guid>
+      <pubDate>Tue, 15 Dec 2026 03:00:00 GMT</pubDate>
+      <category>속보</category>
+      <description>코디악 AI 무인 트럭이 텍사스 고속도로에서 이케아 짐을 매일 나르기 시작했고, 오픈AI는 완전한 재귀적 자기개선을 추구하지 않겠다고 밝혔다. 클로드 기업용 오토 라우터가 베타로 열렸고 애플은 시리 리캡과 라이브 리와인드 공개를 미뤘다.</description>
+      <content:encoded><![CDATA[<p>코디악 AI 무인 트럭이 텍사스 고속도로에서 이케아 짐을 매일 나르기 시작했고, 오픈AI는 완전한 재귀적 자기개선을 추구하지 않겠다고 밝혔다. 클로드 기업용 오토 라우터가 베타로 열렸고 애플은 시리 리캡과 라이브 리와인드 공개를 미뤘다.</p>
+<p><a href="https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/">TechCrunch</a> · <a href="https://openai.com/index/preserving-human-understanding/">OpenAI</a> · <a href="https://claude.com/resources/articles/auto-model-router">Anthropic</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>메타 AI, 뇌 스캔 30초로 영화 장면 복원</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-meta-brain-1215/</link>
