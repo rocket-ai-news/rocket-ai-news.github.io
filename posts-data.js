@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-nvidia-china-1215", cat: "breaking", time: "15:25", date: "2026-12-15", origin_time: "2026-12-15 14:33",
+      ko: {
+        title: `엔비디아, 중국행 AI 칩 출하 중단 보도`,
+        summary: `엔비디아가 미국 수출 규정을 지키는 AI 칩까지 중국 출하를 멈췄다고 로이터가 보도했습니다. 중단 대상은 L20과 RTX Pro 5000, RTX Pro 6000D 등 4종이며, 바이트댄스·알리바바·텐센트의 RTX Pro 5500 주문 300만 장, 350억 달러 넘는 규모가 걸려 있습니다.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 엔비디아, 중국행 AI 칩 출하 중단 보도\n\n엔비디아가 미국 수출 규정을 지키는 AI 칩까지 중국 출하를 멈췄다고 로이터가 보도했습니다.\n중단 대상은 L20과 RTX Pro 5000, RTX Pro 6000D 등 4종입니다.\n12월 예정이던 RTX Pro 5500 소량 출하도 취소됐다고 합니다.\n\n출처: Reuters` },
+          { label: `심층 체인 1 · 경위`, text: `로이터는 사정을 아는 소식통 2명을 인용해 중단 사실을 보도했습니다.\n엔비디아는 중국 고객사에 출하 중단을 통보했다고 합니다.\n중단 이유와 기간은 소식통도 밝히지 않았고 엔비디아는 즉답하지 않았습니다.\n그래서 이번 소식은 확정 발표가 아니라 보도 단계로 봐야 합니다.` },
+          { label: `심층 체인 2 · 핵심 수치`, text: `중단 대상은 L20, RTX Pro 5000, RTX Pro 6000D를 포함한 4종입니다.\n이 칩들은 주로 AI 모델 실행에 쓰이고 일부는 소형 모델 훈련에도 쓰입니다.\n신형 RTX Pro 5500의 12월 소량 출하도 취소됐다고 로이터는 전했습니다.\n상업 출하는 2027년 1분기에 시작될 예정이었습니다.` },
+          { label: `심층 체인 3 · 배경과 맥락`, text: `규모가 작지 않습니다.\n바이트댄스와 알리바바, 텐센트는 RTX Pro 5500을 300만 장 넘게 주문했습니다.\n주문 총액은 350억 달러를 넘는다고 로이터가 지난 10월 보도했습니다.\n중국과 홍콩 본사 고객 매출은 10월 25일 종료 분기에 110억5,000만 달러였습니다.\n1년 전 같은 분기 29억7,000만 달러에서 크게 늘어난 수치입니다.` },
+          { label: `심층 체인 4 · 왜 중요한지`, text: `배경에는 미국 의회의 양당 감시가 있습니다.\n젠슨 황 CEO와 엔비디아는 사업 관행과 고성능 칩의 중국 우회 의혹으로 압박을 받고 있습니다.\n싱가포르 메가스피드 관련 폭로와 수출 통제 위반 조사도 겹쳐 있습니다.\n규정 준수 칩까지 멈춘 것은 중국 판매를 최대한 유지하던 기존 전략의 큰 반전입니다.` },
+          { label: `심층 체인 5 · 전망`, text: `관전 포인트는 중단이 일시 조치인지 전략 전환인지입니다.\n2022년 미국이 최첨단 칩 판매를 제한한 뒤 엔비디아는 저성능 제품으로 중국 시장을 지켜 왔습니다.\n그 통로까지 닫히면 중국 기업은 국산 칩과 기존 재고에 더 의존해야 합니다.\n엔비디아 공식 입장과 중단 기간이 확인되면 매출 영향도 다시 계산할 수 있습니다.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/` } ]
+      },
+      en: {
+        title: `Nvidia halts China AI chip shipments, Reuters reports`,
+        summary: `Nvidia has suspended shipments to China of AI chips that comply with US export controls, Reuters reported. The halt covers four products including the L20, RTX Pro 5000 and RTX Pro 6000D, with more than 3 million RTX Pro 5500 cards ordered by ByteDance, Alibaba and Tencent at over $35 billion at stake.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Nvidia halts China AI chip shipments, Reuters reports\n\nNvidia has suspended shipments to China of AI chips that comply with US export controls, Reuters reported.\nThe halt covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D.\nPlanned small December shipments of the new RTX Pro 5500 were also cancelled, sources said.\n\nSource: Reuters` },
+          { label: `Deep dive 1 · What happened`, text: `Reuters cited two people familiar with the matter.\nNvidia told Chinese customers it is suspending the shipments, they said.\nThe sources did not say why shipments paused or how long the halt will last.\nNvidia did not immediately respond to a request for comment.\nThis is a reported halt, not a company announcement.` },
+          { label: `Deep dive 2 · Key numbers`, text: `The suspension covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D.\nThe chips are mainly used to run AI models, with some used to train smaller models.\nPlanned small-scale December shipments of the RTX Pro 5500 were also cancelled.\nCommercial deliveries had been expected to begin in the first quarter of 2027.` },
+          { label: `Deep dive 3 · Background`, text: `The exposure is large.\nByteDance, Alibaba and Tencent ordered more than 3 million RTX Pro 5500 cards.\nReuters reported in October that the orders carried a sticker price above $35 billion.\nRevenue from customers headquartered in China and Hong Kong reached $11.05 billion in the quarter ended October 25, 2026.\nThat was up from $2.97 billion a year earlier.` },
+          { label: `Deep dive 4 · Why it matters`, text: `The move comes amid bipartisan US scrutiny of Nvidia and CEO Jensen Huang.\nLawmakers are examining business practices and alleged diversion of powerful AI chips to China.\nFallout from disclosures involving Singapore-based Megaspeed and export-control investigations also hangs over the company.\nHalting compliant chips reverses Nvidia's long-held strategy of maximising sales to China.` },
+          { label: `Deep dive 5 · Outlook`, text: `The key question is whether this is a pause or a strategy shift.\nSince Washington restricted top-end chips in 2022, Nvidia kept serving China with lower-performance products that met US rules.\nClosing that channel would push Chinese firms harder toward domestic chips and existing stock.\nAn official Nvidia statement and a timeline would let investors size the revenue hit.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/` } ]
+      }
+    },
+    {
       id: "digest-noon-1215", cat: "justin", time: "12:00", date: "2026-12-15", origin_time: "2026-12-15 08:13",
       ko: {
         title: `운전석이 빈 트럭이 이케아 짐을 매일 나르기 시작했습니다`,

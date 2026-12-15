@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 03:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:25:00 GMT</lastBuildDate>
+    <item>
+      <title>엔비디아, 중국행 AI 칩 출하 중단 보도</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-nvidia-china-1215/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-nvidia-china-1215/</guid>
+      <pubDate>Tue, 15 Dec 2026 06:25:00 GMT</pubDate>
+      <category>속보</category>
+      <description>엔비디아가 미국 수출 규정을 지키는 AI 칩까지 중국 출하를 멈췄다고 로이터가 보도했습니다. 중단 대상은 L20과 RTX Pro 5000, RTX Pro 6000D 등 4종이며, 바이트댄스·알리바바·텐센트의 RTX Pro 5500 주문 300만 장, 350억 달러 넘는 규모가 걸려 있습니다.</description>
+      <content:encoded><![CDATA[<p>엔비디아가 미국 수출 규정을 지키는 AI 칩까지 중국 출하를 멈췄다고 로이터가 보도했습니다. 중단 대상은 L20과 RTX Pro 5000, RTX Pro 6000D 등 4종이며, 바이트댄스·알리바바·텐센트의 RTX Pro 5500 주문 300만 장, 350억 달러 넘는 규모가 걸려 있습니다.</p>
+<p><a href="https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/">Reuters</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>운전석이 빈 트럭이 이케아 짐을 매일 나르기 시작했습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-noon-1215/</link>
