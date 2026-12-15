@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "fallback-openai-agency-1216", cat: "justin", time: "03:23", date: "2026-12-16", origin_time: "2026-12-16 02:38",
+      ko: {
+        title: `오픈AI가 자기들을 멈출 기관을 만들자고 했습니다`,
+        summary: `샘 올트먼과 그레그 브록먼이 워싱턴에서 미국 연방 AI 기관 신설을 제안했습니다. 가장 강력한 AI에 한계를 정하고 개발 과정을 검사하며, 안전 기준에 못 미치면 위험 해소까지 개발을 막을 수 있는 기관입니다.`,
+        source: `AP`,
+        blocks: [
+          { label: `대표글`, text: `오픈AI가 자기들을 멈출 기관을 만들자고 했습니다\n\n샘 올트먼과 그레그 브록먼이 워싱턴에서 미국 연방 AI 기관 신설을 제안했습니다.\n가장 강력한 AI에 한계를 정하고, 개발 과정을 검사할 수 있는 기관입니다.\n안전 기준에 못 미치면 위험을 해소할 때까지 개발을 막을 수도 있습니다.\n\n출처: AP` },
+          { label: `상세 1`, text: `오픈AI는 연방 기관과 나란히 국제 기구도 두어 공통 안전 기준을 만들자고 했습니다.\n올트먼은 전날 G20 정상회의에서 세계 지도자들에게 같은 구상을 설명했습니다.\n다만 트럼프 대통령은 이날 글로벌 규제 체제를 거부한다고 재차 밝혔습니다.` },
+          { label: `상세 2`, text: `아직 법안이 나온 단계는 아니어서 실제 신설 전망은 불확실합니다.\n오픈AI는 연방 정부가 움직이지 않아도 캘리포니아 등 주 규제에는 계속 협력하겠다고 했습니다.\n마이크로소프트도 지난 8일 의회에 AI 안전법 제정을 촉구한 바 있습니다.` }
+        ],
+        sources: [ { label: `AP`, url: `https://www.wptf.com/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/` } ]
+      },
+      en: {
+        title: `OpenAI asked for an agency that could stop OpenAI`,
+        summary: `Sam Altman and Greg Brockman pitched a new U.S. federal AI agency in Washington. It would set limits on the most powerful AI systems, inspect their development, and block developers that miss safety standards until risks are resolved.`,
+        source: `AP`,
+        blocks: [
+          { label: `Main post`, text: `OpenAI asked for an agency that could stop OpenAI\n\nSam Altman and Greg Brockman pitched a new U.S. federal AI agency in Washington.\nIt would set limits on the most powerful AI systems and inspect how they are developed.\nDevelopers that miss safety standards could be blocked until the risks are resolved.\n\nSource: AP` },
+          { label: `Detail 1`, text: `OpenAI also wants a companion international body to build common safety standards.\nAltman made the same pitch to world leaders at the G20 summit the day before.\nPresident Trump, however, again rejected any global regime to restrict AI.` },
+          { label: `Detail 2`, text: `No bill has been introduced yet, so the agency's prospects remain uncertain.\nOpenAI says it will keep working with California and other states regardless.\nMicrosoft also urged Congress on Dec. 8 to pass an AI safety law.` }
+        ],
+        sources: [ { label: `AP`, url: `https://www.wptf.com/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/` } ]
+      }
+    },
+    {
       id: "digest-evening-1215", cat: "justin", time: "20:00", date: "2026-12-15", origin_time: "2026-12-15 05:55",
       ko: {
         title: `메타가 책 2,000만 권을 사서 등을 자르고 스캔하려 했습니다`,

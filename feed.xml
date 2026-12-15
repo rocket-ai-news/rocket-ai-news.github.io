@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 11:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 18:23:00 GMT</lastBuildDate>
+    <item>
+      <title>오픈AI가 자기들을 멈출 기관을 만들자고 했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/fallback-openai-agency-1216/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/fallback-openai-agency-1216/</guid>
+      <pubDate>Tue, 15 Dec 2026 18:23:00 GMT</pubDate>
+      <category>속보</category>
+      <description>샘 올트먼과 그레그 브록먼이 워싱턴에서 미국 연방 AI 기관 신설을 제안했습니다. 가장 강력한 AI에 한계를 정하고 개발 과정을 검사하며, 안전 기준에 못 미치면 위험 해소까지 개발을 막을 수 있는 기관입니다.</description>
+      <content:encoded><![CDATA[<p>샘 올트먼과 그레그 브록먼이 워싱턴에서 미국 연방 AI 기관 신설을 제안했습니다. 가장 강력한 AI에 한계를 정하고 개발 과정을 검사하며, 안전 기준에 못 미치면 위험 해소까지 개발을 막을 수 있는 기관입니다.</p>
+<p><a href="https://www.wptf.com/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/">AP</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>메타가 책 2,000만 권을 사서 등을 자르고 스캔하려 했습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-evening-1215/</link>
