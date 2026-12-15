@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 22:21:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 23:05:00 GMT</lastBuildDate>
+    <item>
+      <title>말하면 맥이 알아서 클릭하고 입력합니다</title>
+      <link>https://rocket-ai-news.github.io/posts/daily-skydive-1216/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/daily-skydive-1216/</guid>
+      <pubDate>Tue, 15 Dec 2026 23:05:00 GMT</pubDate>
+      <category>요약</category>
+      <description>오픈AI 스카이다이브는 말로 맥을 조종하며 기존 도구보다 반응이 17배 빠르다고 한다. 클로드는 설명만으로 폰 위젯을 만들고, 딥시크 V4.1 플래시는 출력 100만 토큰 0.6달러로 나왔다.</description>
+      <content:encoded><![CDATA[<p>오픈AI 스카이다이브는 말로 맥을 조종하며 기존 도구보다 반응이 17배 빠르다고 한다. 클로드는 설명만으로 폰 위젯을 만들고, 딥시크 V4.1 플래시는 출력 100만 토큰 0.6달러로 나왔다.</p>
+<p><a href="https://www.therundown.ai/articles/openai-skydive-runs-your-computer-by-voice">The Rundown AI</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>엔비디아, 오라클에 157억 달러 장비 자금 지원 보도</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-nvidia-oracle-1216/</link>

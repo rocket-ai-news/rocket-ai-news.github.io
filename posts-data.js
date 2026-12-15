@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "daily-skydive-1216", cat: "daily", time: "08:05", date: "2026-12-16", origin_time: "2026-12-15 10:00",
+      ko: {
+        title: `말하면 맥이 알아서 클릭하고 입력합니다`,
+        summary: `오픈AI 스카이다이브는 말로 맥을 조종하며 기존 도구보다 반응이 17배 빠르다고 한다. 클로드는 설명만으로 폰 위젯을 만들고, 딥시크 V4.1 플래시는 출력 100만 토큰 0.6달러로 나왔다.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `오늘의 AI 요약`, text: `오픈AI 스카이다이브, 말로 맥 조종, 반응 17배 빨라져\n클로드, 말로 설명하면 폰 홈 화면 위젯 생성\n딥시크 V4.1 플래시, 출력 100만 토큰 0.6달러\n작업 메모를 내 가격표대로 청구서 PDF로 바꾸기` },
+          { label: `오픈AI 스카이다이브`, text: `오픈AI가 맥용 챗GPT 모드 스카이다이브를 내놨습니다.\n말하거나 글로 시키면 화면을 보며 클릭과 입력을 대신합니다.\n기존 컴퓨터 사용 도구보다 반응이 17배 빠르다고 합니다.\n평균 11분 걸리던 작업이 약 2분으로 줄었다는 시험 결과입니다.\n화면에 동그라미를 그려 위치를 짚거나 앱을 직접 다룹니다.\n일러스트레이터에서 디자인하는 시연도 공개됐습니다.\n프로와 비즈니스 프리미엄부터 주 5, 10, 25시간 한도로 풀립니다.` },
+          { label: `클로드 위젯`, text: `클로드는 설명만 하면 폰 홈 화면 위젯을 만들어 줍니다.\n회의 준비 카드나 피클볼 점수판 같은 예시가 나왔습니다.\n연결한 앱이나 웹사이트 한 곳의 정보를 끌어옵니다.\n읽기 전 보통 허락을 묻고, 15분에서 1시간마다 새로고침합니다.\n안드로이드는 위젯 안에서 스크롤과 입력까지 됩니다.\n프로, 맥스, 울트라 구독자에게 베타로 열렸습니다.` },
+          { label: `딥시크 V4.1 플래시`, text: `딥시크가 V4.1 플래시를 무료로 내려받게 공개했습니다.\n자체 시험에서 코딩과 컴퓨터 사용은 클로드 오퍼스 5.5에 근접했습니다.\n수학과 과학에서는 아직 크게 뒤진다고 합니다.\n출력 100만 토큰 API 가격은 0.6달러, 오퍼스 5.5는 20달러입니다.\n엔비디아와 화웨이 칩을 함께 써서 훈련했다고 밝혔습니다.\n미국 하원에서는 모델 다운로드 신원 확인 법안이 나왔습니다.` },
+          { label: `청구서 자동화`, text: `청구서는 서비스와 가격, 결제 조건을 파일 하나로 정리하세요.\n챗GPT나 클로드 프로젝트에 넣고 내 가격만 쓰라고 지시합니다.\n목록에 없는 항목은 가격을 지어내지 말고 확인 표시를 남깁니다.\n작업 메모를 붙이면 청구서를 쓰고, 합계는 계산기로 검산합니다.\n마지막에 한 쪽짜리 PDF로 받아 보낼 수 있습니다.` },
+          { label: `한 줄 뉴스`, text: `구글 제미나이 에이전트, 한국 포함 4개국 출시\n해커 2명, AI로 미국 정부 기관 80곳 침투 보도\n오픈AI, 챗과 워크를 한 대화로 합쳐\n메리엄웹스터 올해의 단어, 에이전시` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/openai-skydive-runs-your-computer-by-voice` } ]
+      },
+      en: {
+        title: `Talk, and your Mac clicks for you`,
+        summary: `OpenAI Skydive runs a Mac by voice and claims 17x faster reactions. Claude builds phone widgets from a description, and DeepSeek V4.1 Flash costs $0.60 per million output tokens.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `Today's AI Roundup`, text: `OpenAI Skydive runs Mac by voice, 17x faster\nClaude builds phone widgets from a request\nDeepSeek V4.1 Flash, $0.60 per 1M tokens\nTurn job notes into invoice PDFs, your prices` },
+          { label: `OpenAI Skydive`, text: `OpenAI launched Skydive, a ChatGPT mode for Mac.\nSpeak or type, and it clicks and types while you watch.\nIt reacts 17x faster than the old computer-use tool, OpenAI says.\nTasks averaging 11 minutes now take about 2 in testing.\nIt can circle where to click or take over apps directly.\nOne demo shows it designing in Adobe Illustrator.\nPro and Business Premium first, 5 to 25 hours a week.` },
+          { label: `Claude widgets`, text: `Claude now builds phone widgets from a description.\nExamples: a meeting prep card, a pickleball scoreboard.\nEach widget pulls from one app or site you approve.\nIt asks permission first, refreshes every 15 to 60 minutes.\nOn Android, scroll and type right inside the widget.\nBeta open to Pro, Max, and Ultra subscribers.` },
+          { label: `DeepSeek V4.1 Flash`, text: `DeepSeek released V4.1 Flash, free to download.\nIts tests put coding near Claude Opus 5.5, math far behind.\nOutput costs $0.60 per million tokens, vs $20 for Opus 5.5.\nTrained on Nvidia and Huawei chips, DeepSeek says.\nA US House bill would ID people downloading such models.` },
+          { label: `Invoice automation`, text: `For invoices, put services, prices, and terms in one file.\nAdd it to a ChatGPT or Claude project, your prices only.\nUnlisted items get a check flag, not a guessed price.\nPaste job notes, get the invoice, verify the total yourself.\nThen export a one-page PDF to send.` },
+          { label: `In other news`, text: `Gemini agent launches in Korea, 3 more countries\nTwo hackers reportedly hit 80 US agencies\nOpenAI merges Chat and Work into one chat\nMerriam-Webster Word of the Year: agency` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/openai-skydive-runs-your-computer-by-voice` } ]
+      }
+    },
+    {
       id: "breaking-nvidia-oracle-1216", cat: "breaking", time: "07:21", date: "2026-12-16",
       ko: {
         title: `엔비디아, 오라클에 157억 달러 장비 자금 지원 보도`,
