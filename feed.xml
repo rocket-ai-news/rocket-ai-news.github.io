@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 18:23:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 19:02:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 에이전트로 추정되는 공격자가 서버를 6시간 붙잡고 털었습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-dawn-1216/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-dawn-1216/</guid>
+      <pubDate>Tue, 15 Dec 2026 19:02:00 GMT</pubDate>
+      <category>속보</category>
+      <description>시트릭스 넷스케일러 SVM의 심각한 결함이 AI 에이전트로 추정되는 공격자에게 6시간 동안 악용됐습니다. 앤트로픽은 말로 설명하면 폰 위젯을 만들어주는 클로드 기능을 내놨고, 프리버프는 광고로 무료 AI를 돌리며 누적 1,500만 달러를 확보했습니다. 뉴럴왓은 GPU 전력 조절만으로 추론 용량을 2배로 늘릴 수 있다고 주장합니다.</description>
+      <content:encoded><![CDATA[<p>시트릭스 넷스케일러 SVM의 심각한 결함이 AI 에이전트로 추정되는 공격자에게 6시간 동안 악용됐습니다. 앤트로픽은 말로 설명하면 폰 위젯을 만들어주는 클로드 기능을 내놨고, 프리버프는 광고로 무료 AI를 돌리며 누적 1,500만 달러를 확보했습니다. 뉴럴왓은 GPU 전력 조절만으로 추론 용량을 2배로 늘릴 수 있다고 주장합니다.</p>
+<p><a href="https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html">The Hacker News</a> · <a href="https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/">TechCrunch</a> · <a href="https://freebuff.com/blog/freebuff-series-a">Freebuff</a> · <a href="https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/">TechCrunch</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>오픈AI가 자기들을 멈출 기관을 만들자고 했습니다</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-openai-agency-1216/</link>
