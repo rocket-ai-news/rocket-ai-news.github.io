@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 19:02:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 22:21:00 GMT</lastBuildDate>
+    <item>
+      <title>엔비디아, 오라클에 157억 달러 장비 자금 지원 보도</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-nvidia-oracle-1216/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-nvidia-oracle-1216/</guid>
+      <pubDate>Tue, 15 Dec 2026 22:21:00 GMT</pubDate>
+      <category>속보</category>
+      <description>오라클이 장비 구매 자금으로 확보한 157억 달러를 엔비디아가 빌려주기로 했다고 세마포가 보도했습니다. 고정금리 5.5%에 5년 상환이며 담보는 그 돈으로 사는 장비입니다. 엔비디아와 오라클은 아직 입장을 내지 않았고 로이터도 독자 확인은 못 했습니다.</description>
+      <content:encoded><![CDATA[<p>오라클이 장비 구매 자금으로 확보한 157억 달러를 엔비디아가 빌려주기로 했다고 세마포가 보도했습니다. 고정금리 5.5%에 5년 상환이며 담보는 그 돈으로 사는 장비입니다. 엔비디아와 오라클은 아직 입장을 내지 않았고 로이터도 독자 확인은 못 했습니다.</p>
+<p><a href="https://www.reuters.com/business/retail-consumer/nvidia-provided-oracles-157-billion-equipment-financing-semafor-reports-2026-12-15/">Reuters</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>AI 에이전트로 추정되는 공격자가 서버를 6시간 붙잡고 털었습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-dawn-1216/</link>
