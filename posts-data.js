@@ -1,5 +1,34 @@
     var POSTS = [
     {
+      id: "fallback-cloudflare-1215", cat: "justin", time: "17:23", date: "2026-12-15",
+      ko: {
+        title: `이름 숨긴 AI 기업이 86억 달러를 쐈습니다`,
+        summary: `클라우드플레어가 미국 AI 기업 한 곳과 7년 86억 달러 넘는 계약을 맺었다. 이 중 79억 달러는 GPU가 아니라 CPU 연산 인프라 몫이며, 고객 이름은 공개되지 않았다.`,
+        source: `Cloudflare`,
+        blocks: [
+          { label: `대표글`, text: `클라우드플레어가 미국 AI 기업 한 곳과 7년 86억 달러 넘는 계약을 맺었습니다.\n이 중 79억 달러는 GPU가 아니라 CPU 연산 인프라 몫입니다.\n연평균 계약 규모만 12억 달러가 넘고, 고객 이름은 공개되지 않았습니다.` },
+          { label: `상세 1`, text: `계약은 CPU 인프라 79억 달러와 클라우드 서비스 7억5,000만 달러 넘는 약정으로 나뉩니다.\n클라우드플레어는 2027년 2분기 말까지 전체 용량의 약 45%를 넘기고, 그해 말까지 전부 배포할 계획입니다.\n이를 위해 약 23억 달러를 새로 투자하며, 보유 현금과 유가증권 51억 달러로 감당하겠다고 했습니다.` },
+          { label: `상세 2`, text: `클라우드플레어는 5년 안에 온라인 에이전트가 사람보다 1,000배 많아질 것으로 봅니다.\n모델 추론은 GPU가 맡아도, 에이전트의 실제 작업 실행은 CPU가 대량으로 처리한다는 논리입니다.\n그래서 이름 모를 이 고객이 누구인지보다, 돈이 CPU로 몰린다는 점이 더 큰 소식입니다.` }
+        ],
+        sources: [
+          { label: `Cloudflare`, url: `https://www.businesswire.com/news/home/20261208189720/en/Cloudflare-Announces-$8.6-Billion-Agreement-with-Leading-AI-Company` }
+        ]
+      },
+      en: {
+        title: `An unnamed AI company just signed an $8.6 billion deal`,
+        summary: `Cloudflare has signed a seven-year agreement worth more than $8.6 billion with one U.S. AI company. Of that, $7.9 billion is for CPU compute infrastructure, not GPUs, and the customer was not named.`,
+        source: `Cloudflare`,
+        blocks: [
+          { label: `Main post`, text: `Cloudflare has signed a seven-year agreement worth more than $8.6 billion with one U.S. AI company.\nOf that, $7.9 billion is for CPU compute infrastructure, not GPUs.\nThat is over $1.2 billion a year on average, and the customer was not named.` },
+          { label: `Detail 1`, text: `The deal splits into $7.9 billion of CPU infrastructure and a cloud services commitment of more than $750 million.\nCloudflare expects to deliver about 45% of the capacity by the end of Q2 fiscal 2027, and all of it by year-end.\nIt plans about $2.3 billion in new capital spending, funded from $5.1 billion in cash and securities on hand.` },
+          { label: `Detail 2`, text: `Cloudflare estimates agents will outnumber humans online by 1,000 to 1 within five years.\nGPUs may run the models, but CPUs handle the constant, high-volume work of executing agent workflows.\nSo the bigger story is not who the unnamed customer is. It is that the money is flowing to CPUs.` }
+        ],
+        sources: [
+          { label: `Cloudflare`, url: `https://www.businesswire.com/news/home/20261208189720/en/Cloudflare-Announces-$8.6-Billion-Agreement-with-Leading-AI-Company` }
+        ]
+      }
+    },
+    {
       id: "korea-modu-ai-1215", cat: "korea", time: "16:00", date: "2026-12-15", origin_time: "2026-12-15 14:23",
       ko: {
         title: `'모두의 AI' 첫날, 접속 오류 뒤 정상화됐습니다`,
