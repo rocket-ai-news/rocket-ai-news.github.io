@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 23:07:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>메타 AI, 뇌 스캔 30초로 영화 장면 복원</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-meta-brain-1215/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-meta-brain-1215/</guid>
+      <pubDate>Tue, 15 Dec 2026 01:00:00 GMT</pubDate>
+      <category>심층</category>
+      <description>메타 FAIR의 브레인 퍼셉션 디코더는 영화를 보는 동안 기록한 fMRI 30초에서 영상과 소리, 대사를 함께 복원한다. 익숙한 작품의 새 장면에서 영상 0.889, 소리 0.935, 언어 0.883을 기록해 기존 디코더를 앞섰지만, 참가자는 4명뿐이고 논문은 동료 심사 전이다.</description>
+      <content:encoded><![CDATA[<p>메타 FAIR의 브레인 퍼셉션 디코더는 영화를 보는 동안 기록한 fMRI 30초에서 영상과 소리, 대사를 함께 복원한다. 익숙한 작품의 새 장면에서 영상 0.889, 소리 0.935, 언어 0.883을 기록해 기존 디코더를 앞섰지만, 참가자는 4명뿐이고 논문은 동료 심사 전이다.</p>
+<p><a href="https://github.com/facebookresearch/brain-perception-decoder">Meta FAIR</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>뇌 스캔 30초로 본 영화 장면을 되살렸습니다</title>
       <link>https://rocket-ai-news.github.io/posts/daily-meta-brain-1215/</link>

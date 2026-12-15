@@ -1,5 +1,40 @@
     var POSTS = [
     {
+      id: "deepdive-meta-brain-1215", cat: "deep", time: "10:00", date: "2026-12-15",
+      ko: {
+        title: `메타 AI, 뇌 스캔 30초로 영화 장면 복원`,
+        summary: `메타 FAIR의 브레인 퍼셉션 디코더는 영화를 보는 동안 기록한 fMRI 30초에서 영상과 소리, 대사를 함께 복원한다. 익숙한 작품의 새 장면에서 영상 0.889, 소리 0.935, 언어 0.883을 기록해 기존 디코더를 앞섰지만, 참가자는 4명뿐이고 논문은 동료 심사 전이다.`,
+        source: `Meta FAIR`,
+        blocks: [
+          { label: `경위`, text: `메타 FAIR의 뇌와 AI 팀이 12월 10일 브레인 퍼셉션 디코더를 공개했습니다.\n영화를 보는 동안 기록한 기능성 MRI, 즉 fMRI 30초를 넣으면 그 장면을 영상과 사운드트랙, 대사 텍스트로 다시 만들어냅니다.` },
+          { label: `데이터`, text: `재료는 캐나다 몬트리올의 쿠르투아 뉴로모드 공개 데이터입니다.\n건강한 자원자 4명이 3테슬라 스캐너 안에서 프렌즈 시즌 1부터 6까지와 보른 슈프리머시, 더 울프 오브 월스트리트, 히든 피겨스를 봤습니다.\n기록은 총 262.5시간, 1인당 평균 65.6시간입니다.` },
+          { label: `작동 방식`, text: `먼저 전날 공개된 유니버설 브레인 모델을 미세 조정해 뇌 신호를 읽습니다.\n그다음 영상과 소리, 언어를 이해하는 기존 AI 모델이 그 순간을 어떻게 표현할지를 예측하고, 생성 모델이 그 예측을 실제 영상과 소리, 문장으로 렌더링합니다.` },
+          { label: `핵심 수치`, text: `복원본이 원래 장면을 얼마나 잘 맞히는지를 재는 점수에서 익숙한 작품의 새 장면 기준 영상 0.889, 소리 0.935, 언어 0.883을 기록했습니다.\n우연히 맞히면 0.5, 완벽하면 1.0인 지표입니다.\n기존 최고 기록은 영상 0.645, 소리 0.852, 언어 0.696이었고, 17개 평가 지표 중 16개에서 기존 방식을 앞섰습니다.` },
+          { label: `처음 보는 영화`, text: `한 번도 본 적 없는 영화 전체를 시험하면 영상 0.687, 소리 0.796, 언어 0.731로 점수가 떨어집니다.\n익숙한 등장인물과 장소, 목소리를 알 때 훨씬 잘한다는 뜻입니다.\n그래도 17개 지표 전부에서 기존 방식을 앞섰습니다.` },
+          { label: `배경`, text: `토대인 유니버설 브레인 모델은 뇌 기록 5종을 한 모델로 읽도록 11만3,000시간 분량으로 사전 학습했습니다.\n기기별 74개 과제, 60개 모델과 비교한 벤치마크에서 기기마다 1위를 차지했습니다.` },
+          { label: `왜 중요한지`, text: `지금까지 뇌 디코더는 이미지 한 장이나 짧은 소리, 문장 하나씩만 다뤘습니다.\n이번에는 긴 장면의 영상과 소리, 언어를 동시에 복원했고, 화면 속 사람 수와 목소리의 성별, 대화 주제 같은 특징도 자동으로 찾아냅니다.` },
+          { label: `반론과 전망`, text: `복원은 픽셀과 파형, 단어 단위로는 정확하지 않습니다.\n장면의 요지는 잡지만 얼굴은 낯선 사람으로 바뀌고 대사는 바꿔 쓰이며, 생성 모델이 그럴듯한 세부 묘사를 지어내기도 합니다.\n참가자는 4명뿐이고 논문은 아직 동료 심사를 받지 않았으며, 수 톤짜리 스캐너에서 몇 시간씩 본인의 동의와 협조가 필요합니다.\n관전 포인트는 코드 공개와 참가자 확대입니다.` }
+        ],
+        sources: [ { label: `Meta FAIR`, url: `https://github.com/facebookresearch/brain-perception-decoder` } ]
+      },
+      en: {
+        title: `Meta AI rebuilds film scenes from 30 seconds of brain scans`,
+        summary: `Meta FAIR's Brain Perception Decoder reconstructs video, sound and dialogue together from 30 seconds of fMRI recorded while watching a film. It scored 0.889 for video, 0.935 for sound and 0.883 for language on new scenes from familiar titles, beating earlier decoders, but it rests on four participants and a manuscript that has not passed peer review.`,
+        source: `Meta FAIR`,
+        blocks: [
+          { label: `What happened`, text: `Meta FAIR's Brain & AI team released Brain Perception Decoder on December 10.\nFeed it 30 seconds of functional MRI recorded while someone watches a film, and it rebuilds the scene as video, a soundtrack and dialogue text.` },
+          { label: `Data`, text: `The data come from the public Courtois NeuroMod project in Montreal.\nFour healthy volunteers watched seasons 1 to 6 of Friends plus The Bourne Supremacy, The Wolf of Wall Street and Hidden Figures inside a 3-tesla scanner.\nIn all, 262.5 hours of fMRI, an average of 65.6 hours per person.` },
+          { label: `How it works`, text: `A fine-tuned Universal Brain Model, released a day earlier, reads the brain signal.\nThe system then predicts how existing AI models for video, sound and language would represent that moment, and generative models render those predictions into actual video, sound and sentences.` },
+          { label: `Key numbers`, text: `On a score measuring how well a reconstruction matches its own scene, it reached 0.889 for video, 0.935 for sound and 0.883 for language on new scenes from familiar titles.\nChance is 0.5 and perfect is 1.0.\nThe best previous scores were 0.645, 0.852 and 0.696, and it beat existing methods on 16 of 17 evaluation metrics.` },
+          { label: `Unseen films`, text: `On entire films it had never seen, scores fall to 0.687 for video, 0.796 for sound and 0.731 for language.\nKnowing the characters, places and voices helps a lot.\nEven so, it led on all 17 metrics.` },
+          { label: `Background`, text: `Universal Brain Model was pretrained on 113,000 hours to read five kinds of brain recordings with one model.\nAcross 74 tasks and 60 models, it ranked first for every device type.` },
+          { label: `Why it matters`, text: `Until now, brain decoders handled one image, a short sound or a sentence at a time.\nThis one reconstructs video, sound and language from long scenes together, and surfaces features like the number of people on screen, voice gender and dialogue topics.` },
+          { label: `Counterpoint and outlook`, text: `Reconstructions are not exact at the level of pixels, waveforms or words.\nThe gist survives, but faces become strangers, dialogue gets reworded, and generative models invent plausible details.\nThere were only four participants, the paper has not passed peer review, and it takes hours inside a multi-ton scanner with consent and cooperation.\nWatch for the code release and larger cohorts.` }
+        ],
+        sources: [ { label: `Meta FAIR`, url: `https://github.com/facebookresearch/brain-perception-decoder` } ]
+      }
+    },
+    {
       id: "daily-meta-brain-1215", cat: "daily", time: "08:07", date: "2026-12-15", origin_time: "2026-12-14 10:00",
       ko: {
         title: `뇌 스캔 30초로 본 영화 장면을 되살렸습니다`,
