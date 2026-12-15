@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "digest-dawn-1216", cat: "justin", time: "04:02", date: "2026-12-16",
+      ko: {
+        title: `AI 에이전트로 추정되는 공격자가 서버를 6시간 붙잡고 털었습니다`,
+        summary: `시트릭스 넷스케일러 SVM의 심각한 결함이 AI 에이전트로 추정되는 공격자에게 6시간 동안 악용됐습니다. 앤트로픽은 말로 설명하면 폰 위젯을 만들어주는 클로드 기능을 내놨고, 프리버프는 광고로 무료 AI를 돌리며 누적 1,500만 달러를 확보했습니다. 뉴럴왓은 GPU 전력 조절만으로 추론 용량을 2배로 늘릴 수 있다고 주장합니다.`,
+        source: `The Hacker News, TechCrunch, Freebuff`,
+        blocks: [
+          { label: `시트릭스 넷스케일러 공격`, text: `시트릭스 넷스케일러 SVM에서 심각한 결함이 악용됐습니다.\n인증 없이 제한된 자원에 닿는 CVE-2026-141110입니다.\n심각도 점수는 9.4로, 패치는 지난주 나왔습니다.\n디퓨즈드 사이버는 AI 에이전트로 추정되는 공격을 봤습니다.\nIP 3개를 돌리며 공개 공격 코드를 실행했습니다.\n6시간 동안 정찰, 설정 탈취, 연결 시험을 이어갔습니다.\n백도어 셸을 심고 시스템을 건드리는 단계까지 갔습니다.\n관리 인터페이스가 닿아야 하므로 노출 차단이 핵심입니다.` },
+          { label: `클로드 위젯`, text: `앤트로픽이 클로드 위젯 만들기 기능을 내놨습니다.\n원하는 위젯을 말로 설명하면 클로드가 만들어줍니다.\n앱스토어 심사 없이 폰 홈 화면에 바로 올립니다.\n연결한 앱과 웹사이트를 지식 기반으로 쓸 수 있습니다.\n프로, 맥스, 울트라 구독자에게 제공됩니다.\n안드로이드 12 이상과 iOS 26.4 이상에서 됩니다.` },
+          { label: `프리버프`, text: `프리버프는 광고로 무료 AI를 돌리는 스타트업입니다.\n시리즈 A 1,330만 달러를 받아 누적 1,500만 달러입니다.\n사용자 100만 명, 하루 이용자는 5만3,000명입니다.\n11월 매출 59만1,000달러, 연환산 약 700만 달러입니다.\n매출의 92%가 입력창 위 작은 광고에서 나옵니다.\n16개국에서는 무제한, 그 밖은 하루 5시간 이상 무료입니다.\n오픈 웨이트 모델과 광고 조합이 구독료를 대신합니다.` },
+          { label: `뉴럴왓`, text: `뉴럴왓은 GPU 전력을 100밀리초마다 조절합니다.\n최고 속도가 아니라 전력 효율에 맞춰 칩을 늦춥니다.\n실제 시험에서 서버 전력은 23.3% 줄었습니다.\n서비스 속도는 느려지지 않았다고 회사는 말합니다.\n모든 추론 데이터센터에 깔면 용량이 2배라는 추정입니다.\n시드 투자 700만 달러를 받아 보급에 나섭니다.` }
+        ],
+        sources: [ { label: `The Hacker News`, url: `https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/` }, { label: `Freebuff`, url: `https://freebuff.com/blog/freebuff-series-a` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/` } ]
+      },
+      en: {
+        title: `A suspected AI agent spent six hours looting a server appliance`,
+        summary: `A critical Citrix NetScaler SVM flaw was exploited for six hours by what looks like an AI agent. Claude can now build phone widgets from a plain description, and Freebuff has raised $15M in total to run free AI on ads. Neuralwatt claims GPU power tuning alone could double inference capacity.`,
+        source: `The Hacker News, TechCrunch, Freebuff`,
+        blocks: [
+          { label: `Citrix NetScaler attack`, text: `Citrix NetScaler SVM flaw CVE-2026-141110 was exploited.\nIt bypasses authentication and scores 9.4.\nCitrix patched it last week.\nDefused Cyber spotted a suspected AI agent.\nThree rotating IPs ran the public PoC.\nSix hours: recon, config theft, egress tests.\nThen bind shells and tampering.` },
+          { label: `Claude widgets`, text: `Claude can now build phone widgets.\nDescribe one and Claude creates it.\nNo app store submission needed.\nConnected apps can be its knowledge base.\nPro, Max, and Ultra subscribers get it.` },
+          { label: `Freebuff`, text: `Freebuff runs free AI funded by ads.\nIts $13.3M Series A brings funding to $15M.\n1 million users, 53,000 daily.\nNovember revenue annualized to about $7M.\nAds drive 92% of revenue.\nUnlimited in 16 countries.` },
+          { label: `Neuralwatt`, text: `Neuralwatt adjusts GPU power every 100 milliseconds.\nIn a trial, server power fell 23.3%.\nService did not slow, it says.\nIt estimates inference capacity could double.\nA $7M seed round will fund rollout.` }
+        ],
+        sources: [ { label: `The Hacker News`, url: `https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/` }, { label: `Freebuff`, url: `https://freebuff.com/blog/freebuff-series-a` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/` } ]
+      }
+    },
+    {
       id: "fallback-openai-agency-1216", cat: "justin", time: "03:23", date: "2026-12-16", origin_time: "2026-12-16 02:38",
       ko: {
         title: `오픈AI가 자기들을 멈출 기관을 만들자고 했습니다`,
