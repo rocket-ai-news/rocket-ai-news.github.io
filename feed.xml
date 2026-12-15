@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:25:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <item>
+      <title>'모두의 AI' 첫날, 접속 오류 뒤 정상화됐습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-modu-ai-1215/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-modu-ai-1215/</guid>
+      <pubDate>Tue, 15 Dec 2026 07:00:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>정부의 대국민 AI 서비스 '모두의 AI'가 오늘 오전 10시 정식 출시됐고 접속자가 몰리며 한때 오류가 났지만 곧 정상화됐다. 삼성SDS 등 국내 4곳이 클로드를 직접 판매하고, 운전석을 비운 레벨4 택시가 상암에서 운행을 시작했으며, 티오리는 네이버와 AI 모의해킹 협력을 확대한다.</description>
+      <content:encoded><![CDATA[<p>정부의 대국민 AI 서비스 '모두의 AI'가 오늘 오전 10시 정식 출시됐고 접속자가 몰리며 한때 오류가 났지만 곧 정상화됐다. 삼성SDS 등 국내 4곳이 클로드를 직접 판매하고, 운전석을 비운 레벨4 택시가 상암에서 운행을 시작했으며, 티오리는 네이버와 AI 모의해킹 협력을 확대한다.</p>
+<p><a href="https://www.aitimes.com/news/articleView.html?idxno=218468">AI타임스</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218457">AI타임스</a> · <a href="https://biz.heraldcorp.com/article/10969689">헤럴드경제</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218462">AI타임스</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>엔비디아, 중국행 AI 칩 출하 중단 보도</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-nvidia-china-1215/</link>

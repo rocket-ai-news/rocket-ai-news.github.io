@@ -1,5 +1,42 @@
     var POSTS = [
     {
+      id: "korea-modu-ai-1215", cat: "korea", time: "16:00", date: "2026-12-15", origin_time: "2026-12-15 14:23",
+      ko: {
+        title: `'모두의 AI' 첫날, 접속 오류 뒤 정상화됐습니다`,
+        summary: `정부의 대국민 AI 서비스 '모두의 AI'가 오늘 오전 10시 정식 출시됐고 접속자가 몰리며 한때 오류가 났지만 곧 정상화됐다. 삼성SDS 등 국내 4곳이 클로드를 직접 판매하고, 운전석을 비운 레벨4 택시가 상암에서 운행을 시작했으며, 티오리는 네이버와 AI 모의해킹 협력을 확대한다.`,
+        source: `AI타임스, 헤럴드경제`,
+        blocks: [
+          { label: `모두의 AI 첫날`, text: `'모두의 AI', 첫날 접속 오류를 딛고 정상화됐습니다\n오늘 오전 10시 SK텔레콤 에이닷올, KT 이음큐브, 카카오 톡톡박사가 열렸습니다.\n접속자가 몰리며 백지 화면과 인증 지연이 이어졌지만 곧 정상화됐습니다.\n전화와 카톡으로 쓰는 쉬운 접근성은 반기는 반응이 나왔습니다.\n반면 동의 절차와 성능은 기존 유료 AI에 못 미친다는 평가도 엇갈렸습니다.` },
+          { label: `클로드 국내 판매`, text: `삼성SDS 등 국내 4곳이 클로드를 직접 판매합니다\n앤트로픽이 한국과 일본에서 리셀러 프로그램을 처음 선보였습니다.\n국내에서는 삼성SDS, LG CNS, SK AX, 메가존클라우드가 참여합니다.\n파트너사가 계약과 청구를 맡아 원화로 클로드를 팔 수 있습니다.\n삼성SDS는 이미 26개 삼성 관계사에 클로드 엔터프라이즈를 제공합니다.` },
+          { label: `상암 무인택시`, text: `운전석을 비운 택시가 오늘 상암에서 운행을 시작했습니다\n오늘 오후 2시부터 상암 DMC에서 레벨4 무인 자율주행택시가 달립니다.\n미국과 중국에 이어 세계 세 번째, 국내에서는 처음입니다.\n라이드플럭스가 제네시스 GV80에 자율주행 시스템을 탑재했습니다.\n우선 1대로 시작해 평일 오전 10시부터 오후 5시까지 무료로 운행합니다.` },
+          { label: `티오리, 네이버`, text: `티오리가 네이버와 AI 모의해킹 협력을 확대합니다\n네이버, 네이버페이와 정보보호 업무협약을 맺었다고 오늘 밝혔습니다.\n올해 도입한 자율형 AI 모의해킹 플랫폼 진트 협력을 넓히는 협약입니다.\n진트는 침투 시나리오를 스스로 설계하고 실행해 취약점을 찾습니다.\n탐지한 취약점의 악용 가능성은 평균 24시간 이내에 자동 검증합니다.` }
+        ],
+        sources: [
+          { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218468` },
+          { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218457` },
+          { label: `헤럴드경제`, url: `https://biz.heraldcorp.com/article/10969689` },
+          { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218462` }
+        ]
+      },
+      en: {
+        title: `'Modu AI' launch day: errors first, then recovery`,
+        summary: `South Korea's free public AI service Modu AI launched at 10 a.m. today, hit access errors as users flooded in, then recovered. Four Korean firms including Samsung SDS will resell Claude directly, a driverless Level 4 taxi began service in Sangam, and Theori expanded its AI penetration-testing work with Naver.`,
+        source: `AI Times, Herald Economy`,
+        blocks: [
+          { label: `Modu AI launch day`, text: `Modu AI recovered after launch-day access errors.\nSK Telecom's A.ll, KT's Ieum Cube and Kakao's Toktok Baksa opened at 10 a.m. today.\nBlank pages and delayed verification codes followed as users flooded in, then service normalized.\nEasy access by phone and KakaoTalk drew praise.\nConsent steps and performance drew cooler reviews against paid AI services.` },
+          { label: `Claude resellers in Korea`, text: `Four Korean firms will sell Claude directly.\nAnthropic launched its reseller program first in South Korea and Japan.\nSamsung SDS, LG CNS, SK AX and MegazoneCloud joined in Korea.\nPartners handle contracts and billing, selling Claude in Korean won.\nSamsung SDS already provides Claude Enterprise to 26 Samsung affiliates.` },
+          { label: `Sangam driverless taxi`, text: `A taxi with an empty driver's seat began service in Sangam today.\nThe Level 4 driverless taxi started at 2 p.m. around Sangam DMC.\nIt is the world's third such service after the US and China, and Korea's first.\nRideFlux fitted its self-driving system to a Genesis GV80.\nOne car runs first, free on weekdays from 10 a.m. to 5 p.m.` },
+          { label: `Theori and Naver`, text: `Theori is expanding AI penetration testing with Naver.\nIt signed an information-security agreement with Naver and Naver Pay today.\nThe deal extends this year's adoption of its autonomous AI hacking platform Xint.\nXint designs and runs intrusion scenarios on its own to find vulnerabilities.\nIt auto-verifies exploitability within 24 hours on average.` }
+        ],
+        sources: [
+          { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218468` },
+          { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218457` },
+          { label: `Herald Economy`, url: `https://biz.heraldcorp.com/article/10969689` },
+          { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218462` }
+        ]
+      }
+    },
+    {
       id: "breaking-nvidia-china-1215", cat: "breaking", time: "15:25", date: "2026-12-15", origin_time: "2026-12-15 14:33",
       ko: {
         title: `엔비디아, 중국행 AI 칩 출하 중단 보도`,
