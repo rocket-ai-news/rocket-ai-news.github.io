@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:23:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 11:00:00 GMT</lastBuildDate>
+    <item>
+      <title>메타가 책 2,000만 권을 사서 등을 자르고 스캔하려 했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-evening-1215/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-evening-1215/</guid>
+      <pubDate>Tue, 15 Dec 2026 11:00:00 GMT</pubDate>
+      <category>속보</category>
+      <description>메타의 프로젝트 벨럼이 소송 문서 공개로 드러났다. 종이책 최대 2,000만 권을 사서 스캔하는 계획이다. 오라클은 2030 회계연도까지 AI 투자 자금을 확보했다고 밝혔고, 영국 경쟁당국은 메타에 왓츠앱 경쟁 AI 에이전트 차단 금지 임시 명령을 내렸다. 구글은 파산한 스피릿 항공 기록을 1,000만 달러에 샀다.</description>
+      <content:encoded><![CDATA[<p>메타의 프로젝트 벨럼이 소송 문서 공개로 드러났다. 종이책 최대 2,000만 권을 사서 스캔하는 계획이다. 오라클은 2030 회계연도까지 AI 투자 자금을 확보했다고 밝혔고, 영국 경쟁당국은 메타에 왓츠앱 경쟁 AI 에이전트 차단 금지 임시 명령을 내렸다. 구글은 파산한 스피릿 항공 기록을 1,000만 달러에 샀다.</p>
+<p><a href="https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/">Engadget</a> · <a href="https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/">TechCrunch</a> · <a href="https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp">영국 CMA</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>이름 숨긴 AI 기업이 86억 달러를 쐈습니다</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-cloudflare-1215/</link>

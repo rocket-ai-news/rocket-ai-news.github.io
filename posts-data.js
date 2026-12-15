@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "digest-evening-1215", cat: "justin", time: "20:00", date: "2026-12-15", origin_time: "2026-12-15 05:55",
+      ko: {
+        title: `메타가 책 2,000만 권을 사서 등을 자르고 스캔하려 했습니다`,
+        summary: `메타의 프로젝트 벨럼이 소송 문서 공개로 드러났다. 종이책 최대 2,000만 권을 사서 스캔하는 계획이다. 오라클은 2030 회계연도까지 AI 투자 자금을 확보했다고 밝혔고, 영국 경쟁당국은 메타에 왓츠앱 경쟁 AI 에이전트 차단 금지 임시 명령을 내렸다. 구글은 파산한 스피릿 항공 기록을 1,000만 달러에 샀다.`,
+        source: `Engadget, TechCrunch, 영국 CMA`,
+        blocks: [
+          { label: `메타 프로젝트 벨럼`, text: `메타의 프로젝트 벨럼이 소송 문서 공개로 드러났습니다.\n몇 달 안에 종이책 최대 2,000만 권을 사서 스캔하는 계획입니다.\n책등을 잘라 페이지를 분리하면 산업용 스캐너로 빠르게 읽습니다.\n2주에 100만 권, 최대 8,000만 달러 지출도 논의됐습니다.\n작년 10월 말에는 239만 권을 사서 123만 권을 스캔했습니다.\n메타는 공정 이용이라 하고, 작가와 출판사는 소송 중입니다.` },
+          { label: `오라클 AI 투자 자금`, text: `오라클은 2030 회계연도까지 AI 투자 자금을 확보했다고 밝혔습니다.\n기존 부채 차환을 뺀 2027년부터 2030년까지의 투자 주기입니다.\n텍사스 애빌린 기가와트급 캠퍼스는 예정보다 일찍 완공했습니다.\n다만 분기 잉여현금흐름은 마이너스 244억 달러였습니다.\n고객 선납과 하드웨어, 공급업체 금융으로 선지출을 미룹니다.` },
+          { label: `영국 CMA와 왓츠앱`, text: `영국 경쟁당국이 메타에 임시 명령을 내렸습니다.\n왓츠앱에서 경쟁 AI 에이전트를 계속 운영하게 하라는 내용입니다.\n조건과 요금은 12월 8일 수준보다 불리하면 안 됩니다.\n메타는 자사 뮤즈를 앞세우며 경쟁사를 막았다는 의심을 받습니다.\n위법 여부는 아직 정해지지 않았고 조사는 진행 중입니다.\n명령을 어기면 전 세계 매출의 최대 5% 과징금이 가능합니다.` },
+          { label: `구글과 스피릿 항공 기록`, text: `구글은 파산한 스피릿 항공 기록을 1,000만 달러에 샀습니다.\n메일 1억 통과 팀즈 메시지 5억 개가 포함됐다고 전해집니다.\n제3자가 비식별화해 구글은 원본을 받지 않는 구조입니다.\n법원은 지난 11월 이 계획을 승인했습니다.\n학습 뒤 직원 재식별 위험을 누가 평가할지는 미정입니다.` }
+        ],
+        sources: [ { label: `Engadget`, url: `https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/` }, { label: `영국 CMA`, url: `https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp` } ]
+      },
+      en: {
+        title: `Meta planned to buy 20 million books, cut off their spines, and scan them`,
+        summary: `Meta's Project Vellum surfaced in court documents, aiming to scan up to 20 million books. Oracle says its AI build-out is funded through fiscal 2030, the UK ordered Meta to keep rival AI agents on WhatsApp, and Google bought bankrupt Spirit Airlines' records for $10 million.`,
+        source: `Engadget, TechCrunch, UK CMA`,
+        blocks: [
+          { label: `Meta Project Vellum`, text: `Meta's Project Vellum surfaced in court documents.\nIt aimed to scan up to 20 million books within months.\nCutting spines lets scanners read pages fast.\nOne plan floated $80M for 1 million books in two weeks.\nBy Oct 2025, 1.23 million books were scanned.\nMeta claims fair use. Authors are suing.` },
+          { label: `Oracle AI funding`, text: `Oracle says AI spending is funded through fiscal 2030.\nIts Abilene campus finished ahead of schedule.\nFree cash flow was negative $24.4 billion.` },
+          { label: `UK CMA and WhatsApp`, text: `Britain told Meta to keep rival agents on WhatsApp.\nTerms cannot be worse than on December 8.\nMeta is suspected of favoring its Muse agent.\nNo verdict yet. The probe continues.\nFines can reach 5% of global turnover.` },
+          { label: `Google and Spirit Airlines records`, text: `Google bought Spirit Airlines' records for $10M.\nThey reportedly hold 100 million emails.\nAnd 500 million Teams messages.\nA third party de-identifies data first.\nRe-identification checks remain undecided.` }
+        ],
+        sources: [ { label: `Engadget`, url: `https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/` }, { label: `UK CMA`, url: `https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp` } ]
+      }
+    },
+    {
       id: "fallback-cloudflare-1215", cat: "justin", time: "17:23", date: "2026-12-15",
       ko: {
         title: `이름 숨긴 AI 기업이 86억 달러를 쐈습니다`,
