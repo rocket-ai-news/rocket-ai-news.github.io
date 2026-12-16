@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-nvidia-nyag-1216", cat: "breaking", time: "15:25", date: "2026-12-16", origin_time: "2026-12-15 00:00",
+      ko: {
+        title: `뉴욕 검찰, 젠슨 황 관계 알고 있었는지 엔비디아 이사회 조사 보도`,
+        summary: `뉴욕주 법무장관 레티샤 제임스가 엔비디아 이사회와 경영진이 젠슨 황의 혼외 관계와 메가스피드 거래를 알고 있었는지 조사하고 있다고 WSJ가 보도했습니다. 수사관들은 지난달 소환장을 보냈고, 캘리포니아에 이어 두 번째로 알려진 주 정부 조사입니다.`,
+        source: `The Wall Street Journal, Reuters`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 뉴욕 검찰, 젠슨 황 관계 알고 있었는지 엔비디아 이사회 조사 보도\n\n뉴욕주 법무장관 레티샤 제임스가 엔비디아 이사회와 경영진이 젠슨 황의 혼외 관계와 메가스피드 거래를 알고 있었는지 조사하고 있다고 WSJ가 보도했습니다.\n법무장관실 수사관들은 지난달 엔비디아에 소환장을 보낸 것으로 전해졌습니다.\n캘리포니아에 이어 두 번째로 알려진 주 정부 조사입니다.\n\n출처: The Wall Street Journal, Reuters` },
+          { label: `심층 분석 1`, text: `WSJ는 사안에 정통한 사람들을 인용해 뉴욕주 법무장관실이 엔비디아 이사회와 경영진의 인지 여부를 조사한다고 전했습니다.\n조사 대상은 젠슨 황의 혼외 관계와, 중국으로 AI 칩을 밀수한 혐의를 받는 고객과의 거래입니다.\n수사관들은 지난달 엔비디아에 소환장을 보냈습니다.\nReuters는 이 보도를 독자적으로 확인하지 못했다고 밝혔습니다.` },
+          { label: `심층 분석 2`, text: `젠슨 황은 지난 11월 싱가포르 데이터센터 업체 메가스피드의 임원이던 앨리스 황과의 관계를 인정했습니다.\n미국 당국은 앨리스 황이 중국 정보기관에 정보를 넘겼다고 보고 있습니다.\n지난주에는 연방 검사가 금지된 엔비디아 칩이 실린 서버를 중국으로 돌리는 데 메가스피드를 도운 혐의로 중국인 기술 임원을 기소했습니다.\n메가스피드는 그 임원이 회사를 대신해 행동한 게 아니라고 부인했습니다.` },
+          { label: `심층 분석 3`, text: `주 정부 조사는 뉴욕이 처음이 아닙니다.\n지난 11월 캘리포니아주 법무장관 롭 본타도 엔비디아가 투자자를 속였는지, 중국이 첨단 칩이나 기밀 정보를 얻는 데 도왔는지 묻는 소환장을 보냈습니다.\n본타는 형사 위반 가능성도 보고 있다고 말했습니다.\n여기에 미국 증권거래위원회와 법무부, 상무부 조사까지 겹쳐 있습니다.` },
+          { label: `심층 분석 4`, text: `엔비디아는 지난주 분기 보고서에서 여러 주 당국이 메가스피드와 수출 통제 준수, 젠슨 황의 관계와 결정, 내부 통제, 이사회의 감독과 공시를 조사하고 있다고 밝혔습니다.\n즉 이번 보도는 그 여러 주 당국 중 한 곳이 뉴욕이라는 점을 특정한 것입니다.\n초점이 젠슨 황 개인의 처신에서 이사회의 감독 책임과 투자자 공시로 넓어지고 있습니다.\n엔비디아 주가는 15일 미국 거래에서 3.5% 내렸고 시간외에서도 1%가량 더 밀렸습니다.` },
+          { label: `심층 분석 5`, text: `엔비디아는 최근 첫 준법 책임자를 뽑고 칩이 어디서 쓰이는지 추적하는 우회 방지 소프트웨어를 내놓는 등 내부 통제를 손보고 있습니다.\n관전 포인트는 뉴욕과 캘리포니아 조사가 이사회 회의록과 공시 시점을 어디까지 파고드는지입니다.\n증권거래위원회와 법무부 조사 결과가 겹치면 벌금과 경영진 책임 문제로 번질 수 있습니다.\n아직은 소환 단계라 위법이 확정된 것은 아닙니다.` }
+        ],
+        sources: [ { label: `The Wall Street Journal`, url: `https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e` } ]
+      },
+      en: {
+        title: `New York AG probes what Nvidia's board knew, WSJ reports`,
+        summary: `Attorney General Letitia James is investigating what Nvidia's board knew about Jensen Huang's affairs and Megaspeed dealings, the WSJ reported. Her investigators subpoenaed Nvidia last month, the second known state-led probe after California.`,
+        source: `The Wall Street Journal, Reuters`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] New York AG probes what Nvidia's board knew, WSJ reports\n\nAttorney General Letitia James is investigating what Nvidia's board knew about Jensen Huang's affairs and Megaspeed dealings, the WSJ reported.\nHer investigators subpoenaed Nvidia last month.\nIt is the second known state-led probe, after California.\n\nSource: The Wall Street Journal, Reuters` },
+          { label: `Deep dive 1`, text: `The WSJ, citing people familiar with the matter, said the New York attorney general is examining what Nvidia's board and leaders knew.\nThe probe covers Huang's extramarital affairs and his dealings with a customer suspected of smuggling AI chips to China.\nInvestigators subpoenaed Nvidia last month.\nReuters said it could not immediately verify the report.` },
+          { label: `Deep dive 2`, text: `Huang admitted in November to an affair with Alice Huang, an executive at Singaporean data center company Megaspeed.\nUS officials believe she was passing information to China's intelligence services.\nLast week, federal prosecutors charged a Chinese tech executive with helping Megaspeed divert servers with banned Nvidia chips to China.\nMegaspeed denied the executive was acting on the company's behalf.` },
+          { label: `Deep dive 3`, text: `New York is not the first state to move.\nIn November, California Attorney General Rob Bonta subpoenaed Nvidia over whether it misled investors and whether its actions aided China in obtaining advanced chips or confidential information.\nBonta said the state was also looking at possible criminal violations.\nThe SEC and the Departments of Justice and Commerce are investigating too.` },
+          { label: `Deep dive 4`, text: `Nvidia disclosed last week that multiple state authorities are investigating Megaspeed, export control compliance, Huang's relationships and decisions, internal controls, board oversight and public disclosures.\nThis report names New York as one of those authorities.\nThe focus is widening from Huang's personal conduct to board oversight and investor disclosure.\nNvidia shares slid 3.5% in US trading on Tuesday and fell about 1% more after hours.` },
+          { label: `Deep dive 5`, text: `Nvidia has hired its first compliance officer and rolled out anti-diversion software to track where its chips are used.\nWatch how far the New York and California probes dig into board records and disclosure timing.\nIf SEC and Justice Department findings stack up, fines and executive liability could follow.\nFor now this is a subpoena stage probe, not a finding of wrongdoing.` }
+        ],
+        sources: [ { label: `The Wall Street Journal`, url: `https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e` } ]
+      }
+    },
+    {
       id: "breaking-tsmc-texas-1216", cat: "breaking", time: "13:25", date: "2026-12-16", origin_time: "2026-12-16 12:35",
       ko: {
         title: `TSMC, 텍사스에 226억 달러 칩 캠퍼스 짓는다`,

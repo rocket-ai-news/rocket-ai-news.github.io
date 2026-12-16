@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 04:25:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:25:00 GMT</lastBuildDate>
+    <item>
+      <title>뉴욕 검찰, 젠슨 황 관계 알고 있었는지 엔비디아 이사회 조사 보도</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-nvidia-nyag-1216/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-nvidia-nyag-1216/</guid>
+      <pubDate>Wed, 16 Dec 2026 06:25:00 GMT</pubDate>
+      <category>속보</category>
+      <description>뉴욕주 법무장관 레티샤 제임스가 엔비디아 이사회와 경영진이 젠슨 황의 혼외 관계와 메가스피드 거래를 알고 있었는지 조사하고 있다고 WSJ가 보도했습니다. 수사관들은 지난달 소환장을 보냈고, 캘리포니아에 이어 두 번째로 알려진 주 정부 조사입니다.</description>
+      <content:encoded><![CDATA[<p>뉴욕주 법무장관 레티샤 제임스가 엔비디아 이사회와 경영진이 젠슨 황의 혼외 관계와 메가스피드 거래를 알고 있었는지 조사하고 있다고 WSJ가 보도했습니다. 수사관들은 지난달 소환장을 보냈고, 캘리포니아에 이어 두 번째로 알려진 주 정부 조사입니다.</p>
+<p><a href="https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e">The Wall Street Journal</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>TSMC, 텍사스에 226억 달러 칩 캠퍼스 짓는다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-tsmc-texas-1216/</link>
