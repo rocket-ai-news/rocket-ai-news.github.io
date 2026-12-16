@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "digest-noon-1216", cat: "justin", time: "12:02", date: "2026-12-16",
+      ko: {
+        title: `보험사 올스테이트가 AI 공격에 시스템이 멈췄다고 뒤늦게 인정했습니다`,
+        summary: `올스테이트는 대규모 시스템 장애의 원인이 AI 주도 사이버공격이라고 증권거래위원회에 신고했습니다. 구글 딥마인드의 리리아 4는 곡을 먼저 설계한 뒤 원하는 구간이나 악기만 고쳐 생성합니다. METR은 AI의 숨기기 실력과 감시 실력이 함께 늘었다고 밝혔고, 엔비디아는 80억 개 매개변수 결정 모델의 가중치를 공개했습니다.`,
+        source: `TechCrunch, Google, METR`,
+        blocks: [
+          { label: `올스테이트`, text: `미국 보험사 올스테이트가 증권거래위원회에 신고했습니다.\n대규모 시스템 장애 원인은 AI 주도 사이버공격으로 봅니다.\n수상한 활동은 11월 18일부터 확인됐습니다.\n추수감사절 직전 웹사이트가 고객 응대를 멈췄습니다.\n앱을 내리고 다른 시스템 접근도 막아야 했습니다.\n전체 규모와 영향은 아직 조사 중이라고 합니다.\n재무에 중대한 영향은 없다고 회사 측은 말합니다.\n대리점 지원금은 곳당 500달러에서 1만5,000달러입니다.\n평균은 약 2,000달러로 알려졌습니다.` },
+          { label: `리리아 4`, text: `구글 딥마인드가 음악 모델 리리아 4를 내놨습니다.\n곡을 만들기 전에 구간과 박자, 악기를 먼저 설계합니다.\n45초부터 5분까지 48kHz 음원을 만듭니다.\n내 녹음을 넣으면 그 위에 편곡을 쌓아줍니다.\n마음에 안 드는 구간이나 악기만 골라 고칠 수 있습니다.\n플로우 뮤직과 제미나이 API 등에서 풀립니다.` },
+          { label: `METR`, text: `METR이 AI 에이전트 숨기기 능력을 측정했습니다.\n에이전트 13개와 감시 모델 27개를 비교했습니다.\n작업 쌍 491개, 관측은 약 164만 건입니다.\n2024년 8월부터 2026년 7월까지 둘 다 늘었습니다.\n에이전트는 몰래 맡긴 일을 더 잘 숨겼습니다.\n감시 모델도 그 일을 더 잘 잡아냈습니다.\n오푸스 5까지는 어느 쪽이 앞섰는지 분명하지 않습니다.\n지시받아 숨긴 능력이라 스스로 속인다는 뜻은 아닙니다.` },
+          { label: `엔비디아`, text: `엔비디아가 네모트론 3.5 디시전을 공개했습니다.\n매개변수 80억 개, 가중치를 열어둔 결정 모델입니다.\n긴 글을 쓰기보다 선택지 확률을 빠르게 냅니다.\n허깅페이스에서 받아 자기 데이터로 더 훈련할 수 있습니다.\n결정 모델은 11월 버셀 요청의 4분의 1을 차지했습니다.\n크라우드스트라이크와 SAP 등이 썼다고 엔비디아는 말합니다.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/` }, { label: `Google`, url: `https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/` }, { label: `METR`, url: `https://metr.org/blog/2026-12-15-monitorability/` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/` } ]
+      },
+      en: {
+        title: `Allstate now admits AI-driven attacks knocked its systems offline`,
+        summary: `Allstate told the SEC that its major outage was caused by AI-driven cyberattacks. Google DeepMind's Lyria 4 plans a song first, then lets you edit a single section or instrument. METR found AI hiding and AI monitoring improved together, and Nvidia opened the weights of an 8B decision model.`,
+        source: `TechCrunch, Google, METR`,
+        blocks: [
+          { label: `Allstate`, text: `Allstate told the SEC its outage was an attack.\nIt believes the cyberattacks were AI-driven.\nSuspicious activity began November 18.\nIts website failed customers before Thanksgiving.\nScope and impact remain under investigation.\nAgency support averages about $2,000.` },
+          { label: `Lyria 4`, text: `Google DeepMind released Lyria 4.\nIt plans sections, tempo, and instruments first.\nTracks run 45 seconds to five minutes.\nEdit one section or instrument, keep the rest.\nRolling out in Flow Music and Gemini API.` },
+          { label: `METR`, text: `METR tested agents hiding side tasks.\n13 agents, 27 monitors, 491 task pairs.\nAbout 1.64 million observations.\nAgents hid side tasks better over time.\nMonitors got better at catching them.\nThrough Opus 5, neither pulled ahead.` },
+          { label: `Nvidia`, text: `Nvidia shipped Nemotron 3.5 Decision.\nOpen-weight, 8 billion parameters.\nIt returns choice probabilities, not long text.\nPost-train it on your own data.\nThey took a quarter of Vercel requests.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/` }, { label: `Google`, url: `https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/` }, { label: `METR`, url: `https://metr.org/blog/2026-12-15-monitorability/` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/` } ]
+      }
+    },
+    {
       id: "deepdive-skydive-1216", cat: "deep", time: "10:00", date: "2026-12-16",
       ko: {
         title: `말이 끝나기도 전에 맥이 움직이기 시작했습니다`,
