@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:25:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <item>
+      <title>NHN클라우드 해킹 피해가 번져 고객사 약 7000곳이 확인 중입니다</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-nhn-cloud-1216/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-nhn-cloud-1216/</guid>
+      <pubDate>Wed, 16 Dec 2026 07:00:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>NHN클라우드 해킹으로 페이코 개인 약 570만 명과 기아샵 약 90만 명 규모 정보가 유출됐고, 전체 고객사 약 7000곳을 통해 피해 규모를 확인 중입니다. 네이버는 AI 에이전트 '버드'를, 카카오는 '카나나 비즈니스 커넥트'를 공개했고, 서울대는 연산자원 9.8%로 구글급 기상 AI를 개발했습니다.</description>
+      <content:encoded><![CDATA[<p>NHN클라우드 해킹으로 페이코 개인 약 570만 명과 기아샵 약 90만 명 규모 정보가 유출됐고, 전체 고객사 약 7000곳을 통해 피해 규모를 확인 중입니다. 네이버는 AI 에이전트 '버드'를, 카카오는 '카나나 비즈니스 커넥트'를 공개했고, 서울대는 연산자원 9.8%로 구글급 기상 AI를 개발했습니다.</p>
+<p><a href="https://www.news1.kr/it-science/security-hacking/6386363">뉴스1</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>뉴욕 검찰, 젠슨 황 관계 알고 있었는지 엔비디아 이사회 조사 보도</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-nvidia-nyag-1216/</link>
