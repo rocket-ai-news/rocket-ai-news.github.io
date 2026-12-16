@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:32:00 GMT</lastBuildDate>
+    <item>
+      <title>오라클, 미국 칩 규제로 고객 선급금 133억 달러 돌려준다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-oracle-refund-1216/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-oracle-refund-1216/</guid>
+      <pubDate>Wed, 16 Dec 2026 08:32:00 GMT</pubDate>
+      <category>속보</category>
+      <description>오라클이 미국 수출 규제로 일부 고객 계약을 취소하고 선급금 약 133억 달러를 돌려주게 됐다고 FT가 보도했습니다. 오라클 공시에도 11월 미국 규제로 취한 조치와 관련해 선급금을 환불한다고 적혀 있습니다. 환불 대상 고객 이름은 공시에 나오지 않았습니다.</description>
+      <content:encoded><![CDATA[<p>오라클이 미국 수출 규제로 일부 고객 계약을 취소하고 선급금 약 133억 달러를 돌려주게 됐다고 FT가 보도했습니다. 오라클 공시에도 11월 미국 규제로 취한 조치와 관련해 선급금을 환불한다고 적혀 있습니다. 환불 대상 고객 이름은 공시에 나오지 않았습니다.</p>
+<p><a href="https://biz.chosun.com/en/en-it/2026/12/16/HWABPBBSIFAZXITNOPSWFMJCUY/">조선비즈</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>NHN클라우드 해킹 피해가 번져 고객사 약 7000곳이 확인 중입니다</title>
       <link>https://rocket-ai-news.github.io/posts/korea-nhn-cloud-1216/</link>

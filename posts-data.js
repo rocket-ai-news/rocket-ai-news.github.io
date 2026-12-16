@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-oracle-refund-1216", cat: "breaking", time: "17:32", date: "2026-12-16", origin_time: "2026-12-16 15:12",
+      ko: {
+        title: `오라클, 미국 칩 규제로 고객 선급금 133억 달러 돌려준다`,
+        summary: `오라클이 미국 수출 규제로 일부 고객 계약을 취소하고 선급금 약 133억 달러를 돌려주게 됐다고 FT가 보도했습니다. 오라클 공시에도 11월 미국 규제로 취한 조치와 관련해 선급금을 환불한다고 적혀 있습니다. 환불 대상 고객 이름은 공시에 나오지 않았습니다.`,
+        source: `Financial Times, 오라클 공시`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 오라클, 미국 칩 규제로 고객 선급금 133억 달러 돌려준다\n\n오라클이 미국 수출 규제로 일부 고객 계약을 취소하고 선급금 약 133억 달러를 돌려주게 됐다고 FT가 보도했습니다.\n오라클 공시에도 11월 미국 규제로 취한 조치와 관련해 선급금을 환불한다고 적혀 있습니다.\n환불 대상 고객 이름은 공시에 나오지 않았습니다.\n\n출처: Financial Times, 오라클 공시` },
+          { label: `심층 분석 1`, text: `FT는 오라클이 중국을 겨냥한 새 미국 수출 규제로 일부 고객 계약을 취소했다고 보도했습니다.\n돌려줄 선급금은 약 133억 달러입니다.\n오라클은 15일 제출한 분기보고서에서 11월 발표된 미국 규제 요건 때문에 취한 조치와 관련해 일부 선급금을 환불한다고 밝혔습니다.\n다만 어떤 고객에게 돌려주는지는 밝히지 않았습니다.` },
+          { label: `심층 분석 2`, text: `공시 숫자를 나눠 보면 유동부채에 65억 달러, 비유동부채에 68억 달러가 환불 예정 선급금으로 잡혀 있습니다.\n둘을 합치면 133억 달러입니다.\n오라클은 올해 상반기 클라우드 인프라 계약 선급금으로 119억 달러를 새로 받았습니다.\n아직 매출로 잡지 않은 수주 잔고는 11월 30일 기준 6,380억 달러였습니다.` },
+          { label: `심층 분석 3`, text: `발단은 지난달 19일 시행된 미국 상무부 규정입니다.\n중국 밖에 있어도 엔비디아 H200을 700개 이상, 블랙웰을 300개 이상 갖춘 데이터센터가 중국 고객에게 일정 수준 넘는 연산 능력을 주려면 미국 정부 승인이 필요합니다.\n알리바바와 바이트댄스, 텐센트 같은 중국 기업들은 동남아시아 데이터센터를 거쳐 칩을 써 왔습니다.\n오라클은 말레이시아에 데이터센터를 두고 바이트댄스에 클라우드 서비스를 제공해 영향권으로 꼽힙니다.` },
+          { label: `심층 분석 4`, text: `왜 중요하냐면 규제가 칩 수출을 넘어 해외 데이터센터의 원격 사용까지 막기 시작했기 때문입니다.\n칩을 중국으로 보내지 않아도 중국 고객이 해외 서버로 쓰는 길을 끊는 방식입니다.\n그 대가로 오라클처럼 이미 돈을 받은 클라우드 업체가 계약을 취소하고 선급금을 돌려주는 일이 생겼습니다.\n같은 구조로 영업하는 다른 업체에도 번질 수 있는 문제입니다.` },
+          { label: `심층 분석 5`, text: `오라클은 빈자리를 채웠다고 말합니다.\n힐러리 맥슨 최고재무책임자는 취소된 계약을 규정에 맞는 새 계약으로 바꿨고 일부는 더 좋은 조건이라고 설명했습니다.\n분기 매출은 38% 늘어 221억 달러였고, 구글과 메타 등과 420억 달러 규모 새 계약도 맺었습니다.\n관전 포인트는 90일 유예 기간이 끝나는 내년 2월 17일까지 남은 계약 승인이 어떻게 되는지입니다.` }
+        ],
+        sources: [ { label: `조선비즈`, url: `https://biz.chosun.com/en/en-it/2026/12/16/HWABPBBSIFAZXITNOPSWFMJCUY/` } ]
+      },
+      en: {
+        title: `Oracle to refund $13.3B after US chip rules`,
+        summary: `Oracle cancelled some customer contracts and will return about $13.3 billion in prepayments after new US export rules, the FT reported. Oracle's filing also says prepayments will be refunded over actions taken under November US rules. The filing does not name the customers.`,
+        source: `Financial Times, Oracle filing`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Oracle to refund $13.3B after US chip rules\n\nOracle cancelled some customer contracts and will return about $13.3 billion in prepayments after new US export rules, the FT reported.\nOracle's filing also says prepayments will be refunded over actions taken under November US rules.\nThe filing does not name the customers.\n\nSource: Financial Times, Oracle filing` },
+          { label: `Deep dive 1`, text: `The FT reported Oracle cancelled contracts with some customers after new US export restrictions targeting China.\nThe prepayments to be returned total about $13.3 billion.\nIn its quarterly filing on Tuesday, Oracle said certain prepayments will be refunded over actions taken under US regulatory requirements published in November.\nIt did not say which customers get the money back.` },
+          { label: `Deep dive 2`, text: `The filing splits the refundable prepayments into $6.5 billion in current liabilities and $6.8 billion in non-current liabilities.\nTogether that is $13.3 billion.\nOracle received $11.9 billion in new net prepayments for cloud infrastructure contracts in the first half of its fiscal year.\nRemaining performance obligations stood at $638 billion on November 30.` },
+          { label: `Deep dive 3`, text: `The trigger was a US Commerce Department rule that took effect on November 19.\nData centers outside China with 700 or more Nvidia H200 chips or 300 or more Blackwell chips need US approval to give Chinese customers computing capacity above a threshold.\nAlibaba, ByteDance and Tencent have used chips through Southeast Asian data centers.\nOracle runs data centers in Malaysia and serves ByteDance, putting it among those seen as affected.` },
+          { label: `Deep dive 4`, text: `This matters because the rules now reach beyond chip exports to remote use of overseas data centers.\nThe chips never enter China, but Chinese customers lose access to the servers abroad.\nCloud providers that already took the money, like Oracle, end up cancelling contracts and refunding prepayments.\nOther providers running the same model could face the same problem.` },
+          { label: `Deep dive 5`, text: `Oracle says it filled the gap.\nChief financial officer Hilary Maxson said cancelled contracts were replaced with compliant ones, some on better terms.\nQuarterly revenue rose 38% to $22.1 billion, with $42 billion in new cloud contracts signed with Google, Meta and others.\nWatch how approvals for the remaining contracts go before the 90-day grace period ends on February 17.` }
+        ],
+        sources: [ { label: `ChosunBiz`, url: `https://biz.chosun.com/en/en-it/2026/12/16/HWABPBBSIFAZXITNOPSWFMJCUY/` } ]
+      }
+    },
+    {
       id: "korea-nhn-cloud-1216", cat: "korea", time: "16:00", date: "2026-12-16", origin_time: "2026-12-15 14:53",
       ko: {
         title: `NHN클라우드 해킹 피해가 번져 고객사 약 7000곳이 확인 중입니다`,
