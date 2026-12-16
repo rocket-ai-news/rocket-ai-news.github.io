@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "digest-evening-1216", cat: "justin", time: "20:10", date: "2026-12-16",
+      ko: {
+        title: `앤트로픽에서는 직원 5,300명보다 에이전트 43,000개가 일합니다`,
+        summary: `앤트로픽은 10월 기준 가장 많이 쓰는 플랫폼에서 에이전트 약 43,000개가 동시에 돌았고 에이전트 일하는 시간이 1년 새 약 500배 늘었다고 공개했습니다. 오픈AI는 공격 도구가 실행 중에 서버 메모리를 읽고 판단하게 하는 기법을 내놨습니다. 구글 조사에서 과학자는 AI로 주당 평균 8시간을 아낀다고 답했고, 굿파이어는 시리즈 C로 2억 달러를 받았습니다.`,
+        source: `Anthropic, OpenAI, Google, TechCrunch`,
+        blocks: [
+          { label: `앤트로픽`, text: `앤트로픽이 사내 에이전트 사용 기록을 공개했습니다.\n10월 기준 가장 많이 쓰는 플랫폼에서 약 43,000개가 동시에 돌았습니다.\n같은 시기 직원은 약 5,300명이었습니다.\n에이전트가 일한 시간은 지난해 말보다 약 500배 늘었습니다.\n연구팀 직원의 하루 최고 동시 실행 수는 3월 약 3개에서 10월 약 10개가 됐습니다.\n10개 이상 팀으로 일하는 에이전트 비중은 1%에서 72%로 올랐습니다.\n다만 메시지 양이 생산성을 과장한다는 단서를 회사도 달았습니다.` },
+          { label: `오픈AI`, text: `오픈AI는 공격 도구가 실행 중에 판단하는 기법을 공개했습니다.\nGPT-6 사이버가 서버 메모리를 읽고 다음 행동을 골랐습니다.\n부하가 큰 시험 서버에서 고정된 공격 코드는 매번 멈췄습니다.\n모델이 붙은 공격은 매번 코드 실행에 닿았습니다.\n대상은 패치가 나온 NGINX HTTP/2 취약점입니다.\n어렵다고 미뤄둔 취약점도 다시 봐야 한다는 게 요지입니다.` },
+          { label: `과학자 연구`, text: `구글과 딥마인드, MIT 퓨처테크가 과학자 1,600명 넘게 물었습니다.\nAI를 쓰는 과학자 5명 중 4명 가까이가 시간을 아낀다고 답했습니다.\n아끼는 시간은 주당 평균 8시간입니다.\nAI는 과학 세부 분야의 약 94%에 닿아 있습니다.\n대신 절반은 아낀 시간의 4분의 1 넘게 결과 검증에 씁니다.\n병목이 분석에서 실험과 검증으로 옮겨갔다는 뜻입니다.` },
+          { label: `굿파이어`, text: `굿파이어가 시리즈 C로 2억 달러를 받았습니다.\n기업가치는 21억 달러로 보도됐습니다.\n이 회사는 모델이 왜 그렇게 행동하는지 속을 해석합니다.\n오픈AI 안전 절차의 외부 감사자 중 한 곳입니다.\n만든 지 2년 반 만에 이 규모까지 왔습니다.` }
+        ],
+        sources: [ { label: `Anthropic`, url: `https://www.anthropic.com/institute/scaling-agents` }, { label: `OpenAI`, url: `https://openai.com/index/dynamic-weird-machine-programming/` }, { label: `Google`, url: `https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/` } ]
+      },
+      en: {
+        title: `At Anthropic, 43,000 agents now work alongside 5,300 employees`,
+        summary: `Anthropic says about 43,000 agents ran at once on its busiest platform in October, and agent work hours are up about 500-fold in a year. OpenAI showed an exploit that reads live server memory and changes course while it runs. In a Google survey scientists said AI saves them about 8 hours a week, and Goodfire raised $200 million in a Series C.`,
+        source: `Anthropic, OpenAI, Google, TechCrunch`,
+        blocks: [
+          { label: `Anthropic`, text: `Anthropic published its internal agent data.\nIn October about 43,000 agents ran at once, versus about 5,300 employees.\nAgent work hours rose about 500-fold since late last year.\nAgents in teams of 10 or more rose from 1% to 72%.\nMessage volume overstates productivity, Anthropic cautions.` },
+          { label: `OpenAI`, text: `OpenAI let GPT-6 Cyber decide as an exploit ran, reading live memory.\nThe fixed exploit stopped every time. The model version succeeded every run.\nThe target was a patched NGINX HTTP/2 flaw.` },
+          { label: `Scientist survey`, text: `Google and MIT FutureTech surveyed over 1,600 scientists.\nNearly 4 in 5 AI users say it saves time, averaging 8 hours a week.\nAI touches about 94% of scientific subfields.\nHalf spend over a quarter of saved time verifying outputs.` },
+          { label: `Goodfire`, text: `Goodfire raised $200 million in a Series C.\nThe round valued it at a reported $2.1 billion.\nIt interprets why models behave as they do.\nIt audits models inside OpenAI safety procedures.` }
+        ],
+        sources: [ { label: `Anthropic`, url: `https://www.anthropic.com/institute/scaling-agents` }, { label: `OpenAI`, url: `https://openai.com/index/dynamic-weird-machine-programming/` }, { label: `Google`, url: `https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/` } ]
+      }
+    },
+    {
       id: "fallback-nvidia-runai-eu-1216", cat: "justin", time: "19:20", date: "2026-12-16", origin_time: "2026-12-16 17:49",
       ko: {
         title: `EU 법원이 엔비디아 인수 심사 결정을 취소했습니다`,
