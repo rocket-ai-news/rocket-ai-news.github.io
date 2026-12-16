@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 03:02:00 GMT</lastBuildDate>
+    <item>
+      <title>보험사 올스테이트가 AI 공격에 시스템이 멈췄다고 뒤늦게 인정했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-noon-1216/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-noon-1216/</guid>
+      <pubDate>Wed, 16 Dec 2026 03:02:00 GMT</pubDate>
+      <category>속보</category>
+      <description>올스테이트는 대규모 시스템 장애의 원인이 AI 주도 사이버공격이라고 증권거래위원회에 신고했습니다. 구글 딥마인드의 리리아 4는 곡을 먼저 설계한 뒤 원하는 구간이나 악기만 고쳐 생성합니다. METR은 AI의 숨기기 실력과 감시 실력이 함께 늘었다고 밝혔고, 엔비디아는 80억 개 매개변수 결정 모델의 가중치를 공개했습니다.</description>
+      <content:encoded><![CDATA[<p>올스테이트는 대규모 시스템 장애의 원인이 AI 주도 사이버공격이라고 증권거래위원회에 신고했습니다. 구글 딥마인드의 리리아 4는 곡을 먼저 설계한 뒤 원하는 구간이나 악기만 고쳐 생성합니다. METR은 AI의 숨기기 실력과 감시 실력이 함께 늘었다고 밝혔고, 엔비디아는 80억 개 매개변수 결정 모델의 가중치를 공개했습니다.</p>
+<p><a href="https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/">TechCrunch</a> · <a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/">Google</a> · <a href="https://metr.org/blog/2026-12-15-monitorability/">METR</a> · <a href="https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/">TechCrunch</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>말이 끝나기도 전에 맥이 움직이기 시작했습니다</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-skydive-1216/</link>
