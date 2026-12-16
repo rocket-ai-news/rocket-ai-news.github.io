@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "fallback-nvidia-runai-eu-1216", cat: "justin", time: "19:20", date: "2026-12-16", origin_time: "2026-12-16 17:49",
+      ko: {
+        title: `EU 법원이 엔비디아 인수 심사 결정을 취소했습니다`,
+        summary: `유럽연합 일반법원이 Run:ai 인수 심사를 맡은 유럽집행위원회 결정을 무효로 했습니다. 이탈리아 당국이 심사 요청 기한인 근무일 15일을 넘겼다는 판단입니다. 인수 자체는 2024년 12월 이미 무조건 승인돼 되돌아가지 않습니다.`,
+        source: `Reuters, EU 일반법원`,
+        blocks: [
+          { label: `대표글`, text: `EU 법원이 엔비디아 인수 심사 결정을 취소했습니다\n\n유럽연합 일반법원이 Run:ai 인수 심사를 맡은 유럽집행위원회 결정을 무효로 했습니다.\n이탈리아 당국이 심사 요청 기한인 근무일 15일을 넘겼다는 판단입니다.\n인수 자체는 2024년 12월 이미 무조건 승인돼 되돌아가지 않습니다.\n\n출처: Reuters, EU 일반법원` },
+          { label: `상세 1`, text: `Run:ai는 GPU 사용을 최적화하는 소프트웨어를 만드는 이스라엘 스타트업입니다.\n매출이 EU 심사 기준에 못 미쳐 원래 유럽집행위원회 신고 대상이 아니었습니다.\n이탈리아 당국이 2024년 9월 30일 심사를 넘겼고, 위원회는 10월 31일 이를 받았습니다.` },
+          { label: `상세 2`, text: `법원은 기한이 2024년 7월 17일, 위원회가 이탈리아에 정보를 보낸 날부터 시작됐다고 봤습니다.\n다만 매출이 작아도 경쟁에 중요한 기업은 각국이 불러 심사할 수 있다는 점은 인정했습니다.\n집행위원회는 통지 후 2개월 10일 안에 법률 문제로 상소할 수 있습니다.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/world/eu-court-backs-nvidia-fight-against-eu-antitrust-scrutiny-ai-startup-2026-12-16/` } ]
+      },
+      en: {
+        title: `An EU court cancelled the review of Nvidia's acquisition`,
+        summary: `The EU General Court annulled the European Commission's decision to review the Run:ai deal. Italy missed the 15-working-day deadline to request the referral, the court ruled. The acquisition itself was cleared unconditionally in December 2024 and will not be undone.`,
+        source: `Reuters, EU General Court`,
+        blocks: [
+          { label: `Main post`, text: `An EU court cancelled the review of Nvidia's acquisition\n\nThe EU General Court annulled the European Commission's decision to review the Run:ai deal.\nItaly missed the 15-working-day deadline to request the referral, the court ruled.\nThe acquisition itself was cleared unconditionally in December 2024 and will not be undone.\n\nSource: Reuters, EU General Court` },
+          { label: `Detail 1`, text: `Run:ai is an Israeli startup whose software optimises how GPUs are used.\nIts turnover fell below EU thresholds, so the deal did not have to be notified to Brussels.\nItaly referred it on Sept. 30, 2024, and the Commission accepted the referral on Oct. 31.` },
+          { label: `Detail 2`, text: `The court said the clock started on July 17, 2024, when the Commission sent Italy its information.\nBut it accepted that countries can call in small deals that matter for competition.\nThe Commission can appeal on points of law within two months and ten days of notification.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/world/eu-court-backs-nvidia-fight-against-eu-antitrust-scrutiny-ai-startup-2026-12-16/` } ]
+      }
+    },
+    {
       id: "breaking-oracle-refund-1216", cat: "breaking", time: "17:32", date: "2026-12-16", origin_time: "2026-12-16 15:12",
       ko: {
         title: `오라클, 미국 칩 규제로 고객 선급금 133억 달러 돌려준다`,

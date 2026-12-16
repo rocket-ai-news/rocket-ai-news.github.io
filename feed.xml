@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:32:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:20:00 GMT</lastBuildDate>
+    <item>
+      <title>EU 법원이 엔비디아 인수 심사 결정을 취소했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/fallback-nvidia-runai-eu-1216/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/fallback-nvidia-runai-eu-1216/</guid>
+      <pubDate>Wed, 16 Dec 2026 10:20:00 GMT</pubDate>
+      <category>속보</category>
+      <description>유럽연합 일반법원이 Run:ai 인수 심사를 맡은 유럽집행위원회 결정을 무효로 했습니다. 이탈리아 당국이 심사 요청 기한인 근무일 15일을 넘겼다는 판단입니다. 인수 자체는 2024년 12월 이미 무조건 승인돼 되돌아가지 않습니다.</description>
+      <content:encoded><![CDATA[<p>유럽연합 일반법원이 Run:ai 인수 심사를 맡은 유럽집행위원회 결정을 무효로 했습니다. 이탈리아 당국이 심사 요청 기한인 근무일 15일을 넘겼다는 판단입니다. 인수 자체는 2024년 12월 이미 무조건 승인돼 되돌아가지 않습니다.</p>
+<p><a href="https://www.reuters.com/world/eu-court-backs-nvidia-fight-against-eu-antitrust-scrutiny-ai-startup-2026-12-16/">Reuters</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>오라클, 미국 칩 규제로 고객 선급금 133억 달러 돌려준다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-oracle-refund-1216/</link>
