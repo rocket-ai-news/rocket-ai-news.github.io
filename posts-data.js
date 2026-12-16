@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "daily-lyria-1217", cat: "daily", time: "08:04", date: "2026-12-17", origin_time: "2026-12-16 11:00",
+      ko: {
+        title: `흥얼거리면 구글이 5분짜리 곡으로 만들어줍니다`,
+        summary: `구글 리리아 4는 곡을 통째로 다시 만들지 않고 악기 하나나 구간 가사만 고칠 수 있습니다. 흥얼거린 멜로디를 넣으면 최대 5분 곡이 됩니다. 오픈AI 기업 데이터와 앤트로픽 에이전트 수, 견적 계산기 만드는 법도 함께 정리했습니다.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `대표글`, text: `흥얼거리면 구글이 5분짜리 곡으로 만들어줍니다\n\n📌 오늘의 AI 요약\n• 구글 리리아 4, 악기 하나만 골라 곡 고쳐 쓰기\n• 오픈AI 기업 데이터, 상위 10% 출력 8배\n• 고객 메일을 견적 계산기로 바꾸는 법\n• 앤트로픽, 직원 5,300명에 에이전트 43,000개\n\n⚡ 한 줄 뉴스\n• 오픈AI 미공개 모델, 100만 달러 수학 문제 증명 주장\n• 한 개발자, AI가 과제 다 해줘 준학사 학위 받아\n• 잭 클라크, 특이점은 지난여름 이미 왔다 주장\n• 구글 제미나이 디시전 2, 답 고르고 점수 매기는 모델\n\n출처: The Rundown AI` },
+          { label: `상세 1`, text: `구글 딥마인드가 음악 모델 리리아 4를 내놨습니다.\n곡을 통째로 다시 만들지 않고 구간 가사만 고칩니다.\n악기 하나만 바꿔도 나머지는 그대로 남습니다.\n곡 전체 장르를 바꾸거나 반주만 새로 입힐 수도 있습니다.\n흥얼거린 멜로디나 기타 녹음을 넣으면 최대 5분 곡이 됩니다.\n플로우 뮤직과 개발자 API, 유튜브 쇼츠에 풀립니다.\n\n오픈AI가 기업 고객의 AI 사용 데이터를 공개했습니다.\n상위 10% 기업은 사용자당 출력이 일반 기업의 8배였습니다.\n에이전트가 전체 출력의 약 4분의 3을 차지했습니다.\n1년 전에는 3%에 불과했습니다.\n가장 많은 작업은 글쓰기와 기록으로 22%였습니다.\n상위 기업도 플러그인 정기 사용은 23%에 그쳤습니다.` },
+          { label: `상세 2`, text: `견적 계산기는 고객 메일에서 개인정보부터 지우세요.\n요청과 합의한 단가를 AI에 넣고 가격 규칙을 뽑게 합니다.\n규칙마다 근거 문장을 붙이고 납기 두 안을 비교합니다.\n수량과 단가, 마감을 바꿀 수 있는 계산기를 만들게 합니다.\n한 HTML 파일로 저장해 브라우저에서 직접 검산합니다.\n파일 안에 가격 규칙이 보이니 내부용으로만 쓰세요.\n\n앤트로픽에서는 클로드 에이전트 약 43,000개가 동시에 돕니다.\n직원은 약 5,300명이라 직원 한 명당 8개꼴입니다.\n에이전트 작업 시간은 2025년 가을보다 500배 늘었습니다.\n10월 에이전트 작업량은 약 3.8시간 만에 3월 한 달치를 넘겼습니다.\n코딩 에이전트는 첫 코드 변경까지 약 3일 걸립니다.\n2025년 신입 직원은 약 16일 걸렸다고 합니다.` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/google-gives-music-its-own-nano-banana` } ]
+      },
+      en: {
+        title: `Hum a tune, Google turns it into a song`,
+        summary: `Google Lyria 4 edits one instrument or one section of lyrics without regenerating the whole track, and turns a hummed melody into a song up to five minutes long. Plus OpenAI business data, Anthropic agent counts, and a quote calculator guide.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `Main post`, text: `Hum a tune, Google turns it into a song\n\n📌 Today's AI Roundup\n• Google Lyria 4 edits one instrument at a time\n• OpenAI: top 10% of firms output 8x more\n• Turn a client email into a quote calculator\n• Anthropic: 43,000 agents, 5,300 employees\n\n⚡ In other news\n• OpenAI model reportedly proves $1M math problem\n• Developer says AI earned him a degree\n• Jack Clark: singularity came this summer\n• Gemini Decision 2 picks and scores answers\n\nSource: The Rundown AI` },
+          { label: `Detail 1`, text: `Google DeepMind released Lyria 4, its new music model.\nRewrite one section's lyrics without regenerating the track.\nSwap a single instrument and everything else stays intact.\nIt can also switch genres or replace the backing band.\nA hummed melody or guitar riff becomes a track up to 5 minutes.\nRolling out in Flow Music, the developer API, and YouTube Shorts.` },
+          { label: `Detail 2`, text: `OpenAI published data on how business customers use AI.\nThe top 10% of firms generate 8x the output per user.\nAgents now make up about three-quarters of that output.\nA year ago, they made up just 3%.\nWriting and recording info led tasks at 22% of interactions.\nEven at top firms, regular plugin use is only 23%.` },
+          { label: `Detail 3`, text: `For a quote calculator, strip private details from the email first.\nPaste the request and your agreed rates into an AI chat.\nHave it extract every pricing rule with supporting quotes.\nAsk for editable rates, quantities, and deadlines in one HTML file.\nOpen it in your browser and test the math yourself.\nKeep it internal, since the file exposes your pricing rules.` },
+          { label: `Detail 4`, text: `At Anthropic, about 43,000 Claude agents run at once.\nThat is against roughly 5,300 employees, about 8 to 1.\nAgent working time is up 500x since fall 2025.\nOctober's agents matched March's whole month in about 3.8 hours.\nCoding agents land a first code change in about 3 days.\nThe typical new hire in 2025 took about 16, Anthropic says.` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/google-gives-music-its-own-nano-banana` } ]
+      }
+    },
+    {
       id: "breaking-google-ftc-1217", cat: "breaking", time: "07:27", date: "2026-12-17",
       ko: {
         title: `구글, 부모 동의 없이 아이들 제미나이 켰다가 10억 달러 낸다`,
