@@ -94,7 +94,10 @@
           { label: `상세 댓글 2`, text: `카카오가 채팅방에서 주문과 결제까지 마치는 '카나나'를 공개했습니다\n카카오톡 채널과 쇼핑몰을 연동하면 상담부터 주문, 결제까지 AI가 처리합니다.\n쇼핑몰 이동이나 재로그인 없이 채팅방에서 카카오페이로 결제합니다.\n결제는 주문 내역과 금액을 확인한 뒤 이용자가 직접 승인하는 구조입니다.\n카카오페이를 포함해 업종별 파트너 14개사가 연동을 준비 중입니다.\n\n서울대가 연산 10분의 1로 구글급 기상 AI를 개발했습니다\n홍영준 교수 연구팀의 '아스트라 웨더'는 최장 15일 날씨를 6시간 단위로 확률 예측합니다.\n주요 상층 기상변수 5종의 1~10일 성능에서 구글 딥마인드 '젠캐스트'와 대등했다고 밝혔습니다.\n학습은 H200 8개 서버 1대로 56시간, 연산자원은 젠캐스트의 9.8%입니다.\n소비자용 GPU 1개로 15일 예보 시나리오 50개를 40분 안에 만들 수 있습니다.` }
         ],
         sources: [
-          { label: `뉴스1`, url: `https://www.news1.kr/it-science/security-hacking/6386363` }
+          { label: `뉴스1`, url: `https://www.news1.kr/it-science/security-hacking/6386363` },
+          { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218501` },
+          { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218508` },
+          { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218504` }
         ]
       },
       en: {
@@ -107,7 +110,10 @@
           { label: `Detail 2`, text: `Kakao unveiled "Kanana," which completes orders and payments inside the chat room.\nOnce a KakaoTalk channel is linked to a shopping mall, AI handles everything from consultation to order and payment.\nUsers pay with Kakao Pay in the chat room, with no trip to the shop and no re-login.\nPayment requires the user to confirm the order details and amount and approve it personally.\nFourteen industry partners, including Kakao Pay, are preparing to connect.\n\nSeoul National University built a Google-class weather AI with one-tenth the compute.\nProfessor Hong Young-joon's team's "Astra Weather" makes probabilistic forecasts up to 15 days ahead in 6-hour steps.\nThe team says it matched Google DeepMind's "GenCast" on five key upper-air variables over days 1 to 10.\nTraining took 56 hours on a single server with 8 H200 GPUs, using 9.8% of GenCast's compute.\nA single consumer GPU can produce 50 fifteen-day forecast scenarios in under 40 minutes.` }
         ],
         sources: [
-          { label: `News1`, url: `https://www.news1.kr/it-science/security-hacking/6386363` }
+          { label: `News1`, url: `https://www.news1.kr/it-science/security-hacking/6386363` },
+          { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218501` },
+          { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218508` },
+          { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218504` }
         ]
       }
     },
