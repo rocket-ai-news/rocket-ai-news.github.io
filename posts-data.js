@@ -1,5 +1,34 @@
     var POSTS = [
     {
+      id: "korea-nhn-cloud-1216", cat: "korea", time: "16:00", date: "2026-12-16", origin_time: "2026-12-15 14:53",
+      ko: {
+        title: `NHN클라우드 해킹 피해가 번져 고객사 약 7000곳이 확인 중입니다`,
+        summary: `NHN클라우드 해킹으로 페이코 개인 약 570만 명과 기아샵 약 90만 명 규모 정보가 유출됐고, 전체 고객사 약 7000곳을 통해 피해 규모를 확인 중입니다. 네이버는 AI 에이전트 '버드'를, 카카오는 '카나나 비즈니스 커넥트'를 공개했고, 서울대는 연산자원 9.8%로 구글급 기상 AI를 개발했습니다.`,
+        source: `뉴스1, AI타임스`,
+        blocks: [
+          { label: `대표글`, text: `NHN클라우드 해킹 피해가 번져 고객사 약 7000곳이 확인 중입니다\n\n📌 오늘의 국내 AI 소식\n• NHN클라우드 해킹, 고객사 약 7000곳 피해 확인 중\n• 네이버, 쇼핑·예약 맡기는 AI 에이전트 '버드' 출시\n• 카카오, 채팅방에서 주문·결제까지 '카나나' 공개\n• 서울대, 연산 10분의 1로 구글급 기상 AI 개발\n\n출처: 뉴스1, AI타임스\n\n7000곳이 다 뚫린 건 아닙니다. 어디까지 번졌는지, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `NHN클라우드 해킹 피해가 고객사 약 7000곳으로 번져 확인 중입니다\n페이코는 개인 약 570만 명과 가맹점 약 36만 곳 정보가 유출됐습니다.\n기아샵은 약 90만 명 규모로 차대번호와 차량번호 등이 포함됐습니다.\n숭실대는 3만1718명 유출을 공개했지만 NHN클라우드는 자체 조사에서 아직 징후가 확인되지 않았다고 밝혔습니다.\n약 7000곳은 전체 고객사 수로, 피해 규모를 확인 중입니다. 어떤 취약점이 쓰였는지는 공식 확정 공개가 없습니다.\n\n네이버가 쇼핑과 예약을 맡기는 AI 에이전트 '버드'를 출시했습니다\n오늘 오전 10시부터 앱을 받을 수 있고 만 19세 이상 인증 회원이 초대 방식으로 씁니다.\n쇼핑, 예약, 지도, 캘린더, 메일이 자체 API로 연동돼 쿠폰 최대 할인가 비교 등에서 최대 8배 빠르다고 설명했습니다.\n결제와 예약 확정 같은 최종 단계는 반드시 이용자 승인을 거칩니다.\n대화와 기억을 보관하는 저장소는 암호화하고 키를 이용자별로 분리했습니다.` },
+          { label: `상세 댓글 2`, text: `카카오가 채팅방에서 주문과 결제까지 마치는 '카나나'를 공개했습니다\n카카오톡 채널과 쇼핑몰을 연동하면 상담부터 주문, 결제까지 AI가 처리합니다.\n쇼핑몰 이동이나 재로그인 없이 채팅방에서 카카오페이로 결제합니다.\n결제는 주문 내역과 금액을 확인한 뒤 이용자가 직접 승인하는 구조입니다.\n카카오페이를 포함해 업종별 파트너 14개사가 연동을 준비 중입니다.\n\n서울대가 연산 10분의 1로 구글급 기상 AI를 개발했습니다\n홍영준 교수 연구팀의 '아스트라 웨더'는 최장 15일 날씨를 6시간 단위로 확률 예측합니다.\n주요 상층 기상변수 5종의 1~10일 성능에서 구글 딥마인드 '젠캐스트'와 대등했다고 밝혔습니다.\n학습은 H200 8개 서버 1대로 56시간, 연산자원은 젠캐스트의 9.8%입니다.\n소비자용 GPU 1개로 15일 예보 시나리오 50개를 40분 안에 만들 수 있습니다.` }
+        ],
+        sources: [
+          { label: `뉴스1`, url: `https://www.news1.kr/it-science/security-hacking/6386363` }
+        ]
+      },
+      en: {
+        title: `NHN Cloud hack spreads as about 7,000 client companies are checked`,
+        summary: `The NHN Cloud hack exposed data on about 5.7 million Payco individuals and about 900,000 Kia Shop users, and damage is being checked across about 7,000 client companies in total. Naver unveiled its AI agent "Bird," Kakao revealed "Kanana Business Connect," and Seoul National University built a Google-class weather AI with 9.8% of the compute.`,
+        source: `News1, AI Times`,
+        blocks: [
+          { label: `Headline post`, text: `NHN Cloud hack spreads as about 7,000 client companies are checked\n\n📌 Today's Korean AI news\n• NHN Cloud hack: damage being checked across about 7,000 client companies\n• Naver launches "Bird," an AI agent for shopping and bookings\n• Kakao unveils "Kanana," which handles orders and payments inside chat rooms\n• Seoul National University builds a Google-class weather AI with one-tenth the compute\n\nSource: News1, AI Times\n\nNot all 7,000 were breached. We'll walk through how far it has spread in the replies 👇` },
+          { label: `Detail 1`, text: `The NHN Cloud hack has spread, and damage is being checked across about 7,000 client companies.\nPayco had data on about 5.7 million individuals and about 360,000 merchants leaked.\nKia Shop's leak covers about 900,000 people, including vehicle identification and plate numbers.\nSoongsil University disclosed a leak affecting 31,718 people, but NHN Cloud said its own investigation has found no signs yet.\nThe 7,000 figure is the total client count, and the scale of damage is still being checked. The vulnerability used has not been officially confirmed.\n\nNaver launched "Bird," an AI agent that handles shopping and bookings.\nThe app is available from 10 a.m. today, by invitation for verified members aged 19 and over.\nShopping, booking, maps, calendar and mail connect through its own APIs, which Naver says is up to 8 times faster for tasks like comparing the best coupon prices.\nFinal steps such as payment and booking confirmation always require user approval.\nThe storage holding conversations and memories is encrypted, with keys separated per user.` },
+          { label: `Detail 2`, text: `Kakao unveiled "Kanana," which completes orders and payments inside the chat room.\nOnce a KakaoTalk channel is linked to a shopping mall, AI handles everything from consultation to order and payment.\nUsers pay with Kakao Pay in the chat room, with no trip to the shop and no re-login.\nPayment requires the user to confirm the order details and amount and approve it personally.\nFourteen industry partners, including Kakao Pay, are preparing to connect.\n\nSeoul National University built a Google-class weather AI with one-tenth the compute.\nProfessor Hong Young-joon's team's "Astra Weather" makes probabilistic forecasts up to 15 days ahead in 6-hour steps.\nThe team says it matched Google DeepMind's "GenCast" on five key upper-air variables over days 1 to 10.\nTraining took 56 hours on a single server with 8 H200 GPUs, using 9.8% of GenCast's compute.\nA single consumer GPU can produce 50 fifteen-day forecast scenarios in under 40 minutes.` }
+        ],
+        sources: [
+          { label: `News1`, url: `https://www.news1.kr/it-science/security-hacking/6386363` }
+        ]
+      }
+    },
+    {
       id: "breaking-nvidia-nyag-1216", cat: "breaking", time: "15:25", date: "2026-12-16", origin_time: "2026-12-15 00:00",
       ko: {
         title: `뉴욕 검찰, 젠슨 황 관계 알고 있었는지 엔비디아 이사회 조사 보도`,
