@@ -1,5 +1,44 @@
     var POSTS = [
     {
+      id: "deepdive-skydive-1216", cat: "deep", time: "10:00", date: "2026-12-16",
+      ko: {
+        title: `말이 끝나기도 전에 맥이 움직이기 시작했습니다`,
+        summary: `오픈AI가 맥용 챗GPT에 내놓은 스카이다이브는 화면을 실시간 영상으로 보며 클릭하고 입력하고, 오픈AI 측정으로 기존 컴퓨터 사용보다 반응이 17배 빠르다. 다만 수치는 독립 검증 전이고, 속도에 맞춰 안전장치를 새로 만들었으며 프로와 비즈니스 프리미엄 사용자에게만 열려 있다.`,
+        source: `OpenAI`,
+        blocks: [
+          { label: `경위`, text: `오픈AI가 12월 14일 맥용 챗GPT 앱에 스카이다이브를 내놨습니다.\n말하거나 글로 시키면 화면을 보고 클릭하고 입력하며 앱을 오갑니다.\n작업 도중 끼어들어 방향을 바꾸는 것도 됩니다.\n마우스를 움직이면 사람이 바로 조종을 되찾습니다.\nEsc 키를 두 번 누르면 세션이 끝납니다.` },
+          { label: `작동 방식`, text: `핵심은 화면을 보는 방식이 바뀌었다는 점입니다.\n기존 도구는 화면을 찍고, 판단하고, 움직이는 일을 차례로 반복했습니다.\n스카이다이브는 화면의 실시간 영상을 보면서 목소리를 듣습니다.\n그래서 사용자가 문장을 끝내기도 전에 첫 동작을 시작할 수 있습니다.\n말과 글은 한 세션 안에서 언제든 바꿔 쓸 수 있습니다.` },
+          { label: `핵심 수치`, text: `숫자는 오픈AI 자체 측정이라 구분해서 봐야 합니다.\n기본 속도는 기존 컴퓨터 사용보다 반응이 17배 빠르다고 합니다.\n가장 빠른 속도는 26배까지 빠르다고 합니다.\n데스크톱 작업 시험에서는 평균 11분이던 작업이 약 2분으로 줄었습니다.\n정확도는 비슷했다는 설명이지만 독립 검증 결과는 아직 없습니다.` },
+          { label: `활용`, text: `할 수 있는 일도 단순 클릭 대행보다 넓습니다.\n여러 앱을 오가며 원하는 결과를 말로 설명해 시킬 수 있습니다.\n낯선 소프트웨어에서는 눌러야 할 버튼에 동그라미를 그려 보여줍니다.\n화면에 표시를 남기며 사용법을 가르치는 방식입니다.\n타이핑이나 마우스 사용이 어려운 사람에게도 도움이 될 수 있습니다.` },
+          { label: `배경`, text: `이 제품은 하루아침에 나온 기능이 아닙니다.\n앤트로픽 클로드의 컴퓨터 사용은 2024년 10월에 나왔습니다.\n오픈AI 오퍼레이터도 그 몇 달 뒤 뒤를 이었습니다.\n스카이다이브는 오픈AI가 인수한 맥용 AI 앱 스카이의 뒤를 잇습니다.\n스카이 창업자들은 애플이 2017년 인수해 단축어로 만든 워크플로를 만든 사람들입니다.` },
+          { label: `왜 중요한지`, text: `왜 중요한지는 챗봇의 역할이 바뀌기 때문입니다.\n지금까지 AI는 질문에 답하는 쪽에 가까웠습니다.\n스카이다이브는 사용자의 앱 안에서 직접 행동하는 쪽입니다.\n샘 올트먼은 이를 키보드와 마우스에서 멀티터치로 넘어간 변화에 비유했습니다.\n맥 사용자가 오픈AI 도구로 컴퓨터를 다루면 애플의 통제력도 흔들릴 수 있습니다.` },
+          { label: `반론`, text: `반론은 속도가 곧 위험이라는 점입니다.\n화면을 볼 수 있으면 민감한 정보도 볼 수 있습니다.\n읽은 내용 속에 숨은 악성 지시가 있으면 엉뚱한 행동으로 이어질 수 있습니다.\n메시지를 보내거나 파일을 영구 삭제하기 전에는 멈춰 확인을 받습니다.\n민감한 정보를 다룰 때는 가까이 지켜보라는 안내도 붙었습니다.` },
+          { label: `안전장치`, text: `안전장치도 실시간 속도에 맞춰 새로 만들었습니다.\n기존처럼 지시문 하나하나를 검사할 시간이 없어졌기 때문입니다.\n모델 내부 활성화를 살피는 탐지기가 이상 행동 가능성을 표시합니다.\n그러면 두 번째 시스템이 그 표시를 검토합니다.\n화면 이미지와 영상, 음성은 저장하지 않고 학습에도 쓰지 않는다고 합니다.` },
+          { label: `접근 범위`, text: `다만 쓸 수 있는 사람은 아직 좁습니다.\n유럽경제지역과 영국, 스위스를 뺀 지역의 프로 사용자가 대상입니다.\n비즈니스 프리미엄 사용자는 전 세계에서 쓸 수 있습니다.\n플러스와 무료 사용자는 포함되지 않았고 확대 계획도 공개되지 않았습니다.\n윈도 버전은 곧 내놓겠다고 했지만 날짜는 없습니다.` },
+          { label: `가격과 전망`, text: `가격은 따로 받지 않지만 사용 한도를 먹습니다.\n월 100달러 프로는 기본 속도에서 주 5시간이면 한도를 다 씁니다.\n월 200달러는 주 10시간, 월 500달러는 주 25시간 수준입니다.\n관전 포인트는 윈도 확대와 독립 검증, 그리고 실제 오류율입니다.\n말로 시키는 방식이 키보드를 밀어낼지는 그다음에 판가름 납니다.` }
+        ],
+        sources: [ { label: `OpenAI`, url: `https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315` } ]
+      },
+      en: {
+        title: `Your Mac now starts moving before you finish speaking`,
+        summary: `OpenAI's Skydive for the ChatGPT Mac app watches your screen as live video and clicks and types for you, reacting 17 times faster than its earlier computer use by OpenAI's own measurement. The figures have no independent check yet, the safety system was rebuilt for that speed, and access is limited to Pro and Business Premium users.`,
+        source: `OpenAI`,
+        blocks: [
+          { label: `What happened`, text: `OpenAI launched Skydive in the ChatGPT Mac app on December 14.\nSpeak or type, and it sees your screen, clicks, types, and moves across apps.\nYou can interrupt it and change direction as it works.\nMove your mouse to take control back at once.\nPress Escape twice to end the session.` },
+          { label: `How it works`, text: `The core change is how it sees the screen.\nOlder tools took a screenshot, decided, acted, then repeated.\nSkydive watches a live video feed while listening to your voice.\nSo it can start the first step before you finish your sentence.\nYou can switch between voice and text inside one session.` },
+          { label: `Key numbers`, text: `The numbers are OpenAI measurements, so read them separately.\nDefault speed reacts 17 times faster than existing computer use, OpenAI says.\nFastest speed reaches 26 times faster.\nIn a desktop task test, average time fell from 11 minutes to about 2.\nAccuracy was similar, OpenAI says, with no independent check yet.` },
+          { label: `Uses`, text: `It does more than click on your behalf.\nYou can describe an outcome and let it work across apps.\nIn unfamiliar software, it circles the button you should press.\nOn-screen marks turn it into a guide while you learn.\nIt could also help people who struggle with typing or a mouse.` },
+          { label: `Background`, text: `This did not appear from nowhere.\nAnthropic Claude computer use arrived in October 2024.\nOpenAI Operator followed months later.\nSkydive follows OpenAI buying Sky, a Mac AI app.\nSky founders built Workflow, which Apple bought in 2017 and turned into Shortcuts.` },
+          { label: `Why it matters`, text: `It matters because the chatbot role is changing.\nUntil now, AI mostly answered questions.\nSkydive acts directly inside the apps you already use.\nSam Altman compared it to the shift from keyboard and mouse to multi-touch.\nIf Mac users run computers through OpenAI, Apple control could erode.` },
+          { label: `Counterpoint`, text: `The counterpoint is that speed is also risk.\nIf it can see your screen, it can see sensitive information.\nMalicious instructions hidden in content could trigger wrong actions.\nIt pauses for review before sending messages or permanently deleting files.\nOpenAI also advises watching closely around sensitive information.` },
+          { label: `Safeguards`, text: `The safety system was rebuilt for real-time speed.\nThere is no time for the usual prompt-by-prompt checks.\nA probe monitors internal activations and flags possible misbehavior.\nA second system then reviews that flag.\nScreen images, video, and audio are not stored or used for training, OpenAI says.` },
+          { label: `Access`, text: `Access is still narrow.\nPro users outside the EEA, Britain, and Switzerland get it first.\nBusiness Premium users get it worldwide.\nPlus and free users are excluded, with no expansion plan shared.\nA Windows version is coming soon, but with no date.` },
+          { label: `Pricing and outlook`, text: `There is no extra charge, but it eats your usage allowance.\nThe $100 Pro plan covers about 5 hours a week at default speed.\nThe $200 plan covers 10 hours, and the $500 plan covers 25.\nWatch Windows rollout, independent tests, and real error rates.\nOnly then will we know if speaking pushes aside the keyboard.` }
+        ],
+        sources: [ { label: `OpenAI`, url: `https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315` } ]
+      }
+    },
+    {
       id: "daily-skydive-1216", cat: "daily", time: "08:05", date: "2026-12-16", origin_time: "2026-12-15 10:00",
       ko: {
         title: `말하면 맥이 알아서 클릭하고 입력합니다`,

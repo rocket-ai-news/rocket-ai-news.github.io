@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 23:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>말이 끝나기도 전에 맥이 움직이기 시작했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-skydive-1216/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-skydive-1216/</guid>
+      <pubDate>Wed, 16 Dec 2026 01:00:00 GMT</pubDate>
+      <category>심층</category>
+      <description>오픈AI가 맥용 챗GPT에 내놓은 스카이다이브는 화면을 실시간 영상으로 보며 클릭하고 입력하고, 오픈AI 측정으로 기존 컴퓨터 사용보다 반응이 17배 빠르다. 다만 수치는 독립 검증 전이고, 속도에 맞춰 안전장치를 새로 만들었으며 프로와 비즈니스 프리미엄 사용자에게만 열려 있다.</description>
+      <content:encoded><![CDATA[<p>오픈AI가 맥용 챗GPT에 내놓은 스카이다이브는 화면을 실시간 영상으로 보며 클릭하고 입력하고, 오픈AI 측정으로 기존 컴퓨터 사용보다 반응이 17배 빠르다. 다만 수치는 독립 검증 전이고, 속도에 맞춰 안전장치를 새로 만들었으며 프로와 비즈니스 프리미엄 사용자에게만 열려 있다.</p>
+<p><a href="https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315">OpenAI</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>말하면 맥이 알아서 클릭하고 입력합니다</title>
       <link>https://rocket-ai-news.github.io/posts/daily-skydive-1216/</link>
