@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-tsmc-texas-1216", cat: "breaking", time: "13:25", date: "2026-12-16", origin_time: "2026-12-16 12:35",
+      ko: {
+        title: `TSMC, 텍사스에 226억 달러 칩 캠퍼스 짓는다`,
+        summary: `텍사스 주지사가 TSMC가 브레이조스 카운티를 새 반도체 제조 캠퍼스 부지로 골랐다고 발표했습니다. 투자 규모는 226억 달러, 1단계 일자리는 2,099개이며 텍사스 주는 보조금 2억6,100만 달러 넘게 내주기로 했습니다. 신청 서류 기준 2나노미터 이하 공정으로 AI와 고성능 컴퓨팅, 모바일용 첨단 로직 칩을 만듭니다.`,
+        source: `Reuters, 텍사스 주지사실`,
+        blocks: [
+          { label: `대표글`, text: `[속보] TSMC, 텍사스에 226억 달러 칩 캠퍼스 짓는다\n\n텍사스 주지사가 TSMC가 브레이조스 카운티를 새 반도체 제조 캠퍼스 부지로 골랐다고 발표했습니다.\n투자 규모는 226억 달러, 1단계 일자리는 2,099개입니다.\n텍사스 주는 보조금 2억6,100만 달러 넘게 내주기로 했습니다.\n\n출처: Reuters, 텍사스 주지사실` },
+          { label: `심층 분석 1`, text: `TSMC는 지난달 텍사스주에 세금 감면 신청을 내고 브레이조스 카운티 부지를 검토 중이라고 밝혔습니다.\n당시 TSMC는 재산세 감면이 텍사스와 애리조나 중 어디에 지을지 가르는 결정 요인이 될 것이라고 했습니다.\n15일 그렉 애벗 텍사스 주지사는 TSMC가 브레이조스 카운티를 골랐다고 발표했습니다.\n웨이저자 TSMC 회장 겸 CEO는 고객의 깊은 신뢰와 첨단 실리콘 수요를 반영한 이정표라고 말했습니다.` },
+          { label: `심층 분석 2`, text: `투자 규모는 226억 달러, 1단계 일자리는 2,099개입니다.\n텍사스 주는 기업 기금 3,148만5,000달러와 반도체 혁신 기금 2억3,000만 달러를 내줍니다.\n신청 서류 기준으로는 2나노미터 이하 공정으로 AI와 고성능 컴퓨팅, 모바일용 첨단 로직 칩을 만듭니다.\n평균 연봉은 13만3,000달러로 제시됐습니다.` },
+          { label: `심층 분석 3`, text: `TSMC의 미국 생산 거점은 지금까지 애리조나 피닉스가 중심이었습니다.\n2020년 120억 달러 공장으로 시작해 공식 투자 계획은 2,650억 달러까지 커졌습니다.\n지난 4일에는 애리조나 다섯 번째 공장 착공식이 열렸습니다.\nReuters는 주요 미국 고객들이 현지 생산 확대를 요구하면서 TSMC가 애리조나 밖 확장지를 찾았다고 전했습니다.` },
+          { label: `심층 분석 4`, text: `왜 중요하냐면 엔비디아와 애플, AMD, 브로드컴, 퀄컴 칩을 만드는 회사가 TSMC이기 때문입니다.\nAI 칩 설계는 미국 기업이 해도 실제 생산은 대만 집중도가 높았습니다.\n텍사스 캠퍼스가 더해지면 미국 안 첨단 칩 생산 거점이 애리조나 한곳에서 두 곳으로 늘어납니다.\n다만 공장이 실제로 칩을 내놓기까지는 건설과 장비 반입에 몇 년이 걸립니다.` },
+          { label: `심층 분석 5`, text: `아직 남은 절차도 있습니다.\n학교 재산세 감면을 담은 JETI 프로그램 승인과 카운티 차원의 감면 결정이 남아 있다고 보도됐습니다.\nTSMC 자체 발표와 이사회 승인 여부도 확인이 필요합니다.\n관전 포인트는 세금 감면 확정과 착공 일정, 그리고 어떤 고객 칩부터 텍사스에서 찍어낼지입니다.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/world/asia-pacific/tsmc-picks-texas-new-226-billion-chip-campus-governor-says-2026-12-16/` } ]
+      },
+      en: {
+        title: `TSMC to build $22.6B chip campus in Texas`,
+        summary: `Texas Governor Greg Abbott announced TSMC has selected Brazos County for a new semiconductor manufacturing campus. The investment totals $22.6 billion with 2,099 first-phase jobs, and Texas is putting up more than $261 million in grants. The application describes leading-edge logic chips at 2 nanometers or beyond for AI, high-performance computing and mobile.`,
+        source: `Reuters, Office of the Texas Governor`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] TSMC to build $22.6B chip campus in Texas\n\nTexas Governor Greg Abbott announced TSMC has selected Brazos County for a new semiconductor manufacturing campus.\nThe investment totals $22.6 billion, with 2,099 jobs in the first phase.\nTexas is putting up more than $261 million in grants.\n\nSource: Reuters, Office of the Texas Governor` },
+          { label: `Deep dive 1`, text: `TSMC filed for a Texas tax break last month while evaluating a Brazos County site.\nAt the time, TSMC told Texas officials a property tax abatement would determine whether it built there or in Arizona.\nOn Tuesday, Governor Greg Abbott announced TSMC had selected Brazos County.\nChairman and CEO C.C. Wei called it a milestone reflecting customers' deep trust and immense demand for advanced silicon.` },
+          { label: `Deep dive 2`, text: `The investment is $22.6 billion, with 2,099 jobs in the first phase.\nTexas extended a $31.485 million Texas Enterprise Fund grant and a $230 million semiconductor innovation grant.\nThe application describes leading-edge logic chips at 2 nanometers or beyond for AI, high-performance computing and mobile.\nAverage annual salary was put at $133,000.` },
+          { label: `Deep dive 3`, text: `TSMC's US manufacturing has centered on Phoenix, Arizona.\nIt began with a $12 billion facility in 2020, and the official Arizona plan has grown to $265 billion.\nThe fifth Arizona fab broke ground on December 4.\nReuters reported major US customers asked TSMC to increase local manufacturing capacity, pushing it to look beyond Arizona.` },
+          { label: `Deep dive 4`, text: `This matters because TSMC manufactures chips for Nvidia, Apple, AMD, Broadcom and Qualcomm.\nUS firms design AI chips, but actual production has been heavily concentrated in Taiwan.\nA Texas campus would give the US a second advanced chip hub beyond Arizona.\nStill, construction and equipment installation will take years before wafers come out.` },
+          { label: `Deep dive 5`, text: `Some steps remain.\nThe JETI school property tax limitation and county-level abatement decisions are still pending, according to reports.\nTSMC's own announcement and board approval also need confirmation.\nWatch for the tax deal closing, the construction schedule, and which customers' chips Texas makes first.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/world/asia-pacific/tsmc-picks-texas-new-226-billion-chip-campus-governor-says-2026-12-16/` } ]
+      }
+    },
+    {
       id: "digest-noon-1216", cat: "justin", time: "12:02", date: "2026-12-16",
       ko: {
         title: `보험사 올스테이트가 AI 공격에 시스템이 멈췄다고 뒤늦게 인정했습니다`,

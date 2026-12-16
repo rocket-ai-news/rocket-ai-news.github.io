@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 03:02:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 04:25:00 GMT</lastBuildDate>
+    <item>
+      <title>TSMC, 텍사스에 226억 달러 칩 캠퍼스 짓는다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-tsmc-texas-1216/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-tsmc-texas-1216/</guid>
+      <pubDate>Wed, 16 Dec 2026 04:25:00 GMT</pubDate>
+      <category>속보</category>
+      <description>텍사스 주지사가 TSMC가 브레이조스 카운티를 새 반도체 제조 캠퍼스 부지로 골랐다고 발표했습니다. 투자 규모는 226억 달러, 1단계 일자리는 2,099개이며 텍사스 주는 보조금 2억6,100만 달러 넘게 내주기로 했습니다. 신청 서류 기준 2나노미터 이하 공정으로 AI와 고성능 컴퓨팅, 모바일용 첨단 로직 칩을 만듭니다.</description>
+      <content:encoded><![CDATA[<p>텍사스 주지사가 TSMC가 브레이조스 카운티를 새 반도체 제조 캠퍼스 부지로 골랐다고 발표했습니다. 투자 규모는 226억 달러, 1단계 일자리는 2,099개이며 텍사스 주는 보조금 2억6,100만 달러 넘게 내주기로 했습니다. 신청 서류 기준 2나노미터 이하 공정으로 AI와 고성능 컴퓨팅, 모바일용 첨단 로직 칩을 만듭니다.</p>
+<p><a href="https://www.reuters.com/world/asia-pacific/tsmc-picks-texas-new-226-billion-chip-campus-governor-says-2026-12-16/">Reuters</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>보험사 올스테이트가 AI 공격에 시스템이 멈췄다고 뒤늦게 인정했습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-noon-1216/</link>
