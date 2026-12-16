@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 19:02:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:27:00 GMT</lastBuildDate>
+    <item>
+      <title>구글, 부모 동의 없이 아이들 제미나이 켰다가 10억 달러 낸다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-google-ftc-1217/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-google-ftc-1217/</guid>
+      <pubDate>Wed, 16 Dec 2026 22:27:00 GMT</pubDate>
+      <category>속보</category>
+      <description>구글이 미국 연방거래위원회와 합의해 10억 달러를 내기로 했습니다. 13세 미만 아이들에게 부모 동의 없이 제미나이를 켰다는 주장을 해결하는 합의입니다. 학교와 부모는 앞으로 AI 없는 구글 검색을 고를 수 있게 됩니다.</description>
+      <content:encoded><![CDATA[<p>구글이 미국 연방거래위원회와 합의해 10억 달러를 내기로 했습니다. 13세 미만 아이들에게 부모 동의 없이 제미나이를 켰다는 주장을 해결하는 합의입니다. 학교와 부모는 앞으로 AI 없는 구글 검색을 고를 수 있게 됩니다.</p>
+<p><a href="https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/">Reuters</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>구글의 새 보안 AI가 48시간 만에 제로데이 100개를 넘게 찾아냈습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-dawn-1217/</link>

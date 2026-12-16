@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-google-ftc-1217", cat: "breaking", time: "07:27", date: "2026-12-17",
+      ko: {
+        title: `구글, 부모 동의 없이 아이들 제미나이 켰다가 10억 달러 낸다`,
+        summary: `구글이 미국 연방거래위원회와 합의해 10억 달러를 내기로 했습니다. 13세 미만 아이들에게 부모 동의 없이 제미나이를 켰다는 주장을 해결하는 합의입니다. 학교와 부모는 앞으로 AI 없는 구글 검색을 고를 수 있게 됩니다.`,
+        source: `Reuters, FTC, Google`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 구글, 부모 동의 없이 아이들 제미나이 켰다가 10억 달러 낸다\n\n구글이 미국 연방거래위원회와 합의해 10억 달러를 내기로 했습니다.\n13세 미만 아이들에게 부모 동의 없이 제미나이를 켰다는 주장을 해결하는 합의입니다.\n학교와 부모는 앞으로 AI 없는 구글 검색을 고를 수 있게 됩니다.\n\n출처: Reuters, FTC, Google` },
+          { label: `심층 분석 1`, text: `합의 문서는 16일 캘리포니아 연방 법원에 제출됐습니다.\n구글은 10억 달러를 내고, 학교와 부모가 AI 모드 없는 검색을 쓸 수 있게 해야 합니다.\n구글은 혐의를 인정하지는 않았습니다.\n대신 제품 설정을 바꾸는 쪽으로 합의했습니다.` },
+          { label: `심층 분석 2`, text: `핵심 숫자는 10억 달러입니다.\n아동 온라인 개인정보보호법 합의로는 역대 최대 규모입니다.\n이전 최대는 지난 8월 틱톡이 낸 4억 달러였습니다.\n구글도 예전에 유튜브 아동 데이터 문제로 1억7,000만 달러를 낸 적이 있습니다.` },
+          { label: `심층 분석 3`, text: `FTC 주장은 이렇습니다.\n구글이 2024년에 청소년용 제미나이를 13세 미만 계정까지 넓히기로 했습니다.\n부모가 자녀 접근을 통제할 수 있다고 약속해 놓고, 실제로는 기본값으로 켜서 알리지 않았다는 것입니다.\n구글은 인용이 맥락 없이 골라낸 것이라며 반박했습니다.` },
+          { label: `심층 분석 4`, text: `학교 쪽 변화가 큽니다.\n전 세계 초중고 관리자는 앞으로 몇 달 안에 AI 개요와 AI 모드, 렌즈가 없는 검색을 고를 수 있습니다.\n웹과 이미지, 동영상, 뉴스, 도서 탭은 그대로 남습니다.\n부모도 패밀리 링크에서 자녀 계정에 같은 설정을 적용할 수 있습니다.` },
+          { label: `심층 분석 5`, text: `왜 중요하냐면 AI를 기본값으로 켜는 방식에 제동이 걸렸기 때문입니다.\n특히 아이와 학교에서는 선택권이 회사에서 부모와 학교로 넘어갑니다.\n구글은 제미나이가 학교 계정에서 기본으로 꺼진 상태라고 다시 밝혔습니다.\n다른 AI 회사들도 아동 계정 기본 설정을 다시 봐야 할 수 있습니다.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/` } ]
+      },
+      en: {
+        title: `Google to pay $1B for turning Gemini on for kids`,
+        summary: `Google agreed to pay $1 billion to settle with the US Federal Trade Commission. The case covers Gemini being turned on for children under 13 without parental consent. Schools and parents will be able to choose Google Search without AI.`,
+        source: `Reuters, FTC, Google`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Google to pay $1B for turning Gemini on for kids\n\nGoogle agreed to pay $1 billion to settle with the US Federal Trade Commission.\nThe case covers Gemini being turned on for children under 13 without parental consent.\nSchools and parents will be able to choose Google Search without AI.\n\nSource: Reuters, FTC, Google` },
+          { label: `Deep dive 1`, text: `The settlement was filed in California federal court on Wednesday.\nGoogle will pay $1 billion and let schools and parents use Search without AI Mode.\nGoogle did not admit the allegations.\nInstead, it agreed to change product controls.` },
+          { label: `Deep dive 2`, text: `The key number is $1 billion.\nIt is the largest settlement to date under the Children's Online Privacy Protection Act.\nThe previous record was TikTok's $400 million settlement in August.\nGoogle itself paid $170 million over children's data on YouTube.` },
+          { label: `Deep dive 3`, text: `The FTC says Google decided in 2024 to extend a teen version of Gemini to accounts under 13.\nIt says Google turned the chatbot on by default without clearly telling parents or getting consent.\nThat broke promises that parents could control access, the FTC says.\nGoogle says the quotes were cherry-picked and do not reflect its policies.` },
+          { label: `Deep dive 4`, text: `The school change is the big product shift.\nK-12 administrators globally will be able to pick Search without AI Overviews, AI Mode or Lens in the coming months.\nWeb, Images, Videos, News and Books tabs stay.\nParents can apply the same setting through Family Link.` },
+          { label: `Deep dive 5`, text: `This matters because it pushes back on turning AI on by default.\nFor children and schools, the choice moves from the company to parents and schools.\nGoogle repeated that Gemini will be off by default for schools.\nOther AI companies may now need to recheck default settings for kids.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/` } ]
+      }
+    },
+    {
       id: "digest-dawn-1217", cat: "justin", time: "04:02", date: "2026-12-17",
       ko: {
         title: `구글의 새 보안 AI가 48시간 만에 제로데이 100개를 넘게 찾아냈습니다`,
