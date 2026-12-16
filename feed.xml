@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 18:27:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 19:02:00 GMT</lastBuildDate>
+    <item>
+      <title>구글의 새 보안 AI가 48시간 만에 제로데이 100개를 넘게 찾아냈습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-dawn-1217/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-dawn-1217/</guid>
+      <pubDate>Wed, 16 Dec 2026 19:02:00 GMT</pubDate>
+      <category>속보</category>
+      <description>구글이 검증받은 파트너에게만 여는 보안 전용 모델 제미나이 타이타늄을 공개했고, 연구자 5개 팀이 48시간 만에 제로데이 100개를 넘게 신고했습니다. 코그니션은 보안 회사 젤릭을 사들여 두 달도 안 돼 두 번째 보안 인수를 했습니다. 어도비는 포토샵과 라이트룸에서 생성형 AI를 한 번에 끄는 설정을 넣었고, 앤트로픽은 클로드가 업무의 25% 이상에 닿은 직업 비중이 4.6%에서 10.5%로 올랐다고 밝혔습니다.</description>
+      <content:encoded><![CDATA[<p>구글이 검증받은 파트너에게만 여는 보안 전용 모델 제미나이 타이타늄을 공개했고, 연구자 5개 팀이 48시간 만에 제로데이 100개를 넘게 신고했습니다. 코그니션은 보안 회사 젤릭을 사들여 두 달도 안 돼 두 번째 보안 인수를 했습니다. 어도비는 포토샵과 라이트룸에서 생성형 AI를 한 번에 끄는 설정을 넣었고, 앤트로픽은 클로드가 업무의 25% 이상에 닿은 직업 비중이 4.6%에서 10.5%로 올랐다고 밝혔습니다.</p>
+<p><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Google</a> · <a href="https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/">TechCrunch</a> · <a href="https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/">TechCrunch</a> · <a href="https://www.anthropic.com/research/economic-index-data-release-december-2026">Anthropic</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>데이터브릭스, 40억 달러 투자받아 기업가치 2,360억 달러 됐다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-databricks-1217/</link>

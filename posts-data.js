@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "digest-dawn-1217", cat: "justin", time: "04:02", date: "2026-12-17",
+      ko: {
+        title: `구글의 새 보안 AI가 48시간 만에 제로데이 100개를 넘게 찾아냈습니다`,
+        summary: `구글이 검증받은 파트너에게만 여는 보안 전용 모델 제미나이 타이타늄을 공개했고, 연구자 5개 팀이 48시간 만에 제로데이 100개를 넘게 신고했습니다. 코그니션은 보안 회사 젤릭을 사들여 두 달도 안 돼 두 번째 보안 인수를 했습니다. 어도비는 포토샵과 라이트룸에서 생성형 AI를 한 번에 끄는 설정을 넣었고, 앤트로픽은 클로드가 업무의 25% 이상에 닿은 직업 비중이 4.6%에서 10.5%로 올랐다고 밝혔습니다.`,
+        source: `Google, TechCrunch, Anthropic`,
+        blocks: [
+          { label: `구글 타이타늄`, text: `구글이 보안 전용 모델 제미나이 타이타늄을 공개했습니다.\n연구자 5개 팀이 48시간 써 보고 제로데이 100개를 넘게 신고했습니다.\n크롬에서는 몰랐던 취약점 140개를 찾아냈습니다.\n취약점 찾기부터 공격 시험, 패치, 악성코드 분석까지 맡습니다.\n다만 검증받은 핵심 인프라 운영자와 정부, 보안 업체만 쓸 수 있습니다.\n입력 100만 토큰에 6달러, 출력은 30달러입니다.` },
+          { label: `코그니션 젤릭`, text: `코그니션이 보안 회사 젤릭을 사들였습니다.\nAI 코딩 도구 데빈을 만드는 회사입니다.\n두 달도 안 돼 보안 회사를 두 번째로 산 겁니다.\n자율 보안 에이전트 V12도 함께 넘어옵니다.\n공격자가 AI를 먼저 쓴 만큼 방어 비용이 더 비싸졌다는 설명입니다.` },
+          { label: `어도비`, text: `어도비가 포토샵과 라이트룸에 생성형 AI 끄기 설정을 넣었습니다.\n설정에서 체크 하나를 풀면 생성 채우기와 확장, 제거가 꺼집니다.\n피사체 선택과 마스킹처럼 생성형이 아닌 AI는 그대로 씁니다.\n포토샵 28.1, 라이트룸 클래식 16.1부터 됩니다.\n일러스트레이터와 인디자인은 1월에, 프리미어는 봄에 붙습니다.` },
+          { label: `앤트로픽`, text: `앤트로픽이 클로드 사용 데이터를 매달 공개하기로 했습니다.\n직업 업무의 25% 이상에 클로드가 닿은 직업 비중이 4.6%에서 10.5%로 올랐습니다.\n2024년 4월과 2026년 10월을 비교한 수치입니다.\n자주 쓰는 상위 1% 작업 비중은 32%에서 26%로 줄었습니다.\n한곳에 몰리던 사용이 더 넓은 일로 번졌다는 뜻입니다.` }
+        ],
+        sources: [ { label: `Google`, url: `https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/` }, { label: `Anthropic`, url: `https://www.anthropic.com/research/economic-index-data-release-december-2026` } ]
+      },
+      en: {
+        title: `Google's new security AI found over 100 zero-days in 48 hours`,
+        summary: `Google introduced Gemini Titanium, a cyber-defense model open only to vetted partners, and five research teams reported over 100 zero-days in 48 hours. Cognition bought security firm Zellic, its second cyber deal in under two months. Adobe added a switch to turn generative AI off in Photoshop and Lightroom, and Anthropic says jobs where Claude touches 25% or more of tasks rose from 4.6% to 10.5%.`,
+        source: `Google, TechCrunch, Anthropic`,
+        blocks: [
+          { label: `Google Titanium`, text: `Google introduced Gemini Titanium, built only for cyber defense.\nFive teams used it for 48 hours and reported over 100 zero-days.\nIn Chrome it found 140 unknown vulnerabilities.\nAccess is limited to vetted operators, governments and security firms.\nPricing is $6 per million input tokens, $30 for output.` },
+          { label: `Cognition Zellic`, text: `Cognition, maker of Devin, acquired security firm Zellic.\nIt is its second cyber deal in under two months.\nThe deal includes V12, an autonomous security agent.` },
+          { label: `Adobe`, text: `Adobe added a switch to turn generative AI off in Photoshop and Lightroom.\nOne uncheck disables Generative Fill, Expand and Remove.\nSubject Select and Masking still work.\nIt needs Photoshop 28.1 or Lightroom Classic 16.1.` },
+          { label: `Anthropic`, text: `Anthropic will publish Claude usage data monthly.\nJobs where Claude touches 25% or more of tasks rose from 4.6% to 10.5%.\nThat compares April 2024 with October 2026.` }
+        ],
+        sources: [ { label: `Google`, url: `https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/` }, { label: `Anthropic`, url: `https://www.anthropic.com/research/economic-index-data-release-december-2026` } ]
+      }
+    },
+    {
       id: "breaking-databricks-1217", cat: "breaking", time: "03:27", date: "2026-12-17",
       ko: {
         title: `데이터브릭스, 40억 달러 투자받아 기업가치 2,360억 달러 됐다`,
