@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-databricks-1217", cat: "breaking", time: "03:27", date: "2026-12-17",
+      ko: {
+        title: `데이터브릭스, 40억 달러 투자받아 기업가치 2,360억 달러 됐다`,
+        summary: `데이터브릭스가 40억 달러 전략 투자를 받으며 기업가치가 2,360억 달러로 뛰었다고 발표했습니다. 연환산 매출은 80억 달러를 넘었고 전년보다 70% 넘게 늘었습니다. 이번 돈은 기업용 에이전트 지니와 유니티 온톨로지에 들어갑니다.`,
+        source: `Databricks, Reuters`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 데이터브릭스, 40억 달러 투자받아 기업가치 2,360억 달러 됐다\n\n데이터브릭스가 40억 달러 전략 투자를 받으며 기업가치가 2,360억 달러로 뛰었다고 발표했습니다.\n연환산 매출은 80억 달러를 넘었고 전년보다 70% 넘게 늘었습니다.\n이번 돈은 기업용 에이전트 지니와 유니티 온톨로지에 들어갑니다.\n\n출처: Databricks, Reuters` },
+          { label: `심층 분석 1`, text: `데이터브릭스는 16일 40억 달러 전략 투자를 발표했습니다.\n투자 후 기업가치는 2,360억 달러입니다.\n투자는 TPG가 주도했고 클리어레이크와 JP모건 자산운용, T.로 프라이스가 공동 주도했습니다.\n앤드리슨 호로위츠와 블랙록, GIC, 테마섹 등도 참여했습니다.` },
+          { label: `심층 분석 2`, text: `핵심 숫자는 매출입니다.\n연환산 매출이 80억 달러를 넘었고 3분기에 전년 동기보다 70% 넘게 성장했습니다.\n전 세계 2만 개 넘는 조직이 플랫폼을 쓰고, 포천 500 기업의 70%가 고객이라고 밝혔습니다.\n투자자들이 매출 성장 속도를 보고 돈을 넣은 셈입니다.` },
+          { label: `심층 분석 3`, text: `네 달 전과 비교하면 몸값이 확 뛰었습니다.\n데이터브릭스는 지난 8월 50억 달러를 받으며 기업가치 1,900억 달러를 인정받았습니다.\n이번 2,360억 달러는 그때보다 약 24% 높은 값입니다.\n11월에는 2,250억 달러 수준에서 추가 투자를 논의한다는 보도도 나왔습니다.` },
+          { label: `심층 분석 4`, text: `받은 돈은 두 곳에 들어갑니다.\n하나는 기업 업무를 맡는 상시 자율 에이전트 지니입니다.\n다른 하나는 회사 데이터와 업무 맥락을 에이전트에 연결하는 유니티 온톨로지입니다.\n데이터브릭스는 유니티 온톨로지를 오픈소스로 공개해 특정 업체에 묶이지 않게 하겠다고 했습니다.` },
+          { label: `심층 분석 5`, text: `왜 중요하냐면 기업 AI 경쟁이 모델에서 회사 데이터로 옮겨가고 있기 때문입니다.\n좋은 모델보다 우리 회사 데이터를 제대로 아는 에이전트가 승부처가 되고 있습니다.\n상장 없이 이 규모 투자가 이어지는 것도 AI 인프라 수요가 꺾이지 않았다는 신호입니다.\n관전 포인트는 이 성장 속도가 상장 시점까지 이어지는지입니다.` }
+        ],
+        sources: [ { label: `Databricks`, url: `https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year` } ]
+      },
+      en: {
+        title: `Databricks raises $4B at a $236B valuation`,
+        summary: `Databricks announced $4 billion in strategic funding at a $236 billion valuation. Its revenue run-rate crossed $8 billion, growing more than 70% year over year. The money goes to its Genie agent and Unity Ontology.`,
+        source: `Databricks, Reuters`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Databricks raises $4B at a $236B valuation\n\nDatabricks announced $4 billion in strategic funding at a $236 billion valuation.\nIts revenue run-rate crossed $8 billion, growing more than 70% year over year.\nThe money goes to its Genie agent and Unity Ontology.\n\nSource: Databricks, Reuters` },
+          { label: `Deep dive 1`, text: `Databricks announced $4 billion in strategic funding on Wednesday.\nThe round values the company at $236 billion.\nTPG led it, with Clearlake, J.P. Morgan Asset Management and T. Rowe Price as co-leads.\nAndreessen Horowitz, BlackRock, GIC and Temasek also took part.` },
+          { label: `Deep dive 2`, text: `The key number is revenue.\nThe run-rate crossed $8 billion, with growth above 70% year over year in the third quarter.\nMore than 20,000 organizations use the platform, including 70% of the Fortune 500.\nInvestors are paying for that growth rate.` },
+          { label: `Deep dive 3`, text: `Compare it with four months ago.\nIn August Databricks raised $5 billion at a $190 billion valuation.\nThe new $236 billion mark is about 24% higher.\nReports in November already pointed to talks around $225 billion.` },
+          { label: `Deep dive 4`, text: `The capital goes to two products.\nOne is Genie, its always-on autonomous agent for enterprise work.\nThe other is Unity Ontology, a governed layer connecting company data and context to every agent.\nDatabricks is open-sourcing Unity Ontology so customers avoid vendor lock-in.` },
+          { label: `Deep dive 5`, text: `This matters because enterprise AI competition is shifting from models to company data.\nAn agent that knows your data may matter more than a slightly better model.\nFunding at this scale without an IPO also signals AI infrastructure demand has not cooled.\nWatch whether this growth holds until the company goes public.` }
+        ],
+        sources: [ { label: `Databricks`, url: `https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year` } ]
+      }
+    },
+    {
       id: "digest-evening-1216", cat: "justin", time: "20:10", date: "2026-12-16",
       ko: {
         title: `앤트로픽에서는 직원 5,300명보다 에이전트 43,000개가 일합니다`,

@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 11:10:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:27:00 GMT</lastBuildDate>
+    <item>
+      <title>데이터브릭스, 40억 달러 투자받아 기업가치 2,360억 달러 됐다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-databricks-1217/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-databricks-1217/</guid>
+      <pubDate>Wed, 16 Dec 2026 18:27:00 GMT</pubDate>
+      <category>속보</category>
+      <description>데이터브릭스가 40억 달러 전략 투자를 받으며 기업가치가 2,360억 달러로 뛰었다고 발표했습니다. 연환산 매출은 80억 달러를 넘었고 전년보다 70% 넘게 늘었습니다. 이번 돈은 기업용 에이전트 지니와 유니티 온톨로지에 들어갑니다.</description>
+      <content:encoded><![CDATA[<p>데이터브릭스가 40억 달러 전략 투자를 받으며 기업가치가 2,360억 달러로 뛰었다고 발표했습니다. 연환산 매출은 80억 달러를 넘었고 전년보다 70% 넘게 늘었습니다. 이번 돈은 기업용 에이전트 지니와 유니티 온톨로지에 들어갑니다.</p>
+<p><a href="https://www.databricks.com/company/newsroom/press-releases/databricks-surpasses-8-billion-revenue-run-rate-growing-70-year">Databricks</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>앤트로픽에서는 직원 5,300명보다 에이전트 43,000개가 일합니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-evening-1216/</link>
