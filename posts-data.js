@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "digest-evening-1217", cat: "justin", time: "20:04", date: "2026-12-17",
+      ko: {
+        title: `공격 코드 한 줄 안 짜고 AI 에이전트로 서버 570대를 뚫었습니다`,
+        summary: `보안 회사 Wiz가 공개한 기록에 따르면, 한 공격자가 공개된 공격 코드를 AI 에이전트에게 맡겨 90분이 안 돼 서버 570대에서 코드 실행을 확인했습니다. 퍼플렉시티는 여럿이 팀으로 조사하는 321B 모델 Hydra 1 Flash를 MIT 라이선스로 공개했습니다. 마이크로소프트와 아마존은 백악관 AI 안전 약속에 합류했고, 굿파이어는 모델 속마음을 읽는 기술로 2억 달러를 유치했습니다.`,
+        source: `Wiz Research, Perplexity, CNBC, TechCrunch`,
+        blocks: [
+          { label: `Wiz 에이전트 공격 기록`, text: `보안 회사 Wiz가 AI 에이전트 공격 기록을 공개했습니다.\n공격자는 공개된 공격 코드를 에이전트에게 맡겼습니다.\n에이전트는 주소 6,392개를 시험해 취약한 584개를 찾았습니다.\n90분이 안 돼 서버 570대에서 코드 실행까지 확인했습니다.\n전체로는 클라우드 서버 6,000대 넘게 공격 흔적이 남았습니다.\n패치만으로는 부족하고 비밀 키 교체까지 필요하다고 합니다.` },
+          { label: `퍼플렉시티 Hydra 1 Flash`, text: `퍼플렉시티가 조사 전용 모델 Hydra 1 Flash를 공개했습니다.\n매개변수 321B짜리 모델 가중치를 MIT 라이선스로 풀었습니다.\n같은 모델 여럿이 일을 나눠 맡고 서로 출처를 확인합니다.\n법률 조사 평가에서는 오픈웨이트 모델 중 1위였습니다.\n점수는 55.77%, 과제당 비용은 0.09달러였습니다.` },
+          { label: `백악관 AI 안전 약속`, text: `마이크로소프트와 아마존이 백악관 AI 안전 약속에 합류했습니다.\n먼저 서명한 6개 회사에 두 회사가 더해진 겁니다.\n훈련과 배포 때 안전 위험을 살피고 전담 팀을 두는 내용입니다.\n먼저 서명한 회사들은 12월 31일까지 실행 계획을 내야 합니다.\n두 회사에도 같은 기한이 적용되는지는 아직 정해지지 않았습니다.` },
+          { label: `굿파이어 2억 달러`, text: `AI 안전 스타트업 굿파이어가 2억 달러를 유치했습니다.\n기업가치는 21억 달러로 보도됐습니다.\n모델 내부 신호를 읽어 왜 그렇게 행동하는지 밝히는 회사입니다.\n오픈AI의 안전 감사 업체 중 하나로도 뽑혔습니다.\n원치 않는 행동을 안에서 먼저 잡아내겠다는 목표입니다.` }
+        ],
+        sources: [ { label: `Wiz Research`, url: `https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation` }, { label: `Perplexity`, url: `https://huggingface.co/perplexity-ai/hydra-1-flash` }, { label: `CNBC`, url: `https://www.cnbcafrica.com/2026/microsoft-and-amazon-join-trumps-voluntary-ai-safety-pact` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/` } ]
+      },
+      en: {
+        title: `One attacker breached 570 servers with AI agents, writing no exploit code`,
+        summary: `Wiz published a record showing one operator handed public exploit code to AI agents and verified code execution on 570 servers in under 90 minutes. Perplexity released Hydra 1 Flash, a 321B model that researches as a team, under the MIT license. Microsoft and Amazon joined the White House AI safety pact, and Goodfire raised $200 million to read what AI models are thinking.`,
+        source: `Wiz Research, Perplexity, CNBC, TechCrunch`,
+        blocks: [
+          { label: `Wiz agent attack record`, text: `Wiz published an AI agent attack record.\nAgents tested 6,392 addresses, found 584 vulnerable.\nIn under 90 minutes, they verified code execution on 570 servers.\nOver 6,000 cloud servers carried attack traces.\nPatching alone is not enough. Rotate secret keys too.` },
+          { label: `Perplexity Hydra 1 Flash`, text: `Perplexity released Hydra 1 Flash for research.\nIts 321B weights are open under MIT.\nCopies split work and check each other's sources.\nIt led open-weight models on a legal research test.\nScore 55.77%, at $0.09 per task.` },
+          { label: `White House AI safety pact`, text: `Microsoft and Amazon joined the White House AI safety pact.\nThey join six companies that signed in September.\nSigners monitor risks and set up safety teams.\nThe first six must publish plans by December 31.\nTheir deadline is still unclear.` },
+          { label: `Goodfire raises $200M`, text: `Goodfire raised $200 million for AI safety.\nReports put its valuation at $2.1 billion.\nIt reads internal signals to explain behavior.\nIt is also one of OpenAI's safety auditors.` }
+        ],
+        sources: [ { label: `Wiz Research`, url: `https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation` }, { label: `Perplexity`, url: `https://huggingface.co/perplexity-ai/hydra-1-flash` }, { label: `CNBC`, url: `https://www.cnbcafrica.com/2026/microsoft-and-amazon-join-trumps-voluntary-ai-safety-pact` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/` } ]
+      }
+    },
+    {
       id: "breaking-ramp-1217", cat: "breaking", time: "19:20", date: "2026-12-17",
       ko: {
         title: `AI 핀테크 램프, 30억 달러 투자받아 기업가치 780억 달러 됐다`,

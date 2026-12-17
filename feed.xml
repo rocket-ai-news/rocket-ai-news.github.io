@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 10:20:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:04:00 GMT</lastBuildDate>
+    <item>
+      <title>공격 코드 한 줄 안 짜고 AI 에이전트로 서버 570대를 뚫었습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-evening-1217/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-evening-1217/</guid>
+      <pubDate>Thu, 17 Dec 2026 11:04:00 GMT</pubDate>
+      <category>속보</category>
+      <description>보안 회사 Wiz가 공개한 기록에 따르면, 한 공격자가 공개된 공격 코드를 AI 에이전트에게 맡겨 90분이 안 돼 서버 570대에서 코드 실행을 확인했습니다. 퍼플렉시티는 여럿이 팀으로 조사하는 321B 모델 Hydra 1 Flash를 MIT 라이선스로 공개했습니다. 마이크로소프트와 아마존은 백악관 AI 안전 약속에 합류했고, 굿파이어는 모델 속마음을 읽는 기술로 2억 달러를 유치했습니다.</description>
+      <content:encoded><![CDATA[<p>보안 회사 Wiz가 공개한 기록에 따르면, 한 공격자가 공개된 공격 코드를 AI 에이전트에게 맡겨 90분이 안 돼 서버 570대에서 코드 실행을 확인했습니다. 퍼플렉시티는 여럿이 팀으로 조사하는 321B 모델 Hydra 1 Flash를 MIT 라이선스로 공개했습니다. 마이크로소프트와 아마존은 백악관 AI 안전 약속에 합류했고, 굿파이어는 모델 속마음을 읽는 기술로 2억 달러를 유치했습니다.</p>
+<p><a href="https://www.wiz.io/blog/nemesiis-aftermath-agentless-post-exploitation">Wiz Research</a> · <a href="https://huggingface.co/perplexity-ai/hydra-1-flash">Perplexity</a> · <a href="https://www.cnbcafrica.com/2026/microsoft-and-amazon-join-trumps-voluntary-ai-safety-pact">CNBC</a> · <a href="https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/">TechCrunch</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>AI 핀테크 램프, 30억 달러 투자받아 기업가치 780억 달러 됐다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-ramp-1217/</link>
