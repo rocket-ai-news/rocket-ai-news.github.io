@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-physical-intelligence-1217", cat: "breaking", time: "11:26", date: "2026-12-17",
+      ko: {
+        title: `피지컬 인텔리전스, 15억 달러 넘게 투자받고 로봇 모델 π1 내놨다`,
+        summary: `피지컬 인텔리전스가 15억 달러 넘게 투자받아 기업가치 206억 달러가 됐다고 Reuters가 보도했습니다. 같은 날 공개한 새 로봇 모델 π1은 장보기 정리부터 요리까지 긴 작업을 이어서 해냅니다. 이전 모델보다 10배 긴 작업까지 맡을 수 있다는 회사 설명입니다.`,
+        source: `Reuters, Physical Intelligence`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 피지컬 인텔리전스, 15억 달러 넘게 투자받고 로봇 모델 π1 내놨다\n\n피지컬 인텔리전스가 15억 달러 넘게 투자받아 기업가치 206억 달러가 됐다고 Reuters가 보도했습니다.\n같은 날 공개한 새 로봇 모델 π1은 장보기 정리부터 요리까지 긴 작업을 이어서 해냅니다.\n이전 모델보다 10배 긴 작업까지 맡을 수 있다는 회사 설명입니다.\n\n출처: Reuters, Physical Intelligence` },
+          { label: `심층 분석 1`, text: `피지컬 인텔리전스는 16일 새 로봇 모델 π1을 공개했습니다.\n같은 날 Reuters는 이 회사가 15억 달러 넘게 투자받았다고 보도했습니다.\n투자 라운드는 Avenir와 Lux Capital이 주도했고 기업가치는 206억 달러로 평가됐습니다.\n투자 금액과 기업가치는 관계자 인용 보도이며, 회사가 공식 발표로 확인한 숫자는 아닙니다.` },
+          { label: `심층 분석 2`, text: `핵심 숫자는 작업 지속 시간입니다.\nπ1은 전문가가 7분 가까이 걸리는 작업까지 절반 이상 진행할 수 있습니다.\n8개월 전 모델 π0.7은 39초, 그 전 π0.5는 8초였습니다.\n회사는 이전 최고 모델보다 10배 많은 사람 작업을 맡을 수 있다고 설명합니다.` },
+          { label: `심층 분석 3`, text: `π1은 언어와 영상, 로봇 동작을 처음부터 함께 학습했습니다.\n기존 π0 계열이 언어 모델에 로봇 제어를 붙인 방식이었다면, π1은 동작 자체를 학습 재료로 삼습니다.\n이해용 뼈대는 80억 개 매개변수 규모입니다.\n계획을 세우는 추론과 실제 움직임을 만드는 생성이 한 모델 안에서 이어집니다.` },
+          { label: `심층 분석 4`, text: `평가 규모도 큽니다.\n학습에 없던 장면에서 300개 넘는 지시로 1만 번 넘게 시험했습니다.\n장보기 정리와 요리, 빨래 정리, 전선 뭉치 제작 같은 긴 작업을 시연했습니다.\n훈련에서 본 적 없는 로봇 두 종류에서도 작업 진행률 90%를 넘겼다고 회사는 밝혔습니다.` },
+          { label: `심층 분석 5`, text: `다만 이 수치는 회사 자체 평가입니다.\n작업 절반 진행이 곧 완벽한 완료를 뜻하지는 않습니다.\n모델은 파트너에게 API로 제공되고, 먼저 써보려면 베타 프로그램에 신청해야 합니다.\n206억 달러 기업가치를 정당화할 실제 고객 도입이 다음 관전 포인트입니다.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/` } ]
+      },
+      en: {
+        title: `Physical Intelligence raises over $1.5B and unveils robot model π1`,
+        summary: `Physical Intelligence has raised over $1.5 billion at a $20.6 billion valuation, Reuters reported. Its new robot model π1 can carry out long jobs from unpacking groceries to cooking. The company says it handles tasks requiring 10 times as much human work as its previous best model.`,
+        source: `Reuters, Physical Intelligence`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Physical Intelligence raises over $1.5B and unveils robot model π1\n\nPhysical Intelligence has raised over $1.5 billion at a $20.6 billion valuation, Reuters reported.\nIts new robot model π1 can carry out long jobs from unpacking groceries to cooking.\nThe company says it handles tasks requiring 10 times as much human work as its previous best model.\n\nSource: Reuters, Physical Intelligence` },
+          { label: `Deep dive 1`, text: `Physical Intelligence unveiled its new robot model π1 on Wednesday.\nThe same day, Reuters reported the company had raised over $1.5 billion.\nAvenir and Lux Capital led the round, which valued the company at $20.6 billion.\nThe funding figures come from a source cited by Reuters, not a company announcement.` },
+          { label: `Deep dive 2`, text: `The key number is task duration.\nπ1 can make at least half progress on tasks that take an expert nearly 7 minutes.\nIts predecessor π0.7 from eight months ago managed 39 seconds, and π0.5 managed 8 seconds.\nThe company says π1 handles tasks requiring 10 times as much human work.` },
+          { label: `Deep dive 3`, text: `π1 was trained jointly on language, video and robot actions from the start.\nEarlier π0 models added robot control on top of a language model.\nIts understanding backbone has 8 billion parameters.\nPlanning, reasoning and motion generation all happen inside one model.` },
+          { label: `Deep dive 4`, text: `The evaluation was large.\nThe company ran over 10,000 trials across more than 300 instructions in scenes outside its training data.\nIt demonstrated unpacking groceries, cooking, putting away laundry and making wire harnesses.\nOn two robot types it had never trained on, π1 passed 90% task progress, the company said.` },
+          { label: `Deep dive 5`, text: `These are still the company's own evaluations.\nHalf progress on a task is not flawless completion.\nThe model is offered to partners through an API, with early access through a beta program.\nReal customer adoption is what has to justify a $20.6 billion valuation.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/` } ]
+      }
+    },
+    {
       id: "deepdive-lyria-1217", cat: "deep", time: "10:00", date: "2026-12-17",
       ko: {
         title: `AI 음악은 이제 통째로 다시 만들지 않아도 됩니다`,
