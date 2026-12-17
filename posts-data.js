@@ -1,5 +1,37 @@
     var POSTS = [
     {
+      id: "breaking-newsweek-1217", cat: "breaking", time: "23:26", date: "2026-12-17",
+      ko: {
+        title: `뉴스위크, 오픈AI가 기사 수만 건 긁어 학습시켰다며 집단소송 걸었다`,
+        summary: `미국 시사주간지 뉴스위크가 오픈AI를 상대로 집단소송을 제안했습니다. 기사 수만 건을 긁어 챗GPT 모델 학습에 썼다는 주장으로, 기사 1건당 최대 15만 달러의 배상을 요구했습니다.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 뉴스위크, 오픈AI가 기사 수만 건 긁어 학습시켰다며 집단소송 걸었다\n\n미국 시사주간지 뉴스위크가 오픈AI를 상대로 집단소송을 제안했습니다.\n오픈AI가 기사 수만 건을 긁어 챗GPT 모델 학습에 썼다는 주장입니다.\n기사 1건당 최대 15만 달러의 배상을 요구했습니다.\n\n출처: Reuters` },
+          { label: `심층 분석 1`, text: `뉴스위크는 12월 17일 맨해튼 연방 법원에 소장을 냈습니다.\nAI 학습을 두고 저작권자들이 낸 수십 건의 소송 가운데, 뉴스사가 집단소송을 제안한 건 이번이 처음입니다.\n법원이 집단을 인정하면 여러 매체의 청구가 한 사건으로 묶일 수 있습니다.\n그만큼 배상 규모도 커질 수 있다고 Reuters는 전했습니다.` },
+          { label: `심층 분석 2`, text: `소장의 핵심 수치는 기사 수만 건과 건당 최대 15만 달러입니다.\n뉴스위크는 오픈AI가 챗GPT 뒤의 모델을 학습시키려고 자사 기사를 대량으로 긁어갔다고 주장했습니다.\n건당 상한만 놓고 봐도 청구 규모가 크게 불어날 수 있는 구조입니다.\n다만 실제 배상액은 법원 판단과 집단 인정 여부에 달렸습니다.` },
+          { label: `심층 분석 3`, text: `뉴스위크 편집장 Jennifer Cunningham은 Reuters에 우리와 동료 매체들이 작업에 대한 보상을 받아야 한다고 말했습니다.\n사회와 민주주의에 필수적이고, 오픈AI 모델 자체도 학습할 콘텐츠가 필요하다는 주장입니다.\n작은 매체들이 법적 대응에 나설 힘이 되길 바란다고도 했습니다.\n생존이 걸린 문제라는 말도 덧붙였습니다.` },
+          { label: `심층 분석 4`, text: `오픈AI는 이번 소장에 즉각 답하지 않았습니다.\n다만 회사는 AI 학습이 미국 저작권법의 공정 이용에 해당해 합법이라는 입장을 밝혀 왔습니다.\n뉴욕타임스를 비롯한 다른 뉴스사들도 오픈AI를 따로 고소했고, 그 사건들은 맨해튼에서 병합돼 심리 중입니다.\n뉴스위크 사건은 Newsweek LLC 대 OpenAI Foundation, 사건번호 1:26-cv-11125입니다.` },
+          { label: `심층 분석 5`, text: `비교 기준은 앤트로픽의 합의입니다.\n앤트로픽은 지난해 작가 집단소송을 15억 달러에 합의했고, 미국 저작권 역사상 알려진 최대 지급액이었습니다.\n뉴스위크 소송이 집단으로 인정되면 뉴스 업계 전체의 청구로 번질 수 있습니다.\n관전 포인트는 법원이 집단을 인정하는지와 공정 이용 판단입니다.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/legal/government/newsweek-files-class-action-against-openai-over-ai-training-2026-12-17/` } ]
+      },
+      en: {
+        title: `Newsweek sues OpenAI as a class, saying it scraped tens of thousands of articles to train ChatGPT`,
+        summary: `Newsweek has filed a proposed class action against OpenAI, saying it scraped tens of thousands of articles to train the models behind ChatGPT. It is seeking damages of up to $150,000 per work.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Newsweek sues OpenAI as a class, saying it scraped tens of thousands of articles to train ChatGPT\n\nNewsweek has filed a proposed class action against OpenAI.\nIt says OpenAI scraped tens of thousands of its articles to train the models behind ChatGPT.\nIt is seeking damages of up to $150,000 per work.\n\nSource: Reuters` },
+          { label: `Deep dive 1`, text: `Newsweek filed the complaint in Manhattan federal court on December 17.\nAmong dozens of copyright suits over AI training, it is the first class action brought by a news organization.\nIf the court certifies the class, claims from several outlets could be combined.\nReuters notes that could lead to greater damages.` },
+          { label: `Deep dive 2`, text: `The key figures are tens of thousands of articles and up to $150,000 per work.\nNewsweek says OpenAI scraped its articles to train the models behind ChatGPT.\nAt that per-work ceiling, the claim could grow very large.\nThe actual amount depends on the court and on class certification.` },
+          { label: `Deep dive 3`, text: `Editor in chief Jennifer Cunningham told Reuters Newsweek and its peers need to be compensated for their work.\nShe called it essential for society, for a healthy democracy, and for OpenAI's own models, which need content to train on.\nShe said the step could empower smaller publishers without resources for a legal stand.\nShe added that survival is at stake.` },
+          { label: `Deep dive 4`, text: `OpenAI did not immediately respond to a request for comment.\nThe company has said its AI training is legal under the US copyright doctrine of fair use.\nOther outlets, including the New York Times, have sued OpenAI in individual cases consolidated in Manhattan.\nThe case is Newsweek LLC v. OpenAI Foundation, No. 1:26-cv-11125.` },
+          { label: `Deep dive 5`, text: `The benchmark is Anthropic's settlement.\nAnthropic settled an authors' class action over AI training for $1.5 billion last year, the largest known payout in US copyright history.\nIf Newsweek's class is certified, the claim could spread across the news industry.\nWatch whether the court certifies the class and how it treats fair use.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/legal/government/newsweek-files-class-action-against-openai-over-ai-training-2026-12-17/` } ]
+      }
+    },
+
+    {
       id: "breaking-cyera-1217", cat: "breaking", time: "21:22", date: "2026-12-17",
       ko: {
         title: `AI 보안 회사 Cyera, 10억 달러 투자받아 기업가치 200억 달러 됐다`,
