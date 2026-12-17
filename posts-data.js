@@ -1,5 +1,46 @@
     var POSTS = [
     {
+      id: "deepdive-lyria-1217", cat: "deep", time: "10:00", date: "2026-12-17",
+      ko: {
+        title: `AI 음악은 이제 통째로 다시 만들지 않아도 됩니다`,
+        summary: `구글 리리아 4는 곡을 만들기 전에 구조부터 설계합니다. 그래서 가사 한 구간이나 악기 하나만 골라 고칠 수 있습니다. 흥얼거린 멜로디를 넣으면 최대 5분 곡으로 키웁니다.`,
+        source: `Google DeepMind`,
+        blocks: [
+          { label: `대표글`, text: `AI 음악은 이제 통째로 다시 만들지 않아도 됩니다\n\n구글 리리아 4는 곡을 만들기 전에 구조부터 설계합니다.\n그래서 가사 한 구간이나 악기 하나만 골라 고칠 수 있습니다.\n흥얼거린 멜로디를 넣으면 최대 5분 곡으로 키웁니다.\n\n진짜 변화는 생성 속도가 아니라 편집 방식에 있습니다.` },
+          { label: `심층 분석 1`, text: `구글이 12월 15일 음악 모델 리리아 4를 공개했습니다.\n구글은 이 모델을 스튜디오에서 함께 일하는 협업자라고 설명합니다.\n기존 AI 음악은 프롬프트를 넣고 결과물을 받는 방식이었습니다.\n마음에 안 드는 부분이 있으면 처음부터 다시 만들어야 했습니다.\n리리아 4는 그 반복을 줄이는 데 초점을 맞췄습니다.` },
+          { label: `심층 분석 2`, text: `핵심은 소리를 만들기 전에 곡 설계도를 먼저 짠다는 점입니다.\n인트로부터 벌스, 코러스, 브릿지, 아웃트로까지 구간을 나눕니다.\n구간마다 박자, 악기, 분위기, 가사를 시간표처럼 적어 둡니다.\n곡 길이는 45초부터 최대 5분까지 만들 수 있습니다.\n이 설계도가 남아 있어야 나중에 특정 구간만 고칠 수 있습니다.` },
+          { label: `심층 분석 3`, text: `숫자로 보면 편집 범위가 더 분명해집니다.\n최종 곡은 48kHz 음질로 만들어집니다.\n스타일 참고용 클립은 5초에서 20초짜리를 넣을 수 있습니다.\n15초짜리 신스 동기나 흥얼거림을 완성 곡으로 늘릴 수 있습니다.\n다만 음질과 음악성은 구글 자체 설명이라 독립 검증은 아직 없습니다.` },
+          { label: `심층 분석 4`, text: `내 녹음을 출발점으로 삼을 수도 있습니다.\n드럼 비트나 기타 루프, 보컬 녹음을 올리면 그 위에 곡을 쌓습니다.\n흥얼거린 멜로디를 악기 소리로 바꿀 수도 있습니다.\n목소리 녹음을 바탕으로 그 창법의 새 곡을 만드는 기능도 있습니다.\n텍스트 설명보다 실제 소리에서 시작한다는 점이 다릅니다.` },
+          { label: `심층 분석 5`, text: `편집은 구간 단위와 악기 단위로 나뉩니다.\n특정 구간의 가사만 다시 쓰거나 연주만 바꿀 수 있습니다.\n악기 하나를 빼거나 다른 악기로 교체할 수도 있습니다.\n보컬은 남기고 반주만 바꾸는 커버도 만들 수 있습니다.\n곡 전체를 다른 장르로 바꾸는 것도 가능합니다.` },
+          { label: `심층 분석 6`, text: `가사 번역도 멜로디를 유지한 채 이뤄집니다.\n영어, 스페인어, 프랑스어, 이탈리아어, 포르투갈어, 일본어를 지원합니다.\n번역할 때 가수의 음색과 리듬은 그대로 둔다고 합니다.\n한 곡을 여러 언어 버전으로 내는 비용이 크게 줄 수 있습니다.\n다만 일부 언어의 발음은 아직 다듬는 중이라고 구글이 밝혔습니다.` },
+          { label: `심층 분석 7`, text: `이 흐름은 구글이 오래 준비해 온 방향입니다.\n구글은 10년 전 음악 AI 프로젝트 마젠타를 시작했습니다.\n유튜브에서는 음악가들과 함께 쓰는 실험도 이어 왔습니다.\n리리아 4는 그 실험을 실제 제작 도구로 옮긴 단계에 가깝습니다.\n플로우 뮤직에서는 만든 곡을 기존 제작 프로그램으로 내보낼 수도 있습니다.` },
+          { label: `심층 분석 8`, text: `왜 중요한지는 AI 음악의 경쟁 기준이 바뀌기 때문입니다.\n지금까지는 한 번에 그럴듯한 곡을 뽑는 능력이 중심이었습니다.\n앞으로는 마음에 드는 부분을 지키며 고치는 능력이 중요해집니다.\n이건 이미지 생성에서 부분 수정이 표준이 된 흐름과 닮았습니다.\n구글도 리리아 4를 음악판 나노 바나나라고 부르고 있습니다.` },
+          { label: `심층 분석 9`, text: `반론은 권리와 품질 검증이 아직 끝나지 않았다는 점입니다.\n구글은 쓸 권리가 있는 자료로 학습했다고 설명합니다.\n특정 가수를 지목하면 넓은 영감 수준으로만 반영한다고 합니다.\n모든 곡에는 들리지 않는 SynthID 워터마크가 들어갑니다.\n그래도 학습 자료의 구체적인 범위는 공개되지 않았습니다.` },
+          { label: `심층 분석 10`, text: `한계도 구글이 직접 적어 뒀습니다.\n빽빽한 믹스 속 아주 짧은 구간 수정은 아직 어렵습니다.\n세밀한 믹싱 조정과 복잡한 박자 변경도 마찬가지입니다.\n지금은 플로우 뮤직과 API, AI 스튜디오, 유튜브 쇼츠에 풀리는 중입니다.\n관전 포인트는 음악가들이 실제로 이 편집 방식을 받아들이는지입니다.` }
+        ],
+        sources: [ { label: `Google DeepMind`, url: `https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/` } ]
+      },
+      en: {
+        title: `AI music no longer needs a full restart`,
+        summary: `Google Lyria 4 plans a song before it generates one. So you can rewrite one section or swap one instrument. Hum a melody and it can grow into a track up to 5 minutes.`,
+        source: `Google DeepMind`,
+        blocks: [
+          { label: `Main post`, text: `AI music no longer needs a full restart\n\nGoogle Lyria 4 plans a song before it generates one.\nSo you can rewrite one section or swap one instrument.\nHum a melody and it can grow into a track up to 5 minutes.\n\nThe real shift is editing, not generation speed.` },
+          { label: `Deep dive 1`, text: `Google introduced its Lyria 4 music model on December 15.\nGoogle describes it as a collaborator in the studio.\nOlder AI music meant prompting, listening, then starting over.\nIf one part was wrong, the whole track had to be remade.\nLyria 4 is built to cut that restart loop.` },
+          { label: `Deep dive 2`, text: `The core is a song plan made before any audio exists.\nIt maps intro, verse, chorus, bridge, and outro sections.\nEach section carries tempo, instruments, styling, and lyrics.\nTracks can run from 45 seconds to five minutes.\nThat saved plan is what makes targeted edits possible later.` },
+          { label: `Deep dive 3`, text: `The numbers show the editing range more clearly.\nFinished tracks render at 48kHz audio.\nA style reference clip can be 5 to 20 seconds long.\nA 15-second synth motif or hum can become a full arrangement.\nSound quality claims are Google's own, with no independent test yet.` },
+          { label: `Deep dive 4`, text: `Your own recordings can be the starting point.\nUpload a drum beat, guitar loop, or vocal take to build around.\nA hummed melody can be turned into an instrument.\nA voice recording can seed an original song in that vocal style.\nIt starts from real sound, not just a text description.` },
+          { label: `Deep dive 5`, text: `Editing works by section and by instrument.\nRewrite one section's lyrics or reshape one passage.\nExtract, swap, or re-orchestrate a single instrument.\nKeep the vocals and replace only the backing arrangement.\nOr flip the whole track into a different genre.` },
+          { label: `Deep dive 6`, text: `Lyric translation keeps the melody intact.\nIt covers English, Spanish, French, Italian, Portuguese, and Japanese.\nGoogle says vocal timbre and rhythmic cadence stay in place.\nReleasing one song in many languages gets much cheaper.\nPronunciation in some languages is still improving, Google admits.` },
+          { label: `Deep dive 7`, text: `This direction has been building for years at Google.\nGoogle launched its Magenta music AI project a decade ago.\nIt has also run experiments with musicians through YouTube.\nLyria 4 moves that work into a real production tool.\nIn Flow Music, tracks can be exported into a DAW workflow.` },
+          { label: `Deep dive 8`, text: `It matters because the basis of competition is shifting.\nUntil now, AI music prized a convincing track in one shot.\nNext, keeping what works while fixing the rest matters more.\nThat mirrors image generation, where targeted edits became standard.\nGoogle itself calls Lyria 4 the Nano Banana for music.` },
+          { label: `Deep dive 9`, text: `The counterpoint is that rights and quality checks remain open.\nGoogle says it trained on material it has the right to use.\nNaming an artist counts only as broad inspiration, Google says.\nEvery track carries an inaudible SynthID watermark.\nThe exact scope of training material is still not disclosed.` },
+          { label: `Deep dive 10`, text: `Google lists the limits itself.\nVery short tweaks inside a dense mix are still hard.\nFine mixing adjustments and complex time-signature shifts are too.\nIt is rolling out in Flow Music, the API, AI Studio, and Shorts.\nWatch whether musicians actually adopt this editing workflow.` }
+        ],
+        sources: [ { label: `Google DeepMind`, url: `https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/` } ]
+      }
+    },
+    {
       id: "breaking-samsung-texas-1217", cat: "breaking", time: "09:26", date: "2026-12-17",
       ko: {
         title: `삼성전자, 텍사스에 960억 달러 더 투자해 공장 3개 더 짓는다`,

@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:26:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 음악은 이제 통째로 다시 만들지 않아도 됩니다</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-lyria-1217/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-lyria-1217/</guid>
+      <pubDate>Thu, 17 Dec 2026 01:00:00 GMT</pubDate>
+      <category>심층</category>
+      <description>구글 리리아 4는 곡을 만들기 전에 구조부터 설계합니다. 그래서 가사 한 구간이나 악기 하나만 골라 고칠 수 있습니다. 흥얼거린 멜로디를 넣으면 최대 5분 곡으로 키웁니다.</description>
+      <content:encoded><![CDATA[<p>구글 리리아 4는 곡을 만들기 전에 구조부터 설계합니다. 그래서 가사 한 구간이나 악기 하나만 골라 고칠 수 있습니다. 흥얼거린 멜로디를 넣으면 최대 5분 곡으로 키웁니다.</p>
+<p><a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/">Google DeepMind</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>삼성전자, 텍사스에 960억 달러 더 투자해 공장 3개 더 짓는다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-samsung-texas-1217/</link>
