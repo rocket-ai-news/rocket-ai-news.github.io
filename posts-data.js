@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "fallback-copilot-1218", cat: "justin", time: "07:21", date: "2026-12-18",
+      ko: {
+        title: `마이크로소프트 코파일럿, 신규 가입이 1,300만 명에서 500만 명으로 줄었다는 보도`,
+        summary: `마이크로소프트 365 코파일럿 가입자가 9월 말 약 3,800만 명으로 6월 말 약 3,300만 명에서 15% 늘었지만, 분기 신규 가입은 약 1,300만 명에서 약 500만 명으로 줄었다고 The Information이 보도했고 로이터가 전했습니다. 회사는 10월 실적에서 가입자 수를 공개하지 않았고, 대형 고객에게는 월 30달러를 1달러까지 할인했다는 보도도 나왔습니다.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `대표글`, text: `마이크로소프트 코파일럿, 신규 가입이 한 분기 만에 1,300만 명에서 500만 명으로 줄었다는 보도가 나왔습니다\n\n9월 말 가입자는 약 3,800만 명으로, 6월 말 약 3,300만 명에서 15% 늘어난 것으로 보도됐습니다. 이는 마이크로소프트가 1월부터 가입자 수를 공개한 뒤 가장 느린 분기 성장입니다. 회사는 앞선 세 분기와 달리 10월 실적 발표에서 이 숫자를 공개하지 않았습니다.\n\n출처: Reuters (The Information 보도 인용)` },
+          { label: `상세 댓글 1`, text: `숫자를 아는 소식통 2명을 인용한 The Information 보도입니다. 재무책임자 에이미 후드는 비공개 자리에서 둔화의 원인을 영업 조직으로 지목했다고 보도됐습니다. 마이크로소프트는 로이터의 논평 요청에 바로 답하지 않았습니다.` },
+          { label: `상세 댓글 2`, text: `대형 고객에게는 사용자당 월 30달러인 코파일럿을 1달러까지 할인해 팔았다고 합니다. 오픈AI·앤트로픽·구글과 업무용 AI 경쟁이 세지는 가운데 나온 둔화라, 할인 없이도 기업이 돈을 낼지가 관전 포인트입니다.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-2026-12-17/` } ]
+      },
+      en: {
+        title: `Microsoft Copilot new seats reportedly fell from 13 million to 5 million`,
+        summary: `Microsoft 365 Copilot subscribers reached about 38 million at the end of September, up 15% from roughly 33 million at the end of June, but quarterly net adds fell from about 13 million to about 5 million, The Information reported via Reuters. Microsoft left the figure out of its October earnings, and large customers were reportedly offered discounts from 30 dollars to 1 dollar per user per month.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `Main post`, text: `Microsoft Copilot new seats reportedly fell from 13 million to 5 million in one quarter\n\nSubscribers hit about 38 million at end-September, up 15% from roughly 33 million at end-June. That was the slowest quarterly gain since Microsoft began reporting the figure in January. Microsoft left it out of its October earnings, unlike the prior three quarters.\n\nSource: Reuters, citing The Information` },
+          { label: `Detail 1`, text: `The Information cited two people with knowledge of the figures. CFO Amy Hood privately blamed the sales organization for the slowdown, according to the report. Microsoft did not immediately respond to a Reuters request for comment.` },
+          { label: `Detail 2`, text: `Large customers were offered Copilot for as little as 1 dollar per user per month, down from the usual 30 dollars. With OpenAI, Anthropic and Google pressing in workplace AI, the question is whether companies keep paying without deep discounts.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-2026-12-17/` } ]
+      }
+    },
+    {
       id: "digest-dawn-1218", cat: "justin", time: "04:04", date: "2026-12-18",
       ko: {
         title: `미스트랄이 중국 오픈 모델과 맞먹는 모델을 7분의 1 크기로 내놨습니다`,

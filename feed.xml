@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 19:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:21:00 GMT</lastBuildDate>
+    <item>
+      <title>마이크로소프트 코파일럿, 신규 가입이 1,300만 명에서 500만 명으로 줄었다는 보도</title>
+      <link>https://rocket-ai-news.github.io/posts/fallback-copilot-1218/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/fallback-copilot-1218/</guid>
+      <pubDate>Thu, 17 Dec 2026 22:21:00 GMT</pubDate>
+      <category>속보</category>
+      <description>마이크로소프트 365 코파일럿 가입자가 9월 말 약 3,800만 명으로 6월 말 약 3,300만 명에서 15% 늘었지만, 분기 신규 가입은 약 1,300만 명에서 약 500만 명으로 줄었다고 The Information이 보도했고 로이터가 전했습니다. 회사는 10월 실적에서 가입자 수를 공개하지 않았고, 대형 고객에게는 월 30달러를 1달러까지 할인했다는 보도도 나왔습니다.</description>
+      <content:encoded><![CDATA[<p>마이크로소프트 365 코파일럿 가입자가 9월 말 약 3,800만 명으로 6월 말 약 3,300만 명에서 15% 늘었지만, 분기 신규 가입은 약 1,300만 명에서 약 500만 명으로 줄었다고 The Information이 보도했고 로이터가 전했습니다. 회사는 10월 실적에서 가입자 수를 공개하지 않았고, 대형 고객에게는 월 30달러를 1달러까지 할인했다는 보도도 나왔습니다.</p>
+<p><a href="https://www.reuters.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-2026-12-17/">Reuters</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>미스트랄이 중국 오픈 모델과 맞먹는 모델을 7분의 1 크기로 내놨습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-dawn-1218/</link>
