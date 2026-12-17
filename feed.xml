@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:35:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 10:20:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 핀테크 램프, 30억 달러 투자받아 기업가치 780억 달러 됐다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-ramp-1217/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-ramp-1217/</guid>
+      <pubDate>Thu, 17 Dec 2026 10:20:00 GMT</pubDate>
+      <category>속보</category>
+      <description>기업 지출 관리 회사 램프가 30억 달러를 새로 투자받아 기업가치 780억 달러를 인정받았습니다. 두 달 전보다 30% 뛴 값으로, 올해만 세 번째 대규모 투자 유치입니다. 반년 전 440억 달러에서 77% 올랐습니다.</description>
+      <content:encoded><![CDATA[<p>기업 지출 관리 회사 램프가 30억 달러를 새로 투자받아 기업가치 780억 달러를 인정받았습니다. 두 달 전보다 30% 뛴 값으로, 올해만 세 번째 대규모 투자 유치입니다. 반년 전 440억 달러에서 77% 올랐습니다.</p>
+<p><a href="https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html">Ramp</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>메타, 구글 제치고 영상 AI 1위 오른 Muse Video 2 내놨다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-meta-muse-video2-1217/</link>

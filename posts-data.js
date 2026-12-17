@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-ramp-1217", cat: "breaking", time: "19:20", date: "2026-12-17",
+      ko: {
+        title: `AI 핀테크 램프, 30억 달러 투자받아 기업가치 780억 달러 됐다`,
+        summary: `기업 지출 관리 회사 램프가 30억 달러를 새로 투자받아 기업가치 780억 달러를 인정받았습니다. 두 달 전보다 30% 뛴 값으로, 올해만 세 번째 대규모 투자 유치입니다. 반년 전 440억 달러에서 77% 올랐습니다.`,
+        source: `Ramp, Reuters, TechCrunch`,
+        blocks: [
+          { label: `대표글`, text: `[속보] AI 핀테크 램프, 30억 달러 투자받아 기업가치 780억 달러 됐다\n\n기업 지출 관리 회사 램프(Ramp)가 30억 달러를 새로 투자받았습니다.\n기업가치는 780억 달러로, 두 달 전보다 30% 뛰었습니다.\n올해만 세 번째 대규모 투자 유치입니다.\n\n출처: Ramp, Reuters, TechCrunch` },
+          { label: `심층 분석 1`, text: `램프는 12월 16일 30억 달러 규모의 신규 주식 발행 투자를 발표했습니다.\n코튜 매니지먼트가 주도하고, 스라이브 캐피털, 파운더스 펀드, TPG가 공동 주도했습니다.\n기존 주식을 파는 방식이 아니라 회사에 새 돈이 들어가는 구조입니다.\n이번 투자로 램프가 지금까지 받은 지분 투자는 약 80억 달러가 됐습니다.` },
+          { label: `심층 분석 2`, text: `기업가치가 오르는 속도가 핵심입니다.\n램프는 6월에 기업가치 440억 달러로 7억5,000만 달러를, 10월에 600억 달러로 18억5,000만 달러를 받았습니다.\n이번에는 780억 달러로, 반년 만에 77% 올랐습니다.\nTechCrunch는 이번 달 직원 주식 매각 프로그램도 준비 중이라고 전했습니다.` },
+          { label: `심층 분석 3`, text: `회사 수치는 램프 발표 기준입니다.\n2026년 말 연환산 매출은 25억 달러를 넘겨 전년보다 두 배 넘게 늘고, 현금흐름도 플러스라고 밝혔습니다.\n연환산 결제 규모는 3,500억 달러를 넘어 전년 대비 170% 늘었습니다.\n고객 기업은 10만 곳이고, 매달 10억 달러와 150만 시간을 아낀다고 주장합니다.` },
+          { label: `심층 분석 4`, text: `램프는 2019년 법인카드 회사로 시작해 지출, 결제, 구매, 회계까지 맡는 재무 운영 플랫폼이 됐습니다.\n이번 돈은 재무 플랫폼과 AI 제품에 더 투자하고 해외 확장에 쓰겠다고 했습니다.\nAI 도구로는 작업마다 맞는 모델을 골라주는 Router, 협업 작업 공간 Glass, 코딩 에이전트 Inspect가 있습니다.\nInspect는 지난달 램프 내부에서 병합된 코드 변경의 74%를 작성했다고 회사는 밝혔습니다.` },
+          { label: `심층 분석 5`, text: `왜 중요한지는 업계 분위기와 반대이기 때문입니다.\nReuters는 글로벌 핀테크 투자가 3분기에 전년 대비 21% 줄었다고 전했습니다.\n경쟁사 브렉스는 올해 초 캐피털 원에 약 51억5,000만 달러에 인수되기로 했습니다.\n돈이 마르는 시장에서 AI를 전면에 내세운 회사에만 큰돈이 몰리는 그림입니다.` }
+        ],
+        sources: [ { label: `Ramp`, url: `https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html` } ]
+      },
+      en: {
+        title: `AI fintech Ramp raises $3 billion at a $78 billion valuation`,
+        summary: `Ramp has raised $3 billion in fresh funding at a $78 billion valuation, up 30% in two months. It is the company's third large fundraise this year. The mark is up 77% from $44 billion six months ago.`,
+        source: `Ramp, Reuters, TechCrunch`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] AI fintech Ramp raises $3 billion at a $78 billion valuation\n\nRamp has raised $3 billion in fresh funding.\nThe round values the company at $78 billion, up 30% in two months.\nIt is Ramp's third large fundraise this year.\n\nSource: Ramp, Reuters, TechCrunch` },
+          { label: `Deep dive 1`, text: `Ramp announced the $3 billion primary round on December 16.\nCoatue Management led it, with Thrive Capital, Founders Fund and TPG co-leading.\nThe deal issues new shares, so the cash goes into the company.\nRamp has now raised about $8 billion in total equity financing.` },
+          { label: `Deep dive 2`, text: `The speed of the valuation climb is the story.\nRamp raised $750 million at a $44 billion valuation in June, then $1.85 billion at $60 billion in October.\nAt $78 billion now, the mark is up 77% in about six months.\nTechCrunch also reports an employee tender is being prepared this month.` },
+          { label: `Deep dive 3`, text: `The operating numbers are Ramp's own.\nIt expects to end 2026 with over $2.5 billion in annualized revenue, more than double a year earlier, with positive cash flow.\nAnnualized payment volume tops $350 billion, up 170% year over year.\nRamp says its 100,000 business customers save over $1 billion and 1.5 million hours every month.` },
+          { label: `Deep dive 4`, text: `Ramp began in 2019 as a corporate card provider and grew into a financial operations platform for spending, payments, procurement and accounting.\nThe new money will go into that platform, its AI products and global expansion.\nIts AI tools include Router for model selection, Glass for collaborative prototyping and Inspect, its coding agent.\nRamp says Inspect wrote 74% of pull requests merged internally last month.` },
+          { label: `Deep dive 5`, text: `The round stands out because the sector is shrinking.\nReuters notes global fintech funding fell 21% year over year in the third quarter.\nRival Brex agreed earlier this year to be acquired by Capital One for about $5.15 billion.\nCapital is concentrating in a few AI-forward winners while the rest of fintech dries up.` }
+        ],
+        sources: [ { label: `Ramp`, url: `https://www.prnewswire.com/news-releases/ramp-raises-3-billion-at-78-billion-valuation-to-help-businesses-save-more-money-and-get-more-done-302968806.html` } ]
+      }
+    },
+    {
       id: "breaking-meta-muse-video2-1217", cat: "breaking", time: "17:35", date: "2026-12-17",
       ko: {
         title: `메타, 구글 제치고 영상 AI 1위 오른 Muse Video 2 내놨다`,
