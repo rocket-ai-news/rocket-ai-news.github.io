@@ -1,5 +1,33 @@
     var POSTS = [
     {
+      id: "daily-four-states-1218", cat: "daily", time: "08:00", date: "2026-12-18", origin_time: "2026-12-17 11:00",
+      ko: {
+        title: `미국 4개 주, 오픈AI와 앤트로픽에 위험한 AI 개발을 멈추라고 소송을 걸었습니다`,
+        summary: `미국 4개 주 법무장관이 오픈AI, 앤트로픽, 구글, 메타, SpaceX와 중국 AI 연구소 4곳을 고소했습니다. 외부 감시자가 안전하다고 인정할 때까지 고위험 AI를 멈추고, 안전 연구에 계산 자원의 최소 10%를 쓰라는 요구입니다.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `대표글`, text: `미국 4개 주, 오픈AI와 앤트로픽에 위험한 AI 개발을 멈추라고 소송을 걸었습니다\n\n📌 오늘의 AI 요약\n• 미국 4개 주, 고위험 AI 개발 중단 소송 제기\n• 긴 영상에서 내 10분만 골라내는 법\n• 챗GPT가 내 말투로 메일 쓰게 하는 법\n• 구글, 학교에 AI 없는 검색 따로 제공하기로\n\n⚡ 한 줄 뉴스\n• 메타 Muse Video 2, 영상 AI 순위 1위\n• 구글 제미나이 Titanium, 보안 전용 모델 공개\n• 구글 제미나이 Live Duplex 1, 말하면서 보고 듣기\n• 어도비, 라이트룸과 포토샵에 AI 끄기 버튼 추가\n\n출처: The Rundown AI` },
+          { label: `상세 1`, text: `미국 4개 주 법무장관이 오픈AI, 앤트로픽, 구글을 고소했습니다.\n메타와 SpaceX, 중국 AI 연구소 4곳도 피고에 올랐습니다.\n외부 감시자가 안전하다고 인정할 때까지 고위험 AI를 멈추라는 요구입니다.\n대규모 피해나 사이버공격, 무기 개발로 이어질 AI가 대상입니다.\n계산 자원 중 성능 향상에는 10%까지만 쓰라고도 요구했습니다.\n안전 연구에는 최소 10%를 쓰라는 내용입니다.\n소송은 앤트로픽이 자원의 70%를 연구개발에 쓴다고 주장합니다.\n안전 연구까지 포함한 수치라고 적혀 있습니다.\n미국 연구소를 늦추면 중국도 늦어진다는 게 주들의 주장입니다.\n미국 판결이 해외 모델 출시까지 막을 수는 없습니다.` },
+          { label: `상세 2`, text: `긴 팟캐스트와 교육 영상, 전부 볼 필요는 없습니다.\nGPT-6.3 Astra에 영상을 올리고 10분 요약본을 시켜보세요.\n이미 아는 내용과 광고성 발언은 빼달라고 적으면 됩니다.\n비유로 설명해달라고 하면 그림까지 만들어줍니다.\nAstra는 월 20달러 Plus 요금제에 순차 배포 중입니다.\n\n챗GPT가 내 말투로 메일을 쓰게 할 수도 있습니다.\n웹에서 답장 초안을 시키고 고치고 싶은 표현을 확인하세요.\n설정의 개인 설정에서 내 글쓰기 스타일 참조를 켜면 됩니다.\nGmail이나 Outlook을 연결하면 기존 메일에서 말투를 배웁니다.\n같은 요청을 새 대화에서 다시 시켜 차이를 비교해보세요.\n설정이 없으면 개인정보를 지운 메일을 붙여넣으세요.\n스타일 참고용이라고 적어두면 됩니다.` },
+          { label: `상세 3`, text: `구글은 학교에 AI 없는 검색을 따로 주기로 했습니다.\nFTC와 10억 달러 합의안의 일부입니다.\n부모 동의 없이 아이들에게 제미나이를 켰다는 주장이 배경입니다.\n11월에는 AI를 끄면 검색까지 잃는 구조였습니다.\n직원 700명이 넘는 인원이 선택권을 달라고 청원했습니다.\nAI 없는 검색을 골라도 요금을 더 받거나 보복할 수 없습니다.\n이 선택지는 5년간 유지해야 합니다.\n10억 달러는 가정이 아니라 미국 재무부로 갑니다.\n아동 개인정보법 기준 이전 최대 기록은 틱톡의 4억 달러였습니다.` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks` } ]
+      },
+      en: {
+        title: `Four states sued to freeze risky AI work`,
+        summary: `Attorneys general from four states sued OpenAI, Anthropic, Google, Meta, SpaceX, and four Chinese AI labs, seeking a freeze on high-risk AI until outside monitors deem it safe and at least 10% of compute devoted to safety research.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `Main post`, text: `Four states sued to freeze risky AI work\n\n📌 Today's AI Roundup\n• Four states sue OpenAI, Anthropic, Google\n• Get your own 10-minute cut of long videos\n• Make ChatGPT write emails in your voice\n• Google gives schools AI-free Search\n\n⚡ In other news\n• Meta Muse Video 2 tops video AI rankings\n• Google Gemini Titanium targets security tests\n• Gemini Live Duplex 1 listens as it talks\n• Adobe adds AI off switch to Photoshop\n\nSource: The Rundown AI` },
+          { label: `Detail 1`, text: `Four state attorneys general sued OpenAI, Anthropic, and Google.\nMeta, SpaceX, and four Chinese AI labs are also defendants.\nThey want high-risk AI frozen until outside monitors deem it safe.\nThe target is AI that could enable major harm or weapons.\nCapability research would be capped at 10% of compute.\nAt least 10% would go to safety research.\nThe suit claims Anthropic puts 70% toward R&D, safety included.` },
+          { label: `Detail 2`, text: `Slowing U.S. labs would slow China too, the states argue.\nA U.S. ruling still cannot block releases overseas.\nWeeks ago, Sam Altman proposed a ceiling on AI intelligence.\nDario Amodei backed laws that could halt a training run.\nNow the labs must convince a judge their work is safe enough.` },
+          { label: `Detail 3`, text: `Upload a long video to GPT-6.3 Astra for a 10-minute supercut.\nTell it to skip sales pitches and things you already know.\nAsk for an analogy, and it can illustrate the idea too.\nAstra is still rolling out to the $20 Plus plan.\n\nChatGPT can also learn to write emails in your voice.\nTurn on Reference my writing style in Personalization settings.\nConnect Gmail or Outlook so it learns from past emails.\nNo setting yet? Paste a sent email, private details removed.` },
+          { label: `Detail 4`, text: `Google will give schools Search with no AI.\nIt is part of a proposed $1B FTC settlement.\nGemini was allegedly switched on for kids without asking parents.\nIn November, blocking AI also meant losing Search.\nMore than 700 Google staff petitioned for an opt-out.\nGoogle cannot charge more or retaliate over that choice.\nThat option must stay open for five years.\nThe $1B goes to the U.S. Treasury, not to families.` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks` } ]
+      }
+    },
+    {
       id: "fallback-copilot-1218", cat: "justin", time: "07:21", date: "2026-12-18",
       ko: {
         title: `마이크로소프트 코파일럿, 신규 가입이 1,300만 명에서 500만 명으로 줄었다는 보도`,

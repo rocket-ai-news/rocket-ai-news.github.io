@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 22:21:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 23:00:00 GMT</lastBuildDate>
+    <item>
+      <title>미국 4개 주, 오픈AI와 앤트로픽에 위험한 AI 개발을 멈추라고 소송을 걸었습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/daily-four-states-1218/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/daily-four-states-1218/</guid>
+      <pubDate>Thu, 17 Dec 2026 23:00:00 GMT</pubDate>
+      <category>요약</category>
+      <description>미국 4개 주 법무장관이 오픈AI, 앤트로픽, 구글, 메타, SpaceX와 중국 AI 연구소 4곳을 고소했습니다. 외부 감시자가 안전하다고 인정할 때까지 고위험 AI를 멈추고, 안전 연구에 계산 자원의 최소 10%를 쓰라는 요구입니다.</description>
+      <content:encoded><![CDATA[<p>미국 4개 주 법무장관이 오픈AI, 앤트로픽, 구글, 메타, SpaceX와 중국 AI 연구소 4곳을 고소했습니다. 외부 감시자가 안전하다고 인정할 때까지 고위험 AI를 멈추고, 안전 연구에 계산 자원의 최소 10%를 쓰라는 요구입니다.</p>
+<p><a href="https://www.therundown.ai/articles/four-states-sue-ai-labs-over-safety-risks">The Rundown AI</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>마이크로소프트 코파일럿, 신규 가입이 1,300만 명에서 500만 명으로 줄었다는 보도</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-copilot-1218/</link>
