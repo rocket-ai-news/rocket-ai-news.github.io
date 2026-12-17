@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 02:26:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 03:02:00 GMT</lastBuildDate>
+    <item>
+      <title>메타 안경에 뮤즈가 들어왔습니다, 이름 불러 깨우면 됩니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-noon-1217/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-noon-1217/</guid>
+      <pubDate>Thu, 17 Dec 2026 03:02:00 GMT</pubDate>
+      <category>속보</category>
+      <description>메타가 미국에서 AI 안경에 개인 에이전트 뮤즈를 베타로 열었고, 사용자가 지어준 이름이 호출어가 됩니다. 구글은 보고 듣고 말하는 일을 동시에 하는 제미나이 라이브 듀플렉스 1을 공개했습니다. 리플릿은 다운로드 1,500만 회가 넘는 코딩 에이전트 클라인을 사들였고, 앤트로픽과 오픈AI, 메타는 러시아 위장 모집 조직을 끊었다고 밝혔습니다.</description>
+      <content:encoded><![CDATA[<p>메타가 미국에서 AI 안경에 개인 에이전트 뮤즈를 베타로 열었고, 사용자가 지어준 이름이 호출어가 됩니다. 구글은 보고 듣고 말하는 일을 동시에 하는 제미나이 라이브 듀플렉스 1을 공개했습니다. 리플릿은 다운로드 1,500만 회가 넘는 코딩 에이전트 클라인을 사들였고, 앤트로픽과 오픈AI, 메타는 러시아 위장 모집 조직을 끊었다고 밝혔습니다.</p>
+<p><a href="https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/">TechCrunch</a> · <a href="https://deepmind.google/models/gemini-audio/live-dialogue/">Google DeepMind</a> · <a href="https://replit.com/news/replit-acquires-cline">Replit</a> · <a href="https://www.jpost.com/international/internationalrussia-ukraine-war/article-918426">Reuters</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>피지컬 인텔리전스, 15억 달러 넘게 투자받고 로봇 모델 π1 내놨다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-physical-intelligence-1217/</link>

@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "digest-noon-1217", cat: "justin", time: "12:02", date: "2026-12-17",
+      ko: {
+        title: `메타 안경에 뮤즈가 들어왔습니다, 이름 불러 깨우면 됩니다`,
+        summary: `메타가 미국에서 AI 안경에 개인 에이전트 뮤즈를 베타로 열었고, 사용자가 지어준 이름이 호출어가 됩니다. 구글은 보고 듣고 말하는 일을 동시에 하는 제미나이 라이브 듀플렉스 1을 공개했습니다. 리플릿은 다운로드 1,500만 회가 넘는 코딩 에이전트 클라인을 사들였고, 앤트로픽과 오픈AI, 메타는 러시아 위장 모집 조직을 끊었다고 밝혔습니다.`,
+        source: `TechCrunch, Google DeepMind, Replit, Reuters`,
+        blocks: [
+          { label: `메타 뮤즈`, text: `메타가 AI 안경에 개인 에이전트 뮤즈를 베타로 열었습니다.\n미국 사용자부터 시작합니다.\n사용자가 지어준 이름이 그대로 호출어가 됩니다.\n다른 기기에서 나눈 대화와 연결해 둔 서비스도 이어받습니다.\n안경 카메라와 마이크로 보고 듣고, 일은 뒤에서 처리한 뒤 알려줍니다.\n민감한 정보에 닿을 때는 폰 잠금을 풀어야 합니다.` },
+          { label: `구글 라이브 듀플렉스`, text: `구글이 제미나이 라이브 1과 라이브 듀플렉스 1을 공개했습니다.\n듀플렉스 1은 보고 듣고 말하는 일을 동시에 합니다.\n말하는 동안에도 카메라와 화면을 계속 봅니다.\n끼어들거나 말을 끊어도 흐름을 놓치지 않는다는 설명입니다.\n라이브 1은 70개 넘는 언어로 음성 에이전트를 돌리는 모델입니다.\n두 모델 모두 AI 스튜디오와 API에서 쓸 수 있습니다.` },
+          { label: `리플릿 클라인`, text: `리플릿이 오픈소스 코딩 에이전트 클라인을 사들였습니다.\n리플릿 사상 네 번째이자 가장 큰 인수입니다.\n클라인은 다운로드 1,500만 회를 넘고 하루 사용자가 10만 명을 넘습니다.\n삼성전자와 SAP, 오라클의 개발팀도 쓴다고 합니다.\n클라인 팀 전원이 리플릿에 합류합니다.\n코드는 Apache 2.0 오픈소스로 그대로 남습니다.` },
+          { label: `러시아 위장 모집`, text: `앤트로픽과 오픈AI, 메타가 러시아 위장 모집 조직을 끊었습니다.\n모스크바 회사 Skala Technologies가 앞세워졌다고 세 회사가 밝혔습니다.\n비전투 일자리와 약 1만5,000달러 지급을 약속해 사람을 끌어모았다는 겁니다.\n앤트로픽 기록으로는 9월에 약 190명이 모집 과정에 들어갔습니다.\n최소 15명이 러시아에 도착했고 1명은 입대가 기록됐습니다.\nSkala는 러시아 법을 지키는 소프트웨어 회사라고 밝혔습니다.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/` }, { label: `Google DeepMind`, url: `https://deepmind.google/models/gemini-audio/live-dialogue/` }, { label: `Replit`, url: `https://replit.com/news/replit-acquires-cline` }, { label: `Reuters`, url: `https://www.jpost.com/international/internationalrussia-ukraine-war/article-918426` } ]
+      },
+      en: {
+        title: `Muse just landed on Meta glasses, wake it by name`,
+        summary: `Meta is rolling out its Muse personal agent in beta on AI glasses in the US, and the name you give it becomes the wake word. Google introduced Gemini Live Duplex 1, which sees, listens and talks at the same time. Replit bought Cline, the coding agent with over 15 million downloads, and Anthropic, OpenAI and Meta say they cut off a Russian front recruitment ring.`,
+        source: `TechCrunch, Google DeepMind, Replit, Reuters`,
+        blocks: [
+          { label: `Meta Muse`, text: `Meta is rolling Muse out to AI glasses in beta, starting in the US.\nThe name you gave your Muse becomes the wake word.\nIt carries over conversations and connected services.\nIt sees and hears through the glasses and works in the background.\nFor sensitive information, you still unlock your phone.` },
+          { label: `Google Live Duplex`, text: `Google introduced Gemini Live 1 and Live Duplex 1.\nDuplex 1 can see, listen and talk at the same time.\nIt keeps watching the camera while it speaks.\nLive 1 runs voice agents in 70+ languages.` },
+          { label: `Replit Cline`, text: `Replit acquired Cline, its fourth and largest deal.\nCline has 15M+ downloads and 100,000+ daily users.\nThe whole team joins. Code stays Apache 2.0.` },
+          { label: `Russian front ring`, text: `Anthropic, OpenAI and Meta disrupted a Russian front ring.\nMoscow firm Skala promised non-combat jobs and about $15,000.\nAbout 190 people entered the pipeline in September.\nAt least 15 reached Russia, one enlistment recorded.\nSkala says it operates within Russian law.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/` }, { label: `Google DeepMind`, url: `https://deepmind.google/models/gemini-audio/live-dialogue/` }, { label: `Replit`, url: `https://replit.com/news/replit-acquires-cline` }, { label: `Reuters`, url: `https://www.jpost.com/international/internationalrussia-ukraine-war/article-918426` } ]
+      }
+    },
+    {
       id: "breaking-physical-intelligence-1217", cat: "breaking", time: "11:26", date: "2026-12-17",
       ko: {
         title: `피지컬 인텔리전스, 15억 달러 넘게 투자받고 로봇 모델 π1 내놨다`,
