@@ -1,5 +1,37 @@
     var POSTS = [
     {
+      id: "breaking-nvidia-shares-1218", cat: "breaking", time: "03:26", date: "2026-12-18",
+      ko: {
+        title: `엔비디아 주가 10% 뛰었다, 미 상무장관이 젠슨 황은 기소 안 된다고 말했다`,
+        summary: `엔비디아 주가가 목요일 10% 올랐습니다. 하워드 러트닉 상무장관이 젠슨 황은 국가안보를 해치지 않았고 기소돼서도 안 된다고 말했고, 상승이 유지되면 시가총액은 3,000억 달러 넘게 늘어납니다.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 엔비디아 주가 10% 뛰었다, 미 상무장관이 젠슨 황은 기소 안 된다고 말했다\n\n엔비디아 주가가 목요일 10% 올랐습니다.\n하워드 러트닉 상무장관이 상원 청문회에서 젠슨 황은 국가안보를 해치지 않았고 기소돼서도 안 된다고 말했습니다.\n상승이 유지되면 시가총액은 3,000억 달러 넘게 늘어납니다.\n\n출처: Reuters` },
+          { label: `심층 분석 1`, text: `러트닉 장관은 12월 17일 상원 은행위원회 청문회에서 중국으로 흘러간 첨단 AI 칩을 두고 여야 의원들의 거센 질문을 받았습니다.\n그는 젠슨 황이 고객사 메가스피드의 칩 밀수 의혹을 알았다고 보지 않는다고 말했습니다.\n반면 메가스피드 전 임원 Alice Huang은 검찰이 곧 기소할 것으로 본다고 했습니다.` },
+          { label: `심층 분석 2`, text: `주가 상승의 또 다른 이유는 스콧 베선트 재무장관의 발언입니다.\n베선트는 미국이 결국 더 앞선 AI 칩의 중국 수출을 허용할 수 있다고 말했습니다.\n지금 중국 판매가 허용된 가장 앞선 칩은 H200이고, 새 칩이 나올수록 허용 상한도 오를 수 있다는 설명입니다.` },
+          { label: `심층 분석 3`, text: `러트닉은 엔비디아가 상무부 승인을 받아 중국 기업에 H200 약 12만7,000개를 팔았다고 밝혔습니다.\n메가스피드를 지난달에야 거래 금지 명단에 올린 이유로는 엔비디아가 지난해 판매를 막은 것과 사실상 같다고 설명했습니다.\n의원들은 정부 명단은 다른 미국 기업까지 공급을 막으므로 훨씬 강하다고 반박했습니다.` },
+          { label: `심층 분석 4`, text: `청문회와 별도로 상원은 엔비디아 이사회를 다음 달 공개 청문회로 부르고 있습니다.\n회장 Harvey Jones와 국가안보 위원회 이사 3명이 1월에 공개 증언하라는 요구를 받았습니다.\n거부하면 소환장을 발부하겠다고 팀 스콧 위원장과 엘리자베스 워런 의원이 밝혔습니다.` },
+          { label: `심층 분석 5`, text: `중국과 홍콩은 엔비디아 3분기 매출의 9%를 넘게 차지했습니다.\n그래서 중국 수출이 열리는지, 이사회 증언에서 무엇이 나오는지가 주가를 다시 흔들 수 있습니다.\n러트닉은 칩 위치 추적과 중국으로 전용된 제품의 작동 중단 규칙도 마련 중이라고 말했습니다.` },
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/` } ]
+      },
+      en: {
+        title: `Nvidia shares jump 10% as the US commerce secretary says Jensen Huang should not be indicted`,
+        summary: `Nvidia shares rose 10% on Thursday. Commerce Secretary Howard Lutnick said Jensen Huang did not endanger national security and should not face indictment, and the gain would add over $300 billion in market value if it holds.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Nvidia shares jump 10% as the US commerce secretary says Jensen Huang should not be indicted\n\nNvidia shares rose 10% on Thursday.\nCommerce Secretary Howard Lutnick told a Senate hearing Jensen Huang did not endanger national security and should not face indictment.\nIf the gain holds, Nvidia adds over $300 billion in market value.\n\nSource: Reuters` },
+          { label: `Deep dive 1`, text: `Lutnick faced sharp questions from Republican and Democratic senators on December 17 over advanced AI chips reaching China.\nHe said he did not believe Jensen Huang knew about suspected chip smuggling by customer Megaspeed.\nHe said he expected prosecutors to indict former Megaspeed executive Alice Huang very soon.` },
+          { label: `Deep dive 2`, text: `Treasury Secretary Scott Bessent also helped the stock.\nBessent said Washington could eventually allow more advanced AI chip exports to China.\nThe H200 is now the most advanced chip permitted for sale to China, and that ceiling would rise as newer processors arrive.` },
+          { label: `Deep dive 3`, text: `Lutnick said Nvidia has sold about 127,000 H200 chips to Chinese entities with Commerce Department approval.\nHe defended waiting until last month to blacklist Megaspeed, saying Nvidia blocking sales last year was effectively the same.\nSenators argued a government blacklist is far stronger because it restricts other US suppliers too.` },
+          { label: `Deep dive 4`, text: `Separately, Senate leaders are calling Nvidia's board to a public hearing next month.\nChairman Harvey Jones and three national security committee directors were asked to testify publicly in January.\nSenators Tim Scott and Elizabeth Warren said they will issue subpoenas if the directors decline.` },
+          { label: `Deep dive 5`, text: `China and Hong Kong accounted for over 9% of Nvidia's third-quarter sales.\nThat makes China export policy and the board testimony the next catalysts for the stock.\nLutnick also said Commerce is drafting chip location-tracking rules and a way to disable diverted products.` },
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/world/china/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-2026-12-17/` } ]
+      }
+    },
+
+    {
       id: "breaking-newsweek-1217", cat: "breaking", time: "23:26", date: "2026-12-17",
       ko: {
         title: `뉴스위크, 오픈AI가 기사 수만 건 긁어 학습시켰다며 집단소송 걸었다`,
