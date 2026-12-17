@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-apple-micron-1217", cat: "breaking", time: "15:22", date: "2026-12-17",
+      ko: {
+        title: `애플, 마이크론에 85억 달러어치 미국산 메모리 사기로 했다`,
+        summary: `애플과 마이크론이 약 85억 달러 규모의 메모리 구매 약정을 담은 전략 합의를 발표했습니다. 메모리는 애플 자체 5G 모뎀에 들어가고, 마이크론 버지니아 공장에서 만듭니다. 생산은 2028년에 시작해 2030년 이후까지 이어질 예정입니다.`,
+        source: `Apple, Micron, Reuters`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 애플, 마이크론에 85억 달러어치 미국산 메모리 사기로 했다\n\n애플과 마이크론이 약 85억 달러 규모의 메모리 구매 약정을 담은 전략 합의를 발표했습니다.\n메모리는 애플 자체 5G 모뎀에 들어가고, 마이크론 버지니아 공장에서 만듭니다.\n생산은 2028년에 시작해 2030년 이후까지 이어질 예정입니다.\n\n출처: Apple, Micron, Reuters` },
+          { label: `심층 분석 1`, text: `합의의 중심은 애플이 직접 설계한 5G 셀룰러 모뎀에 들어갈 메모리입니다.\n약 85억 달러는 마이크론 버지니아주 매너서스 공장에서 생산한 메모리를 사는 데 쓰이는 직접 재정 약정입니다.\n다만 두 회사는 85억 달러가 몇 년에 걸쳐 집행되는지는 밝히지 않았습니다.\nReuters 보도 직후 마이크론 주가는 프리마켓에서 6% 넘게 올랐고, 애플 주가는 거의 움직이지 않았습니다.` },
+          { label: `심층 분석 2`, text: `기술적으로는 마이크론의 1α 공정으로 만드는 LPDDR5X입니다.\n두 회사는 미국에서 LPDDR5X를 생산하는 것은 처음이며, 미국에서 만든 저전력 DRAM 중 가장 앞선 제품이라고 설명했습니다.\n생산 시작은 2028년, 생산 기간은 2030년 이후까지입니다.\nAI 서버용 HBM이 아니라 모뎀용 저전력 메모리라는 점은 구분해야 합니다.` },
+          { label: `심층 분석 3`, text: `마이크론은 매너서스 공장 확장에 10억 달러 넘게 더 투자합니다.\n이걸 합치면 마이크론의 버지니아 투자는 수년에 걸쳐 35억 달러를 넘습니다.\n두 회사는 직접 제조와 지역사회 일자리 3,100개 넘게를 뒷받침한다고 밝혔습니다.\n마이크론은 미국 메모리 제조와 연구개발에 2,500억 달러 넘게 투자하겠다는 기존 계획도 다시 언급했습니다.` },
+          { label: `심층 분석 4`, text: `애플 쪽 그림은 미국 안에서 실리콘 공급망을 끝까지 갖추는 겁니다.\n마이크론은 애플의 미국 제조 프로그램에 새로 합류했고, 애플의 미국 투자 약정은 6,000억 달러입니다.\n존 터너스 애플 CEO는 소비자 제품용 메모리가 여전히 부족한 상황이라고 말했습니다.\nAI 수요로 메모리 공급이 빠듯한 시기에, 애플이 모뎀용 물량부터 미국 생산으로 묶어 둔 셈입니다.` },
+          { label: `심층 분석 5`, text: `관전 포인트는 두 가지입니다.\n85억 달러 약정이 실제로 몇 년에 걸쳐 매출로 잡히는지, 그리고 2028년 생산 시작 일정을 지킬 수 있는지입니다.\n마이크론은 메모리 수요가 공급을 계속 웃돌고 있다고 밝혔습니다.\n공급 부족이 길어질수록 이런 장기 구매 약정은 다른 고객에게도 압박이 됩니다.` }
+        ],
+        sources: [ { label: `Apple`, url: `https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/` } ]
+      },
+      en: {
+        title: `Apple commits $8.5 billion to buy US-made Micron memory`,
+        summary: `Apple and Micron have announced strategic agreements with about $8.5 billion in direct financial commitments. The memory goes into Apple's in-house 5G modems and will be built at Micron's Virginia fab. Production is expected to begin in 2028 and last beyond 2030.`,
+        source: `Apple, Micron, Reuters`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Apple commits $8.5 billion to buy US-made Micron memory\n\nApple and Micron have announced strategic agreements with about $8.5 billion in direct financial commitments.\nThe memory goes into Apple's in-house 5G modems and will be built at Micron's Virginia fab.\nProduction is expected to begin in 2028 and last beyond 2030.\n\nSource: Apple, Micron, Reuters` },
+          { label: `Deep dive 1`, text: `The deal centers on memory for Apple's in-house 5G cellular modems.\nThe roughly $8.5 billion covers purchases of memory made at Micron's Manassas, Virginia facility.\nThe companies did not say over how many years the $8.5 billion will be spent.\nReuters reported Micron shares up more than 6% premarket, with Apple little changed.` },
+          { label: `Deep dive 2`, text: `The memory is LPDDR5X built on Micron's 1-alpha process technology.\nThe companies call it the first LPDDR5X production in the United States and the most advanced low-power DRAM made domestically.\nProduction starts in 2028 and runs beyond 2030.\nThis is modem memory, not HBM for AI servers, and that distinction matters.` },
+          { label: `Deep dive 3`, text: `Micron will invest more than $1 billion to expand capacity in Manassas.\nThat takes its total Virginia investment to more than $3.5 billion over several years.\nThe companies say it supports more than 3,100 direct manufacturing and community jobs.\nMicron also restated its plan to invest more than $250 billion in US memory manufacturing and R&D.` },
+          { label: `Deep dive 4`, text: `For Apple, this is about an end-to-end silicon supply chain in America.\nMicron joins Apple's American Manufacturing Program, part of Apple's $600 billion US commitment.\nApple CEO John Ternus said memory for consumer products remains constrained.\nWith AI demand keeping memory tight, Apple is locking in modem supply from a US fab.` },
+          { label: `Deep dive 5`, text: `Two things to watch.\nHow many years the $8.5 billion takes to turn into revenue, and whether the 2028 production start holds.\nMicron says memory demand continues to exceed supply.\nThe longer the shortage lasts, the more long-term purchase commitments like this squeeze other buyers.` }
+        ],
+        sources: [ { label: `Apple`, url: `https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/` } ]
+      }
+    },
+    {
       id: "breaking-states-ai-lawsuit-1217", cat: "breaking", time: "13:21", date: "2026-12-17",
       ko: {
         title: `미국 5개 주, 오픈AI 등 AI 기업 9곳에 고위험 모델 개발 멈추라고 소송 걸었다`,

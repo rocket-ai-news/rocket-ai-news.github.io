@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 04:21:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:22:00 GMT</lastBuildDate>
+    <item>
+      <title>애플, 마이크론에 85억 달러어치 미국산 메모리 사기로 했다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-apple-micron-1217/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-apple-micron-1217/</guid>
+      <pubDate>Thu, 17 Dec 2026 06:22:00 GMT</pubDate>
+      <category>속보</category>
+      <description>애플과 마이크론이 약 85억 달러 규모의 메모리 구매 약정을 담은 전략 합의를 발표했습니다. 메모리는 애플 자체 5G 모뎀에 들어가고, 마이크론 버지니아 공장에서 만듭니다. 생산은 2028년에 시작해 2030년 이후까지 이어질 예정입니다.</description>
+      <content:encoded><![CDATA[<p>애플과 마이크론이 약 85억 달러 규모의 메모리 구매 약정을 담은 전략 합의를 발표했습니다. 메모리는 애플 자체 5G 모뎀에 들어가고, 마이크론 버지니아 공장에서 만듭니다. 생산은 2028년에 시작해 2030년 이후까지 이어질 예정입니다.</p>
+<p><a href="https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/">Apple</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>미국 5개 주, 오픈AI 등 AI 기업 9곳에 고위험 모델 개발 멈추라고 소송 걸었다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-states-ai-lawsuit-1217/</link>
