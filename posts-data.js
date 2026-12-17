@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "korea-naver-cloud-defense-1217", cat: "korea", time: "16:00", date: "2026-12-17", origin_time: "2026-12-17 13:34",
+      ko: {
+        title: `군은 통제하고 네이버가 운영하는 국방 AI 데이터센터가 나왔습니다`,
+        summary: `네이버클라우드가 데이터센터 '각 세종'을 민·군 협력 국방 AI 인프라 모델로 소개했다. 대한항공과 LG유플러스, 카카오뱅크 등 국내 기업 20여 곳은 AI 에이전트 표준 '포피'에 합류했고, 오픈AI는 국내 보안 인재 1000명을 양성하며, 현대차그룹은 현대오토에버 수장에 삼성SDS 출신 AI 전문가를 영입했다.`,
+        source: `AI타임스`,
+        blocks: [
+          { label: `대표글`, text: `군은 통제하고 네이버가 운영하는 국방 AI 데이터센터가 나왔습니다\n\n📌 오늘의 국내 AI 소식\n• 네이버클라우드, 국방 AI 모델로 '각 세종' 소개\n• 대한항공·LGU+·카뱅 등 20여 곳, 에이전트 표준 합류\n• 오픈AI, 국내 보안 인재 1000명 양성한다\n• 현대차그룹, 현대오토에버 수장에 AI 전문가 영입\n\n출처: AI타임스` },
+          { label: `상세 댓글 1`, text: `네이버클라우드가 데이터센터 '각 세종'을 국방 AI 인프라 모델로 내세웠습니다\n17일 국가인공지능전략위원회가 GPU 클러스터와 전력, 냉각, 관제 시설을 둘러봤습니다.\n통제권과 데이터 기준은 군이 갖고, GPU와 클라우드 운영은 민간이 맡는 방식입니다.\n군이 인프라를 직접 소유하지 않고도 통제할 수 있다고 설명했습니다.\n수천 장의 GPU를 육·해·공군이 나눠 쓰고 폐쇄망에서 모델을 고도화하는 운영이 핵심입니다.\n\n대한항공과 LG유플러스, 카카오뱅크 등 국내 기업 20여 곳이 AI 에이전트 표준에 합류했습니다\n시에라와 메타가 주도하는 '퍼스널 에이전트 프로토콜(포피)' 설계 파트너로 참여합니다.\n포피는 에이전트가 기업 시스템에 연결돼 인증을 거쳐 수초 안에 업무를 처리하는 개방형 규격입니다.\n에이전트는 비밀번호에 접근하지 않고 이용자가 승인한 범위에서만 일합니다.\nBC카드, 한화손해보험, 쏘카, BGF리테일(CU) 등도 참여합니다.` },
+          { label: `상세 댓글 2`, text: `오픈AI가 내년까지 국내 AI 사이버보안 인재 1000명을 양성합니다\n17일 서울에서 '코리아 사이버 액션 플랜 2.0'을 발표했습니다.\n보안 전문가 106명 설문에서 96%가 방어용 AI 도입이 시급하다고 답했지만, 실무에 쓰는 팀은 26%에 그쳤습니다.\n현직 전문가와 개발자에게는 AI 기반 방어 실습을, 학생과 취업준비생에게는 실무 활용 교육을 제공합니다.\n인원 구성과 일정은 추후 확정할 예정입니다.\n\n현대차그룹이 현대오토에버 수장에 삼성SDS 출신 AI 전문가를 영입했습니다\n신계영 부사장은 삼성SDS에서 제조지능화와 생성형 AI 사업을 총괄했습니다.\n그룹 전반의 AX 전환과 AI 데이터센터 등 차세대 신사업을 맡을 계획입니다.\n지난해 말 오른 류석문 대표는 약 1년 만에 자리를 넘기게 됐습니다.\n이번 임원인사는 총 232명으로, 전년 220명보다 12명 늘었습니다.` },
+          { label: `원문 댓글`, text: `원문 출처 👇\nhttps://www.aitimes.com/news/articleView.html?idxno=218556` }
+        ],
+        sources: [ { label: `AI타임스 · 네이버클라우드, 국방 AI 인프라 모델로 '각 세종' 소개`, url: `https://www.aitimes.com/news/articleView.html?idxno=218556` }, { label: `AI타임스 · 대한항공·LGU+·카뱅 등 20여 곳, AI 에이전트 표준 '포피' 합류`, url: `https://www.aitimes.com/news/articleView.html?idxno=218554` }, { label: `AI타임스 · 오픈AI, 국내 보안 인재 1000명 양성`, url: `https://www.aitimes.com/news/articleView.html?idxno=218543` }, { label: `AI타임스 · 현대차그룹, 현대오토에버 수장에 신계영 부사장 영입`, url: `https://www.aitimes.com/news/articleView.html?idxno=218559` } ]
+      },
+      en: {
+        title: `Military controls it, Naver runs it: a defense AI data center model`,
+        summary: `Naver Cloud presented its Gak Sejong data center as a joint military-civilian defense AI infrastructure model. More than 20 Korean companies including Korean Air, LG Uplus and KakaoBank joined the POPPI agent standard, OpenAI will train 1,000 Korean cybersecurity specialists, and Hyundai Motor Group hired an AI executive from Samsung SDS to lead Hyundai AutoEver.`,
+        source: `AI Times`,
+        blocks: [
+          { label: `Main post`, text: `Military controls it, Naver runs it: a defense AI data center model\n\n📌 Today's Korea AI news\n• Naver Cloud presents Gak Sejong as a defense AI model\n• 20+ Korean firms join the POPPI agent standard\n• OpenAI to train 1,000 Korean security specialists\n• Hyundai hires an AI executive to lead Hyundai AutoEver\n\nSource: AI Times` },
+          { label: `Detail 1`, text: `Naver Cloud presented its Gak Sejong data center as a defense AI infrastructure model.\nOn the 17th, the national AI strategy committee toured its GPU clusters, power, cooling and control facilities.\nThe military keeps control and data standards, while the private sector runs the GPUs and cloud.\nThe military can control the infrastructure without owning it directly.\nThousands of GPUs shared across the army, navy and air force, with models improved inside a closed network, are the core.\n\nMore than 20 Korean companies including Korean Air, LG Uplus and KakaoBank joined an AI agent standard.\nThey are design partners in the Personal Agent Protocol (POPPI), led by Sierra and Meta.\nPOPPI is an open specification that connects personal agents to company systems and completes tasks in seconds after authentication.\nAgents never access passwords and work only within the scope the user approved.\nBC Card, Hanwha General Insurance, Socar and BGF Retail (CU) are also taking part.` },
+          { label: `Detail 2`, text: `OpenAI will train 1,000 Korean AI cybersecurity specialists by next year.\nIt announced Korea Cyber Action Plan 2.0 in Seoul on the 17th.\nIn a survey of 106 security professionals, 96% said defensive AI is urgent, but only 26% of teams use it in practice.\nWorking professionals and developers get AI-based defense training, and students and job seekers get practical AI training.\nThe exact composition and schedule will be set later.\n\nHyundai Motor Group hired an AI executive from Samsung SDS to lead Hyundai AutoEver.\nVice President Shin Kye-young led manufacturing intelligence and generative AI at Samsung SDS.\nHe will lead group-wide AX transformation and new businesses such as AI data centers.\nRyu Seok-moon, who took the job late last year, steps down after about a year.\nThe executive reshuffle covers 232 people, up 12 from 220 last year.` },
+          { label: `Source`, text: `Source 👇\nhttps://www.aitimes.com/news/articleView.html?idxno=218556` }
+        ],
+        sources: [ { label: `AI Times · Naver Cloud presents Gak Sejong as a defense AI infrastructure model`, url: `https://www.aitimes.com/news/articleView.html?idxno=218556` }, { label: `AI Times · 20+ Korean firms join the POPPI agent standard`, url: `https://www.aitimes.com/news/articleView.html?idxno=218554` }, { label: `AI Times · OpenAI to train 1,000 Korean security specialists`, url: `https://www.aitimes.com/news/articleView.html?idxno=218543` }, { label: `AI Times · Hyundai hires Shin Kye-young to lead Hyundai AutoEver`, url: `https://www.aitimes.com/news/articleView.html?idxno=218559` } ]
+      }
+    },
+    {
       id: "breaking-apple-micron-1217", cat: "breaking", time: "15:22", date: "2026-12-17",
       ko: {
         title: `애플, 마이크론에 85억 달러어치 미국산 메모리 사기로 했다`,

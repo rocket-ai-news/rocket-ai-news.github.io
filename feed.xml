@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 06:22:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <item>
+      <title>군은 통제하고 네이버가 운영하는 국방 AI 데이터센터가 나왔습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-naver-cloud-defense-1217/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-naver-cloud-defense-1217/</guid>
+      <pubDate>Thu, 17 Dec 2026 07:00:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>네이버클라우드가 데이터센터 '각 세종'을 민·군 협력 국방 AI 인프라 모델로 소개했다. 대한항공과 LG유플러스, 카카오뱅크 등 국내 기업 20여 곳은 AI 에이전트 표준 '포피'에 합류했고, 오픈AI는 국내 보안 인재 1000명을 양성하며, 현대차그룹은 현대오토에버 수장에 삼성SDS 출신 AI 전문가를 영입했다.</description>
+      <content:encoded><![CDATA[<p>네이버클라우드가 데이터센터 '각 세종'을 민·군 협력 국방 AI 인프라 모델로 소개했다. 대한항공과 LG유플러스, 카카오뱅크 등 국내 기업 20여 곳은 AI 에이전트 표준 '포피'에 합류했고, 오픈AI는 국내 보안 인재 1000명을 양성하며, 현대차그룹은 현대오토에버 수장에 삼성SDS 출신 AI 전문가를 영입했다.</p>
+<p><a href="https://www.aitimes.com/news/articleView.html?idxno=218556">AI타임스 · 네이버클라우드, 국방 AI 인프라 모델로 '각 세종' 소개</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218554">AI타임스 · 대한항공·LGU+·카뱅 등 20여 곳, AI 에이전트 표준 '포피' 합류</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218543">AI타임스 · 오픈AI, 국내 보안 인재 1000명 양성</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218559">AI타임스 · 현대차그룹, 현대오토에버 수장에 신계영 부사장 영입</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>애플, 마이크론에 85억 달러어치 미국산 메모리 사기로 했다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-apple-micron-1217/</link>
