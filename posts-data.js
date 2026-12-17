@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-meta-muse-video2-1217", cat: "breaking", time: "17:35", date: "2026-12-17",
+      ko: {
+        title: `메타, 구글 제치고 영상 AI 1위 오른 Muse Video 2 내놨다`,
+        summary: `메타가 영상 모델 Muse Video 2와 이미지 모델 Muse Image 2를 공개했습니다. 영상은 소리까지 붙여 최대 30초까지 한 번에 만들 수 있습니다. Arena 평가에서는 구글 모델을 제치고 영상 부문 1위에 올랐습니다.`,
+        source: `Meta, TechCrunch, VentureBeat`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 메타, 구글 제치고 영상 AI 1위 오른 Muse Video 2 내놨다\n\n메타가 영상 모델 Muse Video 2와 이미지 모델 Muse Image 2를 공개했습니다.\n영상은 소리까지 붙여 최대 30초까지 한 번에 만들 수 있습니다.\nArena 평가에서는 구글 모델을 제치고 영상 부문 1위에 올랐습니다.\n\n출처: Meta, TechCrunch, VentureBeat` },
+          { label: `심층 분석 1`, text: `메타는 두 모델을 자사가 만든 가장 강력한 영상·이미지 생성과 편집 모델이라고 설명했습니다.\n마크 저커버그 CEO가 직접 공개했고, 개발은 Meta Superintelligence Labs가 맡았습니다.\nMuse 앱에서 말로 지시해 영상과 이미지를 만들고, 만든 영상을 다시 고칠 수도 있습니다.\n인스타그램, Edits, WhatsApp, Messenger에도 기능이 들어가기 시작했습니다.` },
+          { label: `심층 분석 2`, text: `핵심 수치는 Arena 순위입니다.\n텍스트로 영상 만들기에서 Muse Video 2는 1,595점으로 구글 Gemini Omni 1.2 Flash의 1,539점을 앞섰습니다.\n이미지를 영상으로 바꾸기에서는 1,580점으로 구글의 1,508점을 앞섰습니다.\n영상 편집 부문에서도 1,451점으로 1위였고, 2위 알리바바 Wan 3.0과 27점 차이였습니다.` },
+          { label: `심층 분석 3`, text: `영상 길이는 최대 30초이고, 화면에 맞는 소리가 함께 생성됩니다.\n개발자 가격은 초당 0.08달러라 30초 영상이 2.40달러입니다.\n구글은 같은 720p에서 초당 약 0.07달러로 조금 싸지만, 한 번에 만들 수 있는 길이는 15초입니다.\n이미지 모델 Muse Image 2는 장당 0.01달러이고, Arena 텍스트 이미지 순위에서는 7위였습니다.` },
+          { label: `심층 분석 4`, text: `메타의 노림수는 광고입니다.\n이미지 모델은 Advantage+ 광고 소재 제작에, 영상 모델은 Ads Creative Studio에 들어갑니다.\n인스타그램에 광고를 싣는 판매자에게 광고 영상까지 만들어 주겠다는 그림입니다.\n개발자도 Meta Model API와 Muse Code로 두 모델을 쓸 수 있습니다.` },
+          { label: `심층 분석 5`, text: `관전 포인트는 실제 광고 현장에서 얼마나 쓰이는지입니다.\n순위 1위가 곧바로 매출로 이어지지는 않고, 영상 모델은 데이터 무보관 옵션이 없다는 제한도 있습니다.\n그래도 7월에 미리 공개한 첫 Muse Video가 12위였던 것과 비교하면 도약 폭이 큽니다.\n구글이 다음 모델로 순위를 되찾을 수 있는지가 다음 대목입니다.` }
+        ],
+        sources: [ { label: `Meta`, url: `https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/` } ]
+      },
+      en: {
+        title: `Meta launches Muse Video 2, tops Google in video AI rankings`,
+        summary: `Meta has unveiled Muse Video 2 and Muse Image 2, its most capable media models. The video model generates clips up to 30 seconds with synchronized audio. On Arena leaderboards, it beat Google's model to take first place in video.`,
+        source: `Meta, TechCrunch, VentureBeat`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Meta launches Muse Video 2, tops Google in video AI rankings\n\nMeta has unveiled Muse Video 2 and Muse Image 2, its most capable media models.\nThe video model generates clips up to 30 seconds with synchronized audio.\nOn Arena leaderboards, it beat Google's model to take first place in video.\n\nSource: Meta, TechCrunch, VentureBeat` },
+          { label: `Deep dive 1`, text: `Meta calls the pair its most capable models for creating and editing video and images.\nCEO Mark Zuckerberg revealed them, and Meta Superintelligence Labs built them.\nIn the Muse app, users prompt for videos and images, then edit what comes out.\nFeatures are also rolling into Instagram, Edits, WhatsApp and Messenger.` },
+          { label: `Deep dive 2`, text: `The key numbers are the Arena rankings.\nIn text-to-video, Muse Video 2 scored 1,595 against Google Gemini Omni 1.2 Flash at 1,539.\nIn image-to-video, it scored 1,580 against Google's 1,508.\nIt also led video editing at 1,451, 27 points ahead of Alibaba's Wan 3.0.` },
+          { label: `Deep dive 3`, text: `Clips run up to 30 seconds, with audio synchronized to the scene.\nDeveloper pricing is $0.08 per second, so a 30-second clip costs $2.40.\nGoogle is slightly cheaper at about $0.07 per second at 720p, but caps one generation at 15 seconds.\nMuse Image 2 costs $0.01 per image and ranked seventh in Arena text-to-image.` },
+          { label: `Deep dive 4`, text: `Meta's target is advertising.\nThe image model powers Advantage+ creative, and the video model goes into Ads Creative Studio.\nThe pitch is to make the commercial for the same merchant paying to run it on Instagram.\nDevelopers can also use both models through the Meta Model API and Muse Code.` },
+          { label: `Deep dive 5`, text: `The question is how much real ad work moves to these models.\nA top ranking does not automatically become revenue, and the video model has no zero data retention option.\nStill, the jump is large next to the first Muse Video, previewed in July at rank 12.\nWhether Google reclaims the lead with its next model is the next thing to watch.` }
+        ],
+        sources: [ { label: `Meta`, url: `https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/` } ]
+      }
+    },
+    {
       id: "korea-naver-cloud-defense-1217", cat: "korea", time: "16:00", date: "2026-12-17", origin_time: "2026-12-17 13:34",
       ko: {
         title: `군은 통제하고 네이버가 운영하는 국방 AI 데이터센터가 나왔습니다`,
