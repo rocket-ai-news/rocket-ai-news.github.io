@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 23:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:26:00 GMT</lastBuildDate>
+    <item>
+      <title>삼성전자, 텍사스에 960억 달러 더 투자해 공장 3개 더 짓는다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-samsung-texas-1217/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-samsung-texas-1217/</guid>
+      <pubDate>Thu, 17 Dec 2026 00:26:00 GMT</pubDate>
+      <category>속보</category>
+      <description>삼성전자가 미국 텍사스 반도체 사업에 약 960억 달러를 추가로 투자하기로 했습니다. 총 투자 규모는 최대 1,330억 달러까지 늘어납니다. 테일러에는 2나노 이하 로직 칩 공장 3개가 새로 들어섭니다.</description>
+      <content:encoded><![CDATA[<p>삼성전자가 미국 텍사스 반도체 사업에 약 960억 달러를 추가로 투자하기로 했습니다. 총 투자 규모는 최대 1,330억 달러까지 늘어납니다. 테일러에는 2나노 이하 로직 칩 공장 3개가 새로 들어섭니다.</p>
+<p><a href="https://www.commerce.gov/news/press-releases/2026/12/trump-administration-secures-additional-96-billion-us-semiconductor">미국 상무부</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>흥얼거리면 구글이 5분짜리 곡으로 만들어줍니다</title>
       <link>https://rocket-ai-news.github.io/posts/daily-lyria-1217/</link>

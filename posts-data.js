@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-samsung-texas-1217", cat: "breaking", time: "09:26", date: "2026-12-17",
+      ko: {
+        title: `삼성전자, 텍사스에 960억 달러 더 투자해 공장 3개 더 짓는다`,
+        summary: `삼성전자가 미국 텍사스 반도체 사업에 약 960억 달러를 추가로 투자하기로 했습니다. 총 투자 규모는 최대 1,330억 달러까지 늘어납니다. 테일러에는 2나노 이하 로직 칩 공장 3개가 새로 들어섭니다.`,
+        source: `삼성전자, 미국 상무부`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 삼성전자, 텍사스에 960억 달러 더 투자해 공장 3개 더 짓는다\n\n삼성전자가 미국 텍사스 반도체 사업에 약 960억 달러를 추가로 투자하기로 했습니다.\n총 투자 규모는 최대 1,330억 달러까지 늘어납니다.\n테일러에는 2나노 이하 로직 칩 공장 3개가 새로 들어섭니다.\n\n출처: 삼성전자, 미국 상무부` },
+          { label: `심층 분석 1`, text: `삼성전자는 16일 텍사스 반도체 투자를 크게 늘리겠다고 발표했습니다.\n추가 투자액은 약 960억 달러입니다.\n이 돈으로 테일러에 반도체 공장 3개를 더 짓고, 미국 내 다른 사업 인프라도 보강합니다.\n미국 상무부도 같은 날 발표를 내고 이를 확인했습니다.` },
+          { label: `심층 분석 2`, text: `핵심 숫자는 최대 1,330억 달러입니다.\n기존 계획은 370억 달러를 웃도는 수준이었습니다.\n추가분 중 약 750억 달러는 새 공장 3개 건설에 들어갑니다.\n나머지는 미국 내 진행 중인 사업의 인프라를 강화하는 데 쓰입니다.` },
+          { label: `심층 분석 3`, text: `새 공장은 2나노미터와 그보다 앞선 공정으로 로직 칩을 만듭니다.\n고대역폭메모리 HBM의 핵심 부품인 베이스 다이도 여기서 나옵니다.\n첨단 패키징 역량도 함께 갖춥니다.\nAI 칩 수요가 늘면서 메모리와 로직, 패키징을 한곳에 모으는 그림입니다.` },
+          { label: `심층 분석 4`, text: `테일러 1공장은 이미 가동 중이고 2027년 양산을 목표로 합니다.\n2공장은 건설 중이며 2030년 생산 시작을 목표로 합니다.\n여기에 공장 3개가 더해지면 테일러에만 첨단 공장이 다섯 곳이 됩니다.\n어제 TSMC가 텍사스에 226억 달러 캠퍼스를 짓겠다고 한 것과 겹쳐 텍사스가 AI 칩 생산 거점으로 굳어지고 있습니다.` },
+          { label: `심층 분석 5`, text: `다만 새 공장 3개의 착공과 생산 일정은 아직 공개되지 않았습니다.\n1,330억 달러도 확정 지출이 아니라 최대 규모라는 점을 봐야 합니다.\n전영현 부회장은 미국 고객이 첨단 기술을 시장에 내놓도록 돕겠다고 밝혔습니다.\n실제 집행 속도와 고객 물량이 다음 관전 포인트입니다.` }
+        ],
+        sources: [ { label: `미국 상무부`, url: `https://www.commerce.gov/news/press-releases/2026/12/trump-administration-secures-additional-96-billion-us-semiconductor` } ]
+      },
+      en: {
+        title: `Samsung adds $96B in Texas, building three more fabs`,
+        summary: `Samsung will invest nearly $96 billion more in its Texas semiconductor operations. The total commitment rises to as much as $133 billion. Three new fabs in Taylor will make logic chips at 2 nanometers and below.`,
+        source: `Samsung, US Department of Commerce`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Samsung adds $96B in Texas, building three more fabs\n\nSamsung will invest nearly $96 billion more in its Texas semiconductor operations.\nThe total commitment rises to as much as $133 billion.\nThree new fabs in Taylor will make logic chips at 2 nanometers and below.\n\nSource: Samsung, US Department of Commerce` },
+          { label: `Deep dive 1`, text: `Samsung announced the expansion on Wednesday.\nThe additional investment is nearly $96 billion.\nIt covers three more chip plants in Taylor, Texas, plus infrastructure for other US projects.\nThe US Department of Commerce confirmed the plan the same day.` },
+          { label: `Deep dive 2`, text: `The headline number is up to $133 billion.\nThe earlier commitment was more than $37 billion.\nAbout $75 billion of the new money goes to the three new fabs.\nThe rest strengthens infrastructure at Samsung's other US sites.` },
+          { label: `Deep dive 3`, text: `The new fabs will make logic chips at 2 nanometers and more advanced nodes.\nThey will also produce base dies, a critical part of high-bandwidth memory, or HBM.\nAdvanced packaging capability is part of the plan too.\nSamsung is putting logic, memory parts and packaging in one place as AI chip demand grows.` },
+          { label: `Deep dive 4`, text: `Samsung's first Taylor fab is already operating, with mass production targeted for 2027.\nThe second fab is under construction, with production targeted for 2030.\nThree more would give Taylor five advanced facilities.\nIt follows TSMC's $22.6 billion Texas campus announced a day earlier, cementing Texas as an AI chip hub.` },
+          { label: `Deep dive 5`, text: `Samsung has not given construction or production dates for the three new fabs.\nThe $133 billion figure is a ceiling, not money already spent.\nVice Chairman Jun Young-hyun said the investment will help US customers bring advanced technologies to market.\nHow fast the money is spent, and which customers fill the fabs, are the next things to watch.` }
+        ],
+        sources: [ { label: `US Department of Commerce`, url: `https://www.commerce.gov/news/press-releases/2026/12/trump-administration-secures-additional-96-billion-us-semiconductor` } ]
+      }
+    },
+    {
       id: "daily-lyria-1217", cat: "daily", time: "08:04", date: "2026-12-17", origin_time: "2026-12-16 11:00",
       ko: {
         title: `흥얼거리면 구글이 5분짜리 곡으로 만들어줍니다`,
