@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 18:26:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 19:04:00 GMT</lastBuildDate>
+    <item>
+      <title>미스트랄이 중국 오픈 모델과 맞먹는 모델을 7분의 1 크기로 내놨습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-dawn-1218/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-dawn-1218/</guid>
+      <pubDate>Thu, 17 Dec 2026 19:04:00 GMT</pubDate>
+      <category>속보</category>
+      <description>미스트랄이 오픈웨이트 모델 Nano와 Flash 5를 공개했고, Flash 5는 문샷 Kimi보다 7배 작으면서 딥시크 최신 모델과 맞먹는다고 밝혔습니다. 클로드는 음성 작업 기능을 추가했고, Pocket은 기기 60만 대를 넘겼으며, 구글 Titanium은 5개 팀이 48시간 만에 제로데이 100건 넘게 찾는 데 쓰였습니다.</description>
+      <content:encoded><![CDATA[<p>미스트랄이 오픈웨이트 모델 Nano와 Flash 5를 공개했고, Flash 5는 문샷 Kimi보다 7배 작으면서 딥시크 최신 모델과 맞먹는다고 밝혔습니다. 클로드는 음성 작업 기능을 추가했고, Pocket은 기기 60만 대를 넘겼으며, 구글 Titanium은 5개 팀이 48시간 만에 제로데이 100건 넘게 찾는 데 쓰였습니다.</p>
+<p><a href="https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/">TechCrunch Mistral</a> · <a href="https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/">TechCrunch Claude</a> · <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Google Titanium</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>엔비디아 주가 10% 뛰었다, 미 상무장관이 젠슨 황은 기소 안 된다고 말했다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-nvidia-shares-1218/</link>

@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-dawn-1218", cat: "justin", time: "04:04", date: "2026-12-18",
+      ko: {
+        title: `미스트랄이 중국 오픈 모델과 맞먹는 모델을 7분의 1 크기로 내놨습니다`,
+        summary: `미스트랄이 오픈웨이트 모델 Nano와 Flash 5를 공개했고, Flash 5는 문샷 Kimi보다 7배 작으면서 딥시크 최신 모델과 맞먹는다고 밝혔습니다. 클로드는 음성 작업 기능을 추가했고, Pocket은 기기 60만 대를 넘겼으며, 구글 Titanium은 5개 팀이 48시간 만에 제로데이 100건 넘게 찾는 데 쓰였습니다.`,
+        source: `TechCrunch, Google`,
+        blocks: [
+          { label: `대표글`, text: `미스트랄이 중국 오픈 모델과 맞먹는 모델을 7분의 1 크기로 내놨습니다\n\n📌 방금 들어온 소식\n• 미스트랄, 오픈웨이트 모델 Nano·Flash 5 공개\n• 클로드, 말로 작업 시키고 메일 초안 쓰는 음성 기능 추가\n• Pocket, 기기 60만 대 넘게 팔고 업무 에이전트 준비\n• 구글 Titanium, 연구자 5팀이 48시간에 제로데이 100건 초과 발견\n\n출처: TechCrunch, Google\n\n작은 모델이 왜 비싼 모델을 따라잡았는지, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 댓글 1`, text: `미스트랄 Nano와 Flash 5는 가중치를 공개한 오픈웨이트 모델입니다.\nFlash 5는 4,220억 매개변수로 문샷 Kimi보다 7배 작습니다.\n미스트랄은 딥시크 최신 모델과 맞먹고 아마존 Ergo를 앞섰다고 말합니다.\nNano는 엔비디아 H100 한 장으로 돌릴 수 있습니다.\n두 모델 모두 엔비디아와 함께 처음부터 학습했습니다.\n\n클로드는 이제 음성으로 발표 자료와 문서, 표 작업을 시킬 수 있습니다.\n작업이 도는 동안에도 계속 말로 지시할 수 있습니다.\nQuick Write는 말한 내용을 메일 답장 초안으로 바꿔 줍니다.\n받아쓰기는 60개 언어, 음성 모드는 50개 언어를 지원합니다.\n앤트로픽은 음성을 저장하지 않고 학습에도 쓰지 않는다고 밝혔습니다.` },
+          { label: `상세 댓글 2`, text: `Pocket은 휴대폰 뒤에 붙이는 카드형 녹음 기기를 60만 대 넘게 팔았습니다.\n6월에 밝힌 수의 거의 5배입니다.\n연환산 매출은 2억 달러로 올해 초 1억 달러의 두 배가 됐습니다.\n다음 달 CES에서는 메일 초안과 Slack 분류를 제안하는 에이전트를 공개합니다.\n소프트웨어 매출 비중은 30~40%입니다.\n\n구글 Gemini Titanium은 보안 방어 전용 모델입니다.\n연구자 5팀이 48시간 동안 써 보고 제로데이 100건 넘게 신고했습니다.\n구글 내부 시험에서는 크로미엄에서 알려지지 않은 취약점 140건을 찾았습니다.\n아무나 쓸 수 없고 검증된 방어 파트너에게만 엽니다.\n수치는 구글 발표 기준이며 신고 내용은 비공개 절차를 거치는 중입니다.` }
+        ],
+        sources: [ { label: `TechCrunch Mistral`, url: `https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/` }, { label: `TechCrunch Claude`, url: `https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/` }, { label: `Google Titanium`, url: `https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/` } ]
+      },
+      en: {
+        title: `Mistral matched China's open models with a model one seventh the size`,
+        summary: `Mistral released open-weight Nano and Flash 5 models, saying Flash 5 is seven times smaller than Moonshot's Kimi yet matches DeepSeek's latest. Claude added voice tasks, Pocket passed 600,000 devices, and Google's Titanium helped five teams find 100+ zero-days in 48 hours.`,
+        source: `TechCrunch, Google`,
+        blocks: [
+          { label: `Main post`, text: `Mistral just matched China's open models with a model one seventh the size\n\n📌 Just in\n• Mistral releases open-weight Nano and Flash 5 models\n• Claude adds voice tasks and spoken email drafts\n• Pocket passes 600,000 devices, preps a work agent\n• Google Titanium helps five teams find 100+ zero-days in 48 hours\n\nSource: TechCrunch, Google\n\nHow did a smaller model catch the expensive ones? Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `Mistral Nano and Flash 5 are open-weight models.\nFlash 5 has 422 billion parameters, seven times smaller than Moonshot's Kimi.\nMistral says it matches DeepSeek's latest and beats Amazon's Ergo.\nNano runs on a single Nvidia H100.\n\nClaude now takes voice orders for slides, documents and spreadsheets.\nYou can keep talking while it works.\nQuick Write turns spoken replies into email drafts.\nDictation covers 60 languages, voice mode 50.\nAnthropic says audio is not stored or used for training.` },
+          { label: `Detail 2`, text: `Pocket sold over 600,000 recording devices, almost five times its June figure.\nRun-rate revenue hit $200 million, double earlier this year.\nAt CES it will show an agent suggesting email and Slack actions.\n\nGoogle's Gemini Titanium is built only for cyber defense.\nFive teams reported 100+ zero-days after 48 hours with it.\nGoogle's test found 140 unknown Chromium flaws.\nOnly vetted defense partners get access.` }
+        ],
+        sources: [ { label: `TechCrunch Mistral`, url: `https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/` }, { label: `TechCrunch Claude`, url: `https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/` }, { label: `Google Titanium`, url: `https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/` } ]
+      }
+    },
+    {
       id: "breaking-nvidia-shares-1218", cat: "breaking", time: "03:26", date: "2026-12-18",
       ko: {
         title: `엔비디아 주가 10% 뛰었다, 미 상무장관이 젠슨 황은 기소 안 된다고 말했다`,
