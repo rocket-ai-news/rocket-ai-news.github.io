@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 03:02:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 04:21:00 GMT</lastBuildDate>
+    <item>
+      <title>미국 5개 주, 오픈AI 등 AI 기업 9곳에 고위험 모델 개발 멈추라고 소송 걸었다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-states-ai-lawsuit-1217/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-states-ai-lawsuit-1217/</guid>
+      <pubDate>Thu, 17 Dec 2026 04:21:00 GMT</pubDate>
+      <category>속보</category>
+      <description>미국 5개 주가 오픈AI와 앤트로픽, 구글, 메타, 스페이스X, 중국 AI 기업 4곳을 상대로 소송을 걸었습니다. 독립 감시자가 안전하다고 확인할 때까지 고위험 AI 모델의 개발과 출시를 멈추라는 요구입니다. 돈을 달라는 소송이 아니라, 법원 명령으로 개발 속도에 제동을 걸어 달라는 소송입니다.</description>
+      <content:encoded><![CDATA[<p>미국 5개 주가 오픈AI와 앤트로픽, 구글, 메타, 스페이스X, 중국 AI 기업 4곳을 상대로 소송을 걸었습니다. 독립 감시자가 안전하다고 확인할 때까지 고위험 AI 모델의 개발과 출시를 멈추라는 요구입니다. 돈을 달라는 소송이 아니라, 법원 명령으로 개발 속도에 제동을 걸어 달라는 소송입니다.</p>
+<p><a href="https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/">Reuters</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>메타 안경에 뮤즈가 들어왔습니다, 이름 불러 깨우면 됩니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-noon-1217/</link>

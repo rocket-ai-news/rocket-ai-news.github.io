@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-states-ai-lawsuit-1217", cat: "breaking", time: "13:21", date: "2026-12-17",
+      ko: {
+        title: `미국 5개 주, 오픈AI 등 AI 기업 9곳에 고위험 모델 개발 멈추라고 소송 걸었다`,
+        summary: `미국 5개 주가 오픈AI와 앤트로픽, 구글, 메타, 스페이스X, 중국 AI 기업 4곳을 상대로 소송을 걸었습니다. 독립 감시자가 안전하다고 확인할 때까지 고위험 AI 모델의 개발과 출시를 멈추라는 요구입니다. 돈을 달라는 소송이 아니라, 법원 명령으로 개발 속도에 제동을 걸어 달라는 소송입니다.`,
+        source: `Reuters, Rhode Island Attorney General`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 미국 5개 주, 오픈AI 등 AI 기업 9곳에 고위험 모델 개발 멈추라고 소송 걸었다\n\n미국 5개 주가 오픈AI와 앤트로픽, 구글, 메타, 스페이스X, 중국 AI 기업 4곳을 상대로 소송을 걸었습니다.\n독립 감시자가 안전하다고 확인할 때까지 고위험 AI 모델의 개발과 출시를 멈추라는 요구입니다.\n돈을 달라는 소송이 아니라, 법원 명령으로 개발 속도에 제동을 걸어 달라는 소송입니다.\n\n출처: Reuters, Rhode Island Attorney General` },
+          { label: `심층 분석 1`, text: `소송은 16일 로드아일랜드 연방 법원에 제기됐습니다.\nReuters는 원고가 켄터키, 뉴멕시코, 뉴햄프셔, 루이지애나, 로드아일랜드 5개 주라고 보도했습니다.\n피고는 미국 기업 오픈AI, 앤트로픽, 구글, 메타, 스페이스X입니다.\n중국 기업 알리바바, 딥시크, 문샷 AI, Z.ai도 함께 이름을 올렸습니다.` },
+          { label: `심층 분석 2`, text: `주정부들이 멈추려는 대상은 모든 AI가 아닙니다.\n스스로 행동하거나 오작동하거나 악용돼 대규모 피해를 일으킬 수 있는 고위험 AI 모델입니다.\n일반적으로 쓰는 상용 AI를 제한하거나 벌금을 매기려는 소송은 아니라고 밝혔습니다.\n안전하다고 독립 검증이 끝나기 전까지 새 고위험 모델의 훈련과 출시를 막아 달라는 겁니다.` },
+          { label: `심층 분석 3`, text: `요구는 감시 체계까지 들어갑니다.\n법원이 승인하고 기업이 비용을 대는 감시자가 시스템과 인력, 내부 정보를 들여다보게 하자는 겁니다.\n안전 사고와 아슬아슬했던 사례는 독립 감사자와 대중에게 공개해야 합니다.\n컴퓨팅 자원의 최소 10%는 안전 연구에 써야 한다는 요구도 담겼습니다.` },
+          { label: `심층 분석 4`, text: `법적 근거는 새 AI 법이 아닙니다.\n주정부들은 비정상적으로 위험한 활동과 공공 방해, 과실, 아동 온라인 개인정보보호법 위반을 들었습니다.\n소장에는 샘 올트먼과 다리오 아모데이, 데미스 허사비스 등 경영진의 위험 경고도 인용됐습니다.\n기업이 스스로 위험을 경고하면서도 경쟁 때문에 속도를 늦추지 않는다는 주장입니다.` },
+          { label: `심층 분석 5`, text: `앤트로픽은 강한 정부 감독과 독립 평가에는 동의하지만 소송 주장은 받아들이지 않는다고 밝혔습니다.\n오픈AI는 연방 AI 규제 기관을 제안했고, 안전 기준에 못 미친 모델 출시를 접은 적도 있다고 설명했습니다.\n아직 법원이 개발 중단을 명령한 것은 아닙니다.\n긴급 가처분 신청을 법원이 받아들이는지가 첫 관전 포인트입니다.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/` } ]
+      },
+      en: {
+        title: `Five US states sue OpenAI and eight other AI firms to halt high-risk models`,
+        summary: `Five US states have sued OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI firms. They want high-risk AI halted until independent monitors verify it is reasonably safe. No money is being sought. They want a court order to slow the race.`,
+        source: `Reuters, Rhode Island Attorney General`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Five US states sue OpenAI and eight other AI firms to halt high-risk models\n\nFive US states have sued OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI firms.\nThey want high-risk AI halted until independent monitors verify it is reasonably safe.\nNo money is being sought. They want a court order to slow the race.\n\nSource: Reuters, Rhode Island Attorney General` },
+          { label: `Deep dive 1`, text: `The lawsuit was filed Wednesday in federal court in Rhode Island.\nReuters reported the plaintiffs as Kentucky, New Mexico, New Hampshire, Louisiana and Rhode Island.\nThe US defendants are OpenAI, Anthropic, Google, Meta and SpaceX.\nChinese companies Alibaba, DeepSeek, Moonshot AI and Z.ai are also named.` },
+          { label: `Deep dive 2`, text: `The states are not trying to stop all AI.\nThey target high-risk models that could cause large-scale harm by acting on their own, malfunctioning or being misused.\nThe suit seeks no financial penalties and no restraint of commonly used commercial AI.\nTraining and release of new high-risk models would pause until independent verification shows they are reasonably safe.` },
+          { label: `Deep dive 3`, text: `The requested oversight goes inside the companies.\nCourt-approved, company-funded monitors would get access to systems, personnel and internal information.\nSafety incidents and near misses would be disclosed to independent auditors and the public.\nAt least 10% of computing power would have to go to safety research.` },
+          { label: `Deep dive 4`, text: `The legal basis is not a new AI statute.\nThe states cite abnormally dangerous activity, public nuisance, negligence and the Children's Online Privacy Protection Act.\nThe complaint also quotes warnings from Sam Altman, Dario Amodei and Demis Hassabis.\nIts argument is that the companies warned of the danger themselves, then kept racing anyway.` },
+          { label: `Deep dive 5`, text: `Anthropic said it supports strong government oversight and independent evaluation, but disagrees with the lawsuit's claims.\nOpenAI said it has proposed a federal AI regulator and has held back a model that missed its safety bar.\nNo court has ordered a halt yet.\nWhether the judge grants the expedited preliminary injunction is the first thing to watch.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/legal/litigation/five-us-states-sue-american-chinese-ai-giants-demand-independent-safety-2026-12-16/` } ]
+      }
+    },
+    {
       id: "digest-noon-1217", cat: "justin", time: "12:02", date: "2026-12-17",
       ko: {
         title: `메타 안경에 뮤즈가 들어왔습니다, 이름 불러 깨우면 됩니다`,
