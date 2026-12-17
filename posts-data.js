@@ -1,5 +1,37 @@
     var POSTS = [
     {
+      id: "breaking-cyera-1217", cat: "breaking", time: "21:22", date: "2026-12-17",
+      ko: {
+        title: `AI 보안 회사 Cyera, 10억 달러 투자받아 기업가치 200억 달러 됐다`,
+        summary: `AI 에이전트 보안 회사 Cyera가 10억 달러를 새로 투자받아 기업가치 200억 달러를 인정받았습니다. 6월보다 67% 뛴 값으로, 올해 받은 투자만 24억 달러입니다.`,
+        source: `Cyera, TechCrunch, Reuters`,
+        blocks: [
+          { label: `대표글`, text: `[속보] AI 보안 회사 Cyera, 10억 달러 투자받아 기업가치 200억 달러 됐다\n\nAI 에이전트 보안 회사 Cyera가 10억 달러를 새로 투자받았습니다.\n기업가치는 200억 달러로, 6월보다 67% 뛰었습니다.\n올해 받은 투자만 24억 달러입니다.\n\n출처: Cyera, TechCrunch, Reuters` },
+          { label: `심층 분석 1`, text: `Cyera는 12월 16일 시리즈 H로 10억 달러를 유치했다고 발표했습니다.\n2021년 첫 수표를 쓴 Cyberstarts가 주도했습니다.\nAccel, Blackstone, Coatue, Goldman Sachs, Sequoia, Temasek과 기존 투자자 전원이 참여했습니다.\nCalcalist는 이 가운데 1억에서 1억5,000만 달러가 직원 주식 매각분이라고 보도했습니다.` },
+          { label: `심층 분석 2`, text: `기업가치가 오르는 속도가 핵심입니다.\nCyera는 6월에 기업가치 120억 달러를 인정받았고, 반년 만에 200억 달러가 됐습니다.\n올해 세 번째 대규모 유치로, 올해 받은 돈만 24억 달러입니다.\n2021년에 설립된 회사가 5년 만에 이 규모가 됐습니다.` },
+          { label: `심층 분석 3`, text: `Cyera가 파는 것은 AI 에이전트 감시 플랫폼 Omni입니다.\n에이전트가 어떤 데이터에 무슨 행동을 해도 되는지 실시간으로 판단하고 승인합니다.\nAgent Guardian은 에이전트의 도구 호출과 데이터베이스 질의를 지켜보고 현장에서 통제합니다.\n회사는 Fortune 50의 40% 넘는 기업이 고객이라고 밝혔습니다.` },
+          { label: `심층 분석 4`, text: `배경은 에이전트 수의 폭발입니다.\nCyera는 Gartner 전망을 인용해 Fortune 500 기업의 평균 에이전트가 2025년 15개 미만에서 2028년 15만 개 넘게 늘어난다고 했습니다.\n사람은 부여받은 접근 권한의 약 4%만 쓰지만 에이전트는 닿을 수 있는 데이터를 전부 쓴다는 게 회사 조사 결과입니다.\n그래서 행동 전에 막는 판단 층이 필요하다는 주장입니다.` },
+          { label: `심층 분석 5`, text: `이번 돈은 연구개발과 해외 확장, 인수에 쓰겠다고 했습니다.\n영업과 고객 성공을 맡을 사장으로 Tom Schmit도 영입했습니다.\nCrunchbase 집계로 보안 스타트업은 3분기에 68억 달러를 유치해 전 분기보다 약 50% 늘었습니다.\n모델을 만드는 회사 다음으로, 에이전트를 통제하는 회사에 돈이 몰리는 그림입니다.` }
+        ],
+        sources: [ { label: `Cyera`, url: `https://www.cyera.com/blog/building-agentic-enterprise-security-brain` } ]
+      },
+      en: {
+        title: `AI security firm Cyera raises $1 billion at a $20 billion valuation`,
+        summary: `Cyera, which secures AI agents, has raised $1 billion in fresh funding at a $20 billion valuation, up 67% since June. It has now raised $2.4 billion this year alone.`,
+        source: `Cyera, TechCrunch, Reuters`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] AI security firm Cyera raises $1 billion at a $20 billion valuation\n\nCyera, which secures AI agents, has raised $1 billion in fresh funding.\nThe round values it at $20 billion, up 67% since June.\nIt has now raised $2.4 billion this year alone.\n\nSource: Cyera, TechCrunch, Reuters` },
+          { label: `Deep dive 1`, text: `Cyera announced the $1 billion Series H on December 16.\nCyberstarts, which wrote its first check in 2021, led the round.\nAccel, Blackstone, Coatue, Goldman Sachs, Sequoia, Temasek and all existing investors joined.\nCalcalist reports $100 million to $150 million of it is a secondary sale letting employees cash out.` },
+          { label: `Deep dive 2`, text: `The speed of the valuation climb is the story.\nCyera was valued at $12 billion in June and $20 billion six months later.\nThis is its third large raise of the year, bringing 2026 funding to $2.4 billion.\nThe company was founded in 2021, five years ago.` },
+          { label: `Deep dive 3`, text: `What Cyera sells is Omni, a platform that watches AI agents.\nIt decides in real time whether an agent may act on a given piece of data.\nAgent Guardian adds visibility and runtime control over tool calls and database queries.\nCyera says more than 40% of the Fortune 50 are customers.` },
+          { label: `Deep dive 4`, text: `The backdrop is an explosion in agent numbers.\nCiting Gartner, Cyera says the average Fortune 500 firm will go from fewer than 15 agents in 2025 to over 150,000 in 2028.\nIts own study found people use about 4% of the access they are granted, while agents use all the data they can reach.\nThat is why it argues for a decision layer that acts before the action happens.` },
+          { label: `Deep dive 5`, text: `The money will go into R&D, international expansion and acquisitions.\nCyera also hired Tom Schmit as president to lead sales and customer success.\nCrunchbase counted $6.8 billion raised by security startups in the third quarter, up about 50% from the prior quarter.\nAfter the model makers, capital is now chasing the firms that control agents.` }
+        ],
+        sources: [ { label: `Cyera`, url: `https://www.cyera.com/blog/building-agentic-enterprise-security-brain` } ]
+      }
+    },
+
+    {
       id: "digest-evening-1217", cat: "justin", time: "20:04", date: "2026-12-17",
       ko: {
         title: `공격 코드 한 줄 안 짜고 AI 에이전트로 서버 570대를 뚫었습니다`,

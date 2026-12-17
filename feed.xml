@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:22:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 보안 회사 Cyera, 10억 달러 투자받아 기업가치 200억 달러 됐다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-cyera-1217/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-cyera-1217/</guid>
+      <pubDate>Thu, 17 Dec 2026 12:22:00 GMT</pubDate>
+      <category>속보</category>
+      <description>AI 에이전트 보안 회사 Cyera가 10억 달러를 새로 투자받아 기업가치 200억 달러를 인정받았습니다. 6월보다 67% 뛴 값으로, 올해 받은 투자만 24억 달러입니다.</description>
+      <content:encoded><![CDATA[<p>AI 에이전트 보안 회사 Cyera가 10억 달러를 새로 투자받아 기업가치 200억 달러를 인정받았습니다. 6월보다 67% 뛴 값으로, 올해 받은 투자만 24억 달러입니다.</p>
+<p><a href="https://www.cyera.com/blog/building-agentic-enterprise-security-brain">Cyera</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>공격 코드 한 줄 안 짜고 AI 에이전트로 서버 570대를 뚫었습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-evening-1217/</link>
