@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 14:24:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 19:03:00 GMT</lastBuildDate>
+    <item>
+      <title>챗GPT가 이제 폰 카메라로 보는 화면까지 이해하고 답합니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-dawn-1219/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-dawn-1219/</guid>
+      <pubDate>Fri, 18 Dec 2026 19:03:00 GMT</pubDate>
+      <category>속보</category>
+      <description>오픈AI가 영상을 이해하는 GPT-Live-1.2를 공개했고, 친구 요청만으로 위챗을 뚫는 제로클릭 스파이웨어가 발견됐습니다. HSBC는 고객 계좌에 외부 AI 에이전트 연결을 막았고, 오픈AI 첫 스피커는 내년 3~4월로 밀렸다는 보도가 나왔습니다.</description>
+      <content:encoded><![CDATA[<p>오픈AI가 영상을 이해하는 GPT-Live-1.2를 공개했고, 친구 요청만으로 위챗을 뚫는 제로클릭 스파이웨어가 발견됐습니다. HSBC는 고객 계좌에 외부 AI 에이전트 연결을 막았고, 오픈AI 첫 스피커는 내년 3~4월로 밀렸다는 보도가 나왔습니다.</p>
+<p><a href="https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/">TechCrunch</a> · <a href="https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks">WIRED</a> · <a href="https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf">The Times</a> · <a href="https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/">SiliconANGLE</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>인도 정부도 메타를 부르기로 했습니다, 왓츠앱에서 경쟁 AI를 막은 이유를 묻습니다</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-meta-india-1218/</link>

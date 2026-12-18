@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-dawn-1219", cat: "justin", time: "04:03", date: "2026-12-19",
+      ko: {
+        title: `챗GPT가 이제 폰 카메라로 보는 화면까지 이해하고 답합니다`,
+        summary: `오픈AI가 영상을 이해하는 GPT-Live-1.2를 공개했고, 친구 요청만으로 위챗을 뚫는 제로클릭 스파이웨어가 발견됐습니다. HSBC는 고객 계좌에 외부 AI 에이전트 연결을 막았고, 오픈AI 첫 스피커는 내년 3~4월로 밀렸다는 보도가 나왔습니다.`,
+        source: `TechCrunch`,
+        blocks: [
+          { label: `대표글`, text: `챗GPT가 이제 폰 카메라로 보는 화면까지 이해하고 답합니다\n\n📌 방금 들어온 소식\n• 오픈AI, 영상 이해하는 GPT-Live-1.2 공개\n• 친구 요청만으로 위챗 뚫는 스파이웨어 발견\n• HSBC, 고객 계좌에 외부 AI 에이전트 연결 차단\n• 오픈AI 첫 스피커, 내년 3~4월로 출시 연기 보도\n\n출처: TechCrunch, WIRED` },
+          { label: `상세 1`, text: `오픈AI가 영상까지 이해하는 GPT-Live-1.2를 공개했습니다.\n폰 카메라로 메뉴판을 비추면 번역하고, 가전 부품이나 가구 조립도 단계별로 안내합니다.\n폰 화면 공유도 됩니다.\n유료 요금제 음성 모드 기본 모델이 됐고, 무료와 Go 요금제는 Quip 버전이 기본입니다.\n새 목소리 15개가 추가됐고 개발자 API도 열렸습니다.\n\n친구 요청을 수락하지 않아도 위챗이 뚫릴 수 있었습니다.\n토론토대 Citizen Lab이 이스라엘 스파이웨어 업체 Candiru와 연결된 제로클릭 공격을 찾았습니다.\n공격자 프로필 사진 주소와 친구 요청을 조작한 뒤 피해자가 위챗을 열면 코드가 실행되는 방식입니다.\n서버와 앱의 논리 버그 6개를 이은 공격으로, 지금은 전부 패치됐습니다.\n공격 화면이 AI 도구로 만든 것처럼 보였다는 점도 연구진이 짚었습니다.` },
+          { label: `상세 2`, text: `HSBC가 고객 계좌에 메타 Muse와 오픈AI Dots 같은 외부 AI 에이전트 연결을 막았습니다.\n에이전트가 지시를 잘못 이해하거나 사기범에게 속아 돈을 옮기면 누가 책임지는지 정해지지 않았다는 이유입니다.\n영국 대형 은행 중 에이전트 연결을 허용한 곳은 아직 없습니다.\nHSBC는 자체 에이전트 기능은 따로 만들고 있습니다.\n\n오픈AI 첫 하드웨어인 화면 없는 도넛 모양 스피커 출시가 내년 2월에서 3~4월로 밀렸다는 보도입니다.\n가격은 300달러를 넘을 것으로 알려졌습니다.\n부품 공급 문제와 기업용 앱을 넣어야 한다는 요구가 이유로 거론됐습니다.\n오픈AI가 공식 확인한 일정은 아닙니다.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/` }, { label: `WIRED`, url: `https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks` }, { label: `The Times`, url: `https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf` }, { label: `SiliconANGLE`, url: `https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/` } ]
+      },
+      en: {
+        title: `ChatGPT can now see through your phone camera and answer about what it sees`,
+        summary: `OpenAI launched GPT-Live-1.2, a voice model that understands video, and researchers found a zero-click spyware attack that could hack WeChat through a friend request. HSBC blocked outside AI agents from customer accounts, and OpenAI's first speaker has reportedly slipped to March or April.`,
+        source: `TechCrunch`,
+        blocks: [
+          { label: `Main post`, text: `ChatGPT can now see through your phone camera and answer about what it sees\n\n📌 Just in\n• OpenAI launches GPT-Live-1.2 with live video\n• Spyware could hack WeChat via a friend request\n• HSBC blocks outside AI agents from accounts\n• OpenAI speaker reportedly slips to March or April\n\nSource: TechCrunch, WIRED` },
+          { label: `Detail 1`, text: `OpenAI launched GPT-Live-1.2, a voice model that understands video.\nPoint your camera at a menu to translate it, or get help with parts and furniture.\nScreen sharing works too.\nPaid plans get it by default, Free and Go get Quip.\nFifteen new voices and a developer API arrived.\n\nWeChat could be hacked without accepting a friend request.\nCitizen Lab linked the zero click attack to spyware vendor Candiru.\nSix logic bugs chained together, and code ran when WeChat opened.\nAll bugs are patched.\nThe attack console also looked AI built.` },
+          { label: `Detail 2`, text: `HSBC blocked outside AI agents like Muse and Dots from accounts.\nNobody has settled who pays if an agent misreads an order or gets fooled.\nNo major UK bank allows these agents yet.\nHSBC is building its own agent features.\n\nOpenAI screenless donut speaker reportedly slipped to March or April 2027.\nIt should cost over 300 dollars.\nSupply issues and a business app demand were cited.\nOpenAI has not confirmed this.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/` }, { label: `WIRED`, url: `https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks` }, { label: `The Times`, url: `https://www.thetimes.com/business/technology/article/hsbc-blocks-customers-from-linking-ai-tools-to-accounts-shvp989cf` }, { label: `SiliconANGLE`, url: `https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back/` } ]
+      }
+    },
+    {
       id: "fallback-meta-india-1218", cat: "justin", time: "23:24", date: "2026-12-18",
       ko: {
         title: `인도 정부도 메타를 부르기로 했습니다, 왓츠앱에서 경쟁 AI를 막은 이유를 묻습니다`,
