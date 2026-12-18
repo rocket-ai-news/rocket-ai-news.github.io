@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 00:23:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>미스트랄이 딥시크와 맞먹는 모델을 훨씬 작게 만들어 공개했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-mistral-1218/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-mistral-1218/</guid>
+      <pubDate>Fri, 18 Dec 2026 01:00:00 GMT</pubDate>
+      <category>심층</category>
+      <description>미스트랄이 가중치까지 공개한 Flash 5는 4,221억 매개변수로 지능 지수 40.4점을 받아 딥시크 최신 모델 40.6점에 바짝 붙었습니다. 작은 Nano는 그래픽카드 한 장으로 돌릴 수 있습니다.</description>
+      <content:encoded><![CDATA[<p>미스트랄이 가중치까지 공개한 Flash 5는 4,221억 매개변수로 지능 지수 40.4점을 받아 딥시크 최신 모델 40.6점에 바짝 붙었습니다. 작은 Nano는 그래픽카드 한 장으로 돌릴 수 있습니다.</p>
+<p><a href="https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview">Mistral</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>마이크론, 매출 4.7배 뛰었는데 주가는 시간 외 5% 빠졌다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-micron-earnings-1218/</link>

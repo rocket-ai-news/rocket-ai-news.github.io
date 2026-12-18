@@ -1,5 +1,46 @@
     var POSTS = [
     {
+      id: "deepdive-mistral-1218", cat: "deep", time: "10:00", date: "2026-12-18",
+      ko: {
+        title: `미스트랄이 딥시크와 맞먹는 모델을 훨씬 작게 만들어 공개했습니다`,
+        summary: `미스트랄이 가중치까지 공개한 Flash 5는 4,221억 매개변수로 지능 지수 40.4점을 받아 딥시크 최신 모델 40.6점에 바짝 붙었습니다. 작은 Nano는 그래픽카드 한 장으로 돌릴 수 있습니다.`,
+        source: `Mistral`,
+        blocks: [
+          { label: `대표글`, text: `미스트랄이 딥시크와 맞먹는 모델을 훨씬 작게 만들어 공개했습니다\n\nFlash 5는 4,221억 매개변수로 가중치까지 열었습니다.\n지능 지수는 40.4로 딥시크 최신 모델 40.6에 바짝 붙었습니다.\n작은 Nano는 그래픽카드 한 장으로 돌릴 수 있습니다.\n\n중국 오픈 모델이 앞서던 판이 왜 흔들리는지 보겠습니다.` },
+          { label: `심층 분석 1`, text: `미스트랄이 12월 17일 오픈웨이트 모델 두 종을 공개했습니다.\n큰 모델은 Mistral 5 Flash, 작은 모델은 Mistral 5 Nano입니다.\n둘 다 미리보기 단계로 가중치를 내려받아 직접 돌릴 수 있습니다.\n이전 플래그십 Flash 4가 나온 지 넉 달 만입니다.\n미스트랄 과학 담당 부사장 Pierre Stock은 이 크기로는 전례 없는 지능이라고 말했습니다.` },
+          { label: `심층 분석 2`, text: `Flash 5는 전체 4,221억 매개변수 중 241억 개만 켜지는 구조입니다.\n토큰마다 전문가 일부만 쓰는 혼합 전문가 방식입니다.\n문맥 창은 100만 토큰이고 글과 이미지를 함께 받습니다.\n추론 강도는 낮음, 높음, 최대 세 단계로 고를 수 있습니다.\n돌리려면 H100 여덟 장이나 B200 두 장이 필요합니다.` },
+          { label: `심층 분석 3`, text: `숫자로 보면 딥시크와의 간격이 거의 사라졌습니다.\nArtificial Analysis 지능 지수에서 Flash 5는 40.4점을 받았습니다.\n딥시크 V4.1 Flash는 40.6점으로 0.2점 앞섰습니다.\n아마존 Ergo는 38.0점, GLM-5.3은 31.3점이었습니다.\n다만 이 표는 미스트랄 모델 카드에 실린 수치입니다.` },
+          { label: `심층 분석 4`, text: `작은 Nano의 효율이 더 눈에 띕니다.\nNano는 전체 952억 매개변수 중 67억 개만 켜집니다.\n지능 지수는 35.6점으로 Claude Haiku 5.5와 비슷한 수준입니다.\n엔비디아 H100 한 장으로 돌릴 수 있어 작은 연구실도 쓸 수 있습니다.\n미스트랄은 문서 분석처럼 토큰을 많이 쓰는 작업에 맞다고 설명합니다.` },
+          { label: `심층 분석 5`, text: `두 모델은 엔비디아와 함께 처음부터 학습했습니다.\n학습 데이터는 미스트랄 자료 91.31%와 엔비디아 자료 8.69%입니다.\n새 구조 때문에 공동 학습이 필요했다고 미스트랄은 설명합니다.\n긴 작업과 에이전트 작업에 맞게 주의 구조를 손봤다고 합니다.\nFlash 5는 금융, 에이전트 엔지니어링, 사이버 방어용으로 내세웠습니다.` },
+          { label: `심층 분석 6`, text: `배경에는 중국 오픈 모델이 앞서 온 흐름이 있습니다.\n딥시크와 문샷 Kimi가 공개 가중치 경쟁의 기준이었습니다.\nFlash 5는 Kimi보다 일곱 배 작지만 아직 성능은 못 미칩니다.\n그래도 기업이 갈아탈 이유를 만들 수 있다는 게 미스트랄 주장입니다.\n유럽 기업이 중국 모델을 쓸 이유가 없다는 말까지 나왔습니다.` },
+          { label: `심층 분석 7`, text: `왜 중요한지는 설치 위치와 데이터 통제 때문입니다.\n미스트랄 고객은 모델을 사내에 두고 데이터와 지식을 지키려 합니다.\n미스트랄은 유럽 인프라에서 후학습했다고 출처를 강조합니다.\n오픈웨이트라고 안전한 것은 아니라는 말도 함께 했습니다.\n악성 요청을 거부하는 비율은 예비 평가에서 97.7%에서 100%였습니다.` },
+          { label: `심층 분석 8`, text: `사이버 방어 수치도 강하게 나왔습니다.\n예비 사이버 지수에서 Flash 5는 65.0점을 받았습니다.\n비교 대상 딥시크 이전 체크포인트는 56.8점이었습니다.\n약점을 찾고 고치는 평가에서 앞섰다는 뜻입니다.\n다만 공격용 사이버 능력은 최고 수준이 아니라고 카드에 적혀 있습니다.` },
+          { label: `심층 분석 9`, text: `반론은 코딩과 검증이 아직 부족하다는 점입니다.\n코딩 에이전트 지수는 43.1점으로 딥시크 49.0점에 뒤졌습니다.\n외부 레드팀 검증도 아직 진행 중입니다.\n라이선스도 완전한 MIT가 아니라 수정본입니다.\n연 매출 10억 달러를 넘거나 모델 서비스를 팔면 별도 계약이 필요합니다.` },
+          { label: `심층 분석 10`, text: `앞으로 볼 것은 미리보기가 정식판으로 얼마나 좋아지는지입니다.\n미스트랄은 프랑스 데이터센터 확장에 2억 2,900만 유로 부채를 조달했습니다.\n2027년까지 선두 속도를 직접 정하겠다는 목표도 밝혔습니다.\n작고 싸게 돌리는 모델이 기업 표준이 될지가 관전 포인트입니다.\n독립 평가에서 같은 점수가 나오는지도 확인해야 합니다.` }
+        ],
+        sources: [ { label: `Mistral`, url: `https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview` } ]
+      },
+      en: {
+        title: `Mistral matched DeepSeek with a much smaller open model`,
+        summary: `Mistral's open-weight Flash 5 has 422.1B parameters and scores 40.4 on the intelligence index, close to DeepSeek at 40.6. The smaller Nano runs on a single graphics card.`,
+        source: `Mistral`,
+        blocks: [
+          { label: `Main post`, text: `Mistral matched DeepSeek with a much smaller open model\n\nFlash 5 opens its weights at 422.1B parameters.\nIt scores 40.4 on the intelligence index, near DeepSeek at 40.6.\nThe smaller Nano runs on a single graphics card.\n\nHere is why China's open model lead is suddenly under pressure.` },
+          { label: `Deep dive 1`, text: `Mistral released two open-weight models on December 17.\nThe larger one is Mistral 5 Flash, the smaller is Mistral 5 Nano.\nBoth are previews, with weights you can download and run.\nThey arrive four months after the Flash 4 flagship.\nVP of Science Pierre Stock called the intelligence unprecedented for the size.` },
+          { label: `Deep dive 2`, text: `Flash 5 has 422.1B total parameters and 24.1B active ones.\nOnly some experts switch on for each token.\nThe context window is 1M tokens, with text and image input.\nReasoning effort comes in low, high, and max settings.\nRunning it takes eight H100s or two B200s.` },
+          { label: `Deep dive 3`, text: `The numbers show the gap to DeepSeek nearly gone.\nFlash 5 scores 40.4 on the Artificial Analysis Intelligence Index.\nDeepSeek V4.1 Flash leads at 40.6, just 0.2 points ahead.\nAmazon Ergo scores 38.0 and GLM-5.3 scores 31.3.\nThese figures come from Mistral's own model card.` },
+          { label: `Deep dive 4`, text: `The smaller Nano is the efficiency story.\nNano has 95.2B total parameters and 6.7B active ones.\nIt scores 35.6, on par with Claude Haiku 5.5.\nIt runs on a single Nvidia H100, within reach of small labs.\nMistral pitches it for token-heavy work like document analysis.` },
+          { label: `Deep dive 5`, text: `Both models were pretrained from scratch with Nvidia.\nThe data mix is 91.31% Mistral and 8.69% Nvidia.\nMistral says the novel architecture required joint pretraining.\nAttention was tuned for long and agentic sequences.\nFlash 5 targets finance, agentic engineering, and cyber defense.` },
+          { label: `Deep dive 6`, text: `The backdrop is China's lead in open models.\nDeepSeek and Moonshot's Kimi set the open-weight benchmark.\nFlash 5 is seven times smaller than Kimi but not yet as capable.\nMistral argues that still gives businesses a reason to switch.\nIt says European firms no longer need Chinese open models.` },
+          { label: `Deep dive 7`, text: `The stakes are where models run and who controls the data.\nMistral customers want models on-prem, keeping data and IP inside.\nMistral stresses post-training on its own infrastructure in Europe.\nIt also warns that open source does not automatically mean safe.\nRefusal rates hit 97.7% to 100% in preliminary malicious-request tests.` },
+          { label: `Deep dive 8`, text: `Cyber defense numbers also came in strong.\nFlash 5 scores 65.0 on the preliminary Cyber Index.\nThe compared DeepSeek checkpoint scores 56.8.\nThat covers finding, triaging, and patching weaknesses.\nOffensive cyber capability is not best in class, the card admits.` },
+          { label: `Deep dive 9`, text: `The counterpoint is coding and unfinished verification.\nIts Coding Agent Index is 43.1, behind DeepSeek at 49.0.\nExternal red teaming is still ongoing.\nThe license is a modified MIT, not plain MIT.\nRevenue above $1B or selling model services needs a separate deal.` },
+          { label: `Deep dive 10`, text: `Watch how much the preview improves before a final release.\nMistral raised €229 million in debt to expand French data centers.\nIt aims to dictate the pace of the frontier by 2027.\nThe question is whether small, cheap models become the enterprise default.\nIndependent evaluations still need to confirm these scores.` }
+        ],
+        sources: [ { label: `Mistral`, url: `https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview` } ]
+      }
+    },
+    {
       id: "breaking-micron-earnings-1218", cat: "breaking", time: "09:23", date: "2026-12-18",
       ko: {
         title: `마이크론, 매출 4.7배 뛰었는데 주가는 시간 외 5% 빠졌다`,
