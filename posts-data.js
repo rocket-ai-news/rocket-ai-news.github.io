@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-korea-texas-power-1218", cat: "breaking", time: "21:24", date: "2026-12-18",
+      ko: {
+        title: `한국 정부, 텍사스 AI 발전소에 76억 달러 더 보내기로 승인했다`,
+        summary: `한국 정부가 미국 텍사스주 AI 데이터센터용 가스발전소에 76억 달러를 추가로 보내기로 의결했습니다. 지난 9월 보낸 24억 달러까지 합하면 착공 전에 총사업비 223억 달러의 약 45%인 100억 달러가 투입되며, 송금은 12월 22일까지 마칠 예정입니다.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 한국 정부, 텍사스 AI 발전소에 76억 달러 더 보내기로 승인했다 (후속)\n\n한국 정부가 미국 텍사스주 AI 데이터센터용 가스발전소에 76억 달러를 추가로 보내기로 의결했습니다.\n지난 9월 보낸 24억 달러까지 합하면 착공 전에 총사업비 223억 달러의 약 45%인 100억 달러가 투입됩니다.\n송금은 납입 기한인 12월 22일까지 마칠 예정입니다.\n\n출처: Reuters` },
+          { label: `심층 분석 1`, text: `재정경제부와 한미전략투자공사는 12월 18일 제9차 한미전략투자 운영위원회를 열었습니다.\n위원회는 텍사스 가스복합화력발전 프로젝트의 2차 투자금 76억 달러 집행안을 심의하고 의결했습니다.\n이번 의결은 미국 상무부가 10월 15일 보내온 2차 투자금 납입 요청에 따른 것입니다.` },
+          { label: `심층 분석 2`, text: `사업 이름은 Project Star이고 텍사스주 엔시날에 들어설 예정입니다.\n설비용량은 6,472MW, 약 6.5GW이고 총사업비는 223억 달러입니다.\n1차 24억 달러와 이번 76억 달러를 합한 100억 달러는 총사업비의 약 45%입니다.` },
+          { label: `심층 분석 3`, text: `2차 투자금은 1단계와 2단계 착공 공사비에 주로 쓰입니다.\n3단계와 4단계에 필요한 가스터빈, 증기터빈, 배열회수보일러와 주변압기 대금도 포함됩니다.\n정부는 AI 데이터센터 전력 수요가 늘면서 가스터빈 공급이 부족해져 가격 인상과 납기 지연을 막아야 한다고 봤습니다.` },
+          { label: `심층 분석 4`, text: `이 사업은 한국이 미국에 투자하기로 한 3,500억 달러 패키지의 전략투자 1호 프로젝트입니다.\n현재 예비설계와 설계·조달·시공 계약 조건 협의가 진행 중이고, 가스터빈 예약과 부지 매매 계약은 최종 서명 단계입니다.\n변압기 등 일부 기자재는 이미 국내 기업에 발주됐습니다.` },
+          { label: `심층 분석 5`, text: `정부는 2027년 1분기에 가스터빈 공급계약과 시공 계약을 맺고 인허가를 거쳐 같은 해 착공할 계획입니다.\n1단계와 2단계는 2029년, 3단계는 2031년, 4단계는 2032년 상업운전이 목표입니다.\n관전 포인트는 12월 22일 송금 완료와 내년 주요 계약이 일정대로 체결되는지입니다.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/business/energy/south-korea-approves-76-billion-us-investment-project-texas-2026-12-18/` } ]
+      },
+      en: {
+        title: `South Korea approves another $7.6 billion for a Texas AI power plant`,
+        summary: `South Korea has approved another $7.6 billion for a gas-fired plant powering AI data centers in Texas. With September's $2.4 billion, $10 billion will be committed before construction, about 45% of the $22.3 billion cost, and the transfer is due by December 22.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] South Korea approves another $7.6 billion for a Texas AI power plant (follow-up)\n\nSouth Korea has approved another $7.6 billion for a gas-fired plant powering AI data centers in Texas.\nWith September's $2.4 billion, $10 billion will be committed before construction, about 45% of the $22.3 billion cost.\nThe transfer is due to be completed by December 22.\n\nSource: Reuters` },
+          { label: `Deep dive 1`, text: `South Korea's finance ministry and the Korea-U.S. Strategic Investment Corp. held their ninth steering committee meeting on December 18.\nThe committee approved the second $7.6 billion payment for the Texas combined-cycle gas plant.\nThe decision follows a capital call the US Commerce Department sent on October 15.` },
+          { label: `Deep dive 2`, text: `The project, called Project Star, is planned for Encinal, Texas.\nIt is designed for 6,472 megawatts, about 6.5 gigawatts, at a total cost of $22.3 billion.\nThe first $2.4 billion plus this $7.6 billion makes $10 billion, about 45% of the total cost.` },
+          { label: `Deep dive 3`, text: `The second payment mainly covers construction costs for phases one and two.\nIt also pays for long-lead equipment for phases three and four, including gas turbines, steam turbines, heat recovery steam generators and transformers.\nSeoul cited a global gas turbine shortage driven by AI data center power demand, and the risk of price rises and delivery delays.` },
+          { label: `Deep dive 4`, text: `Project Star is the first project under South Korea's $350 billion investment package for the United States.\nPreliminary design and talks on engineering, procurement and construction terms are under way, while turbine reservation and land purchase contracts are at the final signing stage.\nSome equipment, including transformers, has already been ordered from South Korean companies.` },
+          { label: `Deep dive 5`, text: `Seoul plans to sign turbine supply and construction contracts in the first quarter of 2027, secure permits and start construction that year.\nPhases one and two target commercial operation in 2029, phase three in 2031 and phase four in 2032.\nWatch whether the transfer lands by December 22 and whether the major contracts are signed on schedule next year.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/business/energy/south-korea-approves-76-billion-us-investment-project-texas-2026-12-18/` } ]
+      }
+    },
+    {
       id: "digest-evening-1218", cat: "justin", time: "20:04", date: "2026-12-18",
       ko: {
         title: `메타 데이터센터 하나에 가스발전소 10곳이 붙습니다`,

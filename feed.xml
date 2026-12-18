@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 11:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:24:00 GMT</lastBuildDate>
+    <item>
+      <title>한국 정부, 텍사스 AI 발전소에 76억 달러 더 보내기로 승인했다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-korea-texas-power-1218/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-korea-texas-power-1218/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:24:00 GMT</pubDate>
+      <category>속보</category>
+      <description>한국 정부가 미국 텍사스주 AI 데이터센터용 가스발전소에 76억 달러를 추가로 보내기로 의결했습니다. 지난 9월 보낸 24억 달러까지 합하면 착공 전에 총사업비 223억 달러의 약 45%인 100억 달러가 투입되며, 송금은 12월 22일까지 마칠 예정입니다.</description>
+      <content:encoded><![CDATA[<p>한국 정부가 미국 텍사스주 AI 데이터센터용 가스발전소에 76억 달러를 추가로 보내기로 의결했습니다. 지난 9월 보낸 24억 달러까지 합하면 착공 전에 총사업비 223억 달러의 약 45%인 100억 달러가 투입되며, 송금은 12월 22일까지 마칠 예정입니다.</p>
+<p><a href="https://www.reuters.com/business/energy/south-korea-approves-76-billion-us-investment-project-texas-2026-12-18/">Reuters</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>메타 데이터센터 하나에 가스발전소 10곳이 붙습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-evening-1218/</link>
