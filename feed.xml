@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 10:21:00 GMT</lastBuildDate>
+    <item>
+      <title>르네사스, 엔지니어링 AI 회사 Aras를 22억5,000만 달러에 사기로 했다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-renesas-aras-1218/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-renesas-aras-1218/</guid>
+      <pubDate>Fri, 18 Dec 2026 10:21:00 GMT</pubDate>
+      <category>속보</category>
+      <description>일본 반도체 회사 르네사스가 미국 소프트웨어 회사 Aras를 현금 22억5,000만 달러에 인수하기로 합의했습니다. Aras는 제품 설계부터 제조까지 데이터를 잇는 플랫폼에 엔지니어링 AI를 얹은 회사이며, 발표 뒤 르네사스 주가는 이날 8.0% 하락해 마감했습니다.</description>
+      <content:encoded><![CDATA[<p>일본 반도체 회사 르네사스가 미국 소프트웨어 회사 Aras를 현금 22억5,000만 달러에 인수하기로 합의했습니다. Aras는 제품 설계부터 제조까지 데이터를 잇는 플랫폼에 엔지니어링 AI를 얹은 회사이며, 발표 뒤 르네사스 주가는 이날 8.0% 하락해 마감했습니다.</p>
+<p><a href="https://www.businesswire.com/news/home/20261217172695/en/Renesas-to-Acquire-Aras-to-Connect-Product-Data-from-Design-to-Manufacturing-Through-Digital-Thread">Renesas 공식 발표</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>현대차가 GPU 2만장을 빌려 쓰고 사용료로 2.2조 대출을 갚습니다</title>
       <link>https://rocket-ai-news.github.io/posts/korea-hyundai-gpu-finance-1218/</link>

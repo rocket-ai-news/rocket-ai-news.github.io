@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-renesas-aras-1218", cat: "breaking", time: "19:21", date: "2026-12-18",
+      ko: {
+        title: `르네사스, 엔지니어링 AI 회사 Aras를 22억5,000만 달러에 사기로 했다`,
+        summary: `일본 반도체 회사 르네사스가 미국 소프트웨어 회사 Aras를 현금 22억5,000만 달러에 인수하기로 합의했습니다. Aras는 제품 설계부터 제조까지 데이터를 잇는 플랫폼에 엔지니어링 AI를 얹은 회사이며, 발표 뒤 르네사스 주가는 이날 8.0% 하락해 마감했습니다.`,
+        source: `Renesas 공식 발표`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 르네사스, 엔지니어링 AI 회사 Aras를 22억5,000만 달러에 사기로 했다\n\n일본 반도체 회사 르네사스가 미국 소프트웨어 회사 Aras를 현금 22억5,000만 달러에 인수하기로 합의했습니다.\nAras는 제품 설계부터 제조까지 데이터를 잇는 플랫폼에 엔지니어링 AI를 얹은 회사입니다.\n발표 뒤 르네사스 주가는 이날 8.0% 하락해 마감했습니다.\n\n출처: Renesas 공식 발표` },
+          { label: `심층 분석 1`, text: `합의는 12월 18일 르네사스와 GI Partners가 각각 공식 발표했습니다.\n르네사스는 Aras의 간접 지주회사를 사서 Aras 전체를 현금으로 인수합니다.\n거래는 규제 승인을 거쳐 2027년 상반기 안에 마무리할 예정입니다.` },
+          { label: `심층 분석 2`, text: `Aras는 2000년 설립돼 미국 매사추세츠주 앤도버에 본사를 두고 있습니다.\n자동차, 제조, 의료기기 등 고객이 500곳을 넘고 2025년 매출은 1억7,500만 달러였습니다.\n인수가 22억5,000만 달러는 그 매출의 약 12.9배입니다.` },
+          { label: `심층 분석 3`, text: `Aras의 핵심은 제품 요구사항, 부품 목록, 승인과 설계 변경을 하나로 잇는 데이터 기반입니다.\n여기에 엔지니어링 과정 전반에 AI를 만들고 운영하게 해주는 InnovatorEdge AI가 붙어 있습니다.\n르네사스도 이미 Aras Innovator를 사내 제품 개발에 쓰는 고객입니다.` },
+          { label: `심층 분석 4`, text: `르네사스는 2024년 전자 설계 소프트웨어 회사 Altium을 인수했습니다.\n이번 인수로 회로 설계에서 제품 수명주기 전체 관리까지 범위를 넓히려 합니다.\nGI Partners는 2021년 투자한 지분을 이번 거래로 전부 정리합니다.` },
+          { label: `심층 분석 5`, text: `주가가 8.0% 빠진 것은 시장이 인수 가격과 소프트웨어 확장의 속도를 따져보고 있다는 신호입니다.\n관전 포인트는 2027년 상반기 거래 완료와 Altium 제품에 Aras 데이터가 실제로 붙는 시점입니다.\n칩 회사가 설계 데이터까지 쥐면 AI 에이전트가 개발 과정에 들어갈 자리도 커집니다.` },
+        ],
+        sources: [ { label: `Renesas 공식 발표`, url: `https://www.businesswire.com/news/home/20261217172695/en/Renesas-to-Acquire-Aras-to-Connect-Product-Data-from-Design-to-Manufacturing-Through-Digital-Thread` } ]
+      },
+      en: {
+        title: `Renesas agrees to buy engineering AI firm Aras for $2.25 billion`,
+        summary: `Japanese chipmaker Renesas has agreed to acquire US software firm Aras for $2.25 billion in cash. Aras connects product data from design to manufacturing and layers engineering AI on top, and Renesas shares closed 8.0% lower after the announcement.`,
+        source: `Renesas`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Renesas agrees to buy engineering AI firm Aras for $2.25 billion\n\nJapanese chipmaker Renesas has agreed to acquire US software firm Aras for $2.25 billion in cash.\nAras connects product data from design to manufacturing and layers engineering AI on top.\nRenesas shares closed 8.0% lower after the announcement.\n\nSource: Renesas` },
+          { label: `Deep dive 1`, text: `Renesas and GI Partners announced the definitive agreement on December 18.\nRenesas will acquire Aras through its indirect holding company, all in cash.\nThe deal is expected to close in the first half of 2027, subject to regulatory approvals.` },
+          { label: `Deep dive 2`, text: `Aras was founded in 2000 and is headquartered in Andover, Massachusetts.\nIt serves more than 500 customers across automotive, manufacturing and medical devices.\nIts 2025 revenue was $175 million, so the $2.25 billion price is about 12.9 times revenue.` },
+          { label: `Deep dive 3`, text: `Aras links product requirements, bills of materials, approvals and engineering changes in one data foundation.\nIts InnovatorEdge AI lets organizations build, deploy and govern AI across engineering processes.\nRenesas is already an Aras customer, using Aras Innovator in its own engineering work.` },
+          { label: `Deep dive 4`, text: `Renesas bought electronics design software firm Altium in 2024.\nThis deal extends its reach from circuit design into full product lifecycle management.\nGI Partners, which invested in 2021, will fully exit through the sale.` },
+          { label: `Deep dive 5`, text: `The 8.0% share drop shows investors questioning the price and the pace of the software push.\nWatch for closing in the first half of 2027 and when Aras data lands inside Altium products.\nIf a chipmaker owns design data too, AI agents get a bigger seat in product development.` },
+        ],
+        sources: [ { label: `Renesas`, url: `https://www.businesswire.com/news/home/20261217172695/en/Renesas-to-Acquire-Aras-to-Connect-Product-Data-from-Design-to-Manufacturing-Through-Digital-Thread` } ]
+      }
+    },
+    {
       id: "korea-hyundai-gpu-finance-1218", cat: "korea", time: "16:00", date: "2026-12-18", origin_time: "2026-12-18 11:56",
       ko: {
         title: `현대차가 GPU 2만장을 빌려 쓰고 사용료로 2.2조 대출을 갚습니다`,
