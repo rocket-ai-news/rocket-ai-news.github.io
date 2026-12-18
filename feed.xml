@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 19:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 23:00:00 GMT</lastBuildDate>
+    <item>
+      <title>클로드가 두 달 만에 생물학 발견 후보 270개를 찾아냈습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/daily-claude-biology-1219/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/daily-claude-biology-1219/</guid>
+      <pubDate>Fri, 18 Dec 2026 23:00:00 GMT</pubDate>
+      <category>요약</category>
+      <description>앤트로픽이 클로드 에이전트가 공개 생물학 데이터에서 찾은 가설 270개를 공개했습니다. 원재료 약 230만 개를 문헌 대조로 약 6만 개까지 줄인 결과이며, 연구자에게 건당 현금 12만 달러와 클로드 크레딧 10만 달러를 주고 검증을 맡깁니다.</description>
+      <content:encoded><![CDATA[<p>앤트로픽이 클로드 에이전트가 공개 생물학 데이터에서 찾은 가설 270개를 공개했습니다. 원재료 약 230만 개를 문헌 대조로 약 6만 개까지 줄인 결과이며, 연구자에게 건당 현금 12만 달러와 클로드 크레딧 10만 달러를 주고 검증을 맡깁니다.</p>
+<p><a href="https://www.therundown.ai/articles/claude-digs-up-biology-s-hidden-secrets">The Rundown AI</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>챗GPT가 이제 폰 카메라로 보는 화면까지 이해하고 답합니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-dawn-1219/</link>

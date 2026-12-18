@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "daily-claude-biology-1219", cat: "daily", time: "08:00", date: "2026-12-19", origin_time: "2026-12-18 19:00",
+      ko: {
+        title: `클로드가 두 달 만에 생물학 발견 후보 270개를 찾아냈습니다`,
+        summary: `앤트로픽이 클로드 에이전트가 공개 생물학 데이터에서 찾은 가설 270개를 공개했습니다. 원재료 약 230만 개를 문헌 대조로 약 6만 개까지 줄인 결과이며, 연구자에게 건당 현금 12만 달러와 클로드 크레딧 10만 달러를 주고 검증을 맡깁니다.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `대표글`, text: `클로드가 두 달 만에 생물학 발견 후보 270개를 찾아냈습니다\n\n📌 오늘의 AI 요약\n• 앤트로픽, 클로드가 찾은 생물학 가설 270개 공개\n• 챗봇에 메일과 캘린더 연결하면 답이 달라집니다\n• 초안 전에 질문 다섯 개 시키는 법\n• 미국, 중국으로 밀수된 AI 칩 원격 종료 추진\n\n⚡ 한 줄 뉴스\n• 앤트로픽, 받아쓰기 Quick Write와 50개 언어 통역\n• 구글, 의료 데이터용 EmbeddingGemma 공개\n• 스탠퍼드 학생, GPT-6.3 Astra로 파쇄 문서 109쪽 복원\n• AI 거장들, 모델 다운로드 신원 확인 법안에 반대\n\n출처: The Rundown AI` },
+          { label: `상세 1`, text: `앤트로픽이 클로드 에이전트가 찾은 생물학 가설 270개를 공개했습니다.\n공개된 생물학 데이터를 뒤져 원재료만 약 230만 개를 만들었습니다.\n다른 에이전트들이 비판하고 기존 문헌과 대조해 약 6만 개로 줄였습니다.\n최종 270개에는 유전자 편집에 쓸 수 있는 DNA 절단 효소 후보 FRIDGE가 있습니다.\n바이러스 감염이 자가면역질환으로 이어지는 경로를 설명하는 가설도 있습니다.\n암 연구에 널리 쓰는 쥐 모델이 사실 서로 다른 종양 네 개일 수 있다는 지적도 있습니다.\n앤트로픽 연구소는 지금까지 네 건에서 초기 근거를 확인했다고 밝혔습니다.\n나머지는 연구자에게 건당 현금 12만 달러와 클로드 크레딧 10만 달러를 주고 검증하게 합니다.\n전부 합치면 최대 1억 달러 규모의 지원입니다.` },
+          { label: `상세 2`, text: `챗봇에 앱을 연결하면 복사 붙여넣기가 사라집니다.\n클로드에서는 입력창의 + 버튼에서 플러그인을 고르면 됩니다.\n챗GPT는 설정에서 연결합니다.\n메일과 캘린더, 문서가 붙으면 답이 내 맥락을 압니다.\n단, 회사 메일은 승인 없이 연결하면 안 됩니다.\n\n초안 품질은 질문 다섯 개로 올릴 수 있습니다.\n일을 한 문장으로 적고, 쓰기 전에 한 번에 하나씩 다섯 개를 물어보라고 하세요.\n답변만으로 인수인계 문서를 쓰게 하면 빠진 조건이 드러납니다.\n마지막으로 첫 문장만 읽어도 잘못 행동하지 않는지 확인하세요.` },
+          { label: `상세 3`, text: `미국 상무부는 중국으로 밀수된 AI 칩을 원격으로 끄는 규칙을 만들고 있습니다.\n하워드 러트닉 장관은 칩에 위치를 아는 소프트웨어를 넣겠다고 했습니다.\n중국에서 발견되면 벽돌처럼 멈추게 한다는 구상입니다.\n규칙은 한 달 안에 나올 것으로 봤습니다.\n엔비디아는 2025년에 자사 GPU에 종료 스위치가 있어서는 안 된다고 했습니다.\n지금은 미국 밖 클라우드 업체에 위치 추적 도구 실행을 요구하고 있습니다.\n밀수는 줄 수 있지만 해외 구매자가 겁먹고 중국산 칩 개발이 빨라질 수 있습니다.` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/claude-digs-up-biology-s-hidden-secrets` } ]
+      },
+      en: {
+        title: `Claude found 270 biology discovery candidates`,
+        summary: `Anthropic published 270 conjectures Claude agents surfaced in public biology data, narrowed from about 2.3M raw leads to about 60K after literature checks, with $120K in cash plus $100K in Claude credits per conjecture for researchers to test them.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `Main post`, text: `Claude found 270 biology discovery candidates\n\n📌 Today's AI Roundup\n• Anthropic shares 270 biology conjectures\n• Connect your apps, smarter answers\n• Better AI drafts with five questions\n• U.S. plans kill switch for smuggled AI chips\n\n⚡ In other news\n• Anthropic Quick Write, translation in 50 languages\n• Google EmbeddingGemma for Biomedicine\n• 109 shredded pages rebuilt with GPT-6.3 Astra\n• AI leaders oppose the TRACE Act\n\nSource: The Rundown AI` },
+          { label: `Detail 1`, text: `Anthropic published 270 biology conjectures Claude surfaced.\nAgents combed public data for about 2.3M raw leads.\nOthers critiqued them against the literature, leaving about 60K.\nThey include FRIDGE, possible DNA-cutting enzymes for gene editing.\nOne links viral infections to autoimmune disease.\nA go-to mouse cancer model may be four unrelated tumors.\nAnthropic has early support for four.\nTesting pays $120K cash plus $100K in Claude credits per conjecture, up to $100M total.` },
+          { label: `Detail 2`, text: `Connect your apps and copy-pasting disappears.\nIn Claude, hit + in the chat box and pick Plugins.\nIn ChatGPT, it is in settings.\nWith email, calendar, and docs attached, answers know your context.\nGet company approval before connecting work email.\n\nFive questions can fix AI drafts.\nDescribe the task in one sentence.\nHave AI ask five questions, one at a time, then write using only your answers.\nCheck the first line: could a teammate do the wrong thing reading only that?` },
+          { label: `Detail 3`, text: `Commerce is drafting a rule to remotely shut down AI chips smuggled to China.\nSecretary Howard Lutnick said chips would carry GPS-like software.\nFound in China, they would brick. He expects the rule in a month.\nNvidia said in 2025 its GPUs should not have kill switches.\nIt now makes non-U.S. cloud providers run location tracking.\nSmuggling may slow, but foreign buyers may flee and China's own chips may speed up.` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/claude-digs-up-biology-s-hidden-secrets` } ]
+      }
+    },
+    {
       id: "digest-dawn-1219", cat: "justin", time: "04:03", date: "2026-12-19",
       ko: {
         title: `챗GPT가 이제 폰 카메라로 보는 화면까지 이해하고 답합니다`,
