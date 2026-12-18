@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "fallback-gemini-helium-1219", cat: "justin", time: "07:55", date: "2026-12-19",
+      ko: {
+        title: `구글이 Gemini Helium을 내놨습니다, 같은 가격에 코딩 비용을 30% 줄였다고 합니다`,
+        summary: `기본 설정에서 전작 Hydrogen 최고 지능 점수와 같으면서 출력 토큰은 40% 넘게 적게 씁니다. 구글 내부 코딩 시험에서는 중간 사고 단계에서 추정 비용이 20~30% 줄었고, 최고 단계에서는 코딩 차례가 최대 2배 빨라졌습니다.`,
+        source: `Google`,
+        blocks: [
+          { label: `대표글`, text: `구글이 Gemini Helium을 내놨습니다, 같은 가격에 코딩 비용을 30% 줄였다고 합니다\n\n기본 설정에서 전작 Hydrogen 최고 지능 점수와 같으면서 출력 토큰은 40% 넘게 적게 씁니다.\n구글 내부 코딩 시험에서는 중간 사고 단계에서 추정 비용이 20~30% 줄었고, 최고 단계에서는 코딩 차례가 최대 2배 빨라졌습니다.\nArtificial Analysis 지능 지수는 55점으로 Hydrogen 50점을 넘었습니다.\n\n출처: Google\n\n가격은 그대로인데 왜 비용이 줄어드는지, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `가격은 입력 100만 토큰 1.50달러, 출력 7.50달러로 Hydrogen과 같고 맥락 창은 100만 토큰입니다.\nGemini API, AI Studio, Antigravity, Gemini 앱과 검색 AI 모드에 오늘부터 풀립니다.\n새 Gemini 에이전트의 기본 모델도 Helium으로 바뀝니다.` },
+          { label: `상세 2`, text: `긴 문서 평가 GraphWalks는 86.8%로 Hydrogen 58.5%에서 크게 뛰었습니다.\n다만 코딩 비용과 속도 수치는 구글 내부 시험 기준이라 실제 업무에서는 다를 수 있습니다.\n한 달여 만에 전작을 바꾸는 속도가 지금 모델 경쟁의 핵심입니다.\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` }
+        ],
+        sources: [ { label: `Google`, url: `https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/` } ]
+      },
+      en: {
+        title: `Google launched Gemini Helium, cutting coding costs 30% at the same price`,
+        summary: `At its default setting it matches Hydrogen's top intelligence score while using over 40% fewer output tokens. In Google's internal coding tests, estimated costs fell 20 to 30% at medium thinking, and coding turns ran up to twice as fast at xhigh.`,
+        source: `Google`,
+        blocks: [
+          { label: `Main post`, text: `Google launched Gemini Helium, cutting coding costs 30% at the same price\n\nAt its default setting it matches Hydrogen's top intelligence score while using over 40% fewer output tokens.\nIn Google's internal coding tests, estimated costs fell 20 to 30% at medium thinking, and coding turns ran up to twice as fast at xhigh.\nIt scores 55 on the Artificial Analysis Intelligence Index, up from Hydrogen's 50.\nSource: Google\n\nThe price did not change, so why do costs fall? Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `Pricing stays at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million token context window.\nIt rolls out today in the Gemini API, AI Studio, Antigravity, the Gemini app and AI Mode in Search.\nHelium also becomes the default model for the new Gemini agent.` },
+          { label: `Detail 2`, text: `On the long-document GraphWalks test it jumps to 86.8%, from Hydrogen's 58.5%.\nThe coding cost and speed figures come from Google's internal tests, so real workloads may differ.\nReplacing its predecessor in about a month shows how fast the model race now moves.\nRocket AI, delivering AI news at rocket speed 🚀` }
+        ],
+        sources: [ { label: `Google`, url: `https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/` } ]
+      }
+    },
+    {
       id: "daily-claude-biology-1219", cat: "daily", time: "08:00", date: "2026-12-19", origin_time: "2026-12-18 19:00",
       ko: {
         title: `클로드가 두 달 만에 생물학 발견 후보 270개를 찾아냈습니다`,
