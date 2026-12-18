@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "korea-hyundai-gpu-finance-1218", cat: "korea", time: "16:00", date: "2026-12-18", origin_time: "2026-12-18 11:56",
+      ko: {
+        title: `현대차가 GPU 2만장을 빌려 쓰고 사용료로 2.2조 대출을 갚습니다`,
+        summary: `산업은행이 현대차그룹 GPU 사업에 2조2000억원 금융을 주선해, GPU 사용료를 상환 재원으로 삼는 프로젝트파이낸싱이 국내에서 처음 체결됐다. 모두의 AI는 사흘 만에 하루 이용자 203만명을 모았고, 대출·채용 AI 고지 방안과 정부 AI 방패 종합대책도 공개됐다.`,
+        source: `AI타임스`,
+        blocks: [
+          { label: `대표글`, text: `현대차가 GPU 2만장을 빌려 쓰고 사용료로 2.2조 대출을 갚습니다\n\n📌 오늘의 국내 AI 소식\n• 산은·현대차, 국내 첫 2.2조 GPU 금융 약정\n• 모두의 AI, 사흘 만에 하루 이용자 203만명\n• 대출·채용에 AI 쓰면 신청자에게 알려야 한다\n• 정부, AI 해킹에 AI 방패로 맞선다\n\n출처: AI타임스` },
+          { label: `상세 1`, text: `산업은행이 현대차그룹 GPU 사업에 2조2000억원 금융을 주선했습니다\nGPU 사용료를 대출 상환 재원으로 삼는 프로젝트파이낸싱이 국내에서 체결된 것은 처음입니다.\n자기자본 4408억원은 현대차그룹 51%, 첨단전략산업기금 49%가 출자했습니다.\n대출 1조7633억원은 기금과 민간 금융기관이 신디케이트론으로 조달했습니다.\n특수목적법인 HMG AI 팩토리가 GPU 약 2만장을 확보해 현대차·기아에 빌려줍니다.\n\n모두의 AI가 출시 사흘 만에 하루 평균 이용자 203만3000명을 모았습니다\n프롬프트를 입력한 활성 이용자는 하루 평균 63만1000명, 누적 다운로드는 120만1000건입니다.\nSK텔레콤, KT, 카카오 3개 컨소시엄이 자체 모델로 만든 무료 서비스입니다.\n정부는 내년 예산 2500억원 중 GPU 임차비 1700억원을 실적에 따라 차등 배분합니다.\n특화 서비스 예산 500억원은 중소기업과 스타트업에도 참여 기회를 엽니다.` },
+          { label: `상세 2`, text: `대출과 채용에 AI를 쓰면 신청자와 구직자에게 알려야 하는 방안이 공개됐습니다\n과기정통부는 18일 AI기본법 제도개선 공청회를 열고 개선안을 내놨습니다.\n병원, 은행, 채용기업처럼 고영향 AI로 결정을 내리는 기관을 AI 운용자로 규정합니다.\n운용자는 AI 활용 사실을 알리고, 결과를 사람이 관리·감독해야 합니다.\n딥페이크는 개발사가 기계가 읽는 방식으로 표시하고, 게시자도 AI 생성 사실을 밝혀야 합니다.\n\n정부가 AI 해킹에 AI 방패로 맞서는 종합대책을 발표했습니다\n올해 11월까지 개인정보 유출 신고는 1508건으로 지난해 전체 447건의 3배를 넘었습니다.\n정기점검과 사후제재 중심에서 상시 예방과 능동 방어로 체계를 바꿉니다.\n내년부터 주요 기반시설과 정부 시스템에 AI 기반 점검을 시범 도입합니다.\n해킹 법정형은 현행 5년에서 10년으로, 주요 기반시설 해킹은 20년으로 높입니다.` }
+        ],
+        sources: [ { label: `AI타임스 · 산은·현대차 GPU 금융`, url: `https://www.aitimes.com/news/articleView.html?idxno=218586` }, { label: `AI타임스 · 모두의 AI`, url: `https://www.aitimes.com/news/articleView.html?idxno=218621` }, { label: `AI타임스 · AI기본법 개선안`, url: `https://www.aitimes.com/news/articleView.html?idxno=218615` }, { label: `AI타임스 · AI 방패 종합대책`, url: `https://www.aitimes.com/news/articleView.html?idxno=218601` } ]
+      },
+      en: {
+        title: `Hyundai will rent 20,000 GPUs and repay a 2.2 trillion won loan from usage fees`,
+        summary: `Korea Development Bank arranged 2.2 trillion won in financing for Hyundai Motor Group's GPU business, Korea's first project financing repaid from GPU usage fees. The public Modu AI service drew 2.03 million daily users in three days, while Korea also unveiled AI disclosure rules for loans and hiring and an AI shield cybersecurity plan.`,
+        source: `AI Times`,
+        blocks: [
+          { label: `Main post`, text: `Hyundai will rent 20,000 GPUs and repay a 2.2 trillion won loan from usage fees\n\n📌 Today's Korean AI news\n• KDB and Hyundai close Korea's first 2.2 trillion won GPU financing\n• Modu AI draws 2.03 million daily users in three days\n• Banks and employers must disclose AI use in loans and hiring\n• Government counters AI hacking with an AI shield\n\nSource: AI Times` },
+          { label: `Detail 1`, text: `Korea Development Bank arranged 2.2 trillion won in financing for Hyundai Motor Group's GPU business.\nIt is Korea's first project financing repaid from GPU usage fees.\nEquity of 440.8 billion won is split 51 percent Hyundai and 49 percent Advanced Strategic Industry Fund.\nThe 1.7633 trillion won loan comes from the fund and private lenders.\nHMG AI Factory will secure about 20,000 GPUs and rent them to Hyundai and Kia.\n\nModu AI drew an average of 2,033,000 daily users in its first three days.\nActive users averaged 631,000 a day and cumulative downloads reached 1,201,000.\nSK Telecom, KT and Kakao consortia built the free service on their own models.\nThe government will split next year's 170 billion won GPU rental budget by performance.\nA 50 billion won specialized service budget opens participation to smaller firms and startups.` },
+          { label: `Detail 2`, text: `A plan would require disclosure when AI is used in loans and hiring.\nThe science ministry unveiled the AI Basic Act improvement plan at a hearing on the 18th.\nHospitals, banks and employers making high-impact AI decisions become AI operators.\nOperators must disclose AI use and keep humans supervising the results.\nDeepfake labeling duties also strengthen for developers and publishers.\n\nThe government announced a plan to counter AI hacking with an AI shield.\nPersonal data leak reports reached 1,508 through November, over three times last year's 447.\nThe system shifts from periodic checks and after-the-fact penalties to constant prevention.\nAI-based inspections start next year for key infrastructure and government systems.\nHacking penalties rise from 5 years to 10, and to 20 for key infrastructure.` }
+        ],
+        sources: [ { label: `AI Times · KDB and Hyundai GPU financing`, url: `https://www.aitimes.com/news/articleView.html?idxno=218586` }, { label: `AI Times · Modu AI`, url: `https://www.aitimes.com/news/articleView.html?idxno=218621` }, { label: `AI Times · AI Basic Act improvement plan`, url: `https://www.aitimes.com/news/articleView.html?idxno=218615` }, { label: `AI Times · AI shield cybersecurity plan`, url: `https://www.aitimes.com/news/articleView.html?idxno=218601` } ]
+      }
+    },
+    {
       id: "fallback-conjectures-1218", cat: "justin", time: "15:21", date: "2026-12-18",
       ko: {
         title: `클로드가 상어 후각부터 인간 뇌 유전자까지, 생물학 가설 수백 개를 내놨습니다`,

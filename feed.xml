@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 06:21:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <item>
+      <title>현대차가 GPU 2만장을 빌려 쓰고 사용료로 2.2조 대출을 갚습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-hyundai-gpu-finance-1218/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-hyundai-gpu-finance-1218/</guid>
+      <pubDate>Fri, 18 Dec 2026 07:00:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>산업은행이 현대차그룹 GPU 사업에 2조2000억원 금융을 주선해, GPU 사용료를 상환 재원으로 삼는 프로젝트파이낸싱이 국내에서 처음 체결됐다. 모두의 AI는 사흘 만에 하루 이용자 203만명을 모았고, 대출·채용 AI 고지 방안과 정부 AI 방패 종합대책도 공개됐다.</description>
+      <content:encoded><![CDATA[<p>산업은행이 현대차그룹 GPU 사업에 2조2000억원 금융을 주선해, GPU 사용료를 상환 재원으로 삼는 프로젝트파이낸싱이 국내에서 처음 체결됐다. 모두의 AI는 사흘 만에 하루 이용자 203만명을 모았고, 대출·채용 AI 고지 방안과 정부 AI 방패 종합대책도 공개됐다.</p>
+<p><a href="https://www.aitimes.com/news/articleView.html?idxno=218586">AI타임스 · 산은·현대차 GPU 금융</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218621">AI타임스 · 모두의 AI</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218615">AI타임스 · AI기본법 개선안</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218601">AI타임스 · AI 방패 종합대책</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>클로드가 상어 후각부터 인간 뇌 유전자까지, 생물학 가설 수백 개를 내놨습니다</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-conjectures-1218/</link>
