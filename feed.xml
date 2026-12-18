@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:23:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 03:02:00 GMT</lastBuildDate>
+    <item>
+      <title>Thinking Machines가 듣고 말하고 일까지 동시에 하는 AI를 내놨습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-noon-1218/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-noon-1218/</guid>
+      <pubDate>Fri, 18 Dec 2026 03:02:00 GMT</pubDate>
+      <category>속보</category>
+      <description>Thinking Machines가 실시간 모델 Inkling Interaction을 공개했습니다. Lovable은 네이티브 앱 제작을 열었고, Mercor는 보안 사고 뒤 고객 프로젝트 중단을 인정했으며, 메타는 Muse 음성 모델을 개발자에게 개방했습니다.</description>
+      <content:encoded><![CDATA[<p>Thinking Machines가 실시간 모델 Inkling Interaction을 공개했습니다. Lovable은 네이티브 앱 제작을 열었고, Mercor는 보안 사고 뒤 고객 프로젝트 중단을 인정했으며, 메타는 Muse 음성 모델을 개발자에게 개방했습니다.</p>
+<p><a href="https://thinkingmachines.ai/news/inkling-interaction/">Thinking Machines Lab</a> · <a href="https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/">TechCrunch</a> · <a href="https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/">TechCrunch</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>머스크와 스페이스X, 그록이 도박 빚과 사망을 부추겼다는 소송을 당했다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-grok-wrongful-death-1218/</link>

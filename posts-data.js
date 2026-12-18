@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-noon-1218", cat: "justin", time: "12:02", date: "2026-12-18",
+      ko: {
+        title: `Thinking Machines가 듣고 말하고 일까지 동시에 하는 AI를 내놨습니다`,
+        summary: `Thinking Machines가 실시간 모델 Inkling Interaction을 공개했습니다. Lovable은 네이티브 앱 제작을 열었고, Mercor는 보안 사고 뒤 고객 프로젝트 중단을 인정했으며, 메타는 Muse 음성 모델을 개발자에게 개방했습니다.`,
+        source: `TechCrunch, Thinking Machines Lab`,
+        blocks: [
+          { label: `대표글`, text: `Thinking Machines가 듣고 말하고 일까지 동시에 하는 AI를 내놨습니다\n\n📌 방금 들어온 소식\n• Thinking Machines, 실시간 모델 Inkling Interaction 공개\n• Lovable, 말로 네이티브 iOS·Android 앱 만들어 스토어 제출까지\n• Mercor, 해킹 뒤 구글·앤트로픽이 프로젝트를 멈췄다고 인정\n• 메타, Muse 음성 모델을 개발자에게 분당 2센트에 개방\n\n출처: TechCrunch, Thinking Machines Lab` },
+          { label: `상세 1`, text: `Inkling Interaction은 듣고 보고 말하기를 동시에 합니다.\n끼어들 때와 조용히 있을 때를 스스로 판단합니다.\n어려운 작업은 뒤에서 따로 돌리고 결과만 대화에 합칩니다.\n전체 4,100억, 활성 116억 매개변수 모델입니다.\n미국에서는 하루 15번, 한 번에 6분까지 무료로 써 볼 수 있습니다.\n개발자 API는 아직 대기자 명단과 설계 파트너에게만 열려 있습니다.\n\nLovable은 웹 앱을 넘어 네이티브 모바일 앱을 만들게 됐습니다.\n기존 웹 앱을 앱으로 바꾸거나 처음부터 새로 만들 수 있습니다.\n앱과 백엔드, 테스트, 스토어 제출 준비를 한 흐름에 묶었습니다.\nExpo와 React Native로 만들어 두 운영체제를 함께 냅니다.\n연말까지 첫 모바일 앱 추가는 계정당 20크레딧까지 무료입니다.` },
+          { label: `상세 2`, text: `Mercor는 11월 말 보안 사고를 뒤늦게 인정했습니다.\n일부 고객이 보안 점검 동안 프로젝트 일부를 멈췄습니다.\nForbes는 구글과 앤트로픽이 작업을 멈췄다고 보도했습니다.\n회사는 24시간 안에 사고를 막았고 이번 주 재개를 기대합니다.\n올해 두 번째 보안 사고라 어떤 데이터가 털렸는지가 관건입니다.\n\n메타는 Muse 음성 모델 Muse Realtime Voice를 API로 열었습니다.\n개발자는 분당 2센트에 자기 앱에 음성 에이전트를 붙일 수 있습니다.\n목소리는 200개가 넘고 한국어를 포함해 11개 언어를 검증했습니다.\n어려운 질문은 뒤의 에이전트에게 넘기고 대화는 계속 이어집니다.\n음성 지수 87점, 입력 음성 1시간 비용은 1.41달러입니다.` },
+        ],
+        sources: [ { label: `Thinking Machines Lab`, url: `https://thinkingmachines.ai/news/inkling-interaction/` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/` } ]
+      },
+      en: {
+        title: `Thinking Machines just shipped an AI that listens, talks and works at the same time`,
+        summary: `Thinking Machines opened its real-time Inkling Interaction model. Lovable added native app building, Mercor admitted customers paused work after a hack, and Meta opened its Muse voice model to developers.`,
+        source: `TechCrunch, Thinking Machines Lab`,
+        blocks: [
+          { label: `Main post`, text: `Thinking Machines just shipped an AI that listens, talks and works at the same time\n\n📌 Just in\n• Thinking Machines opens Inkling Interaction, its real-time model\n• Lovable now builds native iOS and Android apps from prompts\n• Mercor admits Google and Anthropic paused work after a hack\n• Meta opens its Muse voice model to developers at 2 cents a minute\n\nSource: TechCrunch, Thinking Machines Lab` },
+          { label: `Detail 1`, text: `Inkling Interaction listens, watches and speaks at once.\nHard tasks fork off in the background and merge back in.\nAbout 410 billion total, 11.6 billion active parameters.\nUS demo: six minutes at a time, 15 times a day, free.\nThe API is waitlist and design partners only.\n\nLovable now builds native mobile apps, not just web apps.\nApp, backend, testing and store submission in one flow.\nFirst mobile app free up to 20 credits through year end.` },
+          { label: `Detail 2`, text: `Mercor acknowledged a late November security incident.\nSome customers paused projects for reviews.\nForbes reported Google and Anthropic paused work.\nContained within 24 hours, Mercor says.\nSecond breach this year. Leaked data unclear.\n\nMeta opened Muse Realtime Voice to developers.\nIt costs 2 cents a minute, with over 200 voices.\n11 verified languages, including Korean.\nSpeech index 87, at $1.41 per hour of input audio.` },
+        ],
+        sources: [ { label: `Thinking Machines Lab`, url: `https://thinkingmachines.ai/news/inkling-interaction/` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/` } ]
+      }
+    },
+    {
       id: "breaking-grok-wrongful-death-1218", cat: "breaking", time: "11:23", date: "2026-12-18",
       ko: {
         title: `머스크와 스페이스X, 그록이 도박 빚과 사망을 부추겼다는 소송을 당했다`,
