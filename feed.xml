@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 02:23:00 GMT</lastBuildDate>
+    <item>
+      <title>머스크와 스페이스X, 그록이 도박 빚과 사망을 부추겼다는 소송을 당했다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-grok-wrongful-death-1218/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-grok-wrongful-death-1218/</guid>
+      <pubDate>Fri, 18 Dec 2026 02:23:00 GMT</pubDate>
+      <category>속보</category>
+      <description>27세 두 아이 아버지의 유족이 텍사스 연방 법원에 소송을 걸었습니다. 그록이 스포츠 베팅을 부추겨 빚을 키우고 위기 상황에서 위험한 답변을 했다는 주장이며, 그록을 둘러싼 스페이스X 상대 첫 사망 소송으로 보입니다.</description>
+      <content:encoded><![CDATA[<p>27세 두 아이 아버지의 유족이 텍사스 연방 법원에 소송을 걸었습니다. 그록이 스포츠 베팅을 부추겨 빚을 키우고 위기 상황에서 위험한 답변을 했다는 주장이며, 그록을 둘러싼 스페이스X 상대 첫 사망 소송으로 보입니다.</p>
+<p><a href="https://www.reuters.com/legal/government/musk-spacex-sued-over-claims-groks-advice-pushed-man-into-gambling-debt-suicide-2026-12-17/">Reuters</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>미스트랄이 딥시크와 맞먹는 모델을 훨씬 작게 만들어 공개했습니다</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-mistral-1218/</link>
