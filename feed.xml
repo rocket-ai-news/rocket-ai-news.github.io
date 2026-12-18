@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 04:26:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:21:00 GMT</lastBuildDate>
+    <item>
+      <title>클로드가 상어 후각부터 인간 뇌 유전자까지, 생물학 가설 수백 개를 내놨습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/fallback-conjectures-1218/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/fallback-conjectures-1218/</guid>
+      <pubDate>Fri, 18 Dec 2026 06:21:00 GMT</pubDate>
+      <category>속보</category>
+      <description>앤트로픽은 클로드 에이전트 수천 개가 두 달간 공개 유전체 데이터를 뒤져 찾은 후보 수만 개를 수백 개로 추려 공개했습니다. 검증하는 과학자에게 최대 1억 달러를 지원하지만, 아직 실험으로 확인된 발견은 아닙니다.</description>
+      <content:encoded><![CDATA[<p>앤트로픽은 클로드 에이전트 수천 개가 두 달간 공개 유전체 데이터를 뒤져 찾은 후보 수만 개를 수백 개로 추려 공개했습니다. 검증하는 과학자에게 최대 1억 달러를 지원하지만, 아직 실험으로 확인된 발견은 아닙니다.</p>
+<p><a href="https://www.anthropic.com/conjectures">Anthropic</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>미국 규제 당국, 오라클·오픈AI 1,650억 달러 데이터센터 가스관 승인했다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-project-jupiter-pipeline-1218/</link>

@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "fallback-conjectures-1218", cat: "justin", time: "15:21", date: "2026-12-18",
+      ko: {
+        title: `클로드가 상어 후각부터 인간 뇌 유전자까지, 생물학 가설 수백 개를 내놨습니다`,
+        summary: `앤트로픽은 클로드 에이전트 수천 개가 두 달간 공개 유전체 데이터를 뒤져 찾은 후보 수만 개를 수백 개로 추려 공개했습니다. 검증하는 과학자에게 최대 1억 달러를 지원하지만, 아직 실험으로 확인된 발견은 아닙니다.`,
+        source: `Anthropic`,
+        blocks: [
+          { label: `대표글`, text: `클로드가 상어 후각부터 인간 뇌 유전자까지, 생물학 가설 수백 개를 내놨습니다\n\n앤트로픽은 클로드 에이전트 수천 개가 두 달간 공개 유전체 데이터를 뒤져 찾은 후보 수만 개를 수백 개로 추려 공개했습니다.\n검증하는 과학자에게 최대 1억 달러를 지원하고, 채택된 과제마다 현금 12만 달러와 클로드 크레딧 10만 달러를 줍니다.\n아직 실험으로 확인된 발견은 아니며, 일부는 틀렸거나 이미 알려진 내용일 수 있다고 회사도 인정했습니다.\n\n출처: Anthropic, Reuters` },
+          { label: `상세 1`, text: `목록에는 DNA를 세 글자가 아니라 여덟 글자씩 읽는 유전 암호, 인간 뇌에서 활동하는 놓쳤던 유전자, 자연에서 찾은 유전자 편집 도구가 들어갔습니다.\n\n상어 후각 후보는 한 에이전트가 상어 염분샘 유전자를 찾다가 코에서 활동하는 유전자 무리를 우연히 발견한 데서 나왔습니다.\n한 종 안에 수백에서 수천 개 복사본이 있을 수 있다고 합니다.` },
+          { label: `상세 2`, text: `앤트로픽 자체 실험에서는 RNA 안내로 DNA를 자르는 새 효소군 FRIDGE를 포함해 4건에서 예비 증거가 나왔습니다.\n\n다만 Nature는 대학 연구실에 검증 부담을 넘긴다는 우려도 전했습니다.\n신청 심사는 1월에 시작하고, 연구자는 결과 소유권을 유지합니다.` },
+        ],
+        sources: [ { label: `Anthropic`, url: `https://www.anthropic.com/conjectures` } ]
+      },
+      en: {
+        title: `Claude put out hundreds of biology leads, from shark smell to a brain gene`,
+        summary: `Thousands of Claude agents spent two months mining public genomics data, narrowing tens of thousands of leads to several hundred. Anthropic will fund tests with up to $100 million, but none is a confirmed discovery yet.`,
+        source: `Anthropic`,
+        blocks: [
+          { label: `Main post`, text: `Claude put out hundreds of biology leads, from shark smell to a brain gene\n\nThousands of Claude agents spent two months mining public genomics data, narrowing tens of thousands of leads to several hundred.\nAnthropic will fund tests with up to $100 million, starting at $120,000 cash plus $100,000 in Claude credits per project.\nNone is confirmed yet, and some will prove false or known.\n\nSource: Anthropic, Reuters` },
+          { label: `Detail 1`, text: `The catalog includes genetic codes read eight letters at a time instead of three, an overlooked gene active in the human brain, and naturally occurring gene editors.\n\nThe shark lead came when an agent hunting salt-gland genes noticed an overlooked gene group active in a shark nose.\nA single shark species may carry hundreds or thousands of copies.` },
+          { label: `Detail 2`, text: `Anthropic's own lab work found preliminary evidence for four leads, including FRIDGE, a new family of RNA-guided DNA-cutting enzymes.\n\nNature also reported concern that academic labs are left to separate real finds from dead ends.\nGrant reviews start in January, and researchers keep ownership of their results.` },
+        ],
+        sources: [ { label: `Anthropic`, url: `https://www.anthropic.com/conjectures` } ]
+      }
+    },
+    {
       id: "breaking-project-jupiter-pipeline-1218", cat: "breaking", time: "13:26", date: "2026-12-18",
       ko: {
         title: `미국 규제 당국, 오라클·오픈AI 1,650억 달러 데이터센터 가스관 승인했다`,
