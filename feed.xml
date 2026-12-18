@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 17 Dec 2026 23:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:23:00 GMT</lastBuildDate>
+    <item>
+      <title>마이크론, 매출 4.7배 뛰었는데 주가는 시간 외 5% 빠졌다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-micron-earnings-1218/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-micron-earnings-1218/</guid>
+      <pubDate>Fri, 18 Dec 2026 00:23:00 GMT</pubDate>
+      <category>속보</category>
+      <description>마이크론 분기 매출이 636억 달러로 1년 전보다 4.7배 늘었고 다음 분기 전망도 시장 예상보다 높았습니다. 그런데 주가는 정규장 7.2% 오른 뒤 시간 외 거래에서 약 5% 빠졌습니다.</description>
+      <content:encoded><![CDATA[<p>마이크론 분기 매출이 636억 달러로 1년 전보다 4.7배 늘었고 다음 분기 전망도 시장 예상보다 높았습니다. 그런데 주가는 정규장 7.2% 오른 뒤 시간 외 거래에서 약 5% 빠졌습니다.</p>
+<p><a href="https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/">Reuters</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>미국 4개 주, 오픈AI와 앤트로픽에 위험한 AI 개발을 멈추라고 소송을 걸었습니다</title>
       <link>https://rocket-ai-news.github.io/posts/daily-four-states-1218/</link>

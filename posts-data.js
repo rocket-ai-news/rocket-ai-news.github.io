@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-micron-earnings-1218", cat: "breaking", time: "09:23", date: "2026-12-18",
+      ko: {
+        title: `마이크론, 매출 4.7배 뛰었는데 주가는 시간 외 5% 빠졌다`,
+        summary: `마이크론 분기 매출이 636억 달러로 1년 전보다 4.7배 늘었고 다음 분기 전망도 시장 예상보다 높았습니다. 그런데 주가는 정규장 7.2% 오른 뒤 시간 외 거래에서 약 5% 빠졌습니다.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 마이크론, 매출 4.7배 뛰었는데 주가는 시간 외 5% 빠졌다\n\n마이크론 분기 매출이 636억 달러로 1년 전보다 4.7배 늘었습니다.\n다음 분기 매출 전망도 시장 예상보다 높은 680억 달러로 내놨습니다.\n그런데 주가는 정규장 7.2% 오른 뒤 시간 외 거래에서 약 5% 빠졌습니다.\n\n출처: Reuters` },
+          { label: `심층 분석 1`, text: `마이크론은 12월 17일 장 마감 후 2027 회계연도 1분기 실적을 발표했습니다.\n매출은 636억1,000만 달러로 직전 분기 542억3,000만 달러, 1년 전 136억4,000만 달러를 크게 넘었습니다.\n순이익은 472억1,000만 달러, 조정 주당순이익은 39.93달러로 회사 전망 상단을 넘었습니다.` },
+          { label: `심층 분석 2`, text: `이익률도 이례적입니다.\n조정 매출총이익률은 87.0%로 1년 전 56.8%에서 30%포인트 넘게 올랐습니다.\n클라우드 메모리 매출 209억1,000만 달러와 핵심 데이터센터 매출 208억9,000만 달러가 전체의 약 3분의 2를 차지했습니다.` },
+          { label: `심층 분석 3`, text: `마이크론은 다음 분기 매출을 680억 달러 안팎으로 전망했습니다.\n시장 평균 전망 676억4,000만 달러보다 조금 높고, 매출총이익률은 약 87%를 유지할 것으로 봤습니다.\n이사회는 자사주 매입 한도를 360억 달러 늘렸고, 분기 조정 잉여현금흐름은 365억2,000만 달러였습니다.` },
+          { label: `심층 분석 4`, text: `같은 날 마이크론은 뉴욕 마시에 250억 달러를 투자해 미국 첫 첨단 패키징 공장을 짓겠다고 발표했습니다.\n2031년 생산을 시작하고 직접 일자리 3,000개를 포함해 약 1만8,000개 일자리를 만들 계획입니다.\n전날 애플과 맺은 85억 달러 규모 미국산 메모리 계약에 이은 발표입니다.` },
+          { label: `심층 분석 5`, text: `주가가 빠진 이유는 성장 속도입니다.\n다음 분기 매출 증가율은 약 7%로 이번 분기 17%보다 둔화될 전망입니다.\n마이크론은 규제, 데이터센터 자금 조달, 소비자 수요 압박도 경고했고, 시장은 2028년 공급 증가로 메모리 가격이 꺾일지 보고 있습니다.` },
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/` } ]
+      },
+      en: {
+        title: `Micron revenue jumps 4.7 times, but its shares fall about 5% after hours`,
+        summary: `Micron quarterly revenue rose to $63.61 billion, 4.7 times the year-earlier level, and its next-quarter outlook topped expectations. Shares still fell about 5% after hours after closing up 7.2%.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Micron revenue jumps 4.7 times, but its shares fall about 5% after hours\n\nMicron quarterly revenue rose to $63.61 billion, 4.7 times the year-earlier level.\nIts next-quarter outlook of $68 billion also topped market expectations.\nShares still fell about 5% after hours after closing up 7.2%.\n\nSource: Reuters` },
+          { label: `Deep dive 1`, text: `Micron reported fiscal first-quarter 2027 results after the close on December 17.\nRevenue was $63.61 billion, up from $54.23 billion in the prior quarter and $13.64 billion a year earlier.\nNet income was $47.21 billion, and adjusted earnings were $39.93 a share, above the high end of guidance.` },
+          { label: `Deep dive 2`, text: `Margins were extraordinary.\nAdjusted gross margin reached 87.0%, up from 56.8% a year earlier.\nCloud Memory revenue of $20.91 billion and Core Data Center revenue of $20.89 billion supplied about two-thirds of sales.` },
+          { label: `Deep dive 3`, text: `Micron guided next-quarter revenue to about $68 billion.\nThat is slightly above the $67.64 billion average estimate, with gross margin again near 87%.\nThe board raised buyback authorization by $36 billion after adjusted free cash flow reached $36.52 billion in the quarter.` },
+          { label: `Deep dive 4`, text: `Micron also said it will invest $25 billion in Marcy, New York, to build its first US advanced packaging site.\nProduction is expected in 2031, with about 18,000 jobs including 3,000 direct positions.\nThe announcement followed an $8.5 billion US-made memory deal with Apple a day earlier.` },
+          { label: `Deep dive 5`, text: `Growth is why the stock fell.\nThe outlook implies about 7% sequential revenue growth, down from 17% this quarter.\nMicron also flagged regulatory, data-center financing and consumer demand pressures, while investors watch whether added supply cuts memory prices from 2028.` },
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/` } ]
+      }
+    },
+    {
       id: "daily-four-states-1218", cat: "daily", time: "08:00", date: "2026-12-18", origin_time: "2026-12-17 11:00",
       ko: {
         title: `미국 4개 주, 오픈AI와 앤트로픽에 위험한 AI 개발을 멈추라고 소송을 걸었습니다`,
