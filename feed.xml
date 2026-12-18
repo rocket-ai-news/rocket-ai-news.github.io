@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 10:21:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 11:04:00 GMT</lastBuildDate>
+    <item>
+      <title>메타 데이터센터 하나에 가스발전소 10곳이 붙습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-evening-1218/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-evening-1218/</guid>
+      <pubDate>Fri, 18 Dec 2026 11:04:00 GMT</pubDate>
+      <category>속보</category>
+      <description>루이지애나가 메타의 Hyperion 데이터센터용 가스발전소 7곳을 추가 승인해 총 10곳이 됐습니다. Perplexity는 코딩 에이전트를 내놨고, 구글은 병원 안에서 도는 의료 검색 모델을 공개했으며, ServiceNow AI 플랫폼의 치명적 취약점은 패치됐습니다.</description>
+      <content:encoded><![CDATA[<p>루이지애나가 메타의 Hyperion 데이터센터용 가스발전소 7곳을 추가 승인해 총 10곳이 됐습니다. Perplexity는 코딩 에이전트를 내놨고, 구글은 병원 안에서 도는 의료 검색 모델을 공개했으며, ServiceNow AI 플랫폼의 치명적 취약점은 패치됐습니다.</p>
+<p><a href="https://www.krvs.org/louisiana-news/2026-12-16/louisiana-psc-approves-7-new-gas-plants-to-power-metas-hyperion-data-center-in-4-1-vote">KRVS</a> · <a href="https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/">SiliconANGLE</a> · <a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/">Google</a> · <a href="https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html">The Hacker News</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>르네사스, 엔지니어링 AI 회사 Aras를 22억5,000만 달러에 사기로 했다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-renesas-aras-1218/</link>

@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-evening-1218", cat: "justin", time: "20:04", date: "2026-12-18",
+      ko: {
+        title: `메타 데이터센터 하나에 가스발전소 10곳이 붙습니다`,
+        summary: `루이지애나가 메타의 Hyperion 데이터센터용 가스발전소 7곳을 추가 승인해 총 10곳이 됐습니다. Perplexity는 코딩 에이전트를 내놨고, 구글은 병원 안에서 도는 의료 검색 모델을 공개했으며, ServiceNow AI 플랫폼의 치명적 취약점은 패치됐습니다.`,
+        source: `The Verge, SiliconANGLE`,
+        blocks: [
+          { label: `대표글`, text: `메타 데이터센터 하나에 가스발전소 10곳이 붙습니다\n\n📌 방금 들어온 소식\n• 루이지애나, 메타용 가스발전소 7곳 추가 승인\n• Perplexity, 코딩 에이전트 내놔 지수 60.2로 1위\n• 구글, 병원 안에서 도는 의료 검색 모델 공개\n• ServiceNow AI 플랫폼, 로그인 없이 코드 실행 취약점 악용\n\n출처: The Verge, SiliconANGLE` },
+          { label: `상세 1`, text: `루이지애나가 메타용 가스발전소 7곳을 4대 1로 추가 승인했습니다.\n기존 3곳까지 총 10곳, Hyperion은 약 500억 달러 규모입니다.\n수요 약 4,500MW는 뉴올리언스 여름 최대 수요의 4배입니다.\n메타는 20년간 인프라 비용을 부담하기로 했습니다.\nSierra Club은 새 연방 법을 어긴 승인이라며 반발합니다.\n\nPerplexity가 코딩 에이전트 Perplexity for Engineering을 내놨습니다.\nMac 앱과 macOS·Linux CLI에서 Pro·Max·Enterprise로 씁니다.\n작업 중 모델을 바꿔도 맥락이 이어지고, Teammates는 노트북을 닫아도 일합니다.\n코딩 지수 60.2점 1위, Gemini 4 Carbon 작성에 Claude Opus 5.5 검토 구성입니다.\n사내 풀 리퀘스트 80%가 이 도구로 만들어졌다고 합니다.` },
+          { label: `상세 2`, text: `구글이 EmbeddingGemma for Biomedicine을 공개했습니다.\n의료 이미지와 임상 기록, 단일세포 데이터를 한 공간에서 찾습니다.\n텍스트 2억7,000만, 이미지 포함 4억4,000만 매개변수입니다.\n압축본 200MB 미만이라 병원 안에서 오프라인으로 돕니다.\n구글 평가에서 생의학 벤치마크 33개 중 32개에서 앞섰습니다.\n\nServiceNow AI 플랫폼의 치명적 취약점이 고쳐졌습니다.\n로그인 없이 샌드박스를 빠져나가 코드를 실행할 수 있었습니다.\n심각도 9.3점, 패치 전 제한적 악용 정황이 있습니다.\n호스팅 인스턴스는 업데이트됐고, 직접 운영하는 곳은 패치가 급합니다.\n8.7점과 6.9점짜리 취약점 두 건도 함께 고쳐졌습니다.` },
+        ],
+        sources: [ { label: `KRVS`, url: `https://www.krvs.org/louisiana-news/2026-12-16/louisiana-psc-approves-7-new-gas-plants-to-power-metas-hyperion-data-center-in-4-1-vote` }, { label: `SiliconANGLE`, url: `https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/` }, { label: `Google`, url: `https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/` }, { label: `The Hacker News`, url: `https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html` } ]
+      },
+      en: {
+        title: `One Meta data center will now get 10 gas power plants`,
+        summary: `Louisiana approved 7 more gas plants for Meta's Hyperion data center, bringing the total to 10. Perplexity shipped a coding agent, Google released a medical search model that runs inside hospitals, and a critical ServiceNow AI platform flaw was patched.`,
+        source: `The Verge, SiliconANGLE`,
+        blocks: [
+          { label: `Main post`, text: `One Meta data center will now get 10 gas power plants\n\n📌 Just in\n• Louisiana approves 7 more gas plants for Meta\n• Perplexity ships a coding agent, tops index at 60.2\n• Google releases a medical search model that runs in hospitals\n• ServiceNow AI flaw let attackers run code with no login\n\nSource: The Verge, SiliconANGLE` },
+          { label: `Detail 1`, text: `Louisiana approved 7 more gas plants for Meta, 4 to 1.\nWith 3 earlier, Hyperion gets 10 plants.\nThe $50 billion site will draw about 4,500 MW.\nFour times New Orleans' summer peak.\nMeta pays infrastructure costs for 20 years.\nSierra Club calls it unlawful under new law.\n\nPerplexity launched a coding agent for engineering.\nMac app and macOS and Linux CLI, paid plans.\nSwitch models mid-task. Teammates work lid-shut.\nIndex 60.2: Gemini 4 Carbon writes, Claude Opus 5.5 reviews.` },
+          { label: `Detail 2`, text: `Google released EmbeddingGemma for Biomedicine.\nIt searches images, clinical text and single-cell data.\n270M parameters text, 440M with images.\nUnder 200 MB, it runs offline in hospitals.\nGoogle: ahead on 32 of 33 benchmarks.\n\nServiceNow patched a critical AI flaw.\nNo-login attackers could escape and run code.\nRated 9.3, limited exploitation before the fix.\nHosted is updated. Self-hosted, patch now.\n8.7 and 6.9 flaws were fixed too.` },
+        ],
+        sources: [ { label: `KRVS`, url: `https://www.krvs.org/louisiana-news/2026-12-16/louisiana-psc-approves-7-new-gas-plants-to-power-metas-hyperion-data-center-in-4-1-vote` }, { label: `SiliconANGLE`, url: `https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor/` }, { label: `Google`, url: `https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/` }, { label: `The Hacker News`, url: `https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html` } ]
+      }
+    },
+    {
       id: "breaking-renesas-aras-1218", cat: "breaking", time: "19:21", date: "2026-12-18",
       ko: {
         title: `르네사스, 엔지니어링 AI 회사 Aras를 22억5,000만 달러에 사기로 했다`,
