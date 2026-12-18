@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 03:02:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 04:26:00 GMT</lastBuildDate>
+    <item>
+      <title>미국 규제 당국, 오라클·오픈AI 1,650억 달러 데이터센터 가스관 승인했다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-project-jupiter-pipeline-1218/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-project-jupiter-pipeline-1218/</guid>
+      <pubDate>Fri, 18 Dec 2026 04:26:00 GMT</pubDate>
+      <category>속보</category>
+      <description>미국 연방에너지규제위원회가 뉴멕시코 Project Jupiter로 가는 가스관을 승인했습니다. 오라클이 오픈AI를 위해 짓는 1,650억 달러 규모 데이터센터에 전력을 공급할 시설이며, 온실가스 배출 분석을 요구한 주 법무장관의 주장은 받아들여지지 않았습니다.</description>
+      <content:encoded><![CDATA[<p>미국 연방에너지규제위원회가 뉴멕시코 Project Jupiter로 가는 가스관을 승인했습니다. 오라클이 오픈AI를 위해 짓는 1,650억 달러 규모 데이터센터에 전력을 공급할 시설이며, 온실가스 배출 분석을 요구한 주 법무장관의 주장은 받아들여지지 않았습니다.</p>
+<p><a href="https://www.reuters.com/legal/litigation/ferc-oks-gas-pipeline-major-new-mexico-data-center-without-emissions-review-2026-12-17/">Reuters</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>Thinking Machines가 듣고 말하고 일까지 동시에 하는 AI를 내놨습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-noon-1218/</link>

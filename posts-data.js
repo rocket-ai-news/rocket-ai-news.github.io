@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-project-jupiter-pipeline-1218", cat: "breaking", time: "13:26", date: "2026-12-18",
+      ko: {
+        title: `미국 규제 당국, 오라클·오픈AI 1,650억 달러 데이터센터 가스관 승인했다`,
+        summary: `미국 연방에너지규제위원회가 뉴멕시코 Project Jupiter로 가는 가스관을 승인했습니다. 오라클이 오픈AI를 위해 짓는 1,650억 달러 규모 데이터센터에 전력을 공급할 시설이며, 온실가스 배출 분석을 요구한 주 법무장관의 주장은 받아들여지지 않았습니다.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 미국 규제 당국, 오라클·오픈AI 1,650억 달러 데이터센터 가스관 승인했다\n\n미국 연방에너지규제위원회가 뉴멕시코 Project Jupiter로 가는 가스관을 승인했습니다.\n오라클이 오픈AI를 위해 짓는 1,650억 달러 규모 데이터센터에 전력을 공급할 시설입니다.\n온실가스 배출 분석을 요구한 주 법무장관의 주장도 받아들이지 않았습니다.\n\n출처: Reuters` },
+          { label: `심층 분석 1`, text: `승인은 12월 17일 연방에너지규제위원회에서 나왔습니다.\n에너지 트랜스퍼의 Green Chile 프로젝트가 뉴멕시코 도냐아나 카운티 데이터센터에 가스를 공급합니다.\n규제 당국은 전력 신뢰성과 가격 부담을 핵심 이유로 들었습니다.` },
+          { label: `심층 분석 2`, text: `Project Jupiter는 오라클이 오픈AI를 위해 개발하는 1,650억 달러 규모 데이터센터입니다.\n5,000억 달러 규모 스타게이트 사업의 9개 부지 중 하나입니다.\n가스관은 Bloom Energy 연료전지 발전 시설에 연료를 공급할 예정입니다.` },
+          { label: `심층 분석 3`, text: `뉴멕시코 법무장관 라울 토레스는 가스관과 데이터센터 사용에서 나오는 온실가스 배출을 먼저 분석해야 한다고 주장했습니다.\n로라 스웨트 위원은 새 연방 에너지 허가법 때문에 그런 분석이 필요 없다고 반박했습니다.\n그녀는 하류 사용자의 배출까지 분석하라는 주장을 시대에 뒤떨어진 요구라고 불렀습니다.` },
+          { label: `심층 분석 4`, text: `에너지 트랜스퍼는 Project Jupiter에 필요한 다른 주·지방 승인은 이미 받았다고 밝혔습니다.\n하지만 뉴멕시코 환경부가 연료전지 시설의 대기 허가를 아직 결정하지 않았습니다.\n이 시설은 2027년 데이터센터 운영 전력을 맡을 예정입니다.` },
+          { label: `심층 분석 5`, text: `이번 승인은 AI 데이터센터 전력 확보에서 연방 허가 문턱이 낮아지고 있음을 보여줍니다.\n동시에 배출 영향을 어디까지 심사할지를 둘러싼 법적 다툼도 커질 수 있습니다.\n다음 관전 포인트는 뉴멕시코 환경부의 대기 허가 결정입니다.` },
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/legal/litigation/ferc-oks-gas-pipeline-major-new-mexico-data-center-without-emissions-review-2026-12-17/` } ]
+      },
+      en: {
+        title: `US regulators approve gas pipeline for Oracle and OpenAI's $165 billion data center`,
+        summary: `The Federal Energy Regulatory Commission approved a gas pipeline to Project Jupiter in New Mexico, which will help power the $165 billion data center Oracle is developing for OpenAI. Regulators also rejected a call to analyze the project's greenhouse gas emissions.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] US regulators approve gas pipeline for Oracle and OpenAI's $165 billion data center\n\nThe Federal Energy Regulatory Commission approved a gas pipeline to Project Jupiter in New Mexico.\nIt will help power the $165 billion data center Oracle is developing for OpenAI.\nRegulators also rejected a call to analyze the project's greenhouse gas emissions.\n\nSource: Reuters` },
+          { label: `Deep dive 1`, text: `The approval came from the Federal Energy Regulatory Commission on December 17.\nEnergy Transfer's Green Chile project will supply gas to the data center in Dona Ana County, New Mexico.\nRegulators cited power reliability and affordability as core priorities.` },
+          { label: `Deep dive 2`, text: `Project Jupiter is the $165 billion data center Oracle is developing for OpenAI.\nIt is one of nine sites in the larger $500 billion Stargate project.\nThe pipeline is set to feed Bloom Energy's fuel cell plant.` },
+          { label: `Deep dive 3`, text: `New Mexico Attorney General Raul Torrez argued emissions from the pipeline and data center should be analyzed first.\nCommissioner Laura Swett said the new federal energy permitting law makes that analysis unnecessary.\nShe called demands to analyze downstream users' emissions a relic.` },
+          { label: `Deep dive 4`, text: `Energy Transfer said it already had other state and local approvals needed for Project Jupiter.\nBut New Mexico's Environment Department has not decided on the air permit for the fuel cell plant.\nThat plant is set to power operations in 2027.` },
+          { label: `Deep dive 5`, text: `The decision shows the federal permitting bar easing for AI data center power.\nIt may also widen legal fights over how far emissions reviews must reach.\nThe next test is New Mexico's air permit decision.` },
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/legal/litigation/ferc-oks-gas-pipeline-major-new-mexico-data-center-without-emissions-review-2026-12-17/` } ]
+      }
+    },
+    {
       id: "digest-noon-1218", cat: "justin", time: "12:02", date: "2026-12-18",
       ko: {
         title: `Thinking Machines가 듣고 말하고 일까지 동시에 하는 AI를 내놨습니다`,
