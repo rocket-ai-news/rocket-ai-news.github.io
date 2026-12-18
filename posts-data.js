@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "fallback-meta-india-1218", cat: "justin", time: "23:24", date: "2026-12-18",
+      ko: {
+        title: `인도 정부도 메타를 부르기로 했습니다, 왓츠앱에서 경쟁 AI를 막은 이유를 묻습니다`,
+        summary: `인도 IT 장관은 제3자 범용 AI 비서를 왓츠앱에서 막은 메타의 제한 정책을 논의하려고 메타를 부르겠다고 말했습니다. 메타는 경쟁 에이전트를 막은 뒤 이틀 전 인도에서 자사 Muse를 내놨습니다.`,
+        source: `Moneycontrol`,
+        blocks: [
+          { label: `대표글`, text: `인도 정부도 메타를 부르기로 했습니다, 왓츠앱에서 경쟁 AI를 막은 이유를 묻습니다\n\n인도 IT 장관은 제3자 범용 AI 비서를 왓츠앱에서 막은 메타의 제한 정책을 논의하려고 메타를 부르겠다고 말했습니다.\n메타는 경쟁 에이전트 Instinct 등을 12월 14일부터 막은 뒤, 이틀 전 인도에서 자사 개인 AI 에이전트 Muse를 내놨습니다.\n영국에 이어 인도까지 나서면서 왓츠앱 AI 경쟁을 둘러싼 규제 압박이 넓어지고 있습니다.\n\n출처: Moneycontrol, Reuters` },
+          { label: `상세 1`, text: `메타는 범용 AI 비서가 왓츠앱 비즈니스 API를 쓸 수 없다고 밝혔습니다.\n일부 시장을 빼면 제3자 AI 제공업체가 이 API로 범용 비서를 제공하는 것도 정책으로 금지하고 있습니다.\n다만 자사 Muse는 왓츠앱 비즈니스 API를 쓰지 않는다고 메타는 설명했습니다.\n\n인도에서 Muse는 18세 이상이 왓츠앱과 웹, iOS 앱으로 쓸 수 있고 안드로이드 버전도 곧 나올 예정입니다.` },
+          { label: `상세 2`, text: `영국 경쟁당국은 12월 14일 조사 중에도 경쟁 AI 에이전트가 왓츠앱에서 계속 작동하게 하라고 메타에 명령했습니다.\n유럽연합과 브라질, 튀르키예 경쟁당국도 비슷한 조치를 이미 내렸습니다.\n인도가 어떤 조치를 요구할지는 아직 정해지지 않았고, 메타를 불러 설명을 듣는 단계입니다.` }
+        ],
+        sources: [ { label: `Moneycontrol`, url: `https://www.moneycontrol.com/technology/govt-to-call-meta-over-whatsapp-cutting-off-rival-ai-agents-amid-muse-launch-vaishnaw-article-14107183.html` } ]
+      },
+      en: {
+        title: `India will summon Meta over blocking rival AI on WhatsApp`,
+        summary: `India's IT minister said the government will call Meta over its policy barring third-party general-purpose AI assistants from WhatsApp. Meta launched its own Muse in India two days ago after blocking rival agents.`,
+        source: `Moneycontrol`,
+        blocks: [
+          { label: `Main post`, text: `India will summon Meta over blocking rival AI on WhatsApp\n\nIndia's IT minister said the government will call Meta over its policy barring third-party general-purpose AI assistants from WhatsApp.\nMeta blocked rival agents including Instinct from December 14, then launched its own Muse in India two days ago.\nAfter Britain, India is widening pressure over AI competition on WhatsApp.\n\nSource: Moneycontrol, Reuters` },
+          { label: `Detail 1`, text: `Meta said general-purpose AI assistants are not permitted to use the WhatsApp Business API.\nIts policy bars third-party AI providers from offering general-purpose assistants through that API, except in certain markets.\nMeta says its own Muse does not use the WhatsApp Business API.\n\nIn India, Muse is available to users aged 18 and above through WhatsApp, the web and an iOS app, with Android to follow soon.` },
+          { label: `Detail 2`, text: `Britain's competition authority ordered Meta on December 14 to let rival AI agents keep operating on WhatsApp during its investigation.\nCompetition authorities in the European Union, Brazil and Turkey have also imposed similar measures.\nIndia has not said what action it may require, and is at the stage of calling Meta in for an explanation.` }
+        ],
+        sources: [ { label: `Moneycontrol`, url: `https://www.moneycontrol.com/technology/govt-to-call-meta-over-whatsapp-cutting-off-rival-ai-agents-amid-muse-launch-vaishnaw-article-14107183.html` } ]
+      }
+    },
+    {
       id: "breaking-korea-texas-power-1218", cat: "breaking", time: "21:24", date: "2026-12-18",
       ko: {
         title: `한국 정부, 텍사스 AI 발전소에 76억 달러 더 보내기로 승인했다`,

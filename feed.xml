@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 12:24:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 14:24:00 GMT</lastBuildDate>
+    <item>
+      <title>인도 정부도 메타를 부르기로 했습니다, 왓츠앱에서 경쟁 AI를 막은 이유를 묻습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/fallback-meta-india-1218/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/fallback-meta-india-1218/</guid>
+      <pubDate>Fri, 18 Dec 2026 14:24:00 GMT</pubDate>
+      <category>속보</category>
+      <description>인도 IT 장관은 제3자 범용 AI 비서를 왓츠앱에서 막은 메타의 제한 정책을 논의하려고 메타를 부르겠다고 말했습니다. 메타는 경쟁 에이전트를 막은 뒤 이틀 전 인도에서 자사 Muse를 내놨습니다.</description>
+      <content:encoded><![CDATA[<p>인도 IT 장관은 제3자 범용 AI 비서를 왓츠앱에서 막은 메타의 제한 정책을 논의하려고 메타를 부르겠다고 말했습니다. 메타는 경쟁 에이전트를 막은 뒤 이틀 전 인도에서 자사 Muse를 내놨습니다.</p>
+<p><a href="https://www.moneycontrol.com/technology/govt-to-call-meta-over-whatsapp-cutting-off-rival-ai-agents-amid-muse-launch-vaishnaw-article-14107183.html">Moneycontrol</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>한국 정부, 텍사스 AI 발전소에 76억 달러 더 보내기로 승인했다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-korea-texas-power-1218/</link>
