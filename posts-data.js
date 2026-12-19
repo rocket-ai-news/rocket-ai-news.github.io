@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "korea-saemangeum-10t-1219", cat: "korea", time: "16:00", date: "2026-12-19", origin_time: "2026-12-18 10:35",
+      ko: {
+        title: `현대차가 새만금 AI 데이터센터에 10조원을 넣고 내년 3월 첫 삽을 뜹니다`,
+        summary: `현대차그룹이 새만금 AI 데이터센터 사업비를 5조8000억원에서 10조원으로 늘리고 내년 3월 착공한다. 삼성전자는 D램 매출 점유율 38%로 1년 만에 1위 복귀가 전망됐고, 정부 AI 실험실 해킹으로 개발과제 69개가 반출됐으며, LG전자와 서울대는 피지컬 AI 공동연구센터를 세운다.`,
+        source: `전자신문, 연합뉴스`,
+        blocks: [
+          { label: `대표글`, text: `현대차가 새만금 AI 데이터센터에 10조원을 넣고 내년 3월 첫 삽을 뜹니다\n\n📌 오늘의 국내 AI 소식\n• 현대차, 새만금 AI 데이터센터 투자 10조원으로 확대\n• 삼성전자, D램 매출 점유율 38%로 1년 만에 1위 복귀 전망\n• 정부 AI 실험실 해킹, 개발과제 69개 외부로 반출\n• LG전자·서울대, 피지컬 AI 공동연구센터 세운다\n\n출처: 전자신문, 연합뉴스` },
+          { label: `상세 1`, text: `현대차그룹이 새만금 AI 데이터센터 사업비를 10조원으로 늘렸습니다\n기존 5조8000억원에서 국민성장펀드 지원과 글로벌 투자 유치가 확정되며 커졌습니다.\n현대차그룹이 4조9000억원, 외부 투자 유치로 5조1000억원을 마련합니다.\n내년 3월 착공해 2029년 완공과 정식 서비스 개시가 목표입니다.\n자율주행과 로봇, 제조 AI를 개발하는 피지컬 AI 거점으로 쓰입니다.\n태양광 1단계에도 3442억원을 넣어 200MW 시설을 구축합니다.\n\n삼성전자가 올해 D램 매출 점유율 38%로 1위를 되찾을 전망입니다\n카운터포인트리서치는 SK하이닉스 28%, 마이크론 22%로 내다봤습니다.\n지난해에는 SK하이닉스 35%, 삼성전자 34%로 순위가 반대였습니다.\n중국 CXMT 점유율도 6%에서 9%로 오를 것으로 예상됐습니다.\n올해 메모리 시장 규모는 D램과 낸드를 합쳐 약 1조300억달러입니다.` },
+          { label: `상세 2`, text: `정부 AI 실험실 저장소가 해킹돼 개발과제 69개가 반출됐습니다\n지난 10월 13일부터 19일까지 공공 깃랩에 외부인이 관리자 권한으로 접근했습니다.\n반출 과제에는 개인정보가 없었고, 이용자 14명의 이름과 기관 이메일이 조회됐습니다.\n행안부는 공격 IP를 차단하고 접속을 실험실 개발환경으로만 제한했습니다.\n피해자에게 사과하고 보안 취약점 점검과 이상 징후 탐지를 강화하겠다고 했습니다.\n\nLG전자와 서울대가 피지컬 AI 공동연구센터를 세웁니다\n로봇이 주변을 인식하고, 작업을 계획하고, 정밀하게 조작하는 기술을 연구합니다.\n거실과 주방을 본뜬 실증공간에서 로봇 이동과 물건 운반을 검증합니다.\nLG전자 로봇 클로이드로 기술을 시험하고 영상과 동작 데이터를 모읍니다.\n연구 성과는 가사 로봇 상용화에 쓰일 예정입니다.` }
+        ],
+        sources: [ { label: `전자신문`, url: `https://m.etnews.com/20261218000189` }, { label: `연합뉴스`, url: `https://www.yna.co.kr/view/AKR20261218110200003?section=industry/all` }, { label: `전자신문`, url: `https://www.etnews.com/20261218000446` }, { label: `전자신문`, url: `https://m.etnews.com/20261218000116` } ]
+      },
+      en: {
+        title: `Hyundai puts 10 trillion won into its Saemangeum AI data center, breaking ground next March`,
+        summary: `Hyundai Motor Group raised its Saemangeum AI data center budget from 5.8 trillion to 10 trillion won and will break ground next March. Samsung is forecast to retake the DRAM revenue lead at 38% after a year, a government AI lab hack exposed 69 development projects, and LG Electronics and Seoul National University will build a physical AI research center.`,
+        source: `ETNews, Yonhap News`,
+        blocks: [
+          { label: `Main post`, text: `Hyundai puts 10 trillion won into its Saemangeum AI data center, breaking ground next March\n\n📌 Today's Korea AI news\n• Hyundai raises Saemangeum AI data center investment to 10 trillion won\n• Samsung forecast to retake DRAM revenue lead at 38% after a year\n• Government AI lab hacked, 69 development projects taken\n• LG Electronics and Seoul National University to build a physical AI research center\n\nSource: ETNews, Yonhap News` },
+          { label: `Detail 1`, text: `Hyundai Motor Group raised its Saemangeum AI data center budget to 10 trillion won.\nIt grew from 5.8 trillion won after National Growth Fund support and global investment were confirmed.\nHyundai will put in 4.9 trillion won and raise 5.1 trillion won from outside investors.\nConstruction starts next March, with completion and service launch targeted for 2029.\nIt will serve as a physical AI hub for autonomous driving, robots and manufacturing AI.\nAnother 344.2 billion won goes into the first 200MW solar phase.\n\nSamsung is forecast to retake the DRAM revenue lead this year at 38%.\nCounterpoint Research puts SK hynix at 28% and Micron at 22%.\nLast year the order was reversed, with SK hynix at 35% and Samsung at 34%.\nChina's CXMT is also expected to rise from 6% to 9%.\nThis year's memory market, DRAM and NAND combined, is about $1.03 trillion.` },
+          { label: `Detail 2`, text: `A government AI lab repository was hacked and 69 development projects were taken.\nFrom October 13 to 19, an outsider accessed the public GitLab with administrator rights.\nThe taken projects held no personal data, but names and agency emails of 14 users were viewed.\nThe interior ministry blocked the attacking IP and limited access to lab development environments.\nIt apologized to those affected and pledged stronger vulnerability checks and anomaly detection.\n\nLG Electronics and Seoul National University will build a physical AI research center.\nThey will study robots that perceive their surroundings, plan tasks and manipulate objects precisely.\nA living-space testbed with a living room and kitchen will verify robot movement and carrying.\nLG's robot CLOiD will be used for testing, collecting video and motion data.\nThe results are meant for home robot commercialization.` }
+        ],
+        sources: [ { label: `ETNews`, url: `https://m.etnews.com/20261218000189` }, { label: `Yonhap News`, url: `https://www.yna.co.kr/view/AKR20261218110200003?section=industry/all` }, { label: `ETNews`, url: `https://www.etnews.com/20261218000446` }, { label: `ETNews`, url: `https://m.etnews.com/20261218000116` } ]
+      }
+    },
+    {
       id: "digest-noon-1219", cat: "justin", time: "12:01", date: "2026-12-19",
       ko: {
         title: `메타가 집 컴퓨터 한 대에서 도는 코딩 AI를 공개했습니다`,
