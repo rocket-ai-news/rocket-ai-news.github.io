@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-noon-1219", cat: "justin", time: "12:01", date: "2026-12-19",
+      ko: {
+        title: `메타가 집 컴퓨터 한 대에서 도는 코딩 AI를 공개했습니다`,
+        summary: `메타가 소비자용 GPU 한 장이나 Mac에서 인터넷 없이 도는 300억 개 매개변수 모델 Muse Glimmer 1.5를 Apache 2.0으로 공개했습니다. EFF는 구글 검색 AI 요약을 끄는 확장 프로그램을 내놨고, Suno는 슬라이더로 리믹스하는 Spin을, Crux는 AI 전력 프로젝트 자금 지원용 1억 달러 투자를 유치했습니다.`,
+        source: `Meta, TechCrunch`,
+        blocks: [
+          { label: `대표글`, text: `메타가 집 컴퓨터 한 대에서 도는 코딩 AI를 공개했습니다\n\n📌 방금 들어온 소식\n• 메타, 300억 개 모델 Muse Glimmer 1.5 공개\n• EFF, 구글 검색 AI 요약 끄는 확장 프로그램 배포\n• Suno, 프롬프트 없이 슬라이더로 리믹스하는 Spin 공개\n• Crux, AI 전력 프로젝트 자금으로 1억 달러 유치\n\n출처: Meta, TechCrunch` },
+          { label: `상세 1`, text: `메타가 Muse Glimmer 1.5를 공개했습니다.\n300억 개 매개변수 모델로, 소비자용 GPU 한 장이나 Mac에서 인터넷 없이 돌아갑니다.\nApache 2.0 라이선스라 상업적 사용도 가능합니다.\n메모리 32GB면 맥락 100만 토큰까지 담는다고 메타는 밝혔습니다.\n메타 표에서 코딩 시험 DeepSWE 점수는 74.1로, 전작 4.4에서 크게 올랐습니다.\n\nEFF가 구글 검색의 AI 요약을 끄는 확장 프로그램 Just the Links를 내놨습니다.\n구글과 Bing에서 AI 요약을 막고, 사용자 데이터는 수집하지 않는다고 합니다.\n구글은 학교에만 AI 끄기 설정을 주기로 했는데, EFF는 모든 사용자에게 달라고 요구했습니다.\n확장 프로그램은 임시방편일 뿐이라고 EFF도 인정했습니다.` },
+          { label: `상세 2`, text: `Suno가 Spin 기능을 공개했습니다.\n프롬프트를 쓰지 않고 슬라이더와 분위기 프리셋으로 악기, 템포, 가사를 바꿔 리믹스합니다.\n이미 만든 곡도 다시 손볼 수 있습니다.\niOS와 Android 모든 사용자에게 열렸고, 사용량은 요금제별로 따로 주어집니다.\n\nCrux가 1억 달러를 유치했습니다.\nAI 데이터센터가 늘며 전력 수요가 커지자, 발전 프로젝트 자금 조달을 돕는 회사입니다.\n누적 자기자본은 1억7,700만 달러가 됐습니다.\nCrux는 자사 플랫폼 거래가 업계 평균보다 약 30% 빨리 끝난다고 주장했습니다.` }
+        ],
+        sources: [ { label: `Meta`, url: `https://research.meta.ai/blog/muse-glimmer-1-5` } ]
+      },
+      en: {
+        title: `Meta released a coding AI that runs on your own computer`,
+        summary: `Meta released the 30B Muse Glimmer 1.5 under Apache 2.0, a model that runs offline on one consumer GPU or a Mac. The EFF shipped an extension that hides Google AI summaries, Suno launched Spin to remix songs with sliders, and Crux raised $100 million to finance power for AI.`,
+        source: `Meta, TechCrunch`,
+        blocks: [
+          { label: `Main post`, text: `Meta released a coding AI that runs on your own computer\n\n📌 Just in\n• Meta releases 30B Muse Glimmer 1.5 for local use\n• EFF ships an extension to hide Google AI summaries\n• Suno Spin remixes songs with sliders, not prompts\n• Crux raises $100M to finance power for AI\n\nSource: Meta, TechCrunch` },
+          { label: `Detail 1`, text: `Meta released Muse Glimmer 1.5.\nThe 30B model runs offline on one consumer GPU or a Mac, under Apache 2.0.\nMeta says 32GB holds a million tokens of context.\nIts DeepSWE coding score is 74.1 on Meta's table, up from 4.4.\n\nThe EFF released Just the Links, an extension that hides AI summaries.\nIt blocks them on Google and Bing and collects no user data.\nGoogle gave schools an AI off switch. The EFF wants it for everyone and calls this a stopgap.` },
+          { label: `Detail 2`, text: `Suno launched Spin.\nSliders and mood presets change instruments, tempo and lyrics, with no prompt needed.\nYou can also remix songs you already made.\nIt is live for all iOS and Android users, with allowances by plan.\n\nCrux raised $100 million.\nIt helps finance power projects as AI data centers drive demand.\nTotal equity raised is now $177 million.\nCrux says deals on its platform close about 30% faster than average.` }
+        ],
+        sources: [ { label: `Meta`, url: `https://research.meta.ai/blog/muse-glimmer-1-5` } ]
+      }
+    },
+    {
       id: "deepdive-conjectures-1219", cat: "deep", time: "10:00", date: "2026-12-19",
       ko: {
         title: `클로드가 두 달 만에 생물학 발견 후보 270개를 내놨습니다`,
