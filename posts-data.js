@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-dawn-1220", cat: "justin", time: "04:05", date: "2026-12-20",
+      ko: {
+        title: `구글에서 AI 안전을 맡던 연구자가 'AI 체르노빌'을 경고하며 떠났습니다`,
+        summary: `DeepMind 해석 가능성 팀장 Neel Nanda가 AI 속도를 안전 연구가 따라가지 못한다고 경고하며 METR로 옮겼습니다. 오픈AI는 챗GPT가 답변마다 화면을 새로 짜는 Intelligent UI 방식을 공개했습니다. 구글은 Gemini 기반 에이전트로 20년 가까이 막힌 수학 기록을 깼다고 발표했고, 챗GPT Dots는 애플워치에서 메시지와 통화를 지원합니다.`,
+        source: `Gizmodo, Google Research`,
+        blocks: [
+          { label: `대표글`, text: `구글에서 AI 안전을 맡던 연구자가 'AI 체르노빌'을 경고하며 떠났습니다\n\n📌 방금 들어온 소식\n• DeepMind 해석 가능성 팀장 Neel Nanda, METR로 이직\n• 오픈AI, 챗GPT 답변마다 화면을 짜는 방식 공개\n• 구글 Gemini, 20년 가까이 막힌 수학 기록을 깼다고 발표\n• 챗GPT Dots, 애플워치에서 메시지와 통화 지원\n\n출처: Gizmodo, Google Research` },
+          { label: `상세 1`, text: `구글 DeepMind에서 3년간 해석 가능성 팀을 이끈 Neel Nanda가 회사를 떠났습니다.\n모델이 왜 그렇게 답하는지 속을 들여다보는 팀입니다.\n그는 AI가 너무 빠르게 가고 있어 안전 연구가 따라가지 못한다고 밝혔습니다.\n큰 사고가 여론과 규제를 뒤집는 'AI 체르노빌'을 걱정한다고 했습니다.\n모델의 생각을 읽어 감시하는 방법도 6~12개월이면 믿기 어려워질 수 있다고 봤습니다.\n그는 AI 평가 비영리 단체 METR로 옮겼고, 구글은 논평하지 않았습니다.\n\n오픈AI가 챗GPT가 답변마다 화면을 새로 짜는 Intelligent UI 제작 방식을 공개했습니다.\n모델이 글과 화면 구성, 동작 코드를 함께 써서 차트와 버튼을 답변 안에 넣습니다.\n초기 시험에서는 서버 CPU 사용량이 두 배 넘게 늘었습니다.\n최적화 끝에 추가 비용을 한 자릿수 초반 퍼센트까지 줄였다고 밝혔습니다.` },
+          { label: `상세 2`, text: `구글이 Gemini 기반 다중 에이전트 Cogentic의 수학 성과를 발표했습니다.\n두 사람이 겨루는 게임의 근사 균형을 찾는 보장 수준이 1/3에서 1/5로 좋아졌습니다.\n구글은 20년 가까이 가장 큰 개선이라고 설명했습니다.\n1971년 이후 처음 나온 정확한 사례와 1992년부터 막힌 인수분해 기록도 포함됐습니다.\n결과는 전문가가 확인했거나 Lean 4로 기계 검증했다고 밝혔습니다.\n다만 실제 인수분해 속도는 기존 방법보다 훨씬 느리다고 덧붙였습니다.\n\n챗GPT의 상시 에이전트 Dots가 애플워치에 왔습니다.\n손목에서 Dots의 메시지를 읽고, 답장을 보내고, 음성 통화를 할 수 있습니다.\n일반 챗GPT 대화는 워치에서 되지 않습니다.\nwatchOS 26 이상과 유료 요금제가 필요합니다.\n아이폰의 미리 알림, 홈, 연락처, 알람 앱과도 연결됐습니다.` }
+        ],
+        sources: [ { label: `Gizmodo`, url: `https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503` }, { label: `Google Research`, url: `https://research.google/blog/mathematical-proof-discovery-with-gemini` }, { label: `Engadget`, url: `https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/` } ]
+      },
+      en: {
+        title: `A Google AI safety lead quit, warning of an 'AI Chernobyl'`,
+        summary: `DeepMind interpretability lead Neel Nanda joined METR, saying AI moves too fast for safety research to keep up. OpenAI explained Intelligent UI, where ChatGPT builds a screen for each answer. Google says its Gemini agents broke a near 20-year math record, and ChatGPT Dots now supports messages and calls on Apple Watch.`,
+        source: `Gizmodo, Google Research`,
+        blocks: [
+          { label: `Main post`, text: `A Google AI safety lead quit, warning of an 'AI Chernobyl'\n\n📌 Just in\n• DeepMind interpretability lead Neel Nanda joins METR\n• OpenAI shows how ChatGPT builds a screen for each answer\n• Google says Gemini broke a near 20-year math record\n• ChatGPT Dots lands on Apple Watch with messages and calls\n\nSource: Gizmodo, Google Research` },
+          { label: `Detail 1`, text: `Neel Nanda led DeepMind's interpretability team for 3 years.\nHe says AI moves too fast for safety research to keep up.\nHe warns of an 'AI Chernobyl' flipping public opinion.\nReasoning monitors may fail in 6 to 12 months, he estimates.\nHe joined METR. Google declined to comment.\n\nOpenAI explained Intelligent UI, building a screen per answer.\nThe model writes text, layout and behavior together.\nEarly tests more than doubled server CPU use.\nIt cut the extra cost to a low single-digit percentage.` },
+          { label: `Detail 2`, text: `Google reported math results from Cogentic, its Gemini agents.\nThe equilibrium guarantee improved from 1/3 to 1/5.\nGoogle calls it the largest gain in nearly 20 years.\nResults were expert-checked or checked in Lean 4.\n\nChatGPT Dots are now on Apple Watch.\nRead messages, reply and take calls from your wrist.\nRegular chats do not work on the watch.\nIt needs watchOS 26 and a paid plan.` }
+        ],
+        sources: [ { label: `Gizmodo`, url: `https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503` }, { label: `Google Research`, url: `https://research.google/blog/mathematical-proof-discovery-with-gemini` }, { label: `Engadget`, url: `https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/` } ]
+      }
+    },
+    {
       id: "fallback-openai-etched-1220", cat: "justin", time: "03:23", date: "2026-12-20",
       ko: {
         title: `오픈AI 모델이 처음 보는 칩용 코드를 28시간 만에 짜서 성능 한계 97%까지 끌어올렸습니다`,

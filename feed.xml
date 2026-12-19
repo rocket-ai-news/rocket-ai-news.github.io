@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 19 Dec 2026 18:23:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 19:05:00 GMT</lastBuildDate>
+    <item>
+      <title>구글에서 AI 안전을 맡던 연구자가 'AI 체르노빌'을 경고하며 떠났습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-dawn-1220/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-dawn-1220/</guid>
+      <pubDate>Sat, 19 Dec 2026 19:05:00 GMT</pubDate>
+      <category>속보</category>
+      <description>DeepMind 해석 가능성 팀장 Neel Nanda가 AI 속도를 안전 연구가 따라가지 못한다고 경고하며 METR로 옮겼습니다. 오픈AI는 챗GPT가 답변마다 화면을 새로 짜는 Intelligent UI 방식을 공개했습니다. 구글은 Gemini 기반 에이전트로 20년 가까이 막힌 수학 기록을 깼다고 발표했고, 챗GPT Dots는 애플워치에서 메시지와 통화를 지원합니다.</description>
+      <content:encoded><![CDATA[<p>DeepMind 해석 가능성 팀장 Neel Nanda가 AI 속도를 안전 연구가 따라가지 못한다고 경고하며 METR로 옮겼습니다. 오픈AI는 챗GPT가 답변마다 화면을 새로 짜는 Intelligent UI 방식을 공개했습니다. 구글은 Gemini 기반 에이전트로 20년 가까이 막힌 수학 기록을 깼다고 발표했고, 챗GPT Dots는 애플워치에서 메시지와 통화를 지원합니다.</p>
+<p><a href="https://gizmodo.com/google-deepmind-engineer-resigns-warns-of-ai-chernobyl-2000854503">Gizmodo</a> · <a href="https://research.google/blog/mathematical-proof-discovery-with-gemini">Google Research</a> · <a href="https://www.engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents/">Engadget</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>오픈AI 모델이 처음 보는 칩용 코드를 28시간 만에 짜서 성능 한계 97%까지 끌어올렸습니다</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-openai-etched-1220/</link>
