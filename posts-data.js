@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "top5-2026-12-19", cat: "top5", time: "19:00", date: "2026-12-19",
+      ko: {
+        title: `이번 주 AI 뉴스 TOP 5`,
+        summary: `1위는 상장 한 달 만에 시가총액 2조 달러를 넘긴 앤트로픽, 2위는 클로드가 내놓은 생물학 발견 후보 270개, 3위는 텍사스에 960억 달러를 더 투자하는 삼성전자다. 4위는 오라클 장비 금융 157억 달러의 공급자가 엔비디아라는 보도, 5위는 구글을 제치고 영상 AI 1위에 오른 메타의 Muse Video 2다.`,
+        source: `The Wall Street Journal, Anthropic, 미국 상무부, Reuters, Meta`,
+        blocks: [
+          { label: `대표글`, text: `이번 주 1위는 상장 한 달 만에 2조 달러를 넘긴 회사예요\n\n🏆 이번 주 AI 뉴스 TOP 5\n1위 앤트로픽, 시가총액 2조 달러 넘겼다\n2위 클로드, 생물학 발견 후보 270개 내놨다\n3위 삼성전자, 텍사스에 960억 달러 더 투자한다\n4위 엔비디아, 오라클 장비에 157억 달러 댔다는 보도\n5위 메타, 구글 제치고 영상 AI 1위 Muse Video 2 내놨다` },
+          { label: `상세 1 · 앤트로픽`, text: `1위 앤트로픽, 시가총액 2조 달러 넘겼다\n금요일 주가가 12.8% 뛰며 155.07달러 사상 최고 종가를 찍었어요.\n시가총액은 2조730억 달러로, 상장 한 달 만에 처음 2조 달러를 넘겼어요.` },
+          { label: `상세 2 · 클로드`, text: `2위 클로드, 생물학 발견 후보 270개 내놨다\n에이전트 수천 개가 두 달 동안 원재료 약 230만 개를 뒤졌어요.\n문헌 대조 약 6만 개를 거쳐 최종 후보 270개가 남았고, 자체 실험 초기 근거도 4건 나왔어요.` },
+          { label: `상세 3 · 삼성전자`, text: `3위 삼성전자, 텍사스에 960억 달러 더 투자한다\n추가 투자 약 960억 달러로 총 규모가 최대 1,330억 달러까지 커졌어요.\n새 공장 3개에 약 750억 달러를 넣어 2나노 이하 로직과 HBM 베이스 다이, 첨단 패키징을 만들 계획이에요.` },
+          { label: `상세 4 · 엔비디아`, text: `4위 엔비디아, 오라클 장비에 157억 달러 댔다는 보도\n오라클 공급자 금융 157억 달러의 공급자가 엔비디아라는 보도가 나왔어요.\n고정금리 5.5%에 5년 상환, 장비 담보 조건으로 알려졌고 두 회사는 입장을 내지 않았어요.` },
+          { label: `상세 5 · 메타`, text: `5위 메타, 구글 제치고 영상 AI 1위 Muse Video 2 내놨다\n최대 30초에 소리까지 맞추는 Muse Video 2가 Arena 텍스트 영상에서 1,595점을 받았어요.\n구글 Gemini Omni 1.2 Flash의 1,539점을 제치고 1위에 올랐어요.` }
+        ],
+        sources: [ { label: `WSJ · Anthropic stock soars on Nasdaq-100 eve`, url: `https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/anthropic-stock-soars-on-nasdaq-100-eve-rqv5aO3t5phs6y2yozq3` } ]
+      },
+      en: {
+        title: `AI News TOP 5 of the Week`,
+        summary: `No. 1 is Anthropic crossing $2 trillion in market cap a month after listing. No. 2 is Claude proposing 270 biology discovery candidates, and No. 3 is Samsung investing $96 billion more in Texas. No. 4 is the report that Nvidia financed $15.7 billion of Oracle gear, and No. 5 is Meta's Muse Video 2 taking the top spot in video AI from Google.`,
+        source: `The Wall Street Journal, Anthropic, U.S. Commerce Department, Reuters, Meta`,
+        blocks: [
+          { label: `Main post`, text: `This week's No. 1 crossed $2 trillion a month after listing\n\n🏆 AI News TOP 5 of the Week\n1. Anthropic crosses $2 trillion in market cap\n2. Claude proposes 270 biology discovery candidates\n3. Samsung to invest $96B more in Texas\n4. Nvidia reportedly financed $15.7B of Oracle gear\n5. Meta beats Google with Muse Video 2, No. 1 in video AI` },
+          { label: `Detail 1 · Anthropic`, text: `1. Anthropic crosses $2 trillion in market cap\nShares jumped 12.8% on Friday to a record close of $155.07.\nMarket cap hit $2.073 trillion, crossing $2 trillion for the first time a month after listing.` },
+          { label: `Detail 2 · Claude`, text: `2. Claude proposes 270 biology discovery candidates\nThousands of agents searched about 2.3 million source items over two months.\nAfter checking about 60,000 against the literature, 270 candidates remained, with early lab support for 4.` },
+          { label: `Detail 3 · Samsung`, text: `3. Samsung to invest $96B more in Texas\nThe extra $96 billion lifts the total plan to as much as $133 billion.\nAbout $75 billion goes to three new fabs for sub-2nm logic, HBM base dies and advanced packaging.` },
+          { label: `Detail 4 · Nvidia`, text: `4. Nvidia reportedly financed $15.7B of Oracle gear\nReports say Nvidia supplied the $15.7 billion in Oracle vendor financing.\nTerms were reported as 5.5% fixed over five years, secured by equipment, with neither company commenting.` },
+          { label: `Detail 5 · Meta`, text: `5. Meta beats Google with Muse Video 2, No. 1 in video AI\nMuse Video 2 makes up to 30 seconds with synced sound and scored 1,595 on Arena text-to-video.\nThat beat Google Gemini Omni 1.2 Flash at 1,539 for first place.` }
+        ],
+        sources: [ { label: `WSJ · Anthropic stock soars on Nasdaq-100 eve`, url: `https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/anthropic-stock-soars-on-nasdaq-100-eve-rqv5aO3t5phs6y2yozq3` } ]
+      }
+    },
+    {
       id: "fallback-codex-oversight-1219", cat: "justin", time: "17:24", date: "2026-12-19",
       ko: {
         title: `오픈AI 연구원도 자기 AI가 뭘 정했는지 절반은 모릅니다`,

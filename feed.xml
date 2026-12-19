@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 19 Dec 2026 08:24:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 10:00:00 GMT</lastBuildDate>
+    <item>
+      <title>이번 주 AI 뉴스 TOP 5</title>
+      <link>https://rocket-ai-news.github.io/posts/top5-2026-12-19/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/top5-2026-12-19/</guid>
+      <pubDate>Sat, 19 Dec 2026 10:00:00 GMT</pubDate>
+      <category>요약</category>
+      <description>1위는 상장 한 달 만에 시가총액 2조 달러를 넘긴 앤트로픽, 2위는 클로드가 내놓은 생물학 발견 후보 270개, 3위는 텍사스에 960억 달러를 더 투자하는 삼성전자다. 4위는 오라클 장비 금융 157억 달러의 공급자가 엔비디아라는 보도, 5위는 구글을 제치고 영상 AI 1위에 오른 메타의 Muse Video 2다.</description>
+      <content:encoded><![CDATA[<p>1위는 상장 한 달 만에 시가총액 2조 달러를 넘긴 앤트로픽, 2위는 클로드가 내놓은 생물학 발견 후보 270개, 3위는 텍사스에 960억 달러를 더 투자하는 삼성전자다. 4위는 오라클 장비 금융 157억 달러의 공급자가 엔비디아라는 보도, 5위는 구글을 제치고 영상 AI 1위에 오른 메타의 Muse Video 2다.</p>
+<p><a href="https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/anthropic-stock-soars-on-nasdaq-100-eve-rqv5aO3t5phs6y2yozq3">WSJ · Anthropic stock soars on Nasdaq-100 eve</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>오픈AI 연구원도 자기 AI가 뭘 정했는지 절반은 모릅니다</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-codex-oversight-1219/</link>
