@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 08:24:00 GMT</lastBuildDate>
+    <item>
+      <title>오픈AI 연구원도 자기 AI가 뭘 정했는지 절반은 모릅니다</title>
+      <link>https://rocket-ai-news.github.io/posts/fallback-codex-oversight-1219/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/fallback-codex-oversight-1219/</guid>
+      <pubDate>Sat, 19 Dec 2026 08:24:00 GMT</pubDate>
+      <category>속보</category>
+      <description>오픈AI가 연구원 94명에게 Codex가 내린 결정을 물었더니 43%는 모르겠다고 답했습니다. 가장 중요하다고 본 결정도 맞힌 비율은 51%로 찍어서 맞힐 확률 33%와 큰 차이가 없었습니다. Codex가 연구 설계 결정을 내린 횟수는 4월에서 11월 사이 16배로 늘었습니다.</description>
+      <content:encoded><![CDATA[<p>오픈AI가 연구원 94명에게 Codex가 내린 결정을 물었더니 43%는 모르겠다고 답했습니다. 가장 중요하다고 본 결정도 맞힌 비율은 51%로 찍어서 맞힐 확률 33%와 큰 차이가 없었습니다. Codex가 연구 설계 결정을 내린 횟수는 4월에서 11월 사이 16배로 늘었습니다.</p>
+<p><a href="https://openai.com/index/human-oversight-of-ai-research">OpenAI</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>현대차가 새만금 AI 데이터센터에 10조원을 넣고 내년 3월 첫 삽을 뜹니다</title>
       <link>https://rocket-ai-news.github.io/posts/korea-saemangeum-10t-1219/</link>

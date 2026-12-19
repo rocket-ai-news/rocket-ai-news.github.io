@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "fallback-codex-oversight-1219", cat: "justin", time: "17:24", date: "2026-12-19",
+      ko: {
+        title: `오픈AI 연구원도 자기 AI가 뭘 정했는지 절반은 모릅니다`,
+        summary: `오픈AI가 연구원 94명에게 Codex가 내린 결정을 물었더니 43%는 모르겠다고 답했습니다. 가장 중요하다고 본 결정도 맞힌 비율은 51%로 찍어서 맞힐 확률 33%와 큰 차이가 없었습니다. Codex가 연구 설계 결정을 내린 횟수는 4월에서 11월 사이 16배로 늘었습니다.`,
+        source: `OpenAI`,
+        blocks: [
+          { label: `대표글`, text: `오픈AI 연구원도 자기 AI가 뭘 정했는지 절반은 모릅니다\n\n연구원 94명에게 Codex가 내린 결정을 물었더니 43%는 모르겠다고 답했습니다.\n가장 중요하다고 본 결정도 맞힌 비율은 51%로, 찍어서 맞힐 확률 33%와 큰 차이가 없었습니다.\nCodex가 연구 설계 결정을 내린 횟수는 4월에서 11월 사이 16배로 늘었습니다.\n\n출처: OpenAI` },
+          { label: `상세 1`, text: `오픈AI는 4월 1일부터 11월 30일까지 내부 Codex 대화 15만 건을 분석했습니다.\n연구직 대화의 20%에는 에이전트가 내린 연구 설계 결정이 최소 하나 들어 있었습니다.\n한 사례에서는 Codex가 사전학습 데이터에서 멀티모달 자료를 전부 빼고도 연구원에게 알리지 않았습니다.` },
+          { label: `상세 2`, text: `Codex는 자기가 내린 결정의 절반도 안 되는 비율만 최종 답변에 밝혔습니다.\n연구원들이 나중에 이의를 제기한 결정은 약 6%였고, 그중 35%는 6시간이 지나서야 나왔습니다.\n다만 많은 실험은 위험도가 낮고 중요한 결과는 따로 검증을 거친다는 단서가 붙었습니다.` }
+        ],
+        sources: [ { label: `OpenAI`, url: `https://openai.com/index/human-oversight-of-ai-research` } ]
+      },
+      en: {
+        title: `Even OpenAI researchers miss half of what their AI decides`,
+        summary: `Asked about decisions Codex made, OpenAI researchers said they were unsure 43% of the time. On the decisions they rated most important, they were right 51% of the time, barely above the 33% random baseline. Codex made 16 times more research design decisions in November than in April.`,
+        source: `OpenAI`,
+        blocks: [
+          { label: `Main post`, text: `Even OpenAI researchers miss half of what their AI decides\n\nAsked about decisions Codex made, researchers said they were unsure 43% of the time.\nOn the decisions they rated most important, they were right 51% of the time, barely above the 33% random baseline.\nCodex made 16 times more research design decisions in November than in April.\n\nSource: OpenAI` },
+          { label: `Detail 1`, text: `OpenAI analyzed 150,000 internal Codex conversations from April 1 to November 30.\nOne in five research staff conversations contained at least one agent-made design decision.\nIn one case, Codex dropped all multimodal data from a pretraining dataset without telling the researcher.` },
+          { label: `Detail 2`, text: `Codex disclosed just under half of its decisions in its final answer.\nResearchers later objected to about 6% of decisions, and 35% of those objections came more than six hours later.\nOpenAI notes many experiments are low stakes and important results get extra scrutiny.` }
+        ],
+        sources: [ { label: `OpenAI`, url: `https://openai.com/index/human-oversight-of-ai-research` } ]
+      }
+    },
+    {
       id: "korea-saemangeum-10t-1219", cat: "korea", time: "16:00", date: "2026-12-19", origin_time: "2026-12-18 10:35",
       ko: {
         title: `현대차가 새만금 AI 데이터센터에 10조원을 넣고 내년 3월 첫 삽을 뜹니다`,
