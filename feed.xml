@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 19 Dec 2026 10:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:06:00 GMT</lastBuildDate>
+    <item>
+      <title>앤트로픽이 다음 클로드가 다음 AI를 만드는 일을 돕지 못하게 막기로 했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-evening-1219/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-evening-1219/</guid>
+      <pubDate>Sat, 19 Dec 2026 11:06:00 GMT</pubDate>
+      <category>속보</category>
+      <description>앤트로픽이 다음 Opus부터 사전학습 연구 도움을 막기로 했습니다. 미국 법무부와 FTC는 인재와 기술을 함께 데려가는 거래도 인수 심사 대상이라고 밝혔고, 오픈AI Skydive는 Windows에 왔으며 Plus는 1월 2일까지 주 1시간 무료입니다. 마이크로소프트는 양자내성 암호 전환 목표를 2027년 말로 앞당겼습니다.</description>
+      <content:encoded><![CDATA[<p>앤트로픽이 다음 Opus부터 사전학습 연구 도움을 막기로 했습니다. 미국 법무부와 FTC는 인재와 기술을 함께 데려가는 거래도 인수 심사 대상이라고 밝혔고, 오픈AI Skydive는 Windows에 왔으며 Plus는 1월 2일까지 주 1시간 무료입니다. 마이크로소프트는 양자내성 암호 전환 목표를 2027년 말로 앞당겼습니다.</p>
+<p><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic</a> · <a href="https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability">미국 법무부</a> · <a href="https://news.microsoft.com/microsoft-responds/2026/12/18/microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline/">Microsoft</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>이번 주 AI 뉴스 TOP 5</title>
       <link>https://rocket-ai-news.github.io/posts/top5-2026-12-19/</link>

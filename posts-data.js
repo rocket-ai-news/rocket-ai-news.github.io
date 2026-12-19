@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-evening-1219", cat: "justin", time: "20:06", date: "2026-12-19",
+      ko: {
+        title: `앤트로픽이 다음 클로드가 다음 AI를 만드는 일을 돕지 못하게 막기로 했습니다`,
+        summary: `앤트로픽이 다음 Opus부터 사전학습 연구 도움을 막기로 했습니다. 미국 법무부와 FTC는 인재와 기술을 함께 데려가는 거래도 인수 심사 대상이라고 밝혔고, 오픈AI Skydive는 Windows에 왔으며 Plus는 1월 2일까지 주 1시간 무료입니다. 마이크로소프트는 양자내성 암호 전환 목표를 2027년 말로 앞당겼습니다.`,
+        source: `Anthropic, 미국 법무부`,
+        blocks: [
+          { label: `대표글`, text: `앤트로픽이 다음 클로드가 다음 AI를 만드는 일을 돕지 못하게 막기로 했습니다\n\n📌 방금 들어온 소식\n• 앤트로픽, 다음 Opus에서 사전학습 연구 도움 차단\n• 미국 당국, 인재와 기술 함께 데려가는 거래도 인수 심사\n• 오픈AI Skydive, Windows에 오고 Plus는 주 1시간 무료\n• 마이크로소프트, 양자내성 암호 전환을 2027년 말로 앞당겨\n\n출처: Anthropic, 미국 법무부` },
+          { label: `상세 1`, text: `앤트로픽이 다음 Opus부터 LLM 사전학습 연구를 돕지 않겠다고 밝혔습니다.\n막는 범위는 데이터, 토크나이저, 모델 구조, 옵티마이저, 확장 방법입니다.\n모델 크기와 상관없이 모든 사용자에게 기본 적용됩니다.\n막힌 작업은 표시되고, 앱에서는 이전 클로드로 이어집니다.\n대부분의 강화학습과 커널 작업은 아직 막지 않습니다.\nLLM이 아닌 금융·추천 모델 작업은 대상이 아닙니다.\n다음 대규모 사전학습도 최소 6주 늦췄습니다.\n\n미국 법무부와 FTC가 인재와 기술을 함께 데려가는 거래도 인수 심사를 받아야 한다고 밝혔습니다.\n회사를 사지 않고 핵심 인력과 기술 사용권만 가져오는 방식이 대상입니다.\n기준을 넘으면 거래 전에 신고하고 기다려야 합니다.\n기술만 빌리거나 사람만 뽑는 경우는 다루지 않았습니다.` },
+          { label: `상세 2`, text: `오픈AI의 음성 컴퓨터 조작 Skydive가 Windows용 챗GPT 앱에 왔습니다.\nMac에서 먼저 나온 지 며칠 만입니다.\n원래 월 100달러부터인 Pro와 Business Premium에서 쓸 수 있었습니다.\n1월 2일까지 Plus와 Business Standard 사용자는 Windows와 Mac에서 주 1시간 무료로 써볼 수 있습니다.\n화면과 음성 녹음 권한을 줘야 하고, 오픈AI는 화면 이미지와 음성을 저장하지 않는다고 밝혔습니다.\n\n마이크로소프트가 핵심 제품과 서비스를 양자내성 암호로 바꾸는 목표를 2029년에서 2027년 말로 앞당겼습니다.\n프런티어 AI 연구소들이 오늘날 암호의 수학을 파고드는 연구를 빠르게 진전시키고 있다는 이유입니다.\n마이크로소프트는 조직들에게 어디서 암호를 쓰는지부터 파악하고 지금 준비를 시작하라고 권했습니다.` }
+        ],
+        sources: [ { label: `Anthropic`, url: `https://www.anthropic.com/news/expanding-safeguards-ai-research` }, { label: `미국 법무부`, url: `https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability` }, { label: `Microsoft`, url: `https://news.microsoft.com/microsoft-responds/2026/12/18/microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline/` } ]
+      },
+      en: {
+        title: `Anthropic will stop the next Claude from helping build the next AI`,
+        summary: `Anthropic will block pretraining research help in its next Opus. The US DOJ and FTC said talent-and-tech deals are subject to merger review, and OpenAI Skydive reached Windows with a free hour a week for Plus users until January 2. Microsoft moved its post-quantum cryptography target up to the end of 2027.`,
+        source: `Anthropic, US Department of Justice`,
+        blocks: [
+          { label: `Main post`, text: `Anthropic will stop the next Claude from helping build the next AI\n\n📌 Just in\n• Anthropic to block pretraining research help in next Opus\n• US regulators put talent-and-tech deals under merger review\n• OpenAI Skydive hits Windows, Plus gets a free hour a week\n• Microsoft pulls post-quantum crypto deadline to end of 2027\n\nSource: Anthropic, US Department of Justice` },
+          { label: `Detail 1`, text: `Anthropic says its next Opus will refuse LLM pretraining help.\nIt covers data, tokenizers, architectures, optimizers and scaling, for all users.\nBlocked work falls back to an earlier Claude in its apps.\nMost RL and kernel work is not blocked yet.\nIts next pretraining run is delayed at least six weeks.\n\nThe US DOJ and FTC say talent-plus-tech deals need merger review.\nHiring key staff and licensing their tech counts as buying assets.\nAbove the thresholds, firms must notify regulators and wait.` },
+          { label: `Detail 2`, text: `OpenAI's Skydive voice control is now on Windows, days after Mac.\nIt launched on Pro from $100 a month.\nUntil January 2, Plus users get one free hour a week.\nIt needs screen and audio permission. OpenAI says it saves neither.\n\nMicrosoft moved its post-quantum crypto target from 2029 to end of 2027.\nAI labs are speeding up research into the math behind today's cryptography.` }
+        ],
+        sources: [ { label: `Anthropic`, url: `https://www.anthropic.com/news/expanding-safeguards-ai-research` }, { label: `US Department of Justice`, url: `https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability` }, { label: `Microsoft`, url: `https://news.microsoft.com/microsoft-responds/2026/12/18/microsoft-responds-to-ai-advances-with-an-accelerated-post-quantum-cryptography-timeline/` } ]
+      }
+    },
+    {
       id: "top5-2026-12-19", cat: "top5", time: "19:00", date: "2026-12-19",
       ko: {
         title: `이번 주 AI 뉴스 TOP 5`,
