@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-anthropic-2t-1219", cat: "breaking", time: "09:23", date: "2026-12-19",
+      ko: {
+        title: `앤트로픽 주가 하루 12.8% 뛰며 시가총액 2조 달러 넘겼다`,
+        summary: `앤트로픽 주가가 금요일 12.8% 올라 155.07달러로 사상 최고 종가를 기록했습니다. 시가총액은 2조730억 달러로 상장 한 달 만에 처음 2조 달러를 넘겼고, 월요일 Nasdaq-100 편입을 앞둔 지수 추종 자금 유입 기대가 주가를 밀어 올렸습니다.`,
+        source: `The Wall Street Journal`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 앤트로픽 주가 하루 12.8% 뛰며 시가총액 2조 달러 넘겼다\n\n앤트로픽 주가가 금요일 12.8% 올라 155.07달러로 사상 최고 종가를 기록했습니다.\n시가총액은 2조730억 달러로, 상장 한 달 만에 처음으로 2조 달러를 넘겼습니다.\n월요일 Nasdaq-100 편입을 앞두고 지수 추종 자금 유입 기대가 주가를 밀어 올렸습니다.\n\n출처: The Wall Street Journal\n\n메타와 TSMC까지 제친 이유가 있습니다. 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `심층 분석 1`, text: `앤트로픽은 금요일 종가 155.07달러로 하루 만에 12.8% 올랐습니다.\n시가총액은 2조730억 달러까지 커졌습니다.\nNasdaq-100 안에서는 일곱 번째로 큰 기업이 됐습니다.` },
+          { label: `심층 분석 2`, text: `이번 상승은 여섯 거래일 연속 오른 흐름의 마지막 날이었습니다.\n한 주 동안 주가는 27% 올랐고, 같은 기간 Nasdaq-100은 5.8% 오르는 데 그쳤습니다.\n금요일 거래량은 상장 첫날인 11월 19일 이후 가장 많았습니다.` },
+          { label: `심층 분석 3`, text: `앤트로픽은 11월 상장 당시 공모가 83달러로 나왔습니다.\n지금 주가는 그 공모가보다 87% 높습니다.\n상장 초반 AI 인프라 투자 부담을 둘러싼 우려로 흔들렸던 흐름과는 달라졌습니다.` },
+          { label: `심층 분석 4`, text: `월요일 장이 열리기 전에 앤트로픽이 Nasdaq-100에 편입됩니다.\n지수를 추종하는 펀드는 편입 종목을 사야 해서 기계적인 매수 수요가 생깁니다.\n투자자들이 그 매수를 미리 사들이면서 주가가 더 오른 것으로 보입니다.` },
+          { label: `심층 분석 5`, text: `2조 달러를 넘겨 마감한 미국 기업은 앤트로픽이 여덟 번째입니다.\n다만 지수 편입 기대가 만든 상승은 월요일 이후에도 이어질지가 관건입니다.\n기업 고객과 AI 보안 수요가 지금의 높은 평가를 받쳐주는지 봐야 합니다.` }
+        ],
+        sources: [ { label: `The Wall Street Journal`, url: `https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/anthropic-stock-soars-on-nasdaq-100-eve-rqv5aO3t5phs6y2yozq3` } ]
+      },
+      en: {
+        title: `Anthropic jumps 12.8% in a day and tops $2 trillion in market value`,
+        summary: `Anthropic shares rose 12.8% on Friday to close at a record $155.07. Its market value reached $2.073 trillion, above $2 trillion for the first time a month after listing, as expectations of index fund buying ahead of Monday's Nasdaq-100 entry lifted the stock.`,
+        source: `The Wall Street Journal`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Anthropic jumps 12.8% in a day and tops $2 trillion in market value\n\nAnthropic shares rose 12.8% on Friday to close at a record $155.07.\nIts market value reached $2.073 trillion, above $2 trillion for the first time a month after listing.\nExpectations of index fund buying ahead of Monday's Nasdaq-100 entry lifted the stock.\n\nSource: The Wall Street Journal\n\nIt passed Meta and TSMC for a reason. Deep dive in the replies 👇` },
+          { label: `Deep dive 1`, text: `Anthropic closed Friday at $155.07, up 12.8% in one session.\nIts market value rose to $2.073 trillion.\nThat makes it the seventh-largest company in the Nasdaq-100.` },
+          { label: `Deep dive 2`, text: `Friday was the sixth straight gain for the stock.\nShares rose 27% over the week, while the Nasdaq-100 gained 5.8%.\nFriday trading volume was the highest since its first trading day on November 19.` },
+          { label: `Deep dive 3`, text: `Anthropic priced its November IPO at $83 a share.\nThe stock now trades 87% above that price.\nThat is a sharp turn from the rocky start, when investors worried about AI infrastructure costs.` },
+          { label: `Deep dive 4`, text: `Anthropic joins the Nasdaq-100 before Monday's market open.\nFunds tracking the index must buy the stock to match its inclusion.\nInvestors appear to have bought ahead of that mechanical demand.` },
+          { label: `Deep dive 5`, text: `Anthropic is only the eighth US company to close above $2 trillion.\nThe question is whether the rally holds after Monday's index entry.\nEnterprise demand and AI security work will have to support the valuation.` }
+        ],
+        sources: [ { label: `The Wall Street Journal`, url: `https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/anthropic-stock-soars-on-nasdaq-100-eve-rqv5aO3t5phs6y2yozq3` } ]
+      }
+    },
+    {
       id: "fallback-gemini-helium-1219", cat: "justin", time: "07:55", date: "2026-12-19",
       ko: {
         title: `구글이 Gemini Helium을 내놨습니다, 같은 가격에 코딩 비용을 30% 줄였다고 합니다`,

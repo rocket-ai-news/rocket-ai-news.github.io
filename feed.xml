@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 18 Dec 2026 23:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 00:23:00 GMT</lastBuildDate>
+    <item>
+      <title>앤트로픽 주가 하루 12.8% 뛰며 시가총액 2조 달러 넘겼다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-anthropic-2t-1219/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-anthropic-2t-1219/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:23:00 GMT</pubDate>
+      <category>속보</category>
+      <description>앤트로픽 주가가 금요일 12.8% 올라 155.07달러로 사상 최고 종가를 기록했습니다. 시가총액은 2조730억 달러로 상장 한 달 만에 처음 2조 달러를 넘겼고, 월요일 Nasdaq-100 편입을 앞둔 지수 추종 자금 유입 기대가 주가를 밀어 올렸습니다.</description>
+      <content:encoded><![CDATA[<p>앤트로픽 주가가 금요일 12.8% 올라 155.07달러로 사상 최고 종가를 기록했습니다. 시가총액은 2조730억 달러로 상장 한 달 만에 처음 2조 달러를 넘겼고, 월요일 Nasdaq-100 편입을 앞둔 지수 추종 자금 유입 기대가 주가를 밀어 올렸습니다.</p>
+<p><a href="https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-18-2026/card/anthropic-stock-soars-on-nasdaq-100-eve-rqv5aO3t5phs6y2yozq3">The Wall Street Journal</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>구글이 Gemini Helium을 내놨습니다, 같은 가격에 코딩 비용을 30% 줄였다고 합니다</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-gemini-helium-1219/</link>
