@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "tool-list-1220", cat: "tool", time: "08:00", date: "2026-12-20",
+      ko: {
+        title: `이번 주에 나온 AI 도구 6개, 저장해두고 써먹어 보세요`,
+        summary: `계획, 홈페이지, 답장, 보안, 회의, 사용량까지, 이번 주에 나온 AI 도구 6개를 골랐다. LayerPx, Snap by Brila, Inflow AI, Wring 2.0, Vocci, tinytoken이다.`,
+        source: `각 도구 공식 페이지`,
+        blocks: [
+          { label: `LayerPx`, text: `엉킨 메모나 챗GPT 답변을 붙여넣으면 목표, 갈래, 다음 할 일로 된 계획 나무를 만들어준다.\n같은 계획을 목록이나 보드로도 볼 수 있다.\n챗GPT와 클로드를 연결하면 AI가 계획을 직접 고쳐준다.\n혼자 쓰면 모든 기능이 평생 무료이고, 팀용은 월 29달러 정액이다.` },
+          { label: `Snap by Brila`, text: `가게나 카페를 폰으로 1, 2분 찍으며 소개하면 한 페이지 홈페이지를 만들어준다.\n말하거나 입력해서 내용을 고치고, 사이트는 무료로 열린다.\n원본 영상은 처리가 끝나면 지운다고 밝혔다.\n링크를 아는 사람은 누구나 볼 수 있으니 찍을 때 조심해야 한다.` },
+          { label: `Inflow AI`, text: `맥과 윈도우 앱이다. 어느 입력칸에서든 키 하나를 누르면 내 업무 맥락을 아는 답장 초안을 써준다.\n사람, 프로젝트, 약속을 내 컴퓨터에 기억해두고 회의 기록도 남긴다.\n7일 또는 50회 무료 체험 뒤에는 유료다.\n내 클로드나 챗GPT 구독을 연결하면 월 15달러부터다.` },
+          { label: `Wring 2.0`, text: `AI에 글을 붙여넣기 전에 비밀키와 토큰을 가려주는 맥 앱이다.\n인터넷 없이 내 맥 안에서만 처리한다.\nJWT 해석, JSON 정리 같은 개발 도구 12개도 함께 들어 있다.` },
+          { label: `Vocci`, text: `회의를 녹음해 전사, 요약, 할 일 목록으로 바꿔준다.\n봇을 회의에 넣지 않고 내 컴퓨터에서 온라인 회의를 기록한다.\n정리한 일을 클로드나 코덱스에게 작업으로 넘길 수 있다.\n무료 플랜은 월 300분 전사이고, 반지 기기는 선택 사항이다.` },
+          { label: `tinytoken`, text: `맥 메뉴바에서 클로드 코드와 코덱스, Grok 사용량이 한계에 얼마나 가까운지 보여준다.\n80%에 닿으면 알려주고, 언제 초기화되는지도 보여준다.\n지난 대화를 검색해 한 번에 다시 열 수도 있다.\n무료 오픈소스이고 macOS 14 이상에서 된다.` }
+        ],
+        sources: [ { label: `AI Tools Briefly`, url: `https://aitoolsbriefly.substack.com/p/new-tools-this-week-a-plan-tree-for` } ]
+      },
+      en: {
+        title: `6 AI tools that launched this week, save them for later`,
+        summary: `Six AI tools that launched this week, from planning and websites to replies, security, meetings and usage tracking: LayerPx, Snap by Brila, Inflow AI, Wring 2.0, Vocci and tinytoken.`,
+        source: `Each tool's official page`,
+        blocks: [
+          { label: `LayerPx`, text: `Paste messy notes or a ChatGPT answer and it builds a tree of goals, branches and next steps, also viewable as a list or board.\nConnect ChatGPT or Claude and the AI edits the plan for you.\nSolo use is free forever. Teams: flat $29 a month.` },
+          { label: `Snap by Brila`, text: `Film your shop or cafe for a minute or two while you talk, and it builds a one-page website.\nEdit by speaking or typing. The site goes live for free.\nThe original video is deleted after processing. Anyone with the link can see it.` },
+          { label: `Inflow AI`, text: `A Mac and Windows app. Press one key in any text field and it drafts a reply that knows your work.\nIt remembers people, projects and promises on your computer, and takes meeting notes.\nFree trial: 7 days or 50 uses, then paid.\nBring your own Claude or ChatGPT plan from $15 a month.` },
+          { label: `Wring 2.0`, text: `A Mac app that hides secret keys and tokens before you paste text into AI.\nEverything runs offline on your Mac.\nIt also packs 12 developer tools, like a JWT decoder and JSON formatter.` },
+          { label: `Vocci`, text: `It records meetings and turns them into transcripts, summaries and to-dos, no bot in the call.\nHand follow-up work to Claude or Codex as a task.\nFree: 300 transcription minutes a month. Ring optional.` },
+          { label: `tinytoken`, text: `See how close Claude Code, Codex and Grok are to their limits, in the Mac menu bar.\nIt alerts you at 80%, shows reset times, and reopens past chats in one click.\nFree, open source, macOS 14 or later.` }
+        ],
+        sources: [ { label: `AI Tools Briefly`, url: `https://aitoolsbriefly.substack.com/p/new-tools-this-week-a-plan-tree-for` } ]
+      }
+    },
+    {
       id: "digest-dawn-1220", cat: "justin", time: "04:05", date: "2026-12-20",
       ko: {
         title: `구글에서 AI 안전을 맡던 연구자가 'AI 체르노빌'을 경고하며 떠났습니다`,
