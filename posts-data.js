@@ -1,5 +1,46 @@
     var POSTS = [
     {
+      id: "deepdive-conjectures-1219", cat: "deep", time: "10:00", date: "2026-12-19",
+      ko: {
+        title: `클로드가 두 달 만에 생물학 발견 후보 270개를 내놨습니다`,
+        summary: `앤트로픽이 클로드 에이전트 수천 개로 공개 유전체 데이터를 뒤져 찾은 생물학 후보 270개를 공개했습니다. 원재료 약 230만 개를 약 6만 개로 줄인 결과이며, 검증 지원은 최대 1억 달러, 자체 실험에서 초기 근거를 본 건 네 건입니다.`,
+        source: `Anthropic`,
+        blocks: [
+          { label: `대표글`, text: `클로드가 두 달 만에 생물학 발견 후보 270개를 내놨습니다\n\n앤트로픽이 클로드 에이전트 수천 개를 공개 유전체 데이터에 풀어놓고, 과학자들이 골라낸 후보를 통째로 공개했습니다.\n\n검증에 최대 1억 달러까지 걸었지만, 아직 실험으로 확인된 발견은 아닙니다.` },
+          { label: `분석 1`, text: `무슨 일이 있었는지부터 보겠습니다.\n앤트로픽 분자생물학 팀이 두 달 동안 클로드 에이전트 팀들과 함께 공개 유전체와 단백질 구조 데이터를 뒤졌습니다.\n지시는 단순했습니다.\n새롭거나 이상하거나 전례 없는 패턴을 찾으라는 것이었습니다.\n찾은 후보는 수만 개였고, 그중 수백 개를 골라 Claude Conjectures라는 공개 카탈로그로 냈습니다.` },
+          { label: `분석 2`, text: `여기서 이름이 중요합니다.\n앤트로픽은 발견이 아니라 추측, 즉 컨젝처라고 부릅니다.\n강한 근거는 있지만 실험으로 확인되지 않은 주장이라는 뜻입니다.\n각 항목에는 주장과 근거, 왜 중요한지, 어떤 실험을 하면 되는지까지 적혀 있습니다.\n과학자들이 직접 다듬었고, 최소 한 명의 연구자가 검증할 가치가 있다고 본 것만 남았습니다.` },
+          { label: `분석 3`, text: `숫자로 보면 규모가 보입니다.\n에이전트들이 만든 원재료는 약 230만 개였습니다.\n다른 에이전트들이 비판하고 기존 문헌과 대조해 약 6만 개로 줄였습니다.\n최종 카탈로그는 270개입니다.\n앤트로픽 연구소는 자체 실험에서 네 건의 초기 근거를 확인했다고 밝혔습니다.` },
+          { label: `분석 4`, text: `어떻게 찾았는지도 흥미롭습니다.\n에이전트들은 스스로 역할을 나눴습니다.\n어떤 에이전트는 전체를 조율하고, 어떤 에이전트는 전문가로 잠깐 불려 왔습니다.\n한 방법은 게놈 게이징입니다.\n전문 소프트웨어 없이 DNA 최대 6만4,000자를 그대로 읽고 패턴을 찾는 방식입니다.\n단백질 모양을 비교하는 새 알고리즘 VIA-align도 공개했습니다.` },
+          { label: `분석 5`, text: `후보들의 내용도 평범하지 않습니다.\n세 글자씩 읽는다는 유전 암호를 여덟 글자씩 읽는 생물이 있을 수 있습니다.\n인간 뇌에서 활동하는, 그동안 놓쳤던 유전자 후보도 있습니다.\n상어 후각의 비밀을 풀 수 있는 새 후각 수용체 가문도 나왔습니다.\n바이러스 감염 뒤 자가면역질환이 생기는 경로를 설명하는 가설도 있습니다.` },
+          { label: `분석 6`, text: `의학 도구로 이어질 후보도 많습니다.\n자연 유전자 편집 도구로 분류된 항목만 약 60개입니다.\n그중 FRIDGE는 RNA 안내로 DNA를 자르는 새 효소 가문입니다.\n앤트로픽이 자체 실험에서 초기 근거를 본 네 건에 들어갑니다.\n50년간 수수께끼였던 세균 효소의 역할, 산호의 DNA 절단 효소, 동물에서 처음 보고된 자가 스플라이싱 단백질도 포함됩니다.` },
+          { label: `분석 7`, text: `왜 중요한지 보겠습니다.\n앤트로픽 과학자들은 평소라면 이런 수준의 아이디어를 1년에 몇 개 건지면 다행이라고 했습니다.\n그런 아이디어를 두 달 만에 270개 내놓은 겁니다.\n병목이 아이디어에서 실험으로 옮겨갑니다.\n이제 부족한 건 가설이 아니라, 그걸 검증할 실험실과 시간입니다.` },
+          { label: `분석 8`, text: `그래서 앤트로픽은 돈도 걸었습니다.\n검증 지원은 최대 1억 달러 규모입니다.\n선정된 과제마다 현금 12만 달러와 클로드 크레딧 10만 달러를 줍니다.\n신청은 학계와 비영리 연구자 대상이고, 심사는 1월 첫째 주에 시작합니다.\n결과 소유권은 연구자에게 남고, 실패한 결과도 공개해야 합니다.` },
+          { label: `분석 9`, text: `반론도 분명합니다.\n앤트로픽 스스로 일부는 틀렸거나 이미 알려진 내용일 수 있다고 밝혔습니다.\n270개 중 실험 근거가 있는 건 네 건뿐입니다.\n나머지는 컴퓨터 안에서 찾은 패턴입니다.\n후보가 많다는 건, 그만큼 검증 부담이 외부 연구실로 넘어간다는 뜻이기도 합니다.` },
+          { label: `분석 10`, text: `앞으로 볼 지점은 세 가지입니다.\n첫째, 1월 심사 뒤 몇 개 과제가 실제로 돈을 받는지입니다.\n둘째, 네 건의 초기 근거가 다른 연구실에서도 재현되는지입니다.\n셋째, 270개 중 몇 개가 진짜 발견으로 남는지입니다.\n아이디어가 흔해지는 시대가 온다면, 과학의 승부는 검증 속도에서 갈립니다.` }
+        ],
+        sources: [ { label: `Anthropic`, url: `https://www.anthropic.com/conjectures` } ]
+      },
+      en: {
+        title: `Claude produced 270 biology discovery candidates in two months`,
+        summary: `Anthropic published 270 biology candidates that thousands of Claude agents surfaced in public genomics data, narrowed from about 2.3M raw leads to about 60,000, with up to $100M in grants to test them and preliminary lab support for four.`,
+        source: `Anthropic`,
+        blocks: [
+          { label: `Main post`, text: `Claude produced 270 biology discovery candidates in two months\n\nAnthropic turned thousands of Claude agents loose on public genomics data, then published the candidates its scientists picked.\n\nIt is putting up to $100 million behind testing them, but none is a confirmed discovery yet.` },
+          { label: `Analysis 1`, text: `Start with what happened.\nOver two months, Anthropic's molecular biology team worked with teams of Claude agents across public genome and protein structure data.\nThe instruction was simple.\nFind anything novel, unusual, or unprecedented.\nThe agents produced tens of thousands of candidates, and Anthropic published several hundred as an open catalog called Claude Conjectures.` },
+          { label: `Analysis 2`, text: `The name matters here.\nAnthropic calls them conjectures, not discoveries.\nThat means claims with strong evidence that no experiment has confirmed yet.\nEach entry states the claim, the evidence, why it could matter, and ideas for testing it.\nHuman scientists refined every one, and at least one researcher judged each worth testing.` },
+          { label: `Analysis 3`, text: `The numbers show the scale.\nThe agents generated about 2.3 million raw leads.\nOther agents critiqued them and checked them against the literature, leaving about 60,000.\nThe final catalog holds 270.\nAnthropic says its own lab has preliminary evidence supporting four of them.` },
+          { label: `Analysis 4`, text: `How they searched is just as interesting.\nThe agents organized themselves, with some coordinating and others brought in briefly as specialists.\nOne method is genome gazing.\nClaude reads up to 64,000 raw DNA letters with no specialist software and looks for patterns.\nAnthropic also released VIA-align, a new algorithm for comparing protein shapes.` },
+          { label: `Analysis 5`, text: `The candidates themselves are not ordinary.\nSome organisms may read the genetic code eight letters at a time, not three.\nThere is a previously overlooked gene active in the human brain.\nThere is a possible new family of smell receptors that could explain the shark's keen sense of smell.\nAnother conjecture links viral infection to autoimmune disease.` },
+          { label: `Analysis 6`, text: `Many could become medical tools.\nAbout 60 entries sit under natural gene editors alone.\nOne is FRIDGE, a new family of RNA-guided enzymes that cut DNA.\nIt is among the four with preliminary lab support.\nThe others include a bacterial enzyme that puzzled scientists for 50 years, a coral DNA-cutting enzyme, and possible self-splicing proteins in animals.` },
+          { label: `Analysis 7`, text: `Here is why it matters.\nAnthropic's scientists said they would normally be lucky to come up with a handful of ideas this strong in a year.\nThe agents produced 270 in two months.\nThe bottleneck moves from ideas to experiments.\nWhat is scarce now is not hypotheses, but labs and time to test them.` },
+          { label: `Analysis 8`, text: `So Anthropic put money behind it.\nThe grant program offers up to $100 million.\nEach accepted project gets $120,000 in cash plus $100,000 in Claude credits.\nAcademic and nonprofit researchers can apply, with reviews starting in the first week of January.\nResearchers keep ownership of results, and negative results must be shared too.` },
+          { label: `Analysis 9`, text: `The pushback is clear.\nAnthropic itself says some will prove false, and others may already be known.\nOnly four of the 270 have any lab evidence so far.\nThe rest are patterns found inside a computer.\nMore candidates also means more verification burden handed to outside labs.` },
+          { label: `Analysis 10`, text: `Watch three things next.\nFirst, how many projects actually get funded after January reviews.\nSecond, whether the four early results replicate in other labs.\nThird, how many of the 270 survive as real discoveries.\nIf ideas become plentiful, science will be decided by verification speed.` }
+        ],
+        sources: [ { label: `Anthropic`, url: `https://www.anthropic.com/conjectures` } ]
+      }
+    },
+    {
       id: "breaking-anthropic-2t-1219", cat: "breaking", time: "09:23", date: "2026-12-19",
       ko: {
         title: `앤트로픽 주가 하루 12.8% 뛰며 시가총액 2조 달러 넘겼다`,

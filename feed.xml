@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 19 Dec 2026 00:23:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>클로드가 두 달 만에 생물학 발견 후보 270개를 내놨습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-conjectures-1219/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-conjectures-1219/</guid>
+      <pubDate>Sat, 19 Dec 2026 01:00:00 GMT</pubDate>
+      <category>심층</category>
+      <description>앤트로픽이 클로드 에이전트 수천 개로 공개 유전체 데이터를 뒤져 찾은 생물학 후보 270개를 공개했습니다. 원재료 약 230만 개를 약 6만 개로 줄인 결과이며, 검증 지원은 최대 1억 달러, 자체 실험에서 초기 근거를 본 건 네 건입니다.</description>
+      <content:encoded><![CDATA[<p>앤트로픽이 클로드 에이전트 수천 개로 공개 유전체 데이터를 뒤져 찾은 생물학 후보 270개를 공개했습니다. 원재료 약 230만 개를 약 6만 개로 줄인 결과이며, 검증 지원은 최대 1억 달러, 자체 실험에서 초기 근거를 본 건 네 건입니다.</p>
+<p><a href="https://www.anthropic.com/conjectures">Anthropic</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>앤트로픽 주가 하루 12.8% 뛰며 시가총액 2조 달러 넘겼다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-anthropic-2t-1219/</link>
