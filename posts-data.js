@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "fallback-openai-etched-1220", cat: "justin", time: "03:23", date: "2026-12-20",
+      ko: {
+        title: `오픈AI 모델이 처음 보는 칩용 코드를 28시간 만에 짜서 성능 한계 97%까지 끌어올렸습니다`,
+        summary: `학습 데이터에 없던 Etched 칩 구조를 문서만 보고 읽었습니다. Kimi-K3 커널을 새로 만들어 추정 성능 한계의 97%까지 최적화했습니다. 전문가가 이미 다듬은 코드도 칩당 처리량을 30시간 만에 14.2% 더 높였습니다.`,
+        source: `OpenAI`,
+        blocks: [
+          { label: `대표글`, text: `오픈AI 모델이 처음 보는 칩용 코드를 28시간 만에 짜서 성능 한계 97%까지 끌어올렸습니다\n\n학습 데이터에 없던 Etched 칩 구조를 문서만 보고 읽었습니다.\nKimi-K3 커널을 새로 만들어 추정 성능 한계의 97%까지 최적화했습니다.\n전문가가 이미 다듬은 코드도 칩당 처리량을 30시간 만에 14.2% 더 높였습니다.\n\n출처: OpenAI` },
+          { label: `상세 1`, text: `새 칩용 커널은 보통 하드웨어를 깊이 아는 엔지니어가 몇 주에서 몇 달씩 다듬습니다.\n오픈AI 모델은 측정 결과를 보며 어떤 변경이 통하는지 스스로 골라 반복했습니다.\n결과값은 원래 코드와 코사인 유사도 0.999를 넘겨 거의 같았습니다.` },
+          { label: `상세 2`, text: `DeepSeek-V3.1은 동시 요청 256개에서 답변 생성 속도가 116% 빨라졌습니다.\n동시 요청 1개에서는 27%, 16개에서는 49% 개선됐습니다.\n다만 오픈AI 자체 발표 수치이고, 어떤 모델을 썼는지는 공개하지 않았습니다.` }
+        ],
+        sources: [ { label: `OpenAI`, url: `https://openai.com/index/faster-inference-with-etched/` } ]
+      },
+      en: {
+        title: `OpenAI models wrote code for a chip they had never seen and hit 97% of its speed ceiling in 28 hours`,
+        summary: `They read Etched chip documentation for an architecture absent from their training data. They built a Kimi-K3 kernel from scratch and optimized it to 97% of roofline. They also raised per-chip throughput 14.2% in 30 hours on code experts had already tuned.`,
+        source: `OpenAI`,
+        blocks: [
+          { label: `Main post`, text: `OpenAI models wrote code for a chip they had never seen and hit 97% of its speed ceiling in 28 hours\n\nThey read Etched chip documentation for an architecture absent from their training data.\nThey built a Kimi-K3 kernel from scratch and optimized it to 97% of roofline.\nThey also raised per-chip throughput 14.2% in 30 hours on code experts had already tuned.\n\nSource: OpenAI` },
+          { label: `Detail 1`, text: `Kernels for new silicon usually take engineers who know the hardware weeks or months to tune.\nOpenAI models used measured feedback to pick which changes worked and iterated on their own.\nOutputs scored above 0.999 cosine similarity against the original code.` },
+          { label: `Detail 2`, text: `DeepSeek-V3.1 decode ran 116% faster at 256 concurrent requests.\nIt improved 27% at concurrency 1 and 49% at concurrency 16.\nThese are OpenAI reported figures, and OpenAI did not name which model did the work.` }
+        ],
+        sources: [ { label: `OpenAI`, url: `https://openai.com/index/faster-inference-with-etched/` } ]
+      }
+    },
+    {
       id: "digest-evening-1219", cat: "justin", time: "20:06", date: "2026-12-19",
       ko: {
         title: `앤트로픽이 다음 클로드가 다음 AI를 만드는 일을 돕지 못하게 막기로 했습니다`,

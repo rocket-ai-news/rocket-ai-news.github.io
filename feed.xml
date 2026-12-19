@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 19 Dec 2026 11:06:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 18:23:00 GMT</lastBuildDate>
+    <item>
+      <title>오픈AI 모델이 처음 보는 칩용 코드를 28시간 만에 짜서 성능 한계 97%까지 끌어올렸습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/fallback-openai-etched-1220/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/fallback-openai-etched-1220/</guid>
+      <pubDate>Sat, 19 Dec 2026 18:23:00 GMT</pubDate>
+      <category>속보</category>
+      <description>학습 데이터에 없던 Etched 칩 구조를 문서만 보고 읽었습니다. Kimi-K3 커널을 새로 만들어 추정 성능 한계의 97%까지 최적화했습니다. 전문가가 이미 다듬은 코드도 칩당 처리량을 30시간 만에 14.2% 더 높였습니다.</description>
+      <content:encoded><![CDATA[<p>학습 데이터에 없던 Etched 칩 구조를 문서만 보고 읽었습니다. Kimi-K3 커널을 새로 만들어 추정 성능 한계의 97%까지 최적화했습니다. 전문가가 이미 다듬은 코드도 칩당 처리량을 30시간 만에 14.2% 더 높였습니다.</p>
+<p><a href="https://openai.com/index/faster-inference-with-etched/">OpenAI</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>앤트로픽이 다음 클로드가 다음 AI를 만드는 일을 돕지 못하게 막기로 했습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-evening-1219/</link>
