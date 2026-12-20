@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 20 Dec 2026 19:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:26:00 GMT</lastBuildDate>
+    <item>
+      <title>미 상원, 중국행 AI 칩 수출 막는 법안 반대 없이 통과시켰다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-senate-chip-controls-1221/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-senate-chip-controls-1221/</guid>
+      <pubDate>Sun, 20 Dec 2026 22:26:00 GMT</pubDate>
+      <category>속보</category>
+      <description>미 상원이 첨단 AI 칩과 반도체 장비의 중국 수출을 더 세게 막는 법안을 반대 없이 통과시켰습니다. 수출된 칩의 위치를 확인하는 장치도 기업에 요구하며, 법안은 월요일 미 하원 심의를 앞두고 있습니다.</description>
+      <content:encoded><![CDATA[<p>미 상원이 첨단 AI 칩과 반도체 장비의 중국 수출을 더 세게 막는 법안을 반대 없이 통과시켰습니다. 수출된 칩의 위치를 확인하는 장치도 기업에 요구하며, 법안은 월요일 미 하원 심의를 앞두고 있습니다.</p>
+<p><a href="https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/">Reuters</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>구글이 허가 없는 AI 에이전트를 광고 플랫폼에서 막기로 했습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-dawn-1221/</link>

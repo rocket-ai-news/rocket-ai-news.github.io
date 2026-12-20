@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-senate-chip-controls-1221", cat: "breaking", time: "07:26", date: "2026-12-21",
+      ko: {
+        title: `미 상원, 중국행 AI 칩 수출 막는 법안 반대 없이 통과시켰다`,
+        summary: `미 상원이 첨단 AI 칩과 반도체 장비의 중국 수출을 더 세게 막는 법안을 반대 없이 통과시켰습니다. 수출된 칩의 위치를 확인하는 장치도 기업에 요구하며, 법안은 월요일 미 하원 심의를 앞두고 있습니다.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 미 상원, 중국행 AI 칩 수출 막는 법안 반대 없이 통과시켰다\n\n미 상원이 첨단 AI 칩과 반도체 장비의 중국 수출을 더 세게 막는 법안을 통과시켰습니다.\n수출된 칩이 어디 있는지 확인하는 장치도 기업에 요구합니다.\n법안은 월요일 미 하원 심의를 앞두고 있습니다.\n\n출처: Reuters\n\n엔비디아를 겨냥했다는 말이 상원에서 직접 나왔습니다. 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `심층 분석 1`, text: `미 상원은 일요일 새벽 수출통제 패키지를 반대 없이 통과시켰습니다.\n연간 국방 법안에 넣으려던 세 법안을 따로 묶은 것입니다.\n국방 법안이 통과되지 못하자 상원이 별도 패키지로 처리했습니다.` },
+          { label: `심층 분석 2`, text: `AI Overwatch Act는 중국 등 우려 국가로 가는 첨단 AI 칩 수출을 제한합니다.\n의회가 첨단 칩 수출 결정에 더 직접 관여하게 됩니다.\nChip Security Act는 수출된 칩의 위치를 확인하는 보안 장치를 요구합니다.` },
+          { label: `심층 분석 3`, text: `MATCH Act는 동맹국에도 중국행 반도체 장비 판매와 유지보수를 제한하라고 압박합니다.\nASML의 DUV 침지 노광 장비까지 대상에 들어갑니다.\n칩만이 아니라 칩을 만드는 장비까지 막겠다는 설계입니다.` },
+          { label: `심층 분석 4`, text: `배경에는 엔비디아 칩이 중국으로 흘러갔다는 의혹이 있습니다.\n상원은 최근 청문회에서 상무장관에게 기존 통제가 제대로 집행됐는지 따졌습니다.\n척 슈머 상원 민주당 대표는 이 법안이 엔비디아를 겨냥했다고 말했습니다.` },
+          { label: `심층 분석 5`, text: `아직 법이 된 것은 아닙니다.\n하원 통과와 대통령 서명이 남아 있고, 최종 문안도 아직 공개되지 않았습니다.\n동맹국 장비 통제까지 번지면 한국 반도체 기업에도 영향이 갈 수 있습니다.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/` } ]
+      },
+      en: {
+        title: `US Senate passes bill to block AI chip exports to China without objection`,
+        summary: `The US Senate passed a package to tighten controls on advanced AI chip and chipmaking equipment exports to China. It would also require ways to verify where exported chips end up, and the House is set to consider the bill on Monday.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] US Senate passes bill to block AI chip exports to China without objection\n\nThe US Senate passed a package to tighten controls on advanced AI chip and chipmaking equipment exports to China.\nIt would also require ways to verify where exported chips end up.\nThe House is set to consider the bill on Monday.\n\nSource: Reuters\n\nA senator said out loud that this targets Nvidia. Deep dive in the replies 👇` },
+          { label: `Deep dive 1`, text: `The Senate passed the export-control package early Sunday without objection.\nIt combines three bills that were meant to ride on the annual defense bill.\nWhen that bill failed to pass, senators moved the measures as a separate package.` },
+          { label: `Deep dive 2`, text: `The AI Overwatch Act would restrict advanced AI chip exports to China and other countries of concern.\nCongress would get more direct power over advanced chip export decisions.\nThe Chip Security Act would require security mechanisms such as location verification for exported chips.` },
+          { label: `Deep dive 3`, text: `The MATCH Act would pressure US allies to restrict sales and maintenance of chipmaking equipment to China.\nThat includes ASML DUV immersion lithography machines.\nThe design covers not just the chips, but the machines that make them.` },
+          { label: `Deep dive 4`, text: `The push follows allegations that Nvidia chips reached Chinese entities despite existing controls.\nSenators recently pressed the commerce secretary on whether those controls were enforced.\nSenate Democratic leader Chuck Schumer said the legislation was aimed at Nvidia.` },
+          { label: `Deep dive 5`, text: `This is not law yet.\nIt still needs House passage and the president's signature, and the final text was not immediately available.\nIf allied equipment controls widen, Korean chipmakers could feel the impact too.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/` } ]
+      }
+    },
+    {
       id: "digest-dawn-1221", cat: "justin", time: "04:03", date: "2026-12-21",
       ko: {
         title: `구글이 허가 없는 AI 에이전트를 광고 플랫폼에서 막기로 했습니다`,
