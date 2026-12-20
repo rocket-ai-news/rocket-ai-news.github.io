@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 20 Dec 2026 11:08:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:03:00 GMT</lastBuildDate>
+    <item>
+      <title>구글이 허가 없는 AI 에이전트를 광고 플랫폼에서 막기로 했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-dawn-1221/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-dawn-1221/</guid>
+      <pubDate>Sun, 20 Dec 2026 19:03:00 GMT</pubDate>
+      <category>속보</category>
+      <description>구글은 2027년 1월부터 명시 허가 없는 AI 에이전트와 자율 브라우저의 광고 플랫폼 접근을 막으며, 읽기 전용 자동화도 포함된다. Sterling은 문자로 지시하는 AI 포트폴리오로 시드 3,000만 달러를 유치했고, 중국은 2028년까지 휴머노이드 핵심 표준 100개 이상을 만들 계획이다. 유럽 에너지 거래 플랫폼 enmacc는 AI 에이전트 거래 기능에 7,500만 유로를 유치했다.</description>
+      <content:encoded><![CDATA[<p>구글은 2027년 1월부터 명시 허가 없는 AI 에이전트와 자율 브라우저의 광고 플랫폼 접근을 막으며, 읽기 전용 자동화도 포함된다. Sterling은 문자로 지시하는 AI 포트폴리오로 시드 3,000만 달러를 유치했고, 중국은 2028년까지 휴머노이드 핵심 표준 100개 이상을 만들 계획이다. 유럽 에너지 거래 플랫폼 enmacc는 AI 에이전트 거래 기능에 7,500만 유로를 유치했다.</p>
+<p><a href="https://aitechnews.digital/story/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-73558217ed27/">The Decoder</a> · <a href="https://dealroom.co/news/183519-sterling-raises-30m-seed-for-ai-stock-research-aimed-at-retail-investors/">Dealroom</a> · <a href="https://english.www.gov.cn/news/202612/18/content_WS6b252929c6d00ca5f9a0f0af.html">중국 정부</a> · <a href="https://sixthstreet.com/newsroom/enmacc-announces-eur75-million-strategic-series-c-investment-led-by-sixth-street">Sixth Street</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>오픈AI가 상금 100만 달러짜리 수학 난제의 핵심 부분을 풀었다고 주장했습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-evening-1220/</link>

@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-dawn-1221", cat: "justin", time: "04:03", date: "2026-12-21",
+      ko: {
+        title: `구글이 허가 없는 AI 에이전트를 광고 플랫폼에서 막기로 했습니다`,
+        summary: `구글은 2027년 1월부터 명시 허가 없는 AI 에이전트와 자율 브라우저의 광고 플랫폼 접근을 막으며, 읽기 전용 자동화도 포함된다. Sterling은 문자로 지시하는 AI 포트폴리오로 시드 3,000만 달러를 유치했고, 중국은 2028년까지 휴머노이드 핵심 표준 100개 이상을 만들 계획이다. 유럽 에너지 거래 플랫폼 enmacc는 AI 에이전트 거래 기능에 7,500만 유로를 유치했다.`,
+        source: `The Decoder, Axios`,
+        blocks: [
+          { label: `대표글`, text: `구글이 허가 없는 AI 에이전트를 광고 플랫폼에서 막기로 했습니다\n\n📌 방금 들어온 소식\n• 구글, 2027년 1월부터 무허가 AI 에이전트 광고 접근 차단\n• Sterling, 문자로 지시하는 AI 포트폴리오에 3,000만 달러 유치\n• 중국, 2028년까지 휴머노이드 표준 100개 만들기로\n• enmacc, 에너지 거래 AI 에이전트에 7,500만 유로 유치\n\n출처: The Decoder, Axios\n\n읽기만 하는 봇까지 막는 이유를 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `구글은 2027년 1월부터 명시 허가 없는 AI 에이전트와 자율 브라우저의 광고 플랫폼 접근을 막겠다고 광고주들에게 알렸습니다.\n계정과 캠페인, 광고 데이터를 읽는 자동화까지 포함돼서 조회 전용 봇도 예외가 아닙니다.\n공식 API나 승인된 연동을 쓰라는 안내지만, 정확한 시행일과 허가 신청 방법은 아직 공개되지 않았습니다.\n\nSterling은 문자로 투자 전략과 위험 규칙을 적으면 AI 에이전트 팀이 상장사 1만 곳 이상을 조사해 포트폴리오를 돕습니다.\n시드 투자 3,000만 달러를 기업가치 1억2,500만 달러에 받았고, 이용료는 월 30달러로 알려졌습니다.\n다만 지금은 고객 계좌를 운용하거나 주문을 대신 내지 않아, 최종 매매는 본인 증권사에서 해야 합니다.` },
+          { label: `상세 2`, text: `중국 부처 9곳이 휴머노이드 로봇 표준 체계를 2028년까지 세우겠다는 지침을 냈습니다.\n핵심 표준 100개 이상을 만들고 기업과 기관 200곳 이상이 보급에 참여한다는 목표입니다.\n기초, 지능 연산, 팔다리와 부품, 완성 로봇, 활용, 안전과 윤리 6개 분야이며 강제 규칙은 아직 아닙니다.\n\n유럽 에너지 장외거래 플랫폼 enmacc가 Sixth Street 주도로 7,500만 유로를 유치했습니다.\n기업 740곳과 거래자 2,600명 이상이 가스, 전력, 탄소 상품을 거래하는 곳입니다.\n자금은 유럽 확장과 거래 상대를 찾고 호가를 비교하는 AI 에이전트 기능에 쓰며, 거래는 규제 승인을 받아야 합니다.\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` }
+        ],
+        sources: [ { label: `The Decoder`, url: `https://aitechnews.digital/story/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-73558217ed27/` }, { label: `Dealroom`, url: `https://dealroom.co/news/183519-sterling-raises-30m-seed-for-ai-stock-research-aimed-at-retail-investors/` }, { label: `중국 정부`, url: `https://english.www.gov.cn/news/202612/18/content_WS6b252929c6d00ca5f9a0f0af.html` }, { label: `Sixth Street`, url: `https://sixthstreet.com/newsroom/enmacc-announces-eur75-million-strategic-series-c-investment-led-by-sixth-street` } ]
+      },
+      en: {
+        title: `Google will block unauthorised AI agents from its ad platforms`,
+        summary: `From January 2027, Google will bar AI agents and autonomous browsers without explicit permission from its ad platforms, including read-only automation. Sterling raised a $30 million seed for AI portfolios directed by text, China plans at least 100 key humanoid robot standards by 2028, and European energy platform enmacc raised €75 million for agentic trading.`,
+        source: `The Decoder, Axios`,
+        blocks: [
+          { label: `Main post`, text: `Google will block unauthorised AI agents from its ad platforms\n\n📌 Just in\n• Google to bar unapproved AI agents from ads in January 2027\n• Sterling raises $30M for AI portfolios you direct by text\n• China plans 100 humanoid robot standards by 2028\n• enmacc raises €75M for AI energy trading agents\n\nSource: The Decoder, Axios\n\nWhy even read-only bots need permission, in the replies 👇` },
+          { label: `Detail 1`, text: `From January 2027, AI agents need explicit permission to access Google ad platforms.\nAutomated reading is covered, so read-only bots are not exempt.\nGoogle points users to official APIs. Exact date and process are not public yet.\n\nSterling lets investors text a strategy, then agents research over 10,000 public companies.\nIt raised $30 million at a $125 million valuation. Subscriptions are reported at $30 a month.\nIt does not place orders yet, so final trades stay with your broker.` },
+          { label: `Detail 2`, text: `Nine Chinese departments plan humanoid standards by 2028: 100+ key standards, 200+ promoters.\nSix areas span computing, limbs, complete robots, uses, safety and ethics. Nothing is mandatory yet.\n\nEuropean energy platform enmacc raised €75 million, led by Sixth Street.\nOver 740 companies and 2,600 traders use it for gas, power and carbon.\nFunds go to expansion and quote-comparing agents, pending approval.\n\nRocket AI, delivering AI news at rocket speed 🚀` }
+        ],
+        sources: [ { label: `The Decoder`, url: `https://aitechnews.digital/story/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-73558217ed27/` }, { label: `Dealroom`, url: `https://dealroom.co/news/183519-sterling-raises-30m-seed-for-ai-stock-research-aimed-at-retail-investors/` }, { label: `Gov.cn`, url: `https://english.www.gov.cn/news/202612/18/content_WS6b252929c6d00ca5f9a0f0af.html` }, { label: `Sixth Street`, url: `https://sixthstreet.com/newsroom/enmacc-announces-eur75-million-strategic-series-c-investment-led-by-sixth-street` } ]
+      }
+    },
+    {
       id: "digest-evening-1220", cat: "justin", time: "20:08", date: "2026-12-20",
       ko: {
         title: `오픈AI가 상금 100만 달러짜리 수학 난제의 핵심 부분을 풀었다고 주장했습니다`,
