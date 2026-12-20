@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "korea-agentic-alliance-335-1220", cat: "korea", time: "16:00", date: "2026-12-20", origin_time: "2026-12-20 12:00",
+      ko: {
+        title: `국내 AI 에이전트 기업 335곳이 한 판에 모였습니다, 내년에는 쇼핑과 결제 실증까지 갑니다`,
+        summary: `에이전틱 AI 얼라이언스 회원사가 8개월 만에 259개사에서 335개사로 늘었고, 정부는 내년 커머스·결제 실증을 본격화한다. 애니플러스는 웹툰 IP·제작사 15곳과 AI 애니메이션 공동 제작에 나섰고, 켄텍은 송전선 없이 100MW 이상 더 보내는 가상송전선로를 개발한다. 국내 연구에서는 모델 2~3개가 경쟁할 때 개방이 가장 활발한 것으로 나타났다.`,
+        source: `전자신문, AI타임스`,
+        blocks: [
+          { label: `대표글`, text: `국내 AI 에이전트 기업 335곳이 한 판에 모였습니다, 내년에는 쇼핑과 결제 실증까지 갑니다\n\n📌 오늘의 국내 AI 소식\n• 에이전틱 AI 얼라이언스, 8개월 만에 335개사로 확대\n• 애니플러스, 웹툰 IP·제작사 15곳과 AI 애니메이션 공동 제작\n• 켄텍, 송전선 새로 안 짓고 100MW 더 보내는 기술 개발\n• 국내 연구, 모델은 2~3개가 경쟁할 때 가장 많이 열린다\n\n출처: 전자신문, AI타임스` },
+          { label: `상세 1`, text: `에이전틱 AI 얼라이언스 회원사가 8개월 만에 259개사에서 335개사로 늘었습니다.\n제품과 서비스 173개를 모은 생태계 지도도 공개됐습니다.\n카카오 마켓플레이스 비마이에이전트는 이달 말까지 300개 이상 등록이 목표입니다.\n내년에는 등록 에이전트와 도구를 누적 1000개 이상으로 늘릴 계획입니다.\n정부는 내년 AI 에이전트 오픈랩과 커머스·결제 실증을 본격화합니다.\n\n애니플러스가 웹툰·웹소설 IP사와 제작사 15곳과 제작위원회를 만들었습니다.\n디앤씨미디어의 나 혼자만 레벨업, 엠스토리허브의 재혼 황후가 참여합니다.\nAI가 만든 영상에 전문 제작진의 연출과 보정을 더하는 방식입니다.\n애니플러스는 2D 애니메이션 특화 AI 툴 Xtudio를 지원합니다.\n완성작은 아시아 현지 플랫폼과 북미·유럽 자체 플랫폼으로 유통합니다.` },
+          { label: `상세 2`, text: `켄텍이 송전선을 새로 짓지 않고 100MW 이상 더 보내는 기술을 개발합니다.\n떨어진 에너지저장장치의 충전과 방전을 연계해 혼잡을 줄이는 방식입니다.\n호남권 산학연 9개 기관이 참여하고 사업 규모는 106억원입니다.\n사고 상황 혼잡 30% 이상 완화와 출력제어 20% 이상 감축이 목표입니다.\n다만 최종 협약 목표는 아직 확인되지 않았다고 AI타임스는 전했습니다.\n\n국내 연구진이 AI 기업 73곳의 모델 1252건을 분석했습니다.\n모델 2~3개가 주도권을 놓고 경쟁할 때 개방을 가장 적극적으로 허용했습니다.\n모티프테크놀로지스는 모티프3에 MIT 라이선스를 적용했습니다.\n업스테이지 솔라 오픈2는 다운로드 9만2228건을 기록했습니다.\n연구진은 한국어와 국내 산업 특화 영역에서 개방으로 생태계를 잡으라고 제언했습니다.` }
+        ],
+        sources: [ { label: `전자신문`, url: `https://m.etnews.com/20261220000032` }, { label: `전자신문`, url: `https://www.etnews.com/20261218000339` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218584` }, { label: `전자신문`, url: `https://www.etnews.com/20261219000005` } ]
+      },
+      en: {
+        title: `335 Korean AI agent companies gathered in one alliance, heading to shopping and payment trials next year`,
+        summary: `The Agentic AI Alliance grew from 259 to 335 member companies in eight months, and the government will start commerce and payment trials next year. Aniplus formed an AI animation production committee with 15 webtoon IP and production companies, KENTECH is developing a virtual power line to add over 100MW without new transmission lines, and a Korean study found model openness peaks when two to three models compete.`,
+        source: `ETNews, AI Times`,
+        blocks: [
+          { label: `Main post`, text: `335 Korean AI agent companies gathered in one alliance, heading to shopping and payment trials next year\n\n📌 Today's Korean AI news\n• Agentic AI Alliance grows to 335 companies in eight months\n• Aniplus to co-produce AI animation with 15 webtoon IP and production companies\n• KENTECH develops tech to send 100MW more without new transmission lines\n• Korean study: models open up most when two to three compete\n\nSource: ETNews, AI Times` },
+          { label: `Detail 1`, text: `The Agentic AI Alliance grew from 259 to 335 member companies in eight months.\nIt also published an ecosystem map covering 173 products and services.\nKakao's agent marketplace aims to register over 300 agents and tools by month-end.\nNext year the goal is over 1,000 cumulative registrations.\nThe government will start an agent open lab and commerce and payment trials next year.\n\nAniplus formed a production committee with 15 webtoon and web novel IP and production companies.\nParticipants include D&C Media's Solo Leveling and M Story Hub's The Remarried Empress.\nAI-generated video gets direction and retouching from professional animation staff.\nAniplus will support its 2D animation AI tool Xtudio.\nFinished works will go to local Asian platforms and its own North America and Europe platform.` },
+          { label: `Detail 2`, text: `KENTECH is developing technology to send over 100MW more without building new transmission lines.\nIt links charging and discharging of energy storage systems at different locations to ease congestion.\nNine Honam-region institutions take part, with a project size of 10.6 billion won.\nTargets include cutting congestion in accidents by over 30% and renewable curtailment by over 20%.\nAI Times noted the final contracted targets are not yet confirmed.\n\nKorean researchers analyzed 1,252 models from 73 AI companies.\nOpenness was highest when two to three models competed for leadership.\nMotif Technologies applied the MIT license to Motif 3.\nUpstage's Solar Open 2 has recorded 92,228 downloads.\nThe researchers advised entering Korean-language and local-industry niches with open licensing.` }
+        ],
+        sources: [ { label: `ETNews`, url: `https://m.etnews.com/20261220000032` }, { label: `ETNews`, url: `https://www.etnews.com/20261218000339` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218584` }, { label: `ETNews`, url: `https://www.etnews.com/20261219000005` } ]
+      }
+    },
+    {
       id: "digest-noon-1220", cat: "justin", time: "12:03", date: "2026-12-20",
       ko: {
         title: `앤트로픽이 AI가 짠 코드가 맞는지 기계로 증명하는 언어를 공개했습니다`,

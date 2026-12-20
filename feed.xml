@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 20 Dec 2026 03:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <item>
+      <title>국내 AI 에이전트 기업 335곳이 한 판에 모였습니다, 내년에는 쇼핑과 결제 실증까지 갑니다</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-agentic-alliance-335-1220/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-agentic-alliance-335-1220/</guid>
+      <pubDate>Sun, 20 Dec 2026 07:00:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>에이전틱 AI 얼라이언스 회원사가 8개월 만에 259개사에서 335개사로 늘었고, 정부는 내년 커머스·결제 실증을 본격화한다. 애니플러스는 웹툰 IP·제작사 15곳과 AI 애니메이션 공동 제작에 나섰고, 켄텍은 송전선 없이 100MW 이상 더 보내는 가상송전선로를 개발한다. 국내 연구에서는 모델 2~3개가 경쟁할 때 개방이 가장 활발한 것으로 나타났다.</description>
+      <content:encoded><![CDATA[<p>에이전틱 AI 얼라이언스 회원사가 8개월 만에 259개사에서 335개사로 늘었고, 정부는 내년 커머스·결제 실증을 본격화한다. 애니플러스는 웹툰 IP·제작사 15곳과 AI 애니메이션 공동 제작에 나섰고, 켄텍은 송전선 없이 100MW 이상 더 보내는 가상송전선로를 개발한다. 국내 연구에서는 모델 2~3개가 경쟁할 때 개방이 가장 활발한 것으로 나타났다.</p>
+<p><a href="https://m.etnews.com/20261220000032">전자신문</a> · <a href="https://www.etnews.com/20261218000339">전자신문</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218584">AI타임스</a> · <a href="https://www.etnews.com/20261219000005">전자신문</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>앤트로픽이 AI가 짠 코드가 맞는지 기계로 증명하는 언어를 공개했습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-noon-1220/</link>
