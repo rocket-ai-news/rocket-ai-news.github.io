@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 20 Dec 2026 02:24:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 03:03:00 GMT</lastBuildDate>
+    <item>
+      <title>앤트로픽이 AI가 짠 코드가 맞는지 기계로 증명하는 언어를 공개했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-noon-1220/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-noon-1220/</guid>
+      <pubDate>Sun, 20 Dec 2026 03:03:00 GMT</pubDate>
+      <category>속보</category>
+      <description>앤트로픽이 함수마다 조건을 적고 실행 파일 단계까지 증명하는 프로그래밍 언어 Rattle을 공개했습니다. 딥시크는 하루 100조 토큰을 떠받치는 약 1 EiB 저장소 설계를 공개했고, Grok Build는 코딩 에이전트마다 클라우드 Mac을 지급하기 시작했습니다. 구글은 AI 가설을 실험실에서 검증할 연구팀 9곳을 지원합니다.</description>
+      <content:encoded><![CDATA[<p>앤트로픽이 함수마다 조건을 적고 실행 파일 단계까지 증명하는 프로그래밍 언어 Rattle을 공개했습니다. 딥시크는 하루 100조 토큰을 떠받치는 약 1 EiB 저장소 설계를 공개했고, Grok Build는 코딩 에이전트마다 클라우드 Mac을 지급하기 시작했습니다. 구글은 AI 가설을 실험실에서 검증할 연구팀 9곳을 지원합니다.</p>
+<p><a href="https://github.com/anthropics/rattle">Anthropic</a> · <a href="https://github.com/deepseek-ai/3FS/tree/vnext">DeepSeek</a> · <a href="https://grok.com/news/grok-build-adds-mac-vms">Grok</a> · <a href="https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/">Google</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>중국이 만든 AI 국제기구가 38개국을 모아 공식 가동에 들어갔습니다</title>
       <link>https://rocket-ai-news.github.io/posts/fallback-waico-1220/</link>

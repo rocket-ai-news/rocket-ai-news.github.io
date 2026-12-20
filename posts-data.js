@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-noon-1220", cat: "justin", time: "12:03", date: "2026-12-20",
+      ko: {
+        title: `앤트로픽이 AI가 짠 코드가 맞는지 기계로 증명하는 언어를 공개했습니다`,
+        summary: `앤트로픽이 함수마다 조건을 적고 실행 파일 단계까지 증명하는 프로그래밍 언어 Rattle을 공개했습니다. 딥시크는 하루 100조 토큰을 떠받치는 약 1 EiB 저장소 설계를 공개했고, Grok Build는 코딩 에이전트마다 클라우드 Mac을 지급하기 시작했습니다. 구글은 AI 가설을 실험실에서 검증할 연구팀 9곳을 지원합니다.`,
+        source: `Anthropic, DeepSeek`,
+        blocks: [
+          { label: `대표글`, text: `앤트로픽이 AI가 짠 코드가 맞는지 기계로 증명하는 언어를 공개했습니다\n\n📌 방금 들어온 소식\n• 앤트로픽, 증명까지 붙는 프로그래밍 언어 Rattle 공개\n• 딥시크, 하루 100조 토큰 뒤의 저장소 설계 공개\n• Grok Build, 코딩 에이전트마다 클라우드 Mac 지급\n• 구글, AI 가설을 실험실서 검증할 연구팀 9곳 지원\n\n출처: Anthropic, DeepSeek\n\n코드 증명부터 1 EiB 저장소까지, 오늘은 AI를 떠받치는 바닥 기술이 주인공입니다. 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `앤트로픽이 프로그래밍 언어 Rattle을 GitHub에 공개했습니다.\nRust처럼 생겼지만 함수마다 지켜야 할 조건을 함께 적습니다.\n컴파일러가 그 조건이 실행 파일 단계까지 지켜지는지 증명합니다.\n검증된 압축 라이브러리는 기존 도구보다 약 1.5배 빠르게 풀렸다고 합니다.\n다만 연구 미리보기라 보안 감사를 받지 않았고 알려진 구멍도 있습니다.\n앤트로픽은 실제 서비스에 쓰지 말라고 분명히 밝혔습니다.\n\n딥시크가 분산 파일시스템 3FS의 새 버전과 15쪽짜리 논문을 공개했습니다.\n하루 100조 개가 넘는 토큰을 처리하고 약 1 EiB를 저장한다고 밝혔습니다.\n추론 캐시만 SSD 서버 300대에 약 100 PiB를 따로 둡니다.\n캐시 적중률은 모델에 따라 95.0%에서 97.6%라고 합니다.\n수치는 모두 딥시크 내부 측정이라 외부 검증은 아직 없습니다.` },
+          { label: `상세 2`, text: `Grok Build의 클라우드 에이전트가 각자 Mac 가상머신을 받았습니다.\nXcode와 iOS 시뮬레이터가 깔려 있어 아이폰 앱을 만들고 시험할 수 있습니다.\n시뮬레이터 실행에는 애플 계정도 코드 서명도 필요 없습니다.\n리눅스 에이전트는 안드로이드 에뮬레이터도 돌릴 수 있게 됐습니다.\n아직 베타라 실제 기기 시험과 앱 배포는 별도 단계로 남습니다.\n\n구글과 DeepMind가 AI 가설 검증 연구팀 9곳을 지원합니다.\n연구비와 연산 자원, AI 도구 접근권을 함께 제공합니다.\n암 위험, 바나나 병, 냉장 보관 없는 mRNA 치료제가 대상입니다.\nAI가 내놓은 가설을 실제 실험실에서 확인하는 단계에 돈을 댑니다.\n전체 지원 규모는 공개되지 않았습니다.\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` }
+        ],
+        sources: [ { label: `Anthropic`, url: `https://github.com/anthropics/rattle` }, { label: `DeepSeek`, url: `https://github.com/deepseek-ai/3FS/tree/vnext` }, { label: `Grok`, url: `https://grok.com/news/grok-build-adds-mac-vms` }, { label: `Google`, url: `https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/` } ]
+      },
+      en: {
+        title: `Anthropic released a language that proves AI-written code is correct`,
+        summary: `Anthropic open-sourced Rattle, a language whose contracts are proved down to the executable. DeepSeek disclosed the roughly 1 EiB storage behind 100 trillion tokens a day, Grok Build started giving each coding agent its own cloud Mac, and Google will fund nine teams testing AI hypotheses in real labs.`,
+        source: `Anthropic, DeepSeek`,
+        blocks: [
+          { label: `Main post`, text: `Anthropic released a language that proves AI-written code is correct\n\n📌 Just in\n• Anthropic open-sources Rattle, a language with built-in proofs\n• DeepSeek shows the storage behind 100 trillion tokens a day\n• Grok Build gives each coding agent its own cloud Mac\n• Google funds nine teams to test AI ideas in real labs\n\nSource: Anthropic, DeepSeek\n\nFrom code proofs to an exbibyte of storage, today is about the plumbing under AI. Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `Anthropic published Rattle on GitHub.\nIt looks like Rust, with a contract on each function.\nThe compiler proves it down to the executable.\nVerified compression ran about 1.5 times faster.\nUnaudited preview, known holes, not for production.\n\nDeepSeek open-sourced 3FS vnext with a 15-page paper.\nIt serves over 100 trillion tokens a day, it says.\nIts clusters store about 1 EiB in total.\nCache takes 300 SSD servers, about 100 PiB.\nHit rates: 95.0% to 97.6%, its own figures.` },
+          { label: `Detail 2`, text: `Grok Build agents get their own Mac virtual machines.\nXcode and iOS Simulator come preinstalled.\nNo Apple account or signing for Simulator runs.\nLinux agents run the Android emulator too.\nStill beta, real devices stay separate.\n\nGoogle and DeepMind will back nine research teams.\nFunding, compute and AI tools included.\nCancer risk, banana disease, mRNA storage.\nTesting AI hypotheses in real labs.\nFund size undisclosed.\nRocket AI, delivering AI news at rocket speed 🚀` }
+        ],
+        sources: [ { label: `Anthropic`, url: `https://github.com/anthropics/rattle` }, { label: `DeepSeek`, url: `https://github.com/deepseek-ai/3FS/tree/vnext` }, { label: `Grok`, url: `https://grok.com/news/grok-build-adds-mac-vms` }, { label: `Google`, url: `https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/` } ]
+      }
+    },
+    {
       id: "fallback-waico-1220", cat: "justin", time: "11:24", date: "2026-12-20",
       ko: {
         title: `중국이 만든 AI 국제기구가 38개국을 모아 공식 가동에 들어갔습니다`,
