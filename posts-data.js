@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "fallback-waico-1220", cat: "justin", time: "11:24", date: "2026-12-20",
+      ko: {
+        title: `중국이 만든 AI 국제기구가 38개국을 모아 공식 가동에 들어갔습니다`,
+        summary: `세계인공지능협력기구(WAICO)가 19일 상하이에서 첫 이사회 전체회의를 열고 운영 규칙과 사무국 규정을 채택했습니다. 중국은 회원국이 자체 AI 모델을 만들고 훈련하도록 기술과 자금을 돕겠다고 했습니다. 다만 예산과 2027년 세부 사업은 아직 공개되지 않았습니다.`,
+        source: `조선일보`,
+        blocks: [
+          { label: `대표글`, text: `중국이 만든 AI 국제기구가 38개국을 모아 공식 가동에 들어갔습니다\n\n세계인공지능협력기구(WAICO)가 19일 상하이에서 첫 이사회 전체회의를 열었습니다.\n창립 회원국과 국제기구 대표 300여 명이 운영 규칙과 사무국 규정을 채택했습니다.\n중국은 회원국이 자체 AI 모델을 만들고 훈련하도록 기술과 자금을 돕겠다고 했습니다.\n\n출처: 조선일보` },
+          { label: `상세 1`, text: `WAICO는 지난 7월 29개국이 설립 협정에 서명한 뒤 한 달 만에 창립 회원국이 38개국으로 늘었습니다.\n중국·러시아·브라질·인도네시아·말레이시아와 아프리카 10개국 등이 참여했습니다.\n본부는 상하이에 두고, 중국 정부는 AI 분야 최초의 정부 간 국제기구라고 소개합니다.` },
+          { label: `상세 2`, text: `왕이 외교부장은 AI를 '실리콘 장막'을 세우는 도구로 쓰는 데 반대한다고 말했습니다.\n중국은 고품질 학습 데이터와 오픈소스 생태계를 함께 만들고 전문 인력도 양성하겠다고 했습니다.\n다만 예산과 2027년 세부 사업은 아직 공개되지 않아 실제 영향력은 더 지켜봐야 합니다.\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` }
+        ],
+        sources: [ { label: `조선일보`, url: `https://www.chosun.com/international/international_general/2026/12/20/NWJBGRAGBNH7LFNEBE5KGNF47M/` } ]
+      },
+      en: {
+        title: `China put its 38-country AI body into operation`,
+        summary: `WAICO held its first council plenary in Shanghai on December 19 and adopted its operating and secretariat rules. China will help members build and train their own AI models with technology and funding. Its budget and detailed 2027 programme are not public yet.`,
+        source: `The Chosun Ilbo`,
+        blocks: [
+          { label: `Main post`, text: `China put its 38-country AI body into operation\n\nWAICO held its first council plenary in Shanghai on December 19.\nMore than 300 representatives adopted its operating and secretariat rules.\nChina will help members build and train their own AI models with technology and funding.\n\nSource: The Chosun Ilbo` },
+          { label: `Detail 1`, text: `WAICO grew from 29 signatories in July to 38 founding member states a month later.\nMembers include China, Russia, Brazil, Indonesia, Malaysia and 10 African countries.\nIts headquarters is in Shanghai, and China calls it the first intergovernmental international organization for AI.` },
+          { label: `Detail 2`, text: `Foreign Minister Wang Yi said China opposes using AI to erect a "silicon curtain."\nChina pledged joint work on high-quality training data, an open-source ecosystem and specialist training.\nIts budget and detailed 2027 programme are not public yet, so its real influence remains to be seen.\nRocket AI, delivering AI news at rocket speed 🚀` }
+        ],
+        sources: [ { label: `The Chosun Ilbo`, url: `https://www.chosun.com/international/international_general/2026/12/20/NWJBGRAGBNH7LFNEBE5KGNF47M/` } ]
+      }
+    },
+    {
       id: "deepdive-anthropic-safeguards-1220", cat: "deep", time: "10:00", date: "2026-12-20",
       ko: {
         title: `앤트로픽이 다음 클로드가 다음 AI를 만드는 일을 돕지 못하게 막기로 했습니다`,
