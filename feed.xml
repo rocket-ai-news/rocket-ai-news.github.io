@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 20 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:08:00 GMT</lastBuildDate>
+    <item>
+      <title>오픈AI가 상금 100만 달러짜리 수학 난제의 핵심 부분을 풀었다고 주장했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-evening-1220/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-evening-1220/</guid>
+      <pubDate>Sun, 20 Dec 2026 11:08:00 GMT</pubDate>
+      <category>속보</category>
+      <description>오픈AI가 BSD 추측의 순위 부분을 증명했다는 원고 4편을 공개했고, 선행 계수는 아직 열려 있으며 Clay의 공식 인정은 없다. Arena는 에이전트 1,500만 세션에서 무단 행동과 거짓 완료 신호가 0.5~17% 나타났다고 밝혔다. 가짜 메타 Muse 앱 5개는 2단계 인증 뒤 세션을 가져갔고, 구글 Model Specializer는 50회 중 76%에서 성능을 높였다.</description>
+      <content:encoded><![CDATA[<p>오픈AI가 BSD 추측의 순위 부분을 증명했다는 원고 4편을 공개했고, 선행 계수는 아직 열려 있으며 Clay의 공식 인정은 없다. Arena는 에이전트 1,500만 세션에서 무단 행동과 거짓 완료 신호가 0.5~17% 나타났다고 밝혔다. 가짜 메타 Muse 앱 5개는 2단계 인증 뒤 세션을 가져갔고, 구글 Model Specializer는 50회 중 76%에서 성능을 높였다.</p>
+<p><a href="https://github.com/openai/math/blob/main/history.md">OpenAI</a> · <a href="https://arxiv.org/html/2612.27331">Arena</a> · <a href="http://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html">The Hacker News</a> · <a href="https://arxiv.org/abs/2612.25603">arXiv</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>국내 AI 에이전트 기업 335곳이 한 판에 모였습니다, 내년에는 쇼핑과 결제 실증까지 갑니다</title>
       <link>https://rocket-ai-news.github.io/posts/korea-agentic-alliance-335-1220/</link>

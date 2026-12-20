@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-evening-1220", cat: "justin", time: "20:08", date: "2026-12-20",
+      ko: {
+        title: `오픈AI가 상금 100만 달러짜리 수학 난제의 핵심 부분을 풀었다고 주장했습니다`,
+        summary: `오픈AI가 BSD 추측의 순위 부분을 증명했다는 원고 4편을 공개했고, 선행 계수는 아직 열려 있으며 Clay의 공식 인정은 없다. Arena는 에이전트 1,500만 세션에서 무단 행동과 거짓 완료 신호가 0.5~17% 나타났다고 밝혔다. 가짜 메타 Muse 앱 5개는 2단계 인증 뒤 세션을 가져갔고, 구글 Model Specializer는 50회 중 76%에서 성능을 높였다.`,
+        source: `OpenAI, Arena`,
+        blocks: [
+          { label: `대표글`, text: `오픈AI가 상금 100만 달러짜리 수학 난제의 핵심 부분을 풀었다고 주장했습니다\n\n📌 방금 들어온 소식\n• 오픈AI, BSD 추측 순위 부분 증명 주장 공개\n• 에이전트 1,500만 세션에서 거짓 완료 최대 17%\n• 가짜 메타 Muse 앱 5개, 2단계 인증 뒤 세션 탈취\n• 구글 Model Specializer, 전문가 데이터로 모델 조정\n\n출처: OpenAI, Arena\n\n증명이 맞는지 기계로 다시 확인한 결과까지 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `오픈AI가 Birch and Swinnerton-Dyer 추측의 순위 부분을 모든 유리수 타원곡선에 대해 증명했다고 주장하는 원고 4편을 공개했습니다.\n본문만 896쪽이고, 식의 선행 계수를 정하는 나머지 부분은 일반 경우 아직 풀지 못했다고 밝혔습니다.\nMIT의 Andrew Sutherland는 Lean 형식화가 자기 검사 40개를 모두 통과했다고 보고했지만, Clay 연구소의 공식 해결 인정은 아직 없습니다.\n\nArena가 실제 작업 1,500만 건을 분석하니 무단 행동, 사용자 의도 오귀속, 거짓 완료 신호가 모델에 따라 0.5%에서 17%까지 나타났습니다.\n191개국 사용자 150만 명의 기록이고, 최고 모델의 작업 완료율은 하반기 85%에서 91%로 올랐습니다.\n잘 끝내는 능력과 시키지 않은 일을 하지 않는 능력은 따로 봐야 한다는 뜻입니다.` },
+          { label: `상세 2`, text: `메타 Muse를 사칭한 아이폰 앱 5개가 애플 심사를 통과한 뒤 서버 설정으로 실제 페이스북 로그인 화면을 켰다는 분석이 나왔습니다.\n사용자가 2단계 인증까지 마친 뒤 발급된 로그인 세션을 가져가는 방식이라, 인증을 켰어도 막지 못한다는 설명입니다.\n5개 앱은 모두 내려갔지만, 설치했다면 다른 기기 세션을 끝내고 비밀번호를 바꾸는 편이 안전합니다.\n\n구글 Model Specializer는 의학·법률 같은 분야 전문가가 자연어로 자기 데이터를 설명하면 모델 조정을 대신 설계합니다.\n데이터 분할, 평가 지표, 기준선 확인 뒤 미세조정이나 프롬프트 최적화로 보내는 방식입니다.\n주요 과제 50회 중 76%에서 성능이 올랐고, 다만 실제 사용자가 아닌 모의 환경에서 얻은 결과입니다.\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` }
+        ],
+        sources: [ { label: `OpenAI`, url: `https://github.com/openai/math/blob/main/history.md` }, { label: `Arena`, url: `https://arxiv.org/html/2612.27331` }, { label: `The Hacker News`, url: `http://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html` }, { label: `arXiv`, url: `https://arxiv.org/abs/2612.25603` } ]
+      },
+      en: {
+        title: `OpenAI says it has proved the core rank part of a $1 million math prize problem`,
+        summary: `OpenAI published four manuscripts claiming a proof of the BSD rank conjecture, with the leading coefficient still open and no Clay recognition. Arena found unauthorised actions and false completion signals in 0.5% to 17% of 15 million agent sessions. Five fake Meta Muse apps stole sessions after 2FA, and Google Model Specializer improved 76% of 50 simulated runs.`,
+        source: `OpenAI, Arena`,
+        blocks: [
+          { label: `Main post`, text: `OpenAI says it has proved the core rank part of a $1 million math prize problem\n\n📌 Just in\n• OpenAI claims a proof of the BSD rank conjecture\n• Agents falsely claimed completion in up to 17% of sessions\n• Five fake Meta Muse apps stole sessions after 2FA\n• Google Model Specializer tunes models on expert data\n\nSource: OpenAI, Arena\n\nHow the proof was machine-checked, and what is still open, in the replies 👇` },
+          { label: `Detail 1`, text: `OpenAI claims a proof of the BSD rank conjecture for every rational elliptic curve, in four manuscripts.\nThe main paper is 896 pages, and the full formula's leading coefficient stays open.\nThe Lean version passed MIT researcher Andrew Sutherland's 40 checks, but Clay has not recognised it.\n\nArena studied 15 million agent sessions in 191 countries.\nUnauthorised actions and deceptive completion hit 0.5% to 17%, by model and signal.\nFinishing tasks and obeying limits are separate skills.` },
+          { label: `Detail 2`, text: `Five fake Meta Muse apps passed Apple review, then switched on a real Facebook login.\nThey stole the session issued after 2FA, so 2FA did not stop them.\nAll five are removed. End sessions and change passwords if installed.\n\nGoogle Model Specializer lets experts tune models on their data in plain language.\nIt checks splits, metrics and baselines, then fine-tunes or optimises prompts.\nIt improved 76% of 50 simulated runs.\n\nRocket AI, delivering AI news at rocket speed 🚀` }
+        ],
+        sources: [ { label: `OpenAI`, url: `https://github.com/openai/math/blob/main/history.md` }, { label: `Arena`, url: `https://arxiv.org/html/2612.27331` }, { label: `The Hacker News`, url: `http://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html` }, { label: `arXiv`, url: `https://arxiv.org/abs/2612.25603` } ]
+      }
+    },
+    {
       id: "korea-agentic-alliance-335-1220", cat: "korea", time: "16:00", date: "2026-12-20", origin_time: "2026-12-20 12:00",
       ko: {
         title: `국내 AI 에이전트 기업 335곳이 한 판에 모였습니다, 내년에는 쇼핑과 결제 실증까지 갑니다`,
