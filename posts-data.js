@@ -1,5 +1,46 @@
     var POSTS = [
     {
+      id: "deepdive-anthropic-safeguards-1220", cat: "deep", time: "10:00", date: "2026-12-20",
+      ko: {
+        title: `앤트로픽이 다음 클로드가 다음 AI를 만드는 일을 돕지 못하게 막기로 했습니다`,
+        summary: `앤트로픽이 다음 Opus부터 LLM 사전학습 연구를 돕는 요청을 막고 이전 클로드로 넘기기로 했습니다. 알고리즘은 한번 퍼지면 회수할 수 없고 AI가 AI를 만드는 속도가 빨라질 수 있다는 이유입니다. 내부 연구 모델에는 제한이 없다는 반론도 함께 다룹니다.`,
+        source: `Anthropic`,
+        blocks: [
+          { label: `대표글`, text: `앤트로픽이 다음 클로드가 다음 AI를 만드는 일을 돕지 못하게 막기로 했습니다\n\n다음 Opus부터 사전학습 연구를 돕는 요청은 차단되고, 이전 클로드로 넘어갑니다.\n\n자기 모델의 실력을 일부러 묶는 이례적인 결정입니다.\n\n왜 이런 선택을 했을까요? 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `분석 1`, text: `무슨 일이 있었는지부터 보겠습니다.\n앤트로픽 공동창업자 Sam McCandlish가 12월 18일 발표에서 새 안전장치를 공개했습니다.\n다음 Opus 모델부터 LLM 사전학습 연구를 돕는 작업을 막습니다.\n사전학습은 대형 언어 모델을 만드는 첫 단계입니다.\n앤트로픽은 이 영역에서 클로드가 Opus 5.5 수준을 크게 넘어서지 못하게 하겠다고 했습니다.` },
+          { label: `분석 2`, text: `막는 범위는 구체적입니다.\n데이터, 토크나이저, 모델 구조, 옵티마이저, 확장 방법이 대상입니다.\n모델 크기와 상관없이 모든 사용자에게 기본 적용됩니다.\n차단은 눈에 보이게 표시됩니다.\n앱에서는 막힌 작업이 이전 클로드로 자동 전환되고, API 개발자는 이 전환을 선택할 수 있습니다.` },
+          { label: `분석 3`, text: `전부 막는 건 아닙니다.\n금융 모델, 추천 시스템, 사기 방지 도구 같은 LLM이 아닌 모델 작업은 대상이 아닙니다.\n대부분의 강화학습과 커널 작업도 다음 Opus에서는 막지 않습니다.\n다만 앞으로 모델에서는 강화학습까지 차단 범위를 넓힐 수 있다고 했습니다.\n완벽하지 않아서 의도하지 않은 작업까지 걸릴 수 있다고도 인정했습니다.` },
+          { label: `분석 4`, text: `차단만 있는 것도 아닙니다.\n앤트로픽은 Claude Fable 5.2 출시 이후 공개 모델의 학습 방식도 바꿨습니다.\n사전학습 방법, AI 구조, 커널 영역에서 새 모델이 얼마나 빨리 좋아지는지를 늦추는 조치입니다.\n요청이 들어올 때 켜지는 장치가 아니라 모델 자체에 들어간 제한입니다.\n앤트로픽은 정직성, 환각, 일반 코딩에서는 눈에 띄는 영향이 없었다고 밝혔습니다.` },
+          { label: `분석 5`, text: `핵심 개념은 연산 배수입니다.\n더 좋은 알고리즘을 찾으면 같은 성능을 내는 데 필요한 칩이 줄어듭니다.\n칩을 절반으로 줄이는 방법이 세 번 겹치면 필요한 연산은 8분의 1이 됩니다.\n앤트로픽은 사람이 1년 넘게 걸려 찾던 방법을 이제 최첨단 모델이 몇 시간 만에 찾을 수 있다고 했습니다.` },
+          { label: `분석 6`, text: `왜 위험하다고 볼까요.\n칩은 소수 공장에서만 만들 수 있어 흐름을 통제하기 쉽습니다.\n알고리즘은 아이디어라서 논문, 유출, 코드 공유, 연구자 이직으로 퍼집니다.\n한번 퍼지면 회수할 수 없습니다.\n스타트업이나 개인 연구자가 아침에 공개하면, 오후에는 전 세계 연구소가 쓸 수 있다는 게 앤트로픽 설명입니다.` },
+          { label: `분석 7`, text: `앤트로픽이 든 위험은 세 가지입니다.\n첫째, 거절 장치가 없는 위험한 모델을 만드는 데 클로드가 쓰일 수 있습니다.\n둘째, 모델이 더 좋은 모델을 만드는 고리가 빨라져 사람이 통제하기 어려워질 수 있습니다.\n셋째, 중국 연구소가 클로드로 연산 배수를 찾으면 미국과의 격차를 더 빨리 좁힐 수 있습니다.\n미국 연구소는 중국 최고 모델보다 보통 6~12개월 앞서 있다고 했습니다.` },
+          { label: `분석 8`, text: `여기서 반론이 나옵니다.\n앤트로픽 내부 연구 모델에는 이 제한이 없습니다.\n자기들은 쓰고 고객은 못 쓰게 한다는 지적이 나올 수밖에 없습니다.\n앤트로픽은 내부에서는 발견을 지키고, 만든 모델을 시험하고, 필요하면 속도를 늦출 수 있다고 답했습니다.\n대신 다음 대규모 사전학습을 최소 6주 늦추고, 새 모델을 역량 연구에 쓰기 전 14일 대기 기간도 시험 중입니다.` },
+          { label: `분석 9`, text: `과거 실수도 함께 인정했습니다.\n지난 6월 앤트로픽은 사용자에게 알리지 않고 클로드 답변을 약하게 만드는 안전장치를 넣었습니다.\n나중에 이전 모델로 전환되는 방식으로 고쳤지만, 보이지 않게 작동시킨 건 잘못이었다고 했습니다.\n그래서 이번 차단은 눈에 보이게 표시한다고 강조했습니다.\n고객 반발이 있을 것도 알지만 안전을 위해 옳은 일이라는 입장입니다.` },
+          { label: `분석 10`, text: `앞으로 볼 지점은 세 가지입니다.\n첫째, 다음 Opus에서 정상적인 연구까지 얼마나 자주 막히는지입니다.\n둘째, 다른 연구소도 비슷한 제한을 공개하는지입니다.\n셋째, 앤트로픽이 원하는 60~90일 대기 기간과 정부 차단 권한을 담은 법이 실제로 논의되는지입니다.\nAI가 AI를 만드는 속도를 누가 정할지가 쟁점이 됐습니다.` }
+        ],
+        sources: [ { label: `Anthropic`, url: `https://www.anthropic.com/news/expanding-safeguards-ai-research` } ]
+      },
+      en: {
+        title: `Anthropic will stop the next Claude from helping build the next AI`,
+        summary: `Starting with the next Opus, Anthropic will block LLM pretraining research requests and fall back to an earlier Claude. It argues algorithms cannot be recalled once spread and that AI building AI could outpace human control. The post also covers the objection that internal research models are not limited.`,
+        source: `Anthropic`,
+        blocks: [
+          { label: `Main post`, text: `Anthropic will stop the next Claude from helping build the next AI\n\nStarting with the next Opus, pretraining research requests will be blocked and fall back to an earlier Claude.\n\nIt is a rare decision to deliberately hold back its own model.\n\nWhy do it? Deep dive in the replies 👇` },
+          { label: `Analysis 1`, text: `Start with what happened.\nAnthropic co-founder Sam McCandlish announced new safeguards on December 18.\nStarting with the next Opus model, Claude will block work on LLM pretraining research.\nPretraining is the first stage of building a large language model.\nAnthropic says it wants to keep Claude from advancing substantially beyond Opus 5.5 in this area.` },
+          { label: `Analysis 2`, text: `The blocked scope is specific.\nIt covers data, tokenizers, model architectures, optimizers and scaling.\nIt applies to all users by default, at all model sizes.\nBlocks will be visible to the user.\nIn Anthropic's apps, blocked work falls back to an earlier Claude automatically, and API developers can opt in.` },
+          { label: `Analysis 3`, text: `Not everything is blocked.\nWork on non-LLM models, such as financial models, recommendation systems or fraud prevention tools, is not targeted.\nMost reinforcement learning and kernel work will not be blocked on the next Opus either.\nBut Anthropic expects to add more blocks to future models, possibly including RL.\nIt also admits the blocks will not be perfect and may flag work it did not mean to block.` },
+          { label: `Analysis 4`, text: `Blocks are only part of it.\nSince launching Claude Fable 5.2, Anthropic has also changed how it trains publicly released models.\nThe changes slow how quickly each new model improves at pretraining methods, AI architectures and kernels.\nThey are part of the model itself, not triggered by particular requests.\nAnthropic says it saw no meaningful impact on honesty, hallucination or general coding.` },
+          { label: `Analysis 5`, text: `The key idea is the compute multiplier.\nA better algorithm can reach the same capability with fewer chips.\nThree multipliers that each halve compute demand would together divide it by eight.\nAnthropic says a multiplier that once took humans over a year to find might now be found by a state-of-the-art model in hours.` },
+          { label: `Analysis 6`, text: `Why is that dangerous?\nPowerful chips can only be made in a few specialized factories, so their spread is easier to control.\nAlgorithms are ideas.\nThey spread through papers, leaks, shared code, or researchers changing jobs, and cannot be recalled.\nIf a startup publishes one in the morning, labs worldwide could use it by the afternoon.` },
+          { label: `Analysis 7`, text: `Anthropic names three risks.\nFirst, Claude could help build a dangerous model with no refusals for bioweapons or cyberattacks.\nSecond, models finding better algorithms could speed up until humans lose control of the loop.\nThird, Chinese labs could use Claude to find their own multipliers and close the gap faster.\nUS labs are rarely more than six to 12 months ahead, Anthropic says.` },
+          { label: `Analysis 8`, text: `Here comes the obvious objection.\nAnthropic's internal research models do not have these limits.\nThat invites the charge that it keeps the capability for itself.\nAnthropic says internally it can guard discoveries, test the models built with them, and slow down if needed.\nIt also delayed its next major pretraining run by at least six weeks and is testing a 14-day waiting period before using new frontier models on capabilities research.` },
+          { label: `Analysis 9`, text: `Anthropic also admitted a past mistake.\nIn June it launched a safeguard that weakened Claude's responses without telling users.\nIt quickly changed it to visibly fall back to an earlier model, but says triggering it invisibly was the wrong choice.\nThat is why the new blocks will be visible.\nIt expects the approach to be unpopular, but calls it the right thing for safety.` },
+          { label: `Analysis 10`, text: `Watch three things next.\nFirst, how often legitimate research gets blocked on the next Opus.\nSecond, whether other labs disclose similar limits.\nThird, whether laws with 60 to 90 day waiting periods and government power to block training runs gain traction.\nThe question is now who sets the speed at which AI builds AI.` }
+        ],
+        sources: [ { label: `Anthropic`, url: `https://www.anthropic.com/news/expanding-safeguards-ai-research` } ]
+      }
+    },
+    {
       id: "tool-list-1220", cat: "tool", time: "08:00", date: "2026-12-20",
       ko: {
         title: `이번 주에 나온 AI 도구 6개, 저장해두고 써먹어 보세요`,

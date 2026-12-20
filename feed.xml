@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 19 Dec 2026 23:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>앤트로픽이 다음 클로드가 다음 AI를 만드는 일을 돕지 못하게 막기로 했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-anthropic-safeguards-1220/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-anthropic-safeguards-1220/</guid>
+      <pubDate>Sun, 20 Dec 2026 01:00:00 GMT</pubDate>
+      <category>심층</category>
+      <description>앤트로픽이 다음 Opus부터 LLM 사전학습 연구를 돕는 요청을 막고 이전 클로드로 넘기기로 했습니다. 알고리즘은 한번 퍼지면 회수할 수 없고 AI가 AI를 만드는 속도가 빨라질 수 있다는 이유입니다. 내부 연구 모델에는 제한이 없다는 반론도 함께 다룹니다.</description>
+      <content:encoded><![CDATA[<p>앤트로픽이 다음 Opus부터 LLM 사전학습 연구를 돕는 요청을 막고 이전 클로드로 넘기기로 했습니다. 알고리즘은 한번 퍼지면 회수할 수 없고 AI가 AI를 만드는 속도가 빨라질 수 있다는 이유입니다. 내부 연구 모델에는 제한이 없다는 반론도 함께 다룹니다.</p>
+<p><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>이번 주에 나온 AI 도구 6개, 저장해두고 써먹어 보세요</title>
       <link>https://rocket-ai-news.github.io/posts/tool-list-1220/</link>
