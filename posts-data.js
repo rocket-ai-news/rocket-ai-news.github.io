@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-claude-56-1222", cat: "breaking", time: "07:23", date: "2026-12-22",
+      ko: {
+        title: `[속보] 앤트로픽, Claude Opus 5.6과 Sonnet 5.6을 같은 가격에 내놨다`,
+        summary: `앤트로픽이 Claude Opus 5.6과 Sonnet 5.6을 전작과 같은 가격에 공개했고 Sonnet 5.6은 무료 계정의 기본 모델이 됐습니다. Opus 5.6은 FrontierCode 2.0 코딩 시험에서 57.6%로 GPT-6.3 Astra의 44.1%를 앞섰습니다.`,
+        source: `Anthropic`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 앤트로픽, Claude Opus 5.6과 Sonnet 5.6을 같은 가격에 내놨다\n\n앤트로픽이 Claude Opus 5.6과 Sonnet 5.6을 공개했습니다.\n가격은 전작과 같고, Sonnet 5.6은 무료 계정의 기본 모델이 됐습니다.\n두 모델 모두 오늘부터 모든 플랫폼에서 쓸 수 있습니다.\n\n출처: Anthropic\n\n코딩 시험에서 GPT-6.3 Astra를 얼마나 앞섰는지, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `분석 1`, text: `Opus 5.6은 코딩과 분석, 디자인에서 Opus 5.5보다 크게 좋아졌다고 앤트로픽은 밝혔습니다.\n특히 시각과 공간 이해가 좋아져 시뮬레이션과 3D 모델, 프런트엔드 작업을 더 잘합니다.\nSonnet 5.6은 무료 계정 기본 모델이 돼 모든 Claude 계정에 열렸습니다.` },
+          { label: `분석 2`, text: `앤트로픽 표에서 Opus 5.6은 FrontierCode 2.0 코딩 시험 57.6%로 GPT-6.3 Astra의 44.1%를 앞섰습니다.\nSonnet 5.6도 52.1%로 Astra보다 높았습니다.\n종합 지능 지표인 AA Intelligence Index에서는 Opus 5.6이 65점으로 Astra의 61점을 앞섰습니다.` },
+          { label: `분석 3`, text: `가격은 그대로입니다.\nOpus 5.6은 입력 100만 토큰에 4달러, 출력 20달러입니다.\nSonnet 5.6은 입력 2달러, 출력 10달러로 Opus의 절반입니다.` },
+          { label: `분석 4`, text: `안전장치는 더 강해졌습니다.\nOpus 5.6은 생물학과 사이버 보안, 암호 해독에 더해 다른 AI를 학습시키는 사전학습 연구 요청도 막거나 이전 모델로 돌립니다.\n앤트로픽은 이 차단이 전체 세션의 0.1% 미만에서 걸릴 것으로 추정했습니다.` },
+          { label: `분석 5`, text: `앤트로픽은 Opus 5.6 공개를 늦췄다고 밝혔습니다.\n안전장치 없이 쓰면 화학·생물 무기 제작에 필요한 희소한 전문성을 줄 수 있는 기준에 닿았기 때문입니다.\n강한 모델을 같은 가격에 풀면서 연구 용도는 조이는 방식이 업계 표준이 될지가 관전 포인트입니다.\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` }
+        ],
+        sources: [ { label: `Anthropic`, url: `https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6` } ]
+      },
+      en: {
+        title: `[Breaking] Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at the same prices`,
+        summary: `Anthropic launched Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, with Sonnet 5.6 becoming the free-plan default. Opus 5.6 scored 57.6% on the FrontierCode 2.0 coding test, ahead of GPT-6.3 Astra at 44.1%.`,
+        source: `Anthropic`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at the same prices\n\nAnthropic has launched Claude Opus 5.6 and Sonnet 5.6.\nPrices are unchanged, and Sonnet 5.6 is now the default model on free accounts.\nBoth models are available today on all platforms.\n\nSource: Anthropic\n\nHow far ahead of GPT-6.3 Astra did they score on coding? Deep dive in the replies 👇` },
+          { label: `Analysis 1`, text: `Anthropic says Opus 5.6 is a substantial improvement on Opus 5.5 in coding, analysis and design.\nVision and spatial awareness improved most, helping with simulations, 3D models and front-end work.\nSonnet 5.6 is now the free-plan default, open to every Claude account.` },
+          { label: `Analysis 2`, text: `In Anthropic's table, Opus 5.6 scored 57.6% on the FrontierCode 2.0 coding test, ahead of GPT-6.3 Astra at 44.1%.\nSonnet 5.6 scored 52.1%, also above Astra.\nOn the AA Intelligence Index, Opus 5.6 scored 65 against Astra's 61.` },
+          { label: `Analysis 3`, text: `Prices are unchanged.\nOpus 5.6 costs $4 per million input tokens and $20 per million output tokens.\nSonnet 5.6 costs $2 and $10, half the Opus price.` },
+          { label: `Analysis 4`, text: `Safeguards got tighter.\nBeyond biology, cybersecurity and cryptanalysis, Opus 5.6 blocks or reroutes requests about pretraining other AI models.\nAnthropic estimates this triggers in fewer than 0.1% of sessions.` },
+          { label: `Analysis 5`, text: `Anthropic said it held back the Opus 5.6 release.\nWithout safeguards, the model meets its threshold for providing scarce expertise that could help build chemical or biological weapons.\nThe open question is whether stronger models at the same price, with research uses fenced off, becomes the industry norm.\n\nRocket AI, delivering AI news at rocket speed 🚀` }
+        ],
+        sources: [ { label: `Anthropic`, url: `https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6` } ]
+      }
+    },
+    {
       id: "digest-dawn-1222", cat: "justin", time: "04:04", date: "2026-12-22", origin_time: "2026-12-21 23:52",
       ko: {
         title: `아마존이 막아 오던 외부 AI 에이전트에 처음으로 상품 목록을 열었습니다`,
