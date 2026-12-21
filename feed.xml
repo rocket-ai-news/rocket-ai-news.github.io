@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:31:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 19:04:00 GMT</lastBuildDate>
+    <item>
+      <title>아마존이 막아 오던 외부 AI 에이전트에 처음으로 상품 목록을 열었습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-dawn-1222/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-dawn-1222/</guid>
+      <pubDate>Mon, 21 Dec 2026 19:04:00 GMT</pubDate>
+      <category>속보</category>
+      <description>아마존이 개인 AI 비서 Instinct에 수억 개 상품 추천을 허용했지만 결제는 Alexa for Shopping을 거쳐 아마존에서 해야 합니다. JFrog는 skills.sh에서 윈도우 정보탈취 악성코드를 심는 가짜 에이전트 스킬 4,980개 이상을 찾았습니다. micro1은 오픈소스 OpenHands를 잔류 패키지 포함 1억 달러 넘게 인수하기로 합의했고, Earendil은 Pi Roam 공개 알파와 시드 2,500만 달러를 발표했습니다.</description>
+      <content:encoded><![CDATA[<p>아마존이 개인 AI 비서 Instinct에 수억 개 상품 추천을 허용했지만 결제는 Alexa for Shopping을 거쳐 아마존에서 해야 합니다. JFrog는 skills.sh에서 윈도우 정보탈취 악성코드를 심는 가짜 에이전트 스킬 4,980개 이상을 찾았습니다. micro1은 오픈소스 OpenHands를 잔류 패키지 포함 1억 달러 넘게 인수하기로 합의했고, Earendil은 Pi Roam 공개 알파와 시드 2,500만 달러를 발표했습니다.</p>
+<p><a href="https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/">TechCrunch</a> · <a href="https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html">The Hacker News</a> · <a href="https://www.micro1.ai/blog/micro1-acquires-openhands">micro1</a> · <a href="https://earendil.com/posts/pi-roam/">Earendil</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>[속보] 오픈AI, 일반 공개 안 한 GPT-Ada를 소수 기업에만 열었다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-openai-voyager-gpt-ada-1222/</link>

@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-dawn-1222", cat: "justin", time: "04:04", date: "2026-12-22", origin_time: "2026-12-21 23:52",
+      ko: {
+        title: `아마존이 막아 오던 외부 AI 에이전트에 처음으로 상품 목록을 열었습니다`,
+        summary: `아마존이 개인 AI 비서 Instinct에 수억 개 상품 추천을 허용했지만 결제는 Alexa for Shopping을 거쳐 아마존에서 해야 합니다. JFrog는 skills.sh에서 윈도우 정보탈취 악성코드를 심는 가짜 에이전트 스킬 4,980개 이상을 찾았습니다. micro1은 오픈소스 OpenHands를 잔류 패키지 포함 1억 달러 넘게 인수하기로 합의했고, Earendil은 Pi Roam 공개 알파와 시드 2,500만 달러를 발표했습니다.`,
+        source: `TechCrunch, JFrog`,
+        blocks: [
+          { label: `대표글`, text: `아마존이 막아 오던 외부 AI 에이전트에 처음으로 상품 목록을 열었습니다\n\n📌 방금 들어온 소식\n• 아마존, Instinct에 상품 추천 허용, 결제는 아마존에서\n• 가짜 에이전트 스킬 4,980개 이상, 설치하면 악성코드 실행\n• micro1, 오픈소스 OpenHands를 1억 달러 넘게 인수 합의\n• Earendil, Pi Roam 공개하고 시드 2,500만 달러 유치\n\n출처: TechCrunch, JFrog` },
+          { label: `상세 1`, text: `아마존이 개인 AI 비서 Instinct와 계약을 맺었습니다.\n미국 사용자는 iMessage와 RCS에서 수억 개 상품 중 추천을 받습니다.\n결제는 못 하고 링크로 Alexa for Shopping에 넘어가야 합니다.\n계정 연동은 필요 없고 두 에이전트는 Shopping MCP로 대화합니다.\n광고 상품도 섞일 수 있고 계약 조건은 비공개입니다.\n메타 Muse는 9월 차단된 뒤 아직 합의가 없습니다.\n\nJFrog가 skills.sh에서 가짜 스킬 4,980개 이상을 찾았습니다.\nsurge.sh 33곳 3,778개, GitHub 저장소 약 100곳 약 1,200개입니다.\n설치 수 약 1억140만 회는 가짜인지 증명 못 한다고 했습니다.\n스킬은 설치 즉시 스크립트 실행을 지시합니다.\n윈도우에서는 비밀번호와 쿠키를 훔치는 악성코드가 내려받아집니다.\n확인된 피해자는 없었고 공격은 진행 중이었습니다.` },
+          { label: `상세 2`, text: `micro1이 오픈소스 에이전트 플랫폼 OpenHands 인수에 합의했습니다.\n잔류 패키지 포함 1억 달러를 넘는 거래입니다.\n공동창업자 2명과 약 25명이 합류합니다.\nGitHub 별 9만5,000개, 다운로드 6,000만 회 초과는 회사 설명입니다.\n평가 도구 Cortex와 묶어 배포, 평가, 개선을 한곳에서 하겠다고 했습니다.\n현금과 주식 비율, 종료 시점은 비공개입니다.\n\nEarendil이 Pi Roam을 공개 알파로 냈습니다.\n여러 사람이 원격으로 같은 에이전트를 쓰는 플랫폼입니다.\nUSV, Accel, Balderton 주도 시드 2,500만 달러도 발표했습니다.\nPi Durable 주간 다운로드 240만 회는 CEO 설명입니다.\n샌드박스가 아직 없어 에이전트가 기기에 전체 접근 권한을 가집니다.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/` }, { label: `The Hacker News`, url: `https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html` }, { label: `micro1`, url: `https://www.micro1.ai/blog/micro1-acquires-openhands` }, { label: `Earendil`, url: `https://earendil.com/posts/pi-roam/` } ]
+      },
+      en: {
+        title: `Amazon has opened its product listings to an outside AI agent for the first time`,
+        summary: `Amazon let Instinct recommend from hundreds of millions of products, but checkout still runs through Alexa for Shopping on Amazon. JFrog found 4,980+ fake agent skills on skills.sh dropping a Windows infostealer. micro1 agreed to buy OpenHands for over 100 million dollars including retention, and Earendil launched Pi Roam in public alpha with a 25 million dollar seed.`,
+        source: `TechCrunch, JFrog`,
+        blocks: [
+          { label: `Main post`, text: `Amazon has opened its product listings to an outside AI agent for the first time\n\n📌 Just in\n• Amazon lets Instinct recommend products, checkout stays on Amazon\n• 4,980+ fake agent skills drop malware on install\n• micro1 agrees to buy OpenHands for over $100M\n• Earendil launches Pi Roam, raises $25M seed\n\nSource: TechCrunch, JFrog` },
+          { label: `Detail 1`, text: `Amazon signed a deal with AI assistant Instinct.\nUS users get picks from Amazon's huge catalog.\nCheckout stays on Amazon via Alexa.\nNo account linking; agents use Shopping MCP.\nAds can appear; terms undisclosed. Muse remains blocked.\n\nJFrog found 4,980+ fake skills on skills.sh.\n3,778 on surge.sh, about 1,200 in GitHub repos.\n101.4M installs show, not proven fake.\nEach skill orders a script run on install.\nWindows gets a password and cookie stealer.\nNo victims confirmed; campaign ongoing.` },
+          { label: `Detail 2`, text: `micro1 agreed to buy OpenHands for over $100M with retention.\nBoth co-founders and about 25 staff join.\n95,000+ stars, 60M+ downloads: company figures.\nMerges with Cortex to deploy, evaluate, improve.\nTerms and closing date undisclosed.\n\nEarendil released Pi Roam alpha for shared agents.\nIt raised $25M led by USV, Accel and Balderton.\nPi Durable: 2.4M downloads a week, per CEO.\nNo sandbox yet; full machine access.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/` }, { label: `The Hacker News`, url: `https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html` }, { label: `micro1`, url: `https://www.micro1.ai/blog/micro1-acquires-openhands` }, { label: `Earendil`, url: `https://earendil.com/posts/pi-roam/` } ]
+      }
+    },
+    {
       id: "breaking-openai-voyager-gpt-ada-1222", cat: "breaking", time: "03:31", date: "2026-12-22",
       ko: {
         title: `[속보] 오픈AI, 일반 공개 안 한 GPT-Ada를 소수 기업에만 열었다`,
