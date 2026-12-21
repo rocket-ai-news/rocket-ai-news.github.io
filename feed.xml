@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 11:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:31:00 GMT</lastBuildDate>
+    <item>
+      <title>[속보] 오픈AI, 일반 공개 안 한 GPT-Ada를 소수 기업에만 열었다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-openai-voyager-gpt-ada-1222/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-openai-voyager-gpt-ada-1222/</guid>
+      <pubDate>Mon, 21 Dec 2026 18:31:00 GMT</pubDate>
+      <category>속보</category>
+      <description>오픈AI가 미공개 프런티어 모델 GPT-Ada를 소수 기업과 연구기관에만 제공하는 Voyager를 시작했습니다. GPT-Ada가 설계한 칩 코어의 추정 처리량은 기준 코어의 5.0배였고, GPU 커널 최적화로는 하드웨어 비용 1억 달러를 2,800만 달러로 줄일 수 있다는 계산이 나왔습니다.</description>
+      <content:encoded><![CDATA[<p>오픈AI가 미공개 프런티어 모델 GPT-Ada를 소수 기업과 연구기관에만 제공하는 Voyager를 시작했습니다. GPT-Ada가 설계한 칩 코어의 추정 처리량은 기준 코어의 5.0배였고, GPU 커널 최적화로는 하드웨어 비용 1억 달러를 2,800만 달러로 줄일 수 있다는 계산이 나왔습니다.</p>
+<p><a href="https://openai.com/index/voyager/">OpenAI</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>인도에서는 데이팅 앱보다 AI 점성술 앱을 더 많이 내려받았습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-evening-1221/</link>

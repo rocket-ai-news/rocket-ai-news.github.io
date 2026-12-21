@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-openai-voyager-gpt-ada-1222", cat: "breaking", time: "03:31", date: "2026-12-22",
+      ko: {
+        title: `[속보] 오픈AI, 일반 공개 안 한 GPT-Ada를 소수 기업에만 열었다`,
+        summary: `오픈AI가 미공개 프런티어 모델 GPT-Ada를 소수 기업과 연구기관에만 제공하는 Voyager를 시작했습니다. GPT-Ada가 설계한 칩 코어의 추정 처리량은 기준 코어의 5.0배였고, GPU 커널 최적화로는 하드웨어 비용 1억 달러를 2,800만 달러로 줄일 수 있다는 계산이 나왔습니다.`,
+        source: `OpenAI`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 오픈AI, 일반 공개 안 한 GPT-Ada를 소수 기업에만 열었다\n\n오픈AI가 미공개 프런티어 모델 GPT-Ada를 소수 기업과 연구기관에만 제공하는 Voyager를 시작했습니다.\nGPT-Ada는 칩 설계와 GPU 커널 최적화, 로봇 제어까지 맡는다고 오픈AI는 밝혔습니다.\n일반 공개 일정과 가격은 아직 없습니다.\n\n출처: OpenAI\n\n하드웨어 비용 1억 달러를 2,800만 달러로 줄일 수 있다는 계산이 나왔습니다. 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `분석 1`, text: `Voyager는 오픈AI 내부에서 쓰는 고급 모델을 바깥 조직에 여는 프로그램입니다.\n첫 모델은 19세기 수학자 에이다 러브레이스의 이름을 딴 GPT-Ada입니다.\n파트너는 Codex와 오픈AI API, 파트너 플랫폼에서 쓸 수 있습니다.` },
+          { label: `분석 2`, text: `오픈AI 시험에서 GPT-Ada가 설계한 64비트 RISC-V 코어는 90%가 세 가지 기준을 모두 통과했습니다.\n통과한 설계의 추정 처리량은 기준 코어의 평균 5.0배였습니다.\nGPT-6.3 Astra는 2.1배였습니다.` },
+          { label: `분석 3`, text: `GPU 커널을 다시 쓴 소프트웨어는 같은 트래픽에서 하드웨어 비용 1억 달러를 최소 2,800만 달러로 줄일 수 있다고 오픈AI는 밝혔습니다.\n이 벤치마크는 SemiAnalysis가 검증했습니다.\n에이전트 팀은 GPT-6.3 Astra의 Codex 처리량도 비슷한 지연 시간에서 30% 넘게 끌어올렸습니다.` },
+          { label: `분석 4`, text: `안전 등급도 높습니다.\nGPT-Ada는 오픈AI 기준 사이버 보안에서 Critical, 생화학 무기와 AI 자기개선에서 High 등급을 받았습니다.\n오픈AI는 독립 평가자를 포함한 전체 안전 검사를 마쳤다고 밝혔습니다.` },
+          { label: `분석 5`, text: `중요한 변화는 공개 방식입니다.\n가장 강한 모델을 모두에게 여는 대신, 오픈AI가 고른 조직과 용도에만 먼저 엽니다.\nAxios는 오픈AI와 앤트로픽이 미공개 모델 접근권으로 수천만 달러에서 1억 달러 이상 규모 계약을 제안했다고 보도했습니다.\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` }
+        ],
+        sources: [ { label: `OpenAI`, url: `https://openai.com/index/voyager/` } ]
+      },
+      en: {
+        title: `[Breaking] OpenAI opens unreleased GPT-Ada to a small group of firms`,
+        summary: `OpenAI has launched Voyager, giving a small group of companies and researchers access to its unreleased frontier model GPT-Ada. Chip cores designed by GPT-Ada averaged an estimated 5.0 times the reference throughput, and GPU kernel optimization could cut a $100 million hardware bill to $28 million.`,
+        source: `OpenAI`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] OpenAI opens unreleased GPT-Ada to a small group of firms\n\nOpenAI has launched Voyager, giving a small group of companies and researchers access to its unreleased frontier model GPT-Ada.\nOpenAI says GPT-Ada can design chips, optimize GPU kernels and control robots.\nThere is no public release date or pricing yet.\n\nSource: OpenAI\n\nOne test suggested cutting a $100 million hardware bill to $28 million. Deep dive in the replies 👇` },
+          { label: `Analysis 1`, text: `Voyager opens advanced models OpenAI uses internally to outside organizations.\nThe first model is GPT-Ada, named after 19th-century mathematician Ada Lovelace.\nPartners can use it in Codex, through the OpenAI API and on partner platforms.` },
+          { label: `Analysis 2`, text: `In OpenAI tests, 90% of GPT-Ada designs for a 64-bit RISC-V core met all three criteria.\nPassing designs averaged an estimated 5.0 times the reference core throughput.\nGPT-6.3 Astra averaged 2.1 times.` },
+          { label: `Analysis 3`, text: `OpenAI says software rewritten by GPT-Ada could cut a $100 million hardware bill to as little as $28 million for the same traffic.\nSemiAnalysis validated that benchmark.\nA team of agents also raised GPT-6.3 Astra throughput in Codex by more than 30% at comparable latency.` },
+          { label: `Analysis 4`, text: `The safety ratings are high.\nGPT-Ada meets OpenAI Critical threshold for cybersecurity and High thresholds for biological and chemical capabilities and AI self-improvement.\nOpenAI says it completed its full safety testing, including independent evaluators.` },
+          { label: `Analysis 5`, text: `The bigger shift is access.\nInstead of opening its strongest model to everyone, OpenAI is starting with selected organizations and specific uses.\nAxios reported OpenAI and Anthropic have pitched unreleased-model access in deals that could reach nine figures.\n\nRocket AI, delivering AI news at rocket speed 🚀` }
+        ],
+        sources: [ { label: `OpenAI`, url: `https://openai.com/index/voyager/` } ]
+      }
+    },
+    {
       id: "digest-evening-1221", cat: "justin", time: "20:05", date: "2026-12-21",
       ko: {
         title: `인도에서는 데이팅 앱보다 AI 점성술 앱을 더 많이 내려받았습니다`,
