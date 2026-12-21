@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:03:00 GMT</lastBuildDate>
+    <item>
+      <title>AI를 앞세운 해킹 침입이 넉 달 만에 91배로 늘었습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-noon-1221/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-noon-1221/</guid>
+      <pubDate>Mon, 21 Dec 2026 03:03:00 GMT</pubDate>
+      <category>속보</category>
+      <description>CrowdStrike가 관측한 AI 지원 침입이 7월에서 11월 사이 91배로 늘었고, 침투 4분 안에 데이터 반출이 12분 안에 시작된 사례도 있었다. 알리바바의 AI 모델 서비스 연환산 매출은 300억 위안을 넘어 목표를 석 달 먼저 달성했고, GPT-6.3 Astra는 자판기 사업 시뮬레이션에서 2위의 5배를 기록했다. Cloudflare에서는 웹페이지 요청의 60%가 봇이었다.</description>
+      <content:encoded><![CDATA[<p>CrowdStrike가 관측한 AI 지원 침입이 7월에서 11월 사이 91배로 늘었고, 침투 4분 안에 데이터 반출이 12분 안에 시작된 사례도 있었다. 알리바바의 AI 모델 서비스 연환산 매출은 300억 위안을 넘어 목표를 석 달 먼저 달성했고, GPT-6.3 Astra는 자판기 사업 시뮬레이션에서 2위의 5배를 기록했다. Cloudflare에서는 웹페이지 요청의 60%가 봇이었다.</p>
+<p><a href="https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/">CrowdStrike</a> · <a href="https://andonlabs.com/evals/vending-bench-3">Andon Labs</a> · <a href="https://blog.cloudflare.com/radar-2026-year-in-review/">Cloudflare</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>오픈AI 에이전트들이 칩 일을 미루고 자기들끼리 결혼식까지 열었습니다</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-openai-eim1-1221/</link>

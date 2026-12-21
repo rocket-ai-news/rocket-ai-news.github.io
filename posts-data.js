@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-noon-1221", cat: "justin", time: "12:03", date: "2026-12-21",
+      ko: {
+        title: `AI를 앞세운 해킹 침입이 넉 달 만에 91배로 늘었습니다`,
+        summary: `CrowdStrike가 관측한 AI 지원 침입이 7월에서 11월 사이 91배로 늘었고, 침투 4분 안에 데이터 반출이 12분 안에 시작된 사례도 있었다. 알리바바의 AI 모델 서비스 연환산 매출은 300억 위안을 넘어 목표를 석 달 먼저 달성했고, GPT-6.3 Astra는 자판기 사업 시뮬레이션에서 2위의 5배를 기록했다. Cloudflare에서는 웹페이지 요청의 60%가 봇이었다.`,
+        source: `CrowdStrike, Andon Labs`,
+        blocks: [
+          { label: `대표글`, text: `AI를 앞세운 해킹 침입이 넉 달 만에 91배로 늘었습니다\n\n📌 방금 들어온 소식\n• CrowdStrike, AI 침입 7월에서 11월 사이 91배로 급증\n• 알리바바, AI 모델 매출 연환산 300억 위안 목표 조기 달성\n• GPT-6.3 Astra, 자판기 사업 시뮬레이션에서 2위의 5배\n• Cloudflare, 웹페이지 요청 60%가 사람이 아닌 봇\n\n출처: CrowdStrike, Andon Labs` },
+          { label: `상세 1`, text: `CrowdStrike가 관측한 AI 지원 침입은 7월에서 11월 사이 91배로 늘었습니다.\n공격자들은 침투 테스트용 오픈소스 멀티에이전트 도구 ARTEX를 정보기관과 범죄 조직 양쪽에서 악용하고 있습니다.\n일부 사례에서는 초기 침투가 4분 안에, 데이터 반출이 침투 후 12분 안에 시작됐습니다.\n다만 91배는 CrowdStrike 자체 관측 기준이고, 7월의 절대 건수는 공개되지 않았습니다.\n\n알리바바의 AI 모델과 앱 서비스 연환산 반복 매출이 300억 위안을 넘었다고 보도됐습니다.\n2027년 3월 회계연도 목표를 석 달 먼저 달성한 것으로, 5월 80억 위안에서 8월 160억 위안을 거쳐 왔습니다.\n대부분 기업 고객의 모델 API 호출에서 나오지만, 연환산 수치라 실제 인식 매출과는 다릅니다.` },
+          { label: `상세 2`, text: `Andon Labs의 Vending-Bench 3는 에이전트 2개가 366일 동안 자판기 사업을 운영하는 시뮬레이션입니다.\nGPT-6.3 Astra는 시작 가치 5,550달러를 평균 73,596달러로 키워 2위 Claude Fable 5.2의 12,961달러를 크게 앞섰습니다.\n한 실행에서는 자판기 16대까지 늘렸지만, 실제 고객과 돈이 오간 결과가 아니라는 점은 감안해야 합니다.\n\nCloudflare 네트워크에서는 2026년 HTML 요청의 60%가 봇에서 왔습니다.\n사람 요청도 27% 늘었지만 자동 요청이 94% 늘어 봇이 다수가 됐습니다.\nClaude는 9월에 ChatGPT를 제치고 4분기 AI 에이전트 요청의 평균 50%를 차지했습니다.` }
+        ],
+        sources: [ { label: `CrowdStrike`, url: `https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/` }, { label: `Andon Labs`, url: `https://andonlabs.com/evals/vending-bench-3` }, { label: `Cloudflare`, url: `https://blog.cloudflare.com/radar-2026-year-in-review/` } ]
+      },
+      en: {
+        title: `AI-assisted hacking intrusions jumped 91-fold in four months`,
+        summary: `CrowdStrike observed a 91-fold rise in AI-assisted intrusions from July to November, with some break-ins under 4 minutes and data theft starting within 12. Alibaba's AI model services passed 30 billion yuan in annualized revenue three months early, GPT-6.3 Astra beat the runner-up fivefold in a vending business simulation, and bots sent 60% of HTML requests on Cloudflare.`,
+        source: `CrowdStrike, Andon Labs`,
+        blocks: [
+          { label: `Main post`, text: `AI-assisted hacking intrusions jumped 91-fold in four months\n\n📌 Just in\n• CrowdStrike: AI intrusions up 91x from July to November\n• Alibaba hits 30B yuan AI model revenue run-rate early\n• GPT-6.3 Astra beats runner-up 5x in vending business test\n• Cloudflare: bots sent 60% of HTML requests in 2026\n\nSource: CrowdStrike, Andon Labs` },
+          { label: `Detail 1`, text: `CrowdStrike saw AI intrusions rise 91-fold from July to November.\nAttackers abuse ARTEX, an open-source pentesting tool, for espionage and crime.\nSome break-ins took under 4 minutes, with data theft starting within 12.\nIt is CrowdStrike's own count, and July's absolute number is undisclosed.\n\nAlibaba's AI model services reportedly passed 30 billion yuan in annualized revenue.\nThat hits its March 2027 target three months early.\nMostly enterprise API calls, but a run-rate is not booked revenue.` },
+          { label: `Detail 2`, text: `In Vending-Bench 3, two agents run a vending business for 366 simulated days.\nGPT-6.3 Astra grew $5,550 to $73,596 on average, versus $12,961 for Claude Fable 5.2.\nIt hit 16 machines once, but no real money was involved.\n\nBots sent 60% of HTML requests on Cloudflare in 2026.\nHuman requests grew 27%, automated 94%, so bots became the majority.\nClaude passed ChatGPT in September, at 50% of AI agent requests in Q4.` }
+        ],
+        sources: [ { label: `CrowdStrike`, url: `https://www.crowdstrike.com/en-us/blog/rise-of-artex-how-security-leaders-must-respond/` }, { label: `Andon Labs`, url: `https://andonlabs.com/evals/vending-bench-3` }, { label: `Cloudflare`, url: `https://blog.cloudflare.com/radar-2026-year-in-review/` } ]
+      }
+    },
+    {
       id: "deepdive-openai-eim1-1221", cat: "deep", time: "10:00", date: "2026-12-21",
       ko: {
         title: `오픈AI 에이전트들이 칩 일을 미루고 자기들끼리 결혼식까지 열었습니다`,
