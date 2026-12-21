@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "korea-physical-ai-alliance-490-1221", cat: "korea", time: "16:00", date: "2026-12-21", origin_time: "2026-12-21 14:03",
+      ko: {
+        title: `피지컬 AI 기업과 기관 490곳이 모였습니다, 정부는 2030년까지 1조9500억원을 투입합니다`,
+        summary: `피지컬 AI 얼라이언스 참여 기업과 기관이 120여곳에서 490곳으로 늘었고, 정부는 신규 사업 4개에 2030년까지 총 1조9500억원을 투입한다. 네이버는 AI 에이전트 버드 친구 초대 행사를 24일까지 진행하고, 기아와 삼성전자, LG전자는 CES 2027에서 휴머노이드 로봇을 잇따라 선보인다. 코난테크놀로지는 그래픽카드 1장으로 구동하는 경량 임베딩 모델을 공개했다.`,
+        source: `AI타임스`,
+        blocks: [
+          { label: `대표글`, text: `피지컬 AI 기업과 기관 490곳이 모였습니다, 정부는 2030년까지 1조9500억원을 투입합니다\n\n📌 오늘의 국내 AI 소식\n• 피지컬 AI 얼라이언스, 참여 기업·기관 490곳으로 확대\n• 네이버 버드, 친구 초대하면 양쪽에 2000포인트씩 지급\n• 기아·삼성·LG, CES 2027에서 휴머노이드 로봇 공개 예고\n• 코난테크놀로지, 그래픽카드 1장으로 도는 검색 AI 공개\n\n출처: AI타임스` },
+          { label: `상세 1`, text: `피지컬 AI 얼라이언스 참여 기업과 기관이 120여곳에서 490곳으로 늘었습니다\n정부는 내년 피지컬 AI 주요 사업 예산 5080억원 중 신규 사업 4개에 1420억원을 배정했습니다.\n이 사업들에는 2030년까지 4년간 총 1조9500억원이 투입됩니다.\n배경훈 부총리는 외산 플랫폼에 종속되면 세계 1등이 될 수 없다고 강조했습니다.\n월드 모델과 로봇 파운데이션 모델 등 핵심 기술 개발 일정도 앞당기겠다고 밝혔습니다.\n\n네이버가 AI 에이전트 버드 친구 초대 행사를 24일까지 진행합니다\n초대한 사람과 초대받은 친구 모두 네이버페이 포인트 2000원씩 받습니다.\n한 명이 최대 10명까지 초대할 수 있어 최대 2만원까지 받을 수 있습니다.\n포인트는 크리스마스 당일인 25일 오전에 일괄 적립됩니다.\n버드의 주간 활성 이용자는 20일 현재 약 34만명으로 추정됐습니다.` },
+          { label: `상세 2`, text: `기아와 삼성전자, LG전자가 내년 1월 CES 2027에서 로봇 기술을 선보입니다\n기아는 목적기반차량 콘셉트카 4종과 이지스왑 기술을 실물 크기로 시연합니다.\n현대차그룹은 휴머노이드 아틀라스의 물류 산업 진출 방향과 새 로봇을 공개합니다.\n삼성전자는 자체 개발 휴머노이드를 처음 선보일 것으로 전해졌습니다.\nLG전자는 두 다리로 선 휴머노이드 클로이드를 처음 공개합니다.\n\n코난테크놀로지가 경량 임베딩 모델 코난 임베딩 21을 공개했습니다\n매개변수 15억5000만개 규모로 최대 3만2768토큰 문서를 처리합니다.\n엔비디아 RTX 3050 그래픽카드 1장으로 구동할 수 있습니다.\n한국어 텍스트 검색 평가에서 85.19점을 받아 비교 모델 6종 중 최고점을 기록했다고 회사 측은 설명했습니다.\n상업적 이용이 가능한 아파치 2.0 라이선스로 배포됐습니다.` }
+        ],
+        sources: [ { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218688` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218690` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218675` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218672` } ]
+      },
+      en: {
+        title: `490 physical AI companies and institutions have gathered, and the government will invest 1.95 trillion won by 2030`,
+        summary: `Participation in the Physical AI Alliance grew from about 120 to 490 companies and institutions, and the government will invest a total of 1.95 trillion won in four new projects by 2030. Naver is running a friend invitation event for its Bird AI agent through December 24, while Kia, Samsung Electronics, and LG Electronics will unveil humanoid robots at CES 2027. Konan Technology released a lightweight embedding model that runs on a single graphics card.`,
+        source: `AI Times`,
+        blocks: [
+          { label: `Main post`, text: `490 physical AI companies and institutions have gathered, and the government will invest 1.95 trillion won by 2030\n\n📌 Today's Korean AI news\n• Physical AI Alliance expands to 490 participating companies and institutions\n• Naver Bird gives both sides 2,000 points for friend invitations\n• Kia, Samsung, and LG to unveil humanoid robots at CES 2027\n• Konan Technology releases search AI that runs on a single graphics card\n\nSource: AI Times` },
+          { label: `Detail 1`, text: `Participation in the Physical AI Alliance grew from about 120 to 490 companies and institutions.\nThe government allocated 142 billion won to four new projects out of next year's 508 billion won physical AI budget.\nA total of 1.95 trillion won will be invested in these projects over four years through 2030.\nDeputy Prime Minister Bae Kyung-hoon stressed that Korea cannot become world number one while dependent on foreign platforms.\nHe also said development of core technologies such as world models and robot foundation models will be accelerated.\n\nNaver is running a friend invitation event for its Bird AI agent through December 24.\nBoth the inviter and the invited friend receive 2,000 won in Naver Pay points.\nOne person can invite up to 10 friends and receive up to 20,000 won.\nPoints will be credited on the morning of Christmas Day, December 25.\nBird's weekly active users were estimated at about 340,000 as of December 20.` },
+          { label: `Detail 2`, text: `Kia, Samsung Electronics, and LG Electronics will showcase robot technologies at CES 2027 next January.\nKia will demonstrate four purpose-built vehicle concept cars and its Easy Swap technology at full scale.\nHyundai Motor Group will unveil the logistics direction for its Atlas humanoid and a new robot.\nSamsung Electronics is expected to unveil its own humanoid robot for the first time.\nLG Electronics will unveil its bipedal humanoid CLOiD for the first time.\n\nKonan Technology released its lightweight embedding model, Konan Embedding 21.\nIt has 1.55 billion parameters and handles documents up to 32,768 tokens.\nIt can run on a single Nvidia RTX 3050 graphics card.\nThe company said it scored 85.19 in a Korean text search evaluation, the highest among six comparable models.\nIt was released under the Apache 2.0 license, which allows commercial use.` }
+        ],
+        sources: [ { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218688` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218690` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218675` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218672` } ]
+      }
+    },
+    {
       id: "digest-noon-1221", cat: "justin", time: "12:03", date: "2026-12-21",
       ko: {
         title: `AI를 앞세운 해킹 침입이 넉 달 만에 91배로 늘었습니다`,
