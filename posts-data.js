@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-evening-1221", cat: "justin", time: "20:05", date: "2026-12-21",
+      ko: {
+        title: `인도에서는 데이팅 앱보다 AI 점성술 앱을 더 많이 내려받았습니다`,
+        summary: `인도 점성술 앱은 1~11월 1억9,000만 건 넘게 내려받아 6월에 데이팅 앱을 처음 앞질렀지만, 앱스토어 순매출은 데이팅 앱이 훨씬 큽니다. 스탠퍼드 연구진은 기업 약관 3만3건 중 1,538건에서 벤치마크 공개 금지 조항을 찾았습니다. Prime Intellect는 2,840억 개 MoE 오픈 가중치 INTELLECT-4를 공개했고, 뉴욕주는 AI 학습 데이터 공개와 생성물 출처 표시 법에 서명했습니다.`,
+        source: `TechCrunch, Stanford HAI`,
+        blocks: [
+          { label: `대표글`, text: `인도에서는 데이팅 앱보다 AI 점성술 앱을 더 많이 내려받았습니다\n\n📌 방금 들어온 소식\n• 인도 점성술 앱 1억9,000만 건, 데이팅 앱 처음 앞질러\n• 스탠퍼드, 약관 3만 건 중 1,538건에 벤치마크 금지 조항\n• Prime Intellect, 2,840억 개 오픈 가중치 INTELLECT-4 공개\n• 뉴욕주, AI 학습 데이터 공개와 생성물 표시 법 서명\n\n출처: TechCrunch, Stanford HAI` },
+          { label: `상세 1`, text: `인도 점성술 앱은 1월부터 11월까지 1억9,000만 건 넘게 내려받아졌습니다.\n전년보다 100% 넘게 늘었고, 6월에 데이팅 앱을 월간 다운로드로 처음 앞질렀습니다.\n데이팅 앱은 같은 기간 15% 줄어 1억7,100만 건이었습니다.\nAI 앱 Astro99와 Reva가 3분기 다운로드 증가분의 절반 넘게 차지했습니다.\n다만 앱스토어 순매출은 점성술 54만4,000달러, 데이팅 4,000만 달러로 정반대입니다.\n앱 밖 상담 결제가 빠져 있어 실제 매출 전체는 아닙니다.\n\n스탠퍼드 연구진은 기업 2만8,843곳의 약관 3만3건을 분석했습니다.\n벤치마크나 결과 공개를 막는 조항이 1,538건, 전체의 5.13%에 있었습니다.\n2019년과 2026년 모두 있는 문서에서는 비중이 4.2%에서 7.0%로 약 70% 늘었습니다.\n엔비디아는 서면 허가 없는 GPU 벤치마크 공개를 금지한다고 연구는 짚었습니다.` },
+          { label: `상세 2`, text: `Prime Intellect가 INTELLECT-4를 공개했습니다.\n전체 2,840억 개, 토큰마다 130억 개가 켜지는 MoE 모델이고 맥락은 100만 토큰입니다.\nDeepSeek-V4-Flash를 바탕으로 후학습 전체를 직접 했고 가중치는 MIT 라이선스로 풀었습니다.\n성능 수치는 회사 자체 평가라 다른 에이전트 도구와 조건이 같지 않습니다.\n\n뉴욕주지사가 AI 투명성 법 2건에 서명했습니다.\n개발사는 학습 데이터 요약을 웹사이트에 올려야 합니다.\nAI로 만든 이미지와 음성에는 AI 사용 여부와 제공자를 담은 출처 정보를 붙여야 합니다.\n학습 데이터 공개 기한은 2027년 1월 1일입니다.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://www.freepressjournal.in/amp/tech/astrology-apps-overtake-dating-apps-in-india-for-first-time-as-ai-fuels-growth` }, { label: `Stanford HAI`, url: `https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it` }, { label: `Prime Intellect`, url: `https://www.primeintellect.ai/blog/intellect-4` }, { label: `뉴욕주지사실`, url: `https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency` } ]
+      },
+      en: {
+        title: `In India, AI astrology apps now get more downloads than dating apps`,
+        summary: `India's astrology apps passed 190M downloads from January to November and overtook dating apps in June, though dating apps still dominate store revenue. Stanford researchers found benchmark-disclosure bans in 1,538 of 30,003 company terms. Prime Intellect released the 284B open-weight MoE INTELLECT-4, and New York signed laws on AI training-data summaries and provenance for AI-generated media.`,
+        source: `TechCrunch, Stanford HAI`,
+        blocks: [
+          { label: `Main post`, text: `In India, AI astrology apps now get more downloads than dating apps\n\n📌 Just in\n• India astrology apps pass 190M downloads, beat dating apps\n• Stanford: 1,538 of 30,003 terms ban benchmark disclosure\n• Prime Intellect releases 284B open-weight INTELLECT-4\n• New York signs AI training-data and provenance laws\n\nSource: TechCrunch, Stanford HAI` },
+          { label: `Detail 1`, text: `India's astrology apps passed 190M downloads from January to November, up over 100%.\nThey passed dating apps in June; dating fell 15% to 171M.\nAI apps Astro99 and Reva drove over half of Q3 growth.\nStore revenue flips it: $544K versus $40M, excluding off-store payments.\n\nStanford analyzed 30,003 terms from 28,843 companies.\nBenchmark bans appeared in 1,538, or 5.13%.\nIn documents tracked since 2019, the share rose 4.2% to 7.0%, about 70%.` },
+          { label: `Detail 2`, text: `Prime Intellect released INTELLECT-4, a 284B MoE model.\n13B parameters activate per token, with 1M context.\nPost-trained from DeepSeek-V4-Flash, weights under MIT.\nScores are the lab's own, under different harnesses than rivals.\n\nNew York signed two AI transparency laws.\nDevelopers must post training-data summaries by January 1, 2027.\nAI images and audio must carry provenance naming AI use and provider.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://www.freepressjournal.in/amp/tech/astrology-apps-overtake-dating-apps-in-india-for-first-time-as-ai-fuels-growth` }, { label: `Stanford HAI`, url: `https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it` }, { label: `Prime Intellect`, url: `https://www.primeintellect.ai/blog/intellect-4` }, { label: `NY Governor's Office`, url: `https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency` } ]
+      }
+    },
+    {
       id: "korea-physical-ai-alliance-490-1221", cat: "korea", time: "16:00", date: "2026-12-21", origin_time: "2026-12-21 14:03",
       ko: {
         title: `피지컬 AI 기업과 기관 490곳이 모였습니다, 정부는 2030년까지 1조9500억원을 투입합니다`,

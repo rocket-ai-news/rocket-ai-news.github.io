@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 11:05:00 GMT</lastBuildDate>
+    <item>
+      <title>인도에서는 데이팅 앱보다 AI 점성술 앱을 더 많이 내려받았습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-evening-1221/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-evening-1221/</guid>
+      <pubDate>Mon, 21 Dec 2026 11:05:00 GMT</pubDate>
+      <category>속보</category>
+      <description>인도 점성술 앱은 1~11월 1억9,000만 건 넘게 내려받아 6월에 데이팅 앱을 처음 앞질렀지만, 앱스토어 순매출은 데이팅 앱이 훨씬 큽니다. 스탠퍼드 연구진은 기업 약관 3만3건 중 1,538건에서 벤치마크 공개 금지 조항을 찾았습니다. Prime Intellect는 2,840억 개 MoE 오픈 가중치 INTELLECT-4를 공개했고, 뉴욕주는 AI 학습 데이터 공개와 생성물 출처 표시 법에 서명했습니다.</description>
+      <content:encoded><![CDATA[<p>인도 점성술 앱은 1~11월 1억9,000만 건 넘게 내려받아 6월에 데이팅 앱을 처음 앞질렀지만, 앱스토어 순매출은 데이팅 앱이 훨씬 큽니다. 스탠퍼드 연구진은 기업 약관 3만3건 중 1,538건에서 벤치마크 공개 금지 조항을 찾았습니다. Prime Intellect는 2,840억 개 MoE 오픈 가중치 INTELLECT-4를 공개했고, 뉴욕주는 AI 학습 데이터 공개와 생성물 출처 표시 법에 서명했습니다.</p>
+<p><a href="https://www.freepressjournal.in/amp/tech/astrology-apps-overtake-dating-apps-in-india-for-first-time-as-ai-fuels-growth">TechCrunch</a> · <a href="https://hai.stanford.edu/news/benchmarking-is-central-to-ai-but-you-might-be-sued-for-it">Stanford HAI</a> · <a href="https://www.primeintellect.ai/blog/intellect-4">Prime Intellect</a> · <a href="https://www.governor.ny.gov/news/ai-safety-governor-hochul-signs-legislation-help-identify-deepfakes-and-increase-transparency">뉴욕주지사실</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>피지컬 AI 기업과 기관 490곳이 모였습니다, 정부는 2030년까지 1조9500억원을 투입합니다</title>
       <link>https://rocket-ai-news.github.io/posts/korea-physical-ai-alliance-490-1221/</link>
