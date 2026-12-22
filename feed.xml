@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:23:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>아마존은 추천만 외부 에이전트에 맡기고 결제는 쥐었습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-amazon-instinct-1222/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-amazon-instinct-1222/</guid>
+      <pubDate>Tue, 22 Dec 2026 01:00:00 GMT</pubDate>
+      <category>심층</category>
+      <description>아마존이 개인 AI 비서 Instinct에 수억 개 상품 추천을 허용했습니다. 미국 사용자는 iMessage와 RCS에서 추천을 받지만, 결제는 아마존 앱이나 웹사이트에서 Alexa for Shopping과 이어 가야 합니다. 지난 9월 메타 Muse를 막았던 아마존이 추천은 외부 에이전트에 맡기고 결제와 고객 계정은 쥐는 조건을 정한 것입니다.</description>
+      <content:encoded><![CDATA[<p>아마존이 개인 AI 비서 Instinct에 수억 개 상품 추천을 허용했습니다. 미국 사용자는 iMessage와 RCS에서 추천을 받지만, 결제는 아마존 앱이나 웹사이트에서 Alexa for Shopping과 이어 가야 합니다. 지난 9월 메타 Muse를 막았던 아마존이 추천은 외부 에이전트에 맡기고 결제와 고객 계정은 쥐는 조건을 정한 것입니다.</p>
+<p><a href="https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping">Amazon</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>[속보] 미 하원, 중국행 AI 칩 막는 법안을 331대 0으로 통과시켰다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-house-chip-controls-1222/</link>

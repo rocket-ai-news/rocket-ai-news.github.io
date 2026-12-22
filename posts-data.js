@@ -1,5 +1,46 @@
     var POSTS = [
     {
+      id: "deepdive-amazon-instinct-1222", cat: "deep", time: "10:00", date: "2026-12-22",
+      ko: {
+        title: `아마존은 추천만 외부 에이전트에 맡기고 결제는 쥐었습니다`,
+        summary: `아마존이 개인 AI 비서 Instinct에 수억 개 상품 추천을 허용했습니다. 미국 사용자는 iMessage와 RCS에서 추천을 받지만, 결제는 아마존 앱이나 웹사이트에서 Alexa for Shopping과 이어 가야 합니다. 지난 9월 메타 Muse를 막았던 아마존이 추천은 외부 에이전트에 맡기고 결제와 고객 계정은 쥐는 조건을 정한 것입니다.`,
+        source: `Amazon`,
+        blocks: [
+          { label: `대표글`, text: `아마존이 막아 오던 외부 AI 에이전트에 처음으로 상품 목록을 열었습니다\n\n개인 AI 비서 Instinct가 이제 수억 개 아마존 상품을 추천합니다.\n\n그런데 결제는 Instinct에서 못 합니다.\n\n추천은 남의 에이전트에게 맡기고 돈 받는 순간만 왜 쥐고 있을까요? 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `분석 1`, text: `무슨 일이 있었는지부터 보겠습니다.\n아마존은 12월 21일 개인 AI 비서 Instinct와 제휴를 발표했습니다.\n미국 Instinct 사용자는 iMessage와 RCS 대화 안에서 아마존 상품 추천을 받습니다.\nInstinct는 사용자의 필요와 취향을 알고, 아마존의 Alexa for Shopping이 수억 개 상품 중에서 골라 줍니다.\n두 에이전트가 서로 대화하는 방식입니다.` },
+          { label: `분석 2`, text: `사용 방식은 단순합니다.\n따로 설정할 필요가 없고 아마존 계정을 연결하지 않아도 됩니다.\n어디서 사고 싶은지 말하면 Instinct가 취향을 기억합니다.\n마라톤을 준비하면 훈련 일정과 예산, 이전 구매를 보고 러닝화를 고릅니다.\n애플파이를 구우면 레시피와 함께 우편번호 기준 재료를 찾아 줍니다.` },
+          { label: `분석 3`, text: `핵심은 결제 직전에서 끊긴다는 점입니다.\n마음에 드는 상품을 누르면 아마존 앱이나 웹사이트로 넘어갑니다.\n거기서 Alexa for Shopping과 대화를 이어 가고, 로그인한 뒤 직접 결제합니다.\nInstinct 안에서는 장바구니 담기도, 결제도 안 됩니다.\n추천과 거래가 정확히 갈라져 있습니다.` },
+          { label: `분석 4`, text: `기술적으로는 아마존의 Shopping MCP가 연결 고리입니다.\nMCP는 AI 에이전트가 외부 도구와 데이터를 쓰게 해 주는 표준 방식입니다.\n아마존은 그 쇼핑 전용 버전을 만들어 Instinct와 Alexa for Shopping을 붙였습니다.\n스크래핑으로 몰래 긁어 가는 게 아니라, 아마존이 정한 통로로만 들어오는 구조입니다.\n통로를 쥔 쪽이 규칙도 정합니다.` },
+          { label: `분석 5`, text: `배경에는 차단의 역사가 있습니다.\n아마존은 지난 9월 메타의 Muse 에이전트를 자사 플랫폼에서 막았습니다.\n허가 없는 AI 에이전트 접근이 이용 약관 위반이라는 이유였습니다.\n메타는 Muse가 거래를 성사시키면 수수료를 받을 수 있다고 밝혀 왔습니다.\n아마존 입장에서는 매출의 일부를 남에게 떼어 주는 그림입니다.` },
+          { label: `분석 6`, text: `그래서 이번 제휴는 문을 연 게 아니라 문턱을 정한 겁니다.\nInstinct는 손님을 데려오는 역할, 즉 잠재 고객을 모으는 통로가 됩니다.\n결제와 고객 계정, 구매 데이터는 아마존 안에 남습니다.\nTechCrunch도 이 구조를 아마존의 고객 유치 장치라고 짚었습니다.\n에이전트 쇼핑을 반대하는 게 아니라, 자기 조건으로만 하겠다는 신호입니다.` },
+          { label: `분석 7`, text: `돈의 흐름은 아직 공개되지 않았습니다.\n아마존과 Instinct의 계약 조건은 비공개입니다.\n다만 아마존에서 광고비를 내고 상품을 띄우는 판매자는 그 광고를 Instinct 추천 안에도 실을 수 있습니다.\n추천이 광고로 채워질 수 있다는 뜻입니다.\nInstinct 창업자 Noah Shinn은 "더 많이 팔게 하는 게 아니라 맞는 물건을 찾게 돕는 것"이라고 말했습니다.` },
+          { label: `분석 8`, text: `Instinct의 다른 제휴와 비교하면 차이가 선명합니다.\nInstinct는 12월 14일부터 Booking.com과 Expedia 호텔을 대화 안에서 직접 예약합니다.\n여행은 끝까지 처리하는데 쇼핑은 결제 앞에서 넘깁니다.\n월마트도 승인된 에이전트가 검색부터 구매까지 하게 여는 방향을 발표했습니다.\n아마존은 경쟁사보다 한 발 뒤에서, 통제권을 더 쥐는 쪽을 골랐습니다.` },
+          { label: `분석 9`, text: `리스크도 있습니다.\n추천 단계에서 광고가 섞이면 에이전트가 누구를 위해 고르는지 흐려집니다.\n계약 조건이 비공개라 Instinct가 수수료를 받는지, 받는다면 얼마인지 알 수 없습니다.\n사용자는 에이전트를 바꿔 가며 결제해야 해서 경험이 끊깁니다.\n그리고 아마존 계정 없이 추천을 받는 구조라, 취향 데이터는 Instinct 쪽에 쌓입니다.` },
+          { label: `분석 10`, text: `앞으로 볼 지점은 세 가지입니다.\n첫째, 메타 Muse처럼 막힌 에이전트와도 같은 조건으로 합의하는지입니다.\n둘째, Shopping MCP를 다른 에이전트에게도 여는지, Instinct만의 특혜인지입니다.\n셋째, 결제까지 에이전트에게 넘기는 날이 오는지입니다.\n에이전트 쇼핑의 승부처는 추천 실력이 아니라, 누가 결제 버튼을 쥐느냐로 옮겨 가고 있습니다.` }
+        ],
+        sources: [ { label: `Amazon`, url: `https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping` } ]
+      },
+      en: {
+        title: `Amazon has opened its product listings to an outside AI agent for the first time`,
+        summary: `Amazon now lets the personal AI assistant Instinct recommend from hundreds of millions of products. U.S. users get picks inside iMessage and RCS, but checkout continues with Alexa for Shopping on Amazon's app or website. After blocking Meta's Muse in September, Amazon is handing recommendations to an outside agent while keeping payment and the customer account.`,
+        source: `Amazon`,
+        blocks: [
+          { label: `Main post`, text: `Amazon has opened its product listings to an outside AI agent for the first time\n\nThe personal AI assistant Instinct can now recommend from hundreds of millions of Amazon products.\n\nBut you cannot check out inside Instinct.\n\nWhy hand recommendations to someone else's agent and keep only the moment of payment? Deep dive in the replies 👇` },
+          { label: `Analysis 1`, text: `Start with what happened.\nOn December 21, Amazon announced a partnership with Instinct, a personal AI assistant.\nInstinct users in the U.S. now get Amazon product recommendations inside iMessage and RCS chats.\nInstinct knows the user's needs and preferences, and Amazon's Alexa for Shopping picks from hundreds of millions of products.\nThe two agents talk to each other.` },
+          { label: `Analysis 2`, text: `Using it is simple.\nThere is no setup, and no Amazon account linking.\nTell Instinct where you prefer to shop and it remembers.\nTraining for a marathon, it weighs your schedule, budget, and past purchases to pick running shoes.\nBaking an apple pie, it shares recipes and sources ingredients by your ZIP code.` },
+          { label: `Analysis 3`, text: `The key detail is where it stops: right before payment.\nTap a product and you move to Amazon's app or website.\nThere you continue with Alexa for Shopping, log in, and check out yourself.\nInside Instinct there is no cart and no checkout.\nRecommendation and transaction are cleanly split.` },
+          { label: `Analysis 4`, text: `Technically, Amazon's Shopping MCP is the connector.\nMCP is the standard way for AI agents to use outside tools and data.\nAmazon built a shopping version to link Instinct with Alexa for Shopping.\nThis is not scraping through the back door.\nIt is entry through a gate Amazon controls, on rules Amazon sets.` },
+          { label: `Analysis 5`, text: `The background is a history of blocking.\nIn September, Amazon blocked Meta's Muse agent from its platform.\nUnauthorized AI agent access violated its conditions of use, Amazon said.\nMeta has said Muse may eventually take a percentage of purchases it enables.\nFor Amazon, that means handing part of the sale to someone else.` },
+          { label: `Analysis 6`, text: `So this deal does not open the door. It sets the threshold.\nInstinct becomes the channel that brings in potential customers.\nCheckout, the customer account, and purchase data stay inside Amazon.\nTechCrunch called the arrangement lead generation for Amazon.\nAmazon is not against agentic commerce. It just wants it on its own terms.` },
+          { label: `Analysis 7`, text: `The money flow is still undisclosed.\nTerms of the Amazon and Instinct deal were not revealed.\nBut sellers who pay to promote products on Amazon can have those ads appear inside Instinct recommendations.\nRecommendations can carry advertising.\nInstinct founder Noah Shinn said the job is not to sell people more things, but to help them find the right things.` },
+          { label: `Analysis 8`, text: `Compare it with Instinct's other deals and the gap is clear.\nSince December 14, Instinct books Booking.com and Expedia hotels directly inside the chat.\nTravel goes end to end. Shopping hands off before payment.\nWalmart has moved to let approved agents search and buy.\nAmazon chose a step behind its rival, holding tighter control.` },
+          { label: `Analysis 9`, text: `There are risks too.\nIf ads mix into recommendations, whose interest the agent serves gets blurry.\nWith terms undisclosed, nobody knows whether Instinct earns a cut, or how much.\nUsers must switch agents to pay, so the experience breaks in the middle.\nAnd with no Amazon account needed, preference data piles up on Instinct's side.` },
+          { label: `Analysis 10`, text: `Watch three things next.\nFirst, whether Amazon reaches the same terms with blocked agents like Meta's Muse.\nSecond, whether Shopping MCP opens to other agents or stays an Instinct privilege.\nThird, whether checkout ever moves into the agent.\nThe contest in agentic shopping is shifting from recommendation skill to who holds the buy button.` }
+        ],
+        sources: [ { label: `Amazon`, url: `https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping` } ]
+      }
+    },
+    {
       id: "breaking-house-chip-controls-1222", cat: "breaking", time: "09:23", date: "2026-12-22",
       ko: {
         title: `[속보] 미 하원, 중국행 AI 칩 막는 법안을 331대 0으로 통과시켰다`,
