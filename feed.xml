@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 08:22:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:05:00 GMT</lastBuildDate>
+    <item>
+      <title>메타가 내 AI 비서와 친구의 AI 비서가 직접 약속을 잡게 했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-evening-1222/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-evening-1222/</guid>
+      <pubDate>Tue, 22 Dec 2026 11:05:00 GMT</pubDate>
+      <category>속보</category>
+      <description>메타가 서로 승인한 사람의 Muse끼리 일정을 조율하는 Muse Network를 열었고, 암호화 채널과 샌드박스 안에서 연결별 공유 범위를 정합니다. 딥시크는 웹·앱 일반 사용자에게 처음으로 사용량 기반 요금을 받을 계획이라고 보도됐고, 피클은 7,300만 달러를 유치해 한국 월간 이용자 100만을 회사 발표로 밝혔습니다. Moonshot은 첫 Flash 모델 Kimi K3.2 Flash를 입력 100만 토큰당 0.30달러 예정으로 공개했습니다.</description>
+      <content:encoded><![CDATA[<p>메타가 서로 승인한 사람의 Muse끼리 일정을 조율하는 Muse Network를 열었고, 암호화 채널과 샌드박스 안에서 연결별 공유 범위를 정합니다. 딥시크는 웹·앱 일반 사용자에게 처음으로 사용량 기반 요금을 받을 계획이라고 보도됐고, 피클은 7,300만 달러를 유치해 한국 월간 이용자 100만을 회사 발표로 밝혔습니다. Moonshot은 첫 Flash 모델 Kimi K3.2 Flash를 입력 100만 토큰당 0.30달러 예정으로 공개했습니다.</p>
+<p><a href="https://www.macrumors.com/2026/12/21/meta-muse-network/">MacRumors</a> · <a href="https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report">SCMP</a> · <a href="https://www.koreatimes.co.kr/business/companies/20261222/ai-agent-pickle-draws-73-mil-investment">Korea Times</a> · <a href="https://www.kimi.ai/blog/kimi-k3-2-flash">Kimi</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>SAP, AI 계획 회사 Pigment를 30억 달러에 사기로 협상 중이다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-sap-pigment-1222/</link>

@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-evening-1222", cat: "justin", time: "20:05", date: "2026-12-22",
+      ko: {
+        title: `메타가 내 AI 비서와 친구의 AI 비서가 직접 약속을 잡게 했습니다`,
+        summary: `메타가 서로 승인한 사람의 Muse끼리 일정을 조율하는 Muse Network를 열었고, 암호화 채널과 샌드박스 안에서 연결별 공유 범위를 정합니다. 딥시크는 웹·앱 일반 사용자에게 처음으로 사용량 기반 요금을 받을 계획이라고 보도됐고, 피클은 7,300만 달러를 유치해 한국 월간 이용자 100만을 회사 발표로 밝혔습니다. Moonshot은 첫 Flash 모델 Kimi K3.2 Flash를 입력 100만 토큰당 0.30달러 예정으로 공개했습니다.`,
+        source: `MacRumors, Korea Times`,
+        blocks: [
+          { label: `대표글`, text: `메타가 내 AI 비서와 친구의 AI 비서가 직접 약속을 잡게 했습니다\n\n📌 방금 들어온 소식\n• 메타 Muse Network, 비서끼리 일정 조율 시작\n• 딥시크, 일반 사용자도 쓴 만큼 내는 요금제 보도\n• 피클, 7,300만 달러 유치하고 한국 이용자 100만\n• Kimi K3.2 Flash, 입력 100만 토큰에 0.30달러\n\n출처: MacRumors, Korea Times` },
+          { label: `상세 1`, text: `메타가 Muse Network를 열었습니다.\n서로 승인한 사람의 Muse끼리 직접 대화합니다.\n각자 주인의 달력을 확인해 저녁 약속을 잡습니다.\n상대 비서는 내가 왜 바쁜지 알 필요가 없습니다.\n대화는 암호화 채널과 샌드박스 안에서 이뤄집니다.\n공유 범위는 연결마다 따로 정할 수 있습니다.\n초대는 페이스북 친구나 인스타 맞팔만 보낼 수 있습니다.\nWhatsApp 지원은 나중에 온다고 했습니다.\n\n딥시크가 일반 사용자에게 처음 돈을 받을 계획이라고 보도됐습니다.\nLatePost 보도를 SCMP가 전했고 딥시크는 논평하지 않았습니다.\n월정액이 아니라 쓴 만큼 내는 방식입니다.\n무료 사용이 기본이지만 한도가 생깁니다.\n무료 한도를 넘기면 유료로 바꿔 계속 쓸 수 있습니다.\n요금은 개발자용 API 가격을 참고한다고 했습니다.\n구체적인 무료 한도와 가격은 아직 나오지 않았습니다.` },
+          { label: `상세 2`, text: `피클이 7,300만 달러를 유치했다고 밝혔습니다.\n국내 매체는 시드 이후 누적 금액으로 전했습니다.\nBloomberg는 시리즈 A 라운드로 표기했습니다.\nAltos Ventures, HongShan 등이 새로 들어왔습니다.\nY Combinator와 NFX도 다시 참여했습니다.\n한국 월간 활성 이용자는 4만 명에서 100만 명이 됐습니다.\n10월 베타 뒤 두 달 만, 회사 발표 수치입니다.\n\nMoonshot이 Kimi K3.2 Flash를 공개했습니다.\nKimi 계열 첫 Flash 모델입니다.\n맥락은 100만 토큰, 이미지와 영상도 입력받습니다.\nAPI 가격은 입력 100만 토큰 0.30달러로 예정됐습니다.\n출력은 100만 토큰 1.20달러, 캐시는 0.006달러입니다.\nAPI와 모델 가중치는 몇 주 뒤에 열립니다.\n어려운 작업은 K3.1 Pro가 더 강하다고 했습니다.` }
+        ],
+        sources: [ { label: `MacRumors`, url: `https://www.macrumors.com/2026/12/21/meta-muse-network/` }, { label: `SCMP`, url: `https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report` }, { label: `Korea Times`, url: `https://www.koreatimes.co.kr/business/companies/20261222/ai-agent-pickle-draws-73-mil-investment` }, { label: `Kimi`, url: `https://www.kimi.ai/blog/kimi-k3-2-flash` } ]
+      },
+      en: {
+        title: `Meta now lets your AI assistant make plans directly with your friend's assistant`,
+        summary: `Meta opened Muse Network, where Muses of mutually approved people coordinate schedules over an encrypted, sandboxed channel with per-connection sharing rules. DeepSeek reportedly plans its first pay-as-you-go pricing for consumer web and app users, and Pickle raised $73M, saying it reached 1M monthly users in Korea. Moonshot released Kimi K3.2 Flash, its first Flash model, with API pricing planned at $0.30 per million input tokens.`,
+        source: `MacRumors, Korea Times`,
+        blocks: [
+          { label: `Main post`, text: `Meta now lets your AI assistant make plans directly with your friend's assistant\n\n📌 Just in\n• Meta Muse Network lets assistants coordinate schedules\n• DeepSeek reportedly plans pay-as-you-go for consumers\n• Pickle raises $73M, hits 1M monthly users in Korea\n• Kimi K3.2 Flash: $0.30 per million input tokens\n\nSource: MacRumors, Korea Times` },
+          { label: `Detail 1`, text: `Meta Muse Network: approved Muses talk directly.\nEach checks its owner's calendar to set a date.\nThe other never learns why you are busy.\nEncrypted channel, sandbox, per-connection sharing rules.\nInvites: Facebook friends or mutual Instagram follows only.\n\nDeepSeek may charge consumers for the first time.\nSCMP relayed LatePost; no DeepSeek comment.\nPay as you go, not a subscription.\nFree with a cap, then paid mode at API-linked rates.` },
+          { label: `Detail 2`, text: `Pickle raised $73M, the company says.\nKorean outlets: total since seed. Bloomberg: Series A.\nAltos, HongShan in; Y Combinator, NFX back.\nKorea monthly users 40,000 to 1M in two months.\n\nKimi K3.2 Flash: Moonshot's first Flash model.\n1M context, image and video input.\nAPI planned $0.30 in, $1.20 out per million tokens.\nWeights and API in coming weeks. K3.1 Pro still stronger.` }
+        ],
+        sources: [ { label: `MacRumors`, url: `https://www.macrumors.com/2026/12/21/meta-muse-network/` }, { label: `SCMP`, url: `https://www.scmp.com/tech/big-tech/article/3378892/deepseek-plans-charge-website-and-mobile-app-users-first-time-report` }, { label: `Korea Times`, url: `https://www.koreatimes.co.kr/business/companies/20261222/ai-agent-pickle-draws-73-mil-investment` }, { label: `Kimi`, url: `https://www.kimi.ai/blog/kimi-k3-2-flash` } ]
+      }
+    },
+    {
       id: "breaking-sap-pigment-1222", cat: "breaking", time: "17:22", date: "2026-12-22", origin_time: "2026-12-22 16:30",
       ko: {
         title: `SAP, AI 계획 회사 Pigment를 30억 달러에 사기로 협상 중이다`,
