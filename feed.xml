@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:23:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:23:00 GMT</lastBuildDate>
+    <item>
+      <title>[속보] 미 하원, 중국행 AI 칩 막는 법안을 331대 0으로 통과시켰다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-house-chip-controls-1222/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-house-chip-controls-1222/</guid>
+      <pubDate>Tue, 22 Dec 2026 00:23:00 GMT</pubDate>
+      <category>속보</category>
+      <description>미 하원이 AI 칩 수출통제 법안을 331대 0으로 통과시켜 트럼프 대통령에게 보냈고, 서명하면 법이 됩니다. 상원은 일요일 새벽 반대 없이 이미 통과시킨 상태입니다.</description>
+      <content:encoded><![CDATA[<p>미 하원이 AI 칩 수출통제 법안을 331대 0으로 통과시켜 트럼프 대통령에게 보냈고, 서명하면 법이 됩니다. 상원은 일요일 새벽 반대 없이 이미 통과시킨 상태입니다.</p>
+<p><a href="https://www.koreatimes.co.kr/world/20261222/us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump">Reuters</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>[속보] 앤트로픽, Claude Opus 5.6과 Sonnet 5.6을 같은 가격에 내놨다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-claude-56-1222/</link>

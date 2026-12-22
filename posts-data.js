@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-house-chip-controls-1222", cat: "breaking", time: "09:23", date: "2026-12-22",
+      ko: {
+        title: `[속보] 미 하원, 중국행 AI 칩 막는 법안을 331대 0으로 통과시켰다`,
+        summary: `미 하원이 AI 칩 수출통제 법안을 331대 0으로 통과시켜 트럼프 대통령에게 보냈고, 서명하면 법이 됩니다. 상원은 일요일 새벽 반대 없이 이미 통과시킨 상태입니다.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 미 하원, 중국행 AI 칩 막는 법안을 331대 0으로 통과시켰다\n\n미 하원이 AI 칩 수출통제 법안을 331대 0으로 통과시켰습니다.\n법안은 트럼프 대통령에게 넘어갔고, 서명하면 법이 됩니다.\n상원은 일요일 새벽 반대 없이 이미 통과시킨 상태였습니다.\n\n출처: Reuters\n\n동맹국 장비까지 건드리는 조항이 왜 유럽을 화나게 했는지, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `분석 1`, text: `법안 이름은 Export Controls Modernization Act입니다.\nAI Overwatch Act, Chip Security Act, MATCH Act 세 법안을 하나로 묶었습니다.\n원래 국방수권법에 넣으려다 막히자 별도 패키지로 떼어내 통과시켰습니다.` },
+          { label: `분석 2`, text: `핵심은 세 가지입니다.\n중국 등 우려국에 첨단 칩을 팔 때 의회가 수출 결정을 들여다볼 수 있게 했습니다.\n수출 칩에는 위치 확인 기술을 넣어 밀수·우회 반입을 추적하게 했습니다.` },
+          { label: `분석 3`, text: `MATCH Act는 동맹국까지 압박합니다.\n네덜란드와 일본이 장비 수출통제를 미국 수준으로 올리지 않으면, ASML의 DUV 노광장비 같은 동맹국 장비에 미국이 일방 제한을 걸 수 있습니다.\nEU와 네덜란드 정부는 이를 두고 강하게 반발했습니다.` },
+          { label: `분석 4`, text: `배경에는 엔비디아 스캔들이 있습니다.\n젠슨 황 CEO가 양당 의원들의 청문회 질의를 받았고, 첨단 칩이 중국으로 흘러갔다는 의혹이 커졌습니다.\n상무장관 하워드 러트닉도 지난주 의회에서 집행 부실을 추궁받았습니다.` },
+          { label: `분석 5`, text: `이제 공은 트럼프 대통령에게 넘어갔습니다.\n백악관은 서명할지 즉답하지 않았습니다.\n서명하면 칩 위치 추적과 동맹국 장비 제한이 법으로 굳고, 엔비디아의 중국 판매 길은 더 좁아집니다.\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.koreatimes.co.kr/world/20261222/us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump` } ]
+      },
+      en: {
+        title: `[Breaking] US House passes AI chip export controls 331 to 0, sends bill to Trump`,
+        summary: `The US House passed AI chip export-control legislation 331 to 0 and sent it to President Trump, whose signature would make it law. The Senate had already approved it unanimously early Sunday.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] US House passes AI chip export controls 331 to 0, sends bill to Trump\n\nThe US House passed AI chip export-control legislation 331 to 0.\nThe bill now goes to President Trump, whose signature would make it law.\nThe Senate had already approved it unanimously early Sunday.\n\nSource: Reuters\n\nWhy did the clause touching allied equipment anger Europe? Deep dive in the replies 👇` },
+          { label: `Analysis 1`, text: `The package is called the Export Controls Modernization Act.\nIt bundles the AI Overwatch Act, the Chip Security Act and the MATCH Act.\nLawmakers stripped the bills from the stalled defense bill and passed them as a standalone package.` },
+          { label: `Analysis 2`, text: `There are three core pieces.\nCongress gets oversight over advanced chip exports to countries of concern, including China.\nExported chips must carry location-verification technology to track smuggling and diversion.` },
+          { label: `Analysis 3`, text: `The MATCH Act pressures allies too.\nIf the Netherlands and Japan do not raise equipment controls to US levels, Washington can unilaterally restrict allied gear such as ASML's DUV lithography tools.\nThe EU and the Dutch government pushed back hard.` },
+          { label: `Analysis 4`, text: `The backdrop is the Nvidia scandal.\nCEO Jensen Huang faced bipartisan grilling in congressional hearings amid allegations that advanced chips reached China.\nCommerce Secretary Howard Lutnick was also pressed last week over lax enforcement.` },
+          { label: `Analysis 5`, text: `The ball is now with President Trump.\nThe White House did not immediately say whether he will sign it.\nIf he does, chip tracking and allied-equipment limits become law, narrowing Nvidia's path to China further.\n\nRocket AI, delivering AI news at rocket speed 🚀` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.koreatimes.co.kr/world/20261222/us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump` } ]
+      }
+    },
+    {
       id: "breaking-claude-56-1222", cat: "breaking", time: "07:23", date: "2026-12-22",
       ko: {
         title: `[속보] 앤트로픽, Claude Opus 5.6과 Sonnet 5.6을 같은 가격에 내놨다`,
