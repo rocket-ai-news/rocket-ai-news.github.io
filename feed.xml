@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <item>
+      <title>SK브로드밴드에서 데이터센터를 떼어낸 AI 인프라 회사 SK호라이즌이 내년 2월 출범합니다</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-sk-horizon-1222/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-sk-horizon-1222/</guid>
+      <pubDate>Tue, 22 Dec 2026 07:00:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>정부가 SK브로드밴드의 데이터센터·해저케이블 사업 분할을 조건부 인가해 SK호라이즌이 내년 2월 1일 출범하고, SK브로드밴드는 5년간 통신망에 약 4조1700억원 이상을 투자한다. LGU+는 피클과 업무협약을 맺어 GPU 인프라 지원과 익시오 연동을 추진하고, 플래티어 조사에서는 AI 비서가 최저가보다 배송·반품 조건이 명확한 쇼핑몰을 먼저 골랐다. 달파는 사람 행동을 예측하는 소셜 월드모델로 470억원 시리즈A 투자를 유치했다.</description>
+      <content:encoded><![CDATA[<p>정부가 SK브로드밴드의 데이터센터·해저케이블 사업 분할을 조건부 인가해 SK호라이즌이 내년 2월 1일 출범하고, SK브로드밴드는 5년간 통신망에 약 4조1700억원 이상을 투자한다. LGU+는 피클과 업무협약을 맺어 GPU 인프라 지원과 익시오 연동을 추진하고, 플래티어 조사에서는 AI 비서가 최저가보다 배송·반품 조건이 명확한 쇼핑몰을 먼저 골랐다. 달파는 사람 행동을 예측하는 소셜 월드모델로 470억원 시리즈A 투자를 유치했다.</p>
+<p><a href="https://www.aitimes.com/news/articleView.html?idxno=218753">AI타임스</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218735">AI타임스</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218744">AI타임스</a> · <a href="https://m.etnews.com/20261221000383">전자신문</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>오픈AI가 취약점을 찾고 직접 패치까지 하는 보안 모델을 선별 고객에게 열었습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-noon-1222/</link>

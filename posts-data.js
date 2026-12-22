@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "korea-sk-horizon-1222", cat: "korea", time: "16:00", date: "2026-12-22", origin_time: "2026-12-22 15:01",
+      ko: {
+        title: `SK브로드밴드에서 데이터센터를 떼어낸 AI 인프라 회사 SK호라이즌이 내년 2월 출범합니다`,
+        summary: `정부가 SK브로드밴드의 데이터센터·해저케이블 사업 분할을 조건부 인가해 SK호라이즌이 내년 2월 1일 출범하고, SK브로드밴드는 5년간 통신망에 약 4조1700억원 이상을 투자한다. LGU+는 피클과 업무협약을 맺어 GPU 인프라 지원과 익시오 연동을 추진하고, 플래티어 조사에서는 AI 비서가 최저가보다 배송·반품 조건이 명확한 쇼핑몰을 먼저 골랐다. 달파는 사람 행동을 예측하는 소셜 월드모델로 470억원 시리즈A 투자를 유치했다.`,
+        source: `AI타임스, 전자신문`,
+        blocks: [
+          { label: `대표글`, text: `SK브로드밴드에서 데이터센터를 떼어낸 AI 인프라 회사 SK호라이즌이 내년 2월 출범합니다\n\n📌 오늘의 국내 AI 소식\n• SK호라이즌 내년 2월 출범, 통신망에 5년간 4조1700억원 투자\n• LGU+, 피클과 손잡고 GPU 인프라와 익시오 연동 추진\n• AI 비서, 최저가보다 배송·반품 조건 보고 쇼핑몰 골랐다\n• 달파, 사람 행동 예측 AI로 470억원 투자 유치\n\n출처: AI타임스, 전자신문` },
+          { label: `상세 1`, text: `정부가 SK브로드밴드의 데이터센터·해저케이블 사업 분할을 조건부 인가했습니다\n새 회사 SK호라이즌은 내년 2월 1일 출범하고, SK텔레콤이 두 회사 지분을 각각 100% 보유합니다.\nSK브로드밴드는 향후 5년간 통신망에 약 4조1700억원 이상을 투자해야 합니다.\n이는 분할 전 5년 투자액 3조5400억원보다 6320억원 많은 규모입니다.\nSK텔레콤은 KKR과 IMM 컨소시엄에서 총 3조800억원을 유치할 계획입니다.\n조건에는 318MW 이상 데이터센터와 해저 케이블 3개 이상 확충 계획도 들어갔습니다.\n\nLGU+가 개인 AI 에이전트 기업 피클과 업무협약을 맺었습니다\n양사는 AI 인프라, 익시오 연계, U+ONE 기반 AI 커머스 등 5개 분야에서 협력을 모색합니다.\nLGU+는 소버린 클라우드와 데이터센터, GPU 공급으로 피클 운영을 지원할 예정입니다.\n피클 에이전트와 AI 통화 에이전트 익시오를 연계하는 방안도 검토합니다.` },
+          { label: `상세 2`, text: `AI 쇼핑 비서는 최저가보다 구매 조건이 명확한 쇼핑몰을 먼저 골랐습니다\n플래티어가 국내 쇼핑몰 100곳을 조사하고 피클과 뮤즈로 교차 검증했습니다.\n피클은 330원 저렴한 오픈마켓 대신 배송 예정일이 표시된 공식 스토어를 추천했습니다.\n배송 예정일과 반품비 등이 글자로 표시된 곳은 45곳 중 1곳뿐이었습니다.\n접근 제한 파일을 적용한 쇼핑몰 8곳 모두 AI 비서가 상품 페이지를 읽었습니다.\n\n달파가 사람 행동을 예측하는 AI로 470억원 시리즈A 투자를 유치했습니다\n누적 투자금은 603억원으로 늘었고, 크래프톤과 미래에셋벤처투자 등이 참여했습니다.\n달파의 소셜 월드모델은 가격 변화에 따른 소비자 반응 등을 모의실험합니다.\n2023년 설립 이후 국내 기업 300여곳을 고객사로 확보했다고 밝혔습니다.\n투자금은 연구개발 인력 확보와 소셜 월드모델 개발에 집중 투입합니다.` }
+        ],
+        sources: [ { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218753` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218735` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218744` }, { label: `전자신문`, url: `https://m.etnews.com/20261221000383` } ]
+      },
+      en: {
+        title: `SK Horizon, the AI infrastructure company spun off from SK Broadband's data centers, launches next February`,
+        summary: `The government conditionally approved spinning off SK Broadband's data center and submarine cable business, so SK Horizon launches on February 1 next year and SK Broadband must invest at least about 4.17 trillion won in its telecom network over five years. LG U+ signed an agreement with Pickle to support GPU infrastructure and link its ixi-O service, while a Plateer survey found AI assistants chose stores with clear delivery and return terms over the lowest price. Dalpha raised 47 billion won in Series A funding for a social world model that predicts human behavior.`,
+        source: `AI Times, ETNews`,
+        blocks: [
+          { label: `Main post`, text: `SK Horizon, the AI infrastructure company spun off from SK Broadband's data centers, launches next February\n\n📌 Today's Korean AI news\n• SK Horizon launches next February, with 4.17 trillion won in telecom network investment over 5 years\n• LG U+ teams up with Pickle on GPU infrastructure and ixi-O integration\n• AI assistants chose stores by delivery and return terms, not lowest price\n• Dalpha raises 47 billion won for AI that predicts human behavior\n\nSources: AI Times, ETNews` },
+          { label: `Detail 1`, text: `The government conditionally approved spinning off SK Broadband's data center and submarine cable business.\nThe new company, SK Horizon, launches on February 1 next year, and SK Telecom will hold 100% of each company.\nSK Broadband must invest at least about 4.17 trillion won in its telecom network over the next five years.\nThat is 632 billion won more than the 3.54 trillion won invested in the five years before the split.\nSK Telecom plans to raise a total of 3.08 trillion won from a KKR and IMM consortium.\nThe conditions also include plans to expand to at least 318MW of data centers and at least three submarine cables.\n\nLG U+ signed an agreement with Pickle, a personal AI agent company.\nThe two will explore cooperation in five areas, including AI infrastructure, ixi-O integration, and AI commerce based on U+ONE.\nLG U+ plans to support Pickle's operations with sovereign cloud, data centers, and GPU supply.\nThey will also consider linking the Pickle agent with ixi-O, the AI call agent.` },
+          { label: `Detail 2`, text: `AI shopping assistants chose stores with clear purchase terms over the lowest price.\nPlateer surveyed 100 Korean online stores and cross-checked with Pickle and Muse.\nPickle recommended an official store showing an estimated delivery date over an open market listing that was 330 won cheaper.\nOnly 1 of 45 stores showed the estimated delivery date and return fee as text.\nAI assistants read the product pages of all 8 stores that had applied access-restriction files.\n\nDalpha raised 47 billion won in Series A funding for AI that predicts human behavior.\nTotal funding rose to 60.3 billion won, with Krafton and Mirae Asset Venture Investment among the participants.\nDalpha's social world model simulates outcomes such as consumer reactions to price changes.\nIt said it has won about 300 Korean companies as customers since its founding in 2023.\nThe funds will go mainly to hiring R&D staff and developing the social world model.` }
+        ],
+        sources: [ { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218753` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218735` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218744` }, { label: `ETNews`, url: `https://m.etnews.com/20261221000383` } ]
+      }
+    },
+    {
       id: "digest-noon-1222", cat: "justin", time: "12:03", date: "2026-12-22",
       ko: {
         title: `오픈AI가 취약점을 찾고 직접 패치까지 하는 보안 모델을 선별 고객에게 열었습니다`,
