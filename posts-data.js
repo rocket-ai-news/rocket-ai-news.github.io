@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-dawn-1223", cat: "justin", time: "04:03", date: "2026-12-23",
+      ko: {
+        title: `이제 개발자는 침대에 누워서도 AI가 짠 코드를 승인해 합칠 수 있습니다`,
+        summary: `Cognition이 Devin을 iPhone과 iPad 앱으로 내놓아 폰에서 세션을 시작하고 PR 검토와 머지까지 할 수 있게 했습니다. 인도 비영리단체는 경쟁 AI 비서의 WhatsApp 접근을 복원하지 않으면 메타의 Muse 제공을 막아 달라고 경쟁 당국에 신고했습니다. Mujin은 시리즈 D 확장으로 1억6,800만 달러를 확보했고, 구글은 AI 검색 클릭 감소를 인정한 Cloud 블로그 글을 지우고 편집 실수였다고 사과했습니다.`,
+        source: `TechCrunch, Mujin`,
+        blocks: [
+          { label: `대표글`, text: `이제 개발자는 침대에 누워서도 AI가 짠 코드를 승인해 합칠 수 있습니다\n\n📌 방금 들어온 소식\n• Devin, iPhone·iPad 앱으로 코드 검토와 머지까지\n• 인도 단체, 경쟁 비서 막으면 Muse도 막아 달라고 신고\n• Mujin, 공장 로봇 소프트웨어에 1억6,800만 달러 확보\n• 구글, AI 검색 클릭 줄었다는 자사 글을 지우고 사과\n\n출처: TechCrunch, Mujin` },
+          { label: `상세 1`, text: `Cognition이 Devin을 iPhone과 iPad에 내놨습니다.\n폰에서 코딩 세션을 시작할 수 있습니다.\nDevin은 클라우드에서 계속 일합니다.\n입력이 필요하면 푸시 알림이 옵니다.\n개발자는 PR을 검토하고 머지까지 폰에서 끝냅니다.\n음성 세션도 됩니다.\n앱은 무료, Pro는 월 25.99달러입니다.\nMax는 월 259.99달러로 인앱 결제 가격입니다.\nAndroid 앱은 Devin 봇이 만들었다고 했습니다.\n\n인도 비영리단체가 경쟁 당국에 신고했습니다.\nTogether We Fight Society의 신고서는 505쪽입니다.\n경쟁 비서 접근을 되돌려 달라는 내용입니다.\n안 되면 메타 Muse 제공도 막아 달라고 했습니다.\n인도 WhatsApp 이용자는 5억 명이 넘습니다.\n경쟁 에이전트를 끊은 이틀 뒤 Muse가 나왔습니다.\n당국은 접수만 확인했고 추가 요청은 아직 없습니다.\n메타와 당국은 TechCrunch 질의에 답하지 않았습니다.` },
+          { label: `상세 2`, text: `Mujin이 1억6,800만 달러를 확보했습니다.\n시리즈 D 확장으로 지분 7,000만 달러입니다.\n나머지 9,800만 달러는 부채 조달입니다.\n누적 조달액은 약 5억7,900만 달러가 됐습니다.\nDENSO와 SK Square 후원 TGC Square 등이 참여했습니다.\n돈은 MujinOS와 공장·창고 자동화에 씁니다.\n로봇과 설비를 디지털 트윈으로 묶습니다.\n\n구글이 Cloud 블로그 글을 지우고 사과했습니다.\nAI 검색에서 원문을 누르는 사람이 훨씬 적다고 썼던 글입니다.\n구글은 편집 실수라고 설명했습니다.\n글이 너무 넓게 쓰였다는 것입니다.\nSearch 공식 안내와 맞지 않는다고 했습니다.\n클릭이 얼마나 줄었는지 수치는 없었습니다.\n검색 쪽은 클릭이 안정적이라고 말해 왔습니다.` }
+        ],
+        sources: [ { label: `TechCrunch Devin`, url: `https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/` }, { label: `TechCrunch India`, url: `https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/` }, { label: `Mujin`, url: `https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation` }, { label: `TechCrunch Google`, url: `https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/` } ]
+      },
+      en: {
+        title: `Developers can now approve and merge AI-written code from bed`,
+        summary: `Cognition brought Devin to iPhone and iPad, letting developers start sessions, review pull requests and merge from their phones. An Indian nonprofit asked the competition regulator to restrain Meta's Muse unless rival AI assistants regain WhatsApp access. Mujin secured $168M in a Series D extension, and Google deleted a Cloud blog post on falling AI search clicks, calling it an editorial lapse.`,
+        source: `TechCrunch, Mujin`,
+        blocks: [
+          { label: `Main post`, text: `Developers can now approve and merge AI-written code from bed\n\n📌 Just in\n• Devin lands on iPhone and iPad, PR review to merge\n• India group: unblock rival assistants or block Muse too\n• Mujin secures $168M for factory robot software\n• Google deletes its own post on falling AI search clicks\n\nSource: TechCrunch, Mujin` },
+          { label: `Detail 1`, text: `Devin is now on iPhone and iPad.\nStart sessions from your phone.\nIt keeps working in the cloud and pings you.\nReview and merge PRs without a computer.\nFree app; Pro $25.99, Max $259.99 a month.\nA Devin bot built its Android app.\n\nAn Indian nonprofit filed 505 pages.\nIt wants rival WhatsApp access restored.\nIf not, restrain Muse, it asks.\nWhatsApp has over 500M users in India.\nMuse came two days after the rival cutoff.\nThe CCI has only acknowledged receipt.\nNo comment from Meta or CCI.` },
+          { label: `Detail 2`, text: `Mujin secured $168M, Series D extension.\n$70M equity plus $98M debt.\nCumulative financing: about $579M.\nDENSO and SK Square-backed TGC Square joined.\nFunds go to MujinOS factory automation.\n\nGoogle deleted a Cloud post and apologized.\nIt said far fewer click through with AI search.\nGoogle called it an editorial lapse.\nThe post was framed too broadly.\nIt clashed with official Search guidance.\nNo decline figure was given.` }
+        ],
+        sources: [ { label: `TechCrunch Devin`, url: `https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/` }, { label: `TechCrunch India`, url: `https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/` }, { label: `Mujin`, url: `https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation` }, { label: `TechCrunch Google`, url: `https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/` } ]
+      }
+    },
+    {
       id: "digest-evening-1222", cat: "justin", time: "20:05", date: "2026-12-22",
       ko: {
         title: `메타가 내 AI 비서와 친구의 AI 비서가 직접 약속을 잡게 했습니다`,
