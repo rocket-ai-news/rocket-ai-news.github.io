@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-noon-1222", cat: "justin", time: "12:03", date: "2026-12-22",
+      ko: {
+        title: `오픈AI가 취약점을 찾고 직접 패치까지 하는 보안 모델을 선별 고객에게 열었습니다`,
+        summary: `오픈AI가 GPT-6.2 Cyber를 Daybreak Red 선별 고객에게 열었고, ExploitBench Plus 성공률은 82.7%로 Gemini Titanium 63.5%를 앞섰습니다. Nscale의 앤트로픽용 데이터센터에서는 철골 일부가 무너졌다는 보도가 나왔고, Proton은 75개 언어 번역 서비스를, Reflection은 8,390억 매개변수 베이스 모델을 승인 기업에 열었습니다.`,
+        source: `OpenAI, Reuters`,
+        blocks: [
+          { label: `대표글`, text: `오픈AI가 취약점을 찾고 직접 패치까지 하는 보안 모델을 선별 고객에게 열었습니다\n\n📌 방금 들어온 소식\n• 오픈AI GPT-6.2 Cyber, 익스플로잇 시험 82.7% 성공\n• Nscale, 앤트로픽용 데이터센터 철골 일부 붕괴 보도\n• Proton, 로그 안 남긴다는 번역 서비스 75개 언어로 출시\n• Reflection, 8,390억 매개변수 베이스 모델 기업에 개방\n\n출처: OpenAI, Reuters` },
+          { label: `상세 1`, text: `오픈AI가 GPT-6.2 Cyber를 Daybreak Red 선별 고객에게 열었습니다.\nAmazon Bedrock으로도 쓸 수 있습니다.\nExploitBench Plus 성공률 82.7%, Gemini Titanium 63.5%였습니다.\nMythos 5.2는 36.5%, 수치는 오픈AI 자체 평가입니다.\n출력 토큰은 Gemini보다 5배 넘게 적게 썼다고 했습니다.\n바이너리와 펌웨어 취약점을 찾고 직접 패치합니다.\n실제 기기나 자체 에뮬레이터로 패치를 검증합니다.\n\nNscale의 앤트로픽용 데이터센터 철골이 일부 무너졌습니다.\nFT 보도를 Reuters가 전했고 즉시 검증은 못 했습니다.\n12월 초 강풍에 Monarch 캠퍼스 철골이 붕괴했습니다.\n크레인과 지게차 최소 2대가 파손됐고 부상은 없었습니다.\n450억 달러 계약의 중심 사업입니다.\n2월까지 자금 못 구하면 앤트로픽이 계약을 끝낼 수 있습니다.` },
+          { label: `상세 2`, text: `Proton이 번역 서비스 Proton Translate를 출시했습니다.\n75개 언어로 텍스트, 이미지, 문서를 번역합니다.\n브라우저가 암호화해 보내고 서버가 복호화해 번역합니다.\n서버 로그를 남기지 않고 학습에도 쓰지 않는다고 했습니다.\n계정 없이 한 번에 2,000자까지 무료로 쓸 수 있습니다.\n무료 계정은 5,000자, 유료 플랜은 10,000자까지입니다.\n지금은 웹에서만 쓸 수 있습니다.\n\nReflection이 Beam 2.0 Base를 승인 기업에 열었습니다.\n전체 8,390억, 토큰당 390억 매개변수가 활성화됩니다.\n30.7조 토큰으로 학습한 베이스 모델입니다.\n바로 쓰는 비서가 아니라 기업이 직접 후학습해야 합니다.\n후학습한 모델 가중치는 고객이 소유합니다.\n완성본은 내년 초 허용 라이선스로 낼 계획입니다.` }
+        ],
+        sources: [ { label: `OpenAI`, url: `https://openai.com/index/introducing-gpt-6-2-cyber/` }, { label: `Reuters`, url: `https://www.channelnewsasia.com/business/nscales-data-centre-anthropic-suffered-partial-collapse-days-work-halt-ft-reports-6729076` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/` }, { label: `VentureBeat`, url: `https://venturebeat.com/ai/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models` } ]
+      },
+      en: {
+        title: `OpenAI opened a security model that finds flaws and patches them itself to select customers`,
+        summary: `OpenAI opened GPT-6.2 Cyber to select Daybreak Red customers, scoring 82.7% on ExploitBench Plus against Gemini Titanium at 63.5%. Steel partly collapsed at Nscale's Anthropic data center according to FT, Proton launched a 75-language translator, and Reflection opened its 839B base model to approved firms.`,
+        source: `OpenAI, Reuters`,
+        blocks: [
+          { label: `Main post`, text: `OpenAI opened a security model that finds flaws and patches them itself to select customers\n\n📌 Just in\n• OpenAI GPT-6.2 Cyber hits 82.7% on exploit test\n• Nscale Anthropic data center steel partly collapsed, FT reports\n• Proton launches no-logs translator in 75 languages\n• Reflection opens 839B base model to approved firms\n\nSource: OpenAI, Reuters` },
+          { label: `Detail 1`, text: `GPT-6.2 Cyber: select Daybreak Red customers, also Bedrock.\nExploitBench Plus 82.7%, Gemini Titanium 63.5%.\nMythos 5.2: 36.5%. OpenAI's own figures.\nOver 5x fewer output tokens than Gemini.\nFinds binary flaws, patches them, tests on emulators.\n\nSteel partly collapsed at Nscale's Anthropic site.\nReuters relayed FT, could not immediately verify.\nDecember winds hit Monarch. Crane, 2+ forklifts damaged, no injuries.\n$45B deal; Anthropic can exit if February financing fails.` },
+          { label: `Detail 2`, text: `Proton Translate: 75 languages, web only.\nText, images, documents.\nBrowser encrypts, server decrypts to translate.\nNo server logs, no training on data, Proton says.\n2,000 chars free, 5,000 account, 10,000 paid.\n\nReflection Beam 2.0 Base: approved firms only.\n839B params, 39B active, 30.7T tokens.\nFirms post-train it and own the resulting weights.\nFinished model: permissive license planned early next year.` }
+        ],
+        sources: [ { label: `OpenAI`, url: `https://openai.com/index/introducing-gpt-6-2-cyber/` }, { label: `Reuters`, url: `https://www.channelnewsasia.com/business/nscales-data-centre-anthropic-suffered-partial-collapse-days-work-halt-ft-reports-6729076` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/` }, { label: `VentureBeat`, url: `https://venturebeat.com/ai/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models` } ]
+      }
+    },
+    {
       id: "deepdive-amazon-instinct-1222", cat: "deep", time: "10:00", date: "2026-12-22",
       ko: {
         title: `아마존은 추천만 외부 에이전트에 맡기고 결제는 쥐었습니다`,

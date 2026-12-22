@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:03:00 GMT</lastBuildDate>
+    <item>
+      <title>오픈AI가 취약점을 찾고 직접 패치까지 하는 보안 모델을 선별 고객에게 열었습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-noon-1222/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-noon-1222/</guid>
+      <pubDate>Tue, 22 Dec 2026 03:03:00 GMT</pubDate>
+      <category>속보</category>
+      <description>오픈AI가 GPT-6.2 Cyber를 Daybreak Red 선별 고객에게 열었고, ExploitBench Plus 성공률은 82.7%로 Gemini Titanium 63.5%를 앞섰습니다. Nscale의 앤트로픽용 데이터센터에서는 철골 일부가 무너졌다는 보도가 나왔고, Proton은 75개 언어 번역 서비스를, Reflection은 8,390억 매개변수 베이스 모델을 승인 기업에 열었습니다.</description>
+      <content:encoded><![CDATA[<p>오픈AI가 GPT-6.2 Cyber를 Daybreak Red 선별 고객에게 열었고, ExploitBench Plus 성공률은 82.7%로 Gemini Titanium 63.5%를 앞섰습니다. Nscale의 앤트로픽용 데이터센터에서는 철골 일부가 무너졌다는 보도가 나왔고, Proton은 75개 언어 번역 서비스를, Reflection은 8,390억 매개변수 베이스 모델을 승인 기업에 열었습니다.</p>
+<p><a href="https://openai.com/index/introducing-gpt-6-2-cyber/">OpenAI</a> · <a href="https://www.channelnewsasia.com/business/nscales-data-centre-anthropic-suffered-partial-collapse-days-work-halt-ft-reports-6729076">Reuters</a> · <a href="https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/">TechCrunch</a> · <a href="https://venturebeat.com/ai/reflection-ai-opens-access-to-beam-2-0-base-allowing-approved-enterprises-to-build-and-own-custom-post-trained-models">VentureBeat</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>아마존은 추천만 외부 에이전트에 맡기고 결제는 쥐었습니다</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-amazon-instinct-1222/</link>
