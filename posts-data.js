@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-sap-pigment-1222", cat: "breaking", time: "17:22", date: "2026-12-22", origin_time: "2026-12-22 16:30",
+      ko: {
+        title: `SAP, AI 계획 회사 Pigment를 30억 달러에 사기로 협상 중이다`,
+        summary: `SAP가 AI 기업 계획 플랫폼 Pigment 인수 독점 협상에 들어갔다고 발표했습니다. 가격은 공식 비공개이나 CNBC는 30억 달러로 보도했고, Pigment는 두 달 전 23억 달러 기업가치를 인정받았습니다.`,
+        source: `SAP, CNBC`,
+        blocks: [
+          { label: `대표글`, text: `[속보] SAP, AI 계획 회사 Pigment를 30억 달러에 사기로 협상 중이다\n\nSAP가 Pigment 인수 독점 협상에 들어갔다고 발표했습니다.\n인수 가격은 공개하지 않았지만 CNBC는 30억 달러로 보도했습니다.\nPigment는 두 달 전 23억 달러 기업가치를 인정받았습니다.\n\n출처: SAP, CNBC` },
+          { label: `심층 분석 1`, text: `SAP와 Pigment는 22일 독점 협상에 들어갔다고 함께 발표했습니다.\nPigment 노사협의회 협의와 규제 승인을 거쳐 2027년 상반기 마무리를 예상합니다.\n공식 발표에는 인수 가격과 조건이 없습니다.` },
+          { label: `심층 분석 2`, text: `CNBC는 사안에 밝은 사람을 인용해 가격을 30억 달러로 전했습니다.\nPigment는 지난 10월 2억5,000만 달러를 유치하며 23억 달러 기업가치를 인정받았습니다.\n연환산 반복 매출은 올해 1억 달러를 넘겼다고 회사가 밝혔습니다.` },
+          { label: `심층 분석 3`, text: `Pigment는 2019년 파리에서 시작한 AI 기업 계획 회사입니다.\n재무, 공급망, 인사, 영업 계획을 한 화면에서 세우고 바꿉니다.\n고객에는 유니레버, 지멘스, 스노우플레이크, 앤트로픽, 우버가 있습니다.` },
+          { label: `심층 분석 4`, text: `SAP가 노리는 것은 계획과 실행을 잇는 자리입니다.\nPigment를 SAP의 대표 기업 계획 플랫폼으로 삼고, Business Data Cloud와 Joule에 붙일 계획입니다.\n수천 개 AI 에이전트가 한 모델에서 동시에 일하는 Graphite 엔진이 핵심입니다.` },
+          { label: `심층 분석 5`, text: `인수가 끝나면 공동대표 엘레오노르 크레스포와 로맹 니콜리가 SAP 안에서 Pigment를 계속 이끕니다.\n관전 포인트는 30억 달러 가격이 확정되는지와 규제 승인입니다.\nSAP가 AI 에이전트로 기업 계획 시장을 다시 짜려는 승부입니다.` }
+        ],
+        sources: [ { label: `SAP 공식 발표`, url: `https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/` } ]
+      },
+      en: {
+        title: `SAP in talks to buy AI planning firm Pigment for a reported $3 billion`,
+        summary: `SAP said it has entered exclusive talks to acquire AI enterprise planning platform Pigment. Terms were not disclosed, but CNBC reported a $3 billion price, two months after Pigment was valued at $2.3 billion.`,
+        source: `SAP, CNBC`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] SAP in talks to buy AI planning firm Pigment for a reported $3 billion\n\nSAP said it has entered exclusive talks to acquire Pigment.\nTerms were not disclosed, but CNBC reported a $3 billion price.\nPigment was valued at $2.3 billion just two months ago.\n\nSource: SAP, CNBC` },
+          { label: `Deep dive 1`, text: `SAP and Pigment announced exclusive acquisition talks on December 22.\nClosing is expected in the first half of 2027, after works council consultation and regulatory approvals.\nThe official release does not disclose price or terms.` },
+          { label: `Deep dive 2`, text: `CNBC, citing a person briefed on the matter, put the price at $3 billion.\nPigment raised $250 million in October at a $2.3 billion valuation.\nThe company said annualized recurring revenue had passed $100 million this year.` },
+          { label: `Deep dive 3`, text: `Pigment is a Paris-founded AI enterprise planning company from 2019.\nIt lets teams build and revise finance, supply chain, HR and sales plans in one place.\nCustomers include Unilever, Siemens, Snowflake, Anthropic and Uber.` },
+          { label: `Deep dive 4`, text: `SAP wants the layer connecting planning to execution.\nPigment would become SAP's enterprise planning platform of choice, tied to Business Data Cloud and Joule.\nIts Graphite engine supports thousands of AI agents working on one governed business model.` },
+          { label: `Deep dive 5`, text: `Co-CEOs Eléonore Crespo and Romain Niccoli would keep leading Pigment inside SAP.\nWatch whether the reported $3 billion price is confirmed and regulators clear the deal.\nSAP is betting AI agents will redraw enterprise planning.` }
+        ],
+        sources: [ { label: `SAP`, url: `https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/` } ]
+      }
+    },
+    {
       id: "korea-sk-horizon-1222", cat: "korea", time: "16:00", date: "2026-12-22", origin_time: "2026-12-22 15:01",
       ko: {
         title: `SK브로드밴드에서 데이터센터를 떼어낸 AI 인프라 회사 SK호라이즌이 내년 2월 출범합니다`,

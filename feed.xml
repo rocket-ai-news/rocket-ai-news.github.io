@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:22:00 GMT</lastBuildDate>
+    <item>
+      <title>SAP, AI 계획 회사 Pigment를 30억 달러에 사기로 협상 중이다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-sap-pigment-1222/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-sap-pigment-1222/</guid>
+      <pubDate>Tue, 22 Dec 2026 08:22:00 GMT</pubDate>
+      <category>속보</category>
+      <description>SAP가 AI 기업 계획 플랫폼 Pigment 인수 독점 협상에 들어갔다고 발표했습니다. 가격은 공식 비공개이나 CNBC는 30억 달러로 보도했고, Pigment는 두 달 전 23억 달러 기업가치를 인정받았습니다.</description>
+      <content:encoded><![CDATA[<p>SAP가 AI 기업 계획 플랫폼 Pigment 인수 독점 협상에 들어갔다고 발표했습니다. 가격은 공식 비공개이나 CNBC는 30억 달러로 보도했고, Pigment는 두 달 전 23억 달러 기업가치를 인정받았습니다.</p>
+<p><a href="https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/">SAP 공식 발표</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>SK브로드밴드에서 데이터센터를 떼어낸 AI 인프라 회사 SK호라이즌이 내년 2월 출범합니다</title>
       <link>https://rocket-ai-news.github.io/posts/korea-sk-horizon-1222/</link>
