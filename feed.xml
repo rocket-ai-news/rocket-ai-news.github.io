@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 19:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>인도에서 경쟁 AI 비서를 막으면 메타 Muse도 막아 달라는 신고가 들어갔습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-india-whatsapp-muse-1223/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-india-whatsapp-muse-1223/</guid>
+      <pubDate>Wed, 23 Dec 2026 01:00:00 GMT</pubDate>
+      <category>심층</category>
+      <description>인도 비영리단체가 505쪽 신고서로 경쟁 당국에 메타를 신고했습니다. 경쟁 AI 에이전트를 12월 14일 차단하고 이틀 뒤 자사 Muse를 인도에 출시한 순서가 문제입니다. WhatsApp 인도 이용자는 5억 명이 넘고, 영국과 유럽연합, 브라질에서도 같은 정책이 심사받고 있습니다.</description>
+      <content:encoded><![CDATA[<p>인도 비영리단체가 505쪽 신고서로 경쟁 당국에 메타를 신고했습니다. 경쟁 AI 에이전트를 12월 14일 차단하고 이틀 뒤 자사 Muse를 인도에 출시한 순서가 문제입니다. WhatsApp 인도 이용자는 5억 명이 넘고, 영국과 유럽연합, 브라질에서도 같은 정책이 심사받고 있습니다.</p>
+<p><a href="https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/">TechCrunch</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>이제 개발자는 침대에 누워서도 AI가 짠 코드를 승인해 합칠 수 있습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-dawn-1223/</link>

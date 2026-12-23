@@ -1,5 +1,46 @@
     var POSTS = [
     {
+      id: "deepdive-india-whatsapp-muse-1223", cat: "deep", time: "10:00", date: "2026-12-23",
+      ko: {
+        title: `인도에서 경쟁 AI 비서를 막으면 메타 Muse도 막아 달라는 신고가 들어갔습니다`,
+        summary: `인도 비영리단체가 505쪽 신고서로 경쟁 당국에 메타를 신고했습니다. 경쟁 AI 에이전트를 12월 14일 차단하고 이틀 뒤 자사 Muse를 인도에 출시한 순서가 문제입니다. WhatsApp 인도 이용자는 5억 명이 넘고, 영국과 유럽연합, 브라질에서도 같은 정책이 심사받고 있습니다.`,
+        source: `TechCrunch`,
+        blocks: [
+          { label: `대표글`, text: `인도에서 경쟁 AI 비서를 막으면 메타 Muse도 막아 달라는 신고가 들어갔습니다\n\n신고서는 505쪽입니다.\n\n메타는 경쟁 비서를 끊은 이틀 뒤 자사 Muse를 인도에 내놨습니다.\n\nWhatsApp 인도 이용자는 5억 명이 넘습니다.\n\n이 순서가 왜 독점 남용이라는 주장이 됐을까요? 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `분석 1`, text: `무슨 일이 있었는지부터 보겠습니다.\n인도 비영리단체 Together We Fight Society가 경쟁 당국 CCI에 신고했습니다.\nTechCrunch가 확인한 신고서는 505쪽입니다.\nReuters에 따르면 비공개 신고는 12월 19일에 접수됐습니다.\n핵심 요구는 두 단계입니다.` },
+          { label: `분석 2`, text: `첫 번째 요구는 경쟁 비서의 접근을 되돌리라는 것입니다.\n그게 안 되면 두 번째로, 경쟁 비서가 막혀 있는 동안 메타가 WhatsApp 안에서 Muse를 제공하거나 홍보하지 못하게 해 달라는 것입니다.\n심사 중 임시로 차단을 풀어 달라는 요청도 들어 있습니다.\n인도 경쟁법 48조에 따른 회사 책임 명령도 함께 요구했습니다.` },
+          { label: `분석 3`, text: `순서가 문제의 중심입니다.\n경쟁 AI 에이전트는 12월 14일 WhatsApp에서 차단됐습니다.\n메타 Muse는 이틀 뒤인 12월 16일 인도에 출시됐습니다.\n신고서는 이 간격을 정면으로 짚습니다.\n우연인지 설계인지가 쟁점이 되는 대목입니다.` },
+          { label: `분석 4`, text: `숫자는 하나가 압도적입니다.\nWhatsApp 인도 이용자는 5억 명이 넘습니다.\n전 세계에서 이용자가 가장 많은 시장입니다.\n신고서는 마케팅 예산 없는 인도 스타트업에게 5억 대 넘는 폰에 깔린 앱의 채팅창이 가장 싼 이용자 확보 길이라고 적었습니다.\n그 길이 막히면 작은 회사는 사실상 유통을 잃습니다.` },
+          { label: `분석 5`, text: `배경은 지난해 10월로 거슬러 올라갑니다.\nWhatsApp은 2025년 10월 사업 플랫폼 약관을 바꿔 제3자 AI 챗봇의 서비스를 제한했습니다.\n정책은 올해 1월부터 시행됐습니다.\nOpenAI와 Perplexity, Microsoft 등이 영향을 받았습니다.\nInstinct는 이용자에게 사과하고 Telegram과 Signal, 자체 앱으로 안내했습니다.` },
+          { label: `분석 6`, text: `왜 중요한지는 신고서 한 문장에 담겨 있습니다.\n메타가 경쟁 제품 중 무엇을 WhatsApp에 들일지 심사받지 않는 재량을 쥐었다는 것입니다.\n메신저로 만든 네트워크를 다른 시장인 AI 에이전트의 우위로 바꾼다는 주장입니다.\n모델 성능 싸움이 아니라, 누가 이용자 앞에 서는지의 싸움입니다.` },
+          { label: `분석 7`, text: `인도는 네 번째 전선입니다.\n영국 경쟁 당국은 이달 초 조사 중에도 경쟁 비서가 계속 운영되게 하라고 명령했습니다.\n유럽연합 집행위원회는 6월 무료 접근을 복원하라는 임시 명령을 냈습니다.\n브라질 당국은 지난주 정식 절차를 열었습니다.\n같은 정책이 지역마다 다른 속도로 심사받고 있습니다.` },
+          { label: `분석 8`, text: `메타의 반론도 있습니다.\n다른 시장에서 메타는 AI 선택지가 많다고 맞서 왔습니다.\n운영체제와 기기, 웹사이트, 제휴를 통해서도 쓸 수 있다는 것입니다.\n다만 이번 인도 신고에 메타와 CCI는 TechCrunch와 Reuters 질의에 답하지 않았습니다.\nCCI는 접수만 확인했고, 단체에 추가 정보를 아직 요청하지 않았습니다.` },
+          { label: `분석 9`, text: `신고 단체의 이력도 눈여겨볼 만합니다.\nTogether We Fight Society는 2021년 Apple을 신고한 단체입니다.\n앱 결제 강제와 최대 30% 수수료가 문제였습니다.\n그 신고 뒤 CCI는 그해 12월 Apple 앱스토어 조사를 열었습니다.\n이번에도 단체는 특정 기업이 아니라 소비자 선택과 공정한 경쟁을 위한 일이라고 밝혔습니다.` },
+          { label: `분석 10`, text: `앞으로 볼 지점은 세 가지입니다.\n첫째, CCI가 추가 정보를 요청하거나 조사를 여는지입니다.\n둘째, 심사 중 임시 명령으로 경쟁 비서가 먼저 돌아오는지입니다.\n셋째, 소환 계획이 보도된 인도 정보기술부가 실제로 메타를 부르는지입니다.\n에이전트 시대의 승부처는 모델만이 아니라, 이미 깔린 메신저의 문을 누가 여닫느냐로 옮겨 가고 있습니다.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/` } ]
+      },
+      en: {
+        title: `In India, a group wants Muse blocked on WhatsApp if rival AI assistants stay blocked`,
+        summary: `An Indian nonprofit filed a 505-page complaint against Meta with the competition regulator. Rival AI agents were blocked on December 14 and Meta launched Muse in India two days later. WhatsApp has over 500 million users in India, and the same policy is under scrutiny in Britain, the EU and Brazil.`,
+        source: `TechCrunch`,
+        blocks: [
+          { label: `Main post`, text: `In India, a group wants Muse blocked on WhatsApp if rival AI assistants stay blocked\n\nThe complaint runs 505 pages.\n\nMeta cut off rival assistants, then launched its own Muse in India two days later.\n\nWhatsApp has over 500 million users in India.\n\nWhy has that sequence become an abuse-of-dominance claim? Deep dive in the replies 👇` },
+          { label: `Analysis 1`, text: `Start with what happened.\nThe Indian nonprofit Together We Fight Society filed a complaint with the Competition Commission of India, the CCI.\nThe filing reviewed by TechCrunch runs 505 pages.\nReuters dates the confidential filing to December 19.\nThe demand comes in two steps.` },
+          { label: `Analysis 2`, text: `Step one: restore access for rival AI assistants.\nIf not, step two: restrain Meta from offering or promoting Muse inside WhatsApp while third-party assistants are excluded.\nThe group also seeks an interim order lifting the ban during the review.\nIt asks for orders under Section 48 of India's Competition Act, on company liability.` },
+          { label: `Analysis 3`, text: `The sequence is the heart of the case.\nRival AI agents were blocked from WhatsApp on December 14.\nMeta's Muse entered India two days later, on December 16.\nThe filing points straight at that gap.\nWhether it was timing or design is now the question.` },
+          { label: `Analysis 4`, text: `One number dominates.\nWhatsApp has more than 500 million users in India.\nIt is the platform's largest market by users.\nFor an Indian startup without a marketing budget, the filing says, a chat thread on an app installed on over 500 million phones is the lowest-cost route to users.\nLose that thread, and a small company loses distribution.` },
+          { label: `Analysis 5`, text: `The background goes back to October 2025.\nWhatsApp then changed its business platform terms to restrict third-party AI chatbots.\nThe policy took effect in January this year.\nOpenAI, Perplexity, Microsoft and others were affected.\nInstinct apologised to users and pointed them to Telegram, Signal and its own apps.` },
+          { label: `Analysis 6`, text: `Why it matters fits in one line from the filing.\nMeta holds unreviewable discretion over which competing products are permitted on WhatsApp, the group argues.\nReserving that position to Muse converts a messaging network into an advantage in a different market.\nThis is not a model contest. It is a contest over who stands in front of the user.` },
+          { label: `Analysis 7`, text: `India is the fourth front.\nBritain's competition regulator this month ordered Meta to let rival assistants keep operating during its investigation.\nThe European Commission issued an interim order in June to restore free access.\nBrazil's regulator opened formal proceedings last week.\nThe same policy is being judged at different speeds in different places.` },
+          { label: `Analysis 8`, text: `Meta has a counterargument.\nIn other markets it has said AI options are plentiful.\nPeople can reach them through operating systems, devices, websites and partnerships.\nOn this filing, Meta and the CCI did not respond to TechCrunch or Reuters.\nThe CCI has acknowledged receipt and has not yet sought further information.` },
+          { label: `Analysis 9`, text: `The filer's track record matters too.\nTogether We Fight Society complained against Apple in 2021.\nThe issue was forced in-app payments and commissions of up to 30%.\nThe CCI opened an App Store investigation that December.\nThis time the group says the goal is consumer choice and fair competition, not targeting one company.` },
+          { label: `Analysis 10`, text: `Watch three things next.\nFirst, whether the CCI seeks more information or opens an investigation.\nSecond, whether an interim order brings rival assistants back first.\nThird, whether India's IT ministry actually summons Meta, as local reports suggest.\nIn the agent era, the prize is not only the model. It is who opens and closes the door of the messenger already on the phone.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/` } ]
+      }
+    },
+    {
       id: "digest-dawn-1223", cat: "justin", time: "04:03", date: "2026-12-23",
       ko: {
         title: `이제 개발자는 침대에 누워서도 AI가 짠 코드를 승인해 합칠 수 있습니다`,
