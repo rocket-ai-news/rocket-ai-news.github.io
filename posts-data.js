@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "korea-hangang-drone-1223", cat: "korea", time: "16:00", date: "2026-12-23", origin_time: "2026-12-23 15:42",
+      ko: {
+        title: `한강에 사람이 빠지면 AI가 소리를 듣고 드론을 먼저 띄웁니다`,
+        summary: `한강 인명구조에 국산 AI 반도체와 피지컬 AI가 투입돼 반포대교 실증이 시작되고, 과기정통부는 가설부터 논문 초안까지 돕는 과학 AI-랩을 공개했습니다. 엔비디아 칩 밀수에 폐기물 위장 수법이 등장했다는 보도와 한국 서버 거래 의혹이 제기됐고, KT인베스트먼트는 설립 최대 800억원 펀드를 결성했습니다.`,
+        source: `AI타임스`,
+        blocks: [
+          { label: `대표글`, text: `한강에 사람이 빠지면 AI가 소리를 듣고 드론을 먼저 띄웁니다\n\n📌 오늘의 국내 AI 소식\n• 한강 인명구조, 국산 AI 반도체와 드론으로 반포대교 실증 시작\n• 과기정통부, 가설부터 논문 초안까지 돕는 과학 AI-랩 공개\n• 엔비디아 칩 밀수에 폐기물 위장, 한국 서버 거래 의혹도 제기\n• KT인베스트먼트, 설립 최대 800억원 펀드로 AI 밸류체인 투자\n\n출처: AI타임스\n\n국산 AI가 연구실과 한강에서 실제로 쓰이기 시작하면 뭐가 달라질까요? 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `한강 인명구조에 국산 AI 반도체와 피지컬 AI가 투입됩니다\n교각 센서가 비명과 입수음, 충격음을 실시간으로 감지합니다.\nCCTV와 연계한 서버가 위기 상황과 발생 위치를 추론합니다.\n서버는 리벨리온의 국산 신경망처리장치 아톰 맥스로 구성했습니다.\n드론은 먼저 출동해 구명 튜브를 떨어뜨리고 조명을 비춥니다.\n과기정통부와 서울시는 24일 반포대교에서 시연하고 실증을 본격화합니다.\n2027년까지 국비 30억원이 투입되는 과제입니다.\n\n과기정통부가 연구자를 돕는 과학 AI-랩을 공개했습니다\n연구자가 과제를 제시하면 AI 에이전트가 가설 설정부터 논문 초안까지 돕습니다.\n실험 설계와 수행, 결과 분석까지 연구 과정 전반을 지원합니다.\n문헌 조사와 데이터 정제, 코드 작성 도구만 골라 쓸 수도 있습니다.\n기반 모델은 독자 AI 파운데이션 모델 등 국산 AI 모델로 구성했습니다.\n바이오와 신약 분야부터 단계적으로 도입하고 정식 서비스는 내년 상반기입니다.` },
+          { label: `상세 2`, text: `엔비디아 AI 칩을 중국으로 밀수하는 수법에 폐기물 위장이 등장했습니다\n정상 작동하는 서버를 전자 폐기물로 허위 신고하는 사례가 보도됐습니다.\n중국 밀수업자 2명은 한국에 설치된 서버 구매 제안을 받았다고 주장했습니다.\n판매업자는 화재로 파손된 장비로 처리할 계획이라고 했다고 합니다.\n다만 실제 화재와의 관련성과 서버 위치는 확인되지 않았습니다.\n판매 뒤 이동과 폐기 과정까지 관리해야 한다는 지적이 나옵니다.\n\nKT인베스트먼트가 설립 이후 최대인 800억원 펀드를 결성했습니다\nAI 반도체와 장비, 소프트웨어, 디스플레이 기업에 투자합니다.\nAI 모델과 애플리케이션, 피지컬 AI 기업도 투자 대상입니다.\n누적 운용자산은 4200억원을 넘어섰습니다.\n그동안 투자한 AI 기업은 58개로 전체 투자금액의 64%를 차지합니다.\n2027년에는 주요 투자 기업 7곳이 상장을 추진합니다.` }
+        ],
+        sources: [ { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218808` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218807` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218803` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218779` } ]
+      },
+      en: {
+        title: `If someone falls into the Han River, AI hears it and launches a drone first`,
+        summary: `South Korea is putting domestic AI chips and physical AI into Han River rescue work starting at Banpo Bridge, and the science ministry unveiled a Science AI Lab that helps researchers from hypotheses to paper drafts. A report described Nvidia servers disguised as e-waste for smuggling, with an unverified claim involving a server in Korea, and KT Investment formed its largest fund yet at 80 billion won.`,
+        source: `AI Times`,
+        blocks: [
+          { label: `Main post`, text: `If someone falls into the Han River, AI hears it and launches a drone first\n\n📌 Today's AI news from Korea\n• Han River rescue, domestic AI chips and drones start Banpo Bridge trial\n• Science ministry unveils Science AI Lab, from hypotheses to paper drafts\n• Nvidia chip smuggling disguised as e-waste, claim over a server in Korea\n• KT Investment, largest fund yet at 80 billion won for the AI value chain\n\nSource: AI Times` },
+          { label: `Detail 1`, text: `Domestic AI chips and physical AI are going into Han River rescue work.\nSensors on bridge piers detect screams, splashes and impacts in real time.\nA server linked to CCTV infers the emergency and its location.\nThe server runs on Rebellions' domestic neural processing unit, ATOM-MAX.\nA drone flies out first, drops a life ring and shines a light.\nThe ministry and Seoul will demonstrate it at Banpo Bridge on the 24th and start the trial in earnest.\nThe project runs through 2027 with 3 billion won in national funding.\n\nThe science ministry unveiled the Science AI Lab for researchers.\nGive it a task and an AI agent helps from setting hypotheses to drafting a paper.\nIt supports experiment design, execution and result analysis.\nResearchers can pick only the tools they need, such as literature search, data cleaning and coding.\nThe base models are domestic AI models, including the sovereign AI foundation model.\nIt starts with bio and drug discovery, with full service in the first half of next year.` },
+          { label: `Detail 2`, text: `A new method was reported for smuggling Nvidia AI chips into China disguised as e-waste.\nWorking servers were falsely declared as discarded equipment.\nTwo Chinese smugglers claimed they were offered a server installed in Korea.\nThe seller allegedly said it would be treated as fire-damaged equipment.\nWhether any real fire was involved, and where the server was, remains unverified.\nThe case shows equipment must be tracked after sale, through moves and disposal.\n\nKT Investment formed an 80 billion won fund, its largest since founding.\nIt will invest in AI chips, equipment, software and display companies.\nAI models, applications and physical AI companies are also targets.\nAssets under management passed 420 billion won.\nThe 58 AI companies it has backed account for 64 percent of its total investment.\nSeven major portfolio companies plan to go public in 2027.` }
+        ],
+        sources: [ { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218808` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218807` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218803` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218779` } ]
+      }
+    },
+    {
       id: "digest-noon-1223", cat: "justin", time: "12:04", date: "2026-12-23",
       ko: {
         title: `AI 친구 목걸이를 차려면 이제 한 달에 999달러를 내야 합니다`,

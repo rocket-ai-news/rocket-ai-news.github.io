@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <item>
+      <title>한강에 사람이 빠지면 AI가 소리를 듣고 드론을 먼저 띄웁니다</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-hangang-drone-1223/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-hangang-drone-1223/</guid>
+      <pubDate>Wed, 23 Dec 2026 07:00:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>한강 인명구조에 국산 AI 반도체와 피지컬 AI가 투입돼 반포대교 실증이 시작되고, 과기정통부는 가설부터 논문 초안까지 돕는 과학 AI-랩을 공개했습니다. 엔비디아 칩 밀수에 폐기물 위장 수법이 등장했다는 보도와 한국 서버 거래 의혹이 제기됐고, KT인베스트먼트는 설립 최대 800억원 펀드를 결성했습니다.</description>
+      <content:encoded><![CDATA[<p>한강 인명구조에 국산 AI 반도체와 피지컬 AI가 투입돼 반포대교 실증이 시작되고, 과기정통부는 가설부터 논문 초안까지 돕는 과학 AI-랩을 공개했습니다. 엔비디아 칩 밀수에 폐기물 위장 수법이 등장했다는 보도와 한국 서버 거래 의혹이 제기됐고, KT인베스트먼트는 설립 최대 800억원 펀드를 결성했습니다.</p>
+<p><a href="https://www.aitimes.com/news/articleView.html?idxno=218808">AI타임스</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218807">AI타임스</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218803">AI타임스</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218779">AI타임스</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>AI 친구 목걸이를 차려면 이제 한 달에 999달러를 내야 합니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-noon-1223/</link>
