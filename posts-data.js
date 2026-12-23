@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-noon-1223", cat: "justin", time: "12:04", date: "2026-12-23",
+      ko: {
+        title: `AI 친구 목걸이를 차려면 이제 한 달에 999달러를 내야 합니다`,
+        summary: `Friend가 펜던트를 웹 탐색과 구매까지 대신하는 에이전트로 바꾸고, 펜던트와 소프트웨어를 월 999달러에 팔기로 했습니다. 앤트로픽은 OSS Scanner 보고서 85,077건 중 25%가 12월 15일까지 패치됐다고 밝혔습니다. Mistral은 과학자 약 12명의 Discovery 팀을 꾸려 Nano로 Erdős 문제 해법 4개를 3달러 미만에 냈다고 했습니다. 구글 딥마인드는 행동을 실행 전에 검사하는 보안 감독 에이전트를 내놨고, 공격 성공이 AI 모니터만 쓸 때의 4분의 1로 줄었다고 밝혔습니다.`,
+        source: `TechCrunch, Anthropic`,
+        blocks: [
+          { label: `대표글`, text: `AI 친구 목걸이를 차려면 이제 한 달에 999달러를 내야 합니다\n\n📌 방금 들어온 소식\n• Friend, 심부름까지 하는 펜던트를 월 999달러에 판다\n• 앤트로픽 스캐너, 취약점 8만5,077건 중 25%가 패치됐다\n• Mistral, 노트북으로 수학 문제 푸는 과학팀을 꾸렸다\n• 구글, AI 에이전트 행동을 실행 전에 검사하기 시작했다\n\n출처: TechCrunch, Anthropic` },
+          { label: `상세 1`, text: `Friend가 펜던트를 에이전트로 바꿉니다.\n이제 웹을 탐색하고 구매까지 대신합니다.\n펜던트와 소프트웨어는 월 999달러입니다.\n1년이면 약 1만2,000달러입니다.\n웹만 쓰면 월 199달러, 무료는 월 50건입니다.\n창업자는 활성 이용자 추론 비용이\n월 500~900달러라고 했습니다.\n이용자는 5,000명, 소유자는 수백 명입니다.\n새 펜던트 배터리는 40시간입니다.\n\n앤트로픽이 OSS Scanner 성적을 냈습니다.\n프로젝트 594곳이 참여했습니다.\n12월 15일까지 보고서 85,077건이 나갔습니다.\n21,337건, 25%가 패치됐습니다.\n높음·치명 12,253건 중 36%가 고쳐졌습니다.\n84%에는 Claude 검수 패치가 붙었습니다.\n수정 중앙값은 6.6일, 심각 건은 4.7일입니다.\nAPI 비용은 추정 870만 달러입니다.` },
+          { label: `상세 2`, text: `Mistral이 과학팀 Discovery를 만들었습니다.\n과학자 약 12명으로 시작합니다.\nCNRS, INRIA, CERN, ASML, 삼성과 협력합니다.\nNano는 학생 노트북에서 Erdős 문제\n해법 4개를 3달러 미만으로 냈습니다.\nFlash는 IMO 42점 만점에 1달러 미만이었습니다.\nClaude Fable 5는 51달러였습니다.\n회사 자체 샌드박스 평가입니다.\n\n구글 딥마인드가 보안 감독 에이전트를 냈습니다.\n명령 실행 전에 행동을 검사합니다.\n대부분 판단은 규칙과 코드가 합니다.\n애매할 때만 AI 판단을 부릅니다.\n공격 성공은 AI 모니터만 쓸 때의 4분의 1입니다.\n프롬프트 주입 성공은 약 3분의 1로 줄었습니다.\n내부 작업 약 99%는 중단 없이 통과했습니다.\nAntigravity와 Gemini 앱에 초기 배포 중입니다.` }
+        ],
+        sources: [ { label: `TechCrunch Friend`, url: `https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/` }, { label: `Anthropic`, url: `https://www.anthropic.com/research/oss-scanner-dec-2026` }, { label: `Mistral`, url: `https://mistral.ai/news/mistral-discovery/` }, { label: `Google DeepMind`, url: `https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/` } ]
+      },
+      en: {
+        title: `Wearing an AI friend now costs $999 a month`,
+        summary: `Friend turned its pendant into an agent that browses and buys, priced at $999 a month with software. Anthropic said 25% of 85,077 OSS Scanner reports had been patched by Dec 15. Mistral formed a Discovery team of about a dozen scientists, saying its Nano model solved four Erdős problems on a laptop for under $3. Google DeepMind unveiled an oversight agent that checks actions before they run, cutting attack success to a quarter of an AI-monitor-only setup.`,
+        source: `TechCrunch, Anthropic`,
+        blocks: [
+          { label: `Main post`, text: `Wearing an AI friend now costs $999 a month\n\n📌 Just in\n• Friend sells its errand-running pendant for $999 a month\n• Anthropic scanner: 25% of 85,077 flaws already patched\n• Mistral builds a science team solving math on a laptop\n• Google now inspects agent actions before they run\n\nSource: TechCrunch, Anthropic` },
+          { label: `Detail 1`, text: `Friend turns its pendant into an agent.\nIt browses and buys for you.\nPendant plus software: $999 a month.\nWeb only $199, free stops at 50 messages.\nFounder: inference costs $500 to $900\nper active user monthly.\n5,000 users, a few hundred owners.\n\nAnthropic shared OSS Scanner results.\n594 projects, 85,077 reports by Dec 15.\n21,337 patched, or 25%.\n36% of severe findings fixed.\n84% carried a Claude-vetted patch.\nMedian fix 6.6 days, severe 4.7.\nAPI cost estimate: $8.7 million.` },
+          { label: `Detail 2`, text: `Mistral launched Discovery science team.\nA dozen scientists, CERN partner.\nNano solved four Erdős problems\non a laptop for under $3.\nFlash: IMO 42/42 for under $1.\nClaude Fable 5 cost $51.\nOwn sandboxed test.\n\nDeepMind unveiled an oversight agent.\nIt checks actions before they run.\nRules decide, AI only if needed.\nAttacks succeeded a quarter as often.\nInjection success fell to a third.\n99% of internal actions passed.` }
+        ],
+        sources: [ { label: `TechCrunch Friend`, url: `https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/` }, { label: `Anthropic`, url: `https://www.anthropic.com/research/oss-scanner-dec-2026` }, { label: `Mistral`, url: `https://mistral.ai/news/mistral-discovery/` }, { label: `Google DeepMind`, url: `https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/` } ]
+      }
+    },
+    {
       id: "deepdive-india-whatsapp-muse-1223", cat: "deep", time: "10:00", date: "2026-12-23",
       ko: {
         title: `인도에서 경쟁 AI 비서를 막으면 메타 Muse도 막아 달라는 신고가 들어갔습니다`,

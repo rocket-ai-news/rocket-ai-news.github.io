@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:04:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 친구 목걸이를 차려면 이제 한 달에 999달러를 내야 합니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-noon-1223/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-noon-1223/</guid>
+      <pubDate>Wed, 23 Dec 2026 03:04:00 GMT</pubDate>
+      <category>속보</category>
+      <description>Friend가 펜던트를 웹 탐색과 구매까지 대신하는 에이전트로 바꾸고, 펜던트와 소프트웨어를 월 999달러에 팔기로 했습니다. 앤트로픽은 OSS Scanner 보고서 85,077건 중 25%가 12월 15일까지 패치됐다고 밝혔습니다. Mistral은 과학자 약 12명의 Discovery 팀을 꾸려 Nano로 Erdős 문제 해법 4개를 3달러 미만에 냈다고 했습니다. 구글 딥마인드는 행동을 실행 전에 검사하는 보안 감독 에이전트를 내놨고, 공격 성공이 AI 모니터만 쓸 때의 4분의 1로 줄었다고 밝혔습니다.</description>
+      <content:encoded><![CDATA[<p>Friend가 펜던트를 웹 탐색과 구매까지 대신하는 에이전트로 바꾸고, 펜던트와 소프트웨어를 월 999달러에 팔기로 했습니다. 앤트로픽은 OSS Scanner 보고서 85,077건 중 25%가 12월 15일까지 패치됐다고 밝혔습니다. Mistral은 과학자 약 12명의 Discovery 팀을 꾸려 Nano로 Erdős 문제 해법 4개를 3달러 미만에 냈다고 했습니다. 구글 딥마인드는 행동을 실행 전에 검사하는 보안 감독 에이전트를 내놨고, 공격 성공이 AI 모니터만 쓸 때의 4분의 1로 줄었다고 밝혔습니다.</p>
+<p><a href="https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/">TechCrunch Friend</a> · <a href="https://www.anthropic.com/research/oss-scanner-dec-2026">Anthropic</a> · <a href="https://mistral.ai/news/mistral-discovery/">Mistral</a> · <a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google DeepMind</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>인도에서 경쟁 AI 비서를 막으면 메타 Muse도 막아 달라는 신고가 들어갔습니다</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-india-whatsapp-muse-1223/</link>
