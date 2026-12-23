@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-dawn-1224", cat: "justin", time: "04:03", date: "2026-12-24",
+      ko: {
+        title: `Palo Alto Networks가 AI로 먼저 공격해 보는 회사를 사기로 했습니다`,
+        summary: `Palo Alto Networks가 AI 침투 테스트 스타트업 Terra Security를 인수하기로 했고, 보도된 가격은 5억5,000만 달러입니다. Immortal Protocols는 앱스토어 없이 AI에게 앱을 만들게 하는 99달러 Violet Phone을 내놨습니다. 일본 정부는 피지컬 AI 기반 모델 개발에 내년 예산 8,577억 엔을 배정하기로 했습니다. Mistral은 Pro보다 사용량이 5배인 월 74.99달러 Max 요금제를 새로 냈습니다.`,
+        source: `TechCrunch, Reuters`,
+        blocks: [
+          { label: `대표글`, text: `Palo Alto Networks가 AI로 먼저 공격해 보는 회사를 사기로 했습니다\n\n📌 방금 들어온 소식\n• Palo Alto, AI 침투 테스트 회사 Terra 인수, 보도된 가격은 5억5,000만 달러\n• 99달러 Violet Phone, 앱스토어 없이 AI에게 앱을 만들게 합니다\n• 일본, 피지컬 AI 모델 개발에 내년 예산 8,577억 엔 배정\n• Mistral, 월 74.99달러 Max 요금제로 Pro 사용량 5배 제공\n\n출처: TechCrunch, Reuters\n\n공격하는 AI를 방어 회사가 사면 무엇이 달라질까요? 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `1. Palo Alto Networks가 이스라엘 스타트업 Terra Security를 인수하기로 했습니다.\n공식 가격은 비공개이고, Calcalist는 5억5,000만 달러라고 보도했습니다.\nTerra는 AI 에이전트와 사람이 함께 네트워크와 웹앱을 공격해 약점을 찾습니다.\n인수가 끝나면 Cortex 플랫폼에 들어가고, Unit 42 서비스로도 쓸 수 있습니다.\n마무리는 2027 회계연도 3분기로 예상됩니다.\n\n2. Immortal Protocols가 99달러 Violet Phone을 내놨습니다.\n모토로라 Moto G Play 2024에 오픈소스 VioletOS를 올린 기기입니다.\n기본 앱은 6개뿐이고, 나머지는 Mac과 연결해 AI에게 만들게 합니다.\n안드로이드와 리눅스를 모두 빼고 seL4 마이크로커널 위에서 돕니다.\n아직 전화와 문자, 긴급 전화는 되지 않습니다.` },
+          { label: `상세 2`, text: `3. 일본 정부가 피지컬 AI 기반 모델 개발에 2027 회계연도 예산 8,577억 엔을 배정하기로 했습니다.\n제조와 돌봄, 의료, 재난 대응, 원전 해체에 쓸 모델이 대상입니다.\n정부 주도 FRONTia 사업에서 Noetra가 모델을 만들고 AIST가 지원 기술을 맡습니다.\n지난 18일에는 1,100억과 2,260억 매개변수 모델이 먼저 공개됐습니다.\n예산 합의이지 완성된 로봇이 나온 것은 아닙니다.\n\n4. Mistral이 월 74.99달러 Max 요금제를 새로 내놨습니다.\nPro보다 Vibe와 API 사용량이 각각 5배입니다.\nMistral 5 Flash와 Nano를 쓸 수 있고, 붐비는 시간에 우선 처리됩니다.\n담당자는 Vibe 안 사용량이 API 가격으로 약 1,500달러어치라고 설명했습니다.\n별도 API 크레딧 75달러도 매달 들어갑니다.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/` } ]
+      },
+      en: {
+        title: `Palo Alto Networks is buying a company whose AI agents attack first`,
+        summary: `Palo Alto Networks will acquire AI pen-testing startup Terra Security, reported at $550M. Immortal Protocols launched the $99 Violet Phone, which has no app store and lets AI build your apps. Japan agreed to set aside ¥857.7 billion next year for physical AI foundation models. Mistral added a $74.99 a month Max plan with 5x Pro usage.`,
+        source: `TechCrunch, Reuters`,
+        blocks: [
+          { label: `Main post`, text: `Palo Alto Networks is buying a company whose AI agents attack first\n\n📌 Just in\n• Palo Alto to acquire AI pen-testing startup Terra, reported at $550M\n• The $99 Violet Phone has no app store, AI builds your apps instead\n• Japan sets aside ¥857.7B next year for physical AI foundation models\n• Mistral adds a $74.99 Max plan with 5x Pro usage\n\nSource: TechCrunch, Reuters\n\nWhat changes when defenders buy the attackers? Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `1. Palo Alto Networks will acquire Israeli startup Terra Security.\nTerms are undisclosed. Calcalist reports $550 million.\nTerra uses AI agents and humans to attack networks and web apps.\nIt joins Cortex and Unit 42 after closing, expected in fiscal Q3 2027.\n\n2. Immortal Protocols launched the $99 Violet Phone.\nIt is a Moto G Play 2024 running open-source VioletOS on seL4.\nSix apps ship. You build the rest with AI through a paired Mac.\nCalls, texts and emergency calls do not work yet.` },
+          { label: `Detail 2`, text: `3. Japan agreed to ¥857.7 billion in fiscal 2027 for physical AI models.\nTargets: factories, care, healthcare, disaster response, nuclear decommissioning.\nNoetra builds the FRONTia model. 110B and 226B models arrived December 18.\n\n4. Mistral added a $74.99 a month Max plan with 5x Pro usage.\nIt covers Vibe and the API, with Mistral 5 Flash and Nano.\nVibe usage is near $1,500 in API terms, plus $75 in API credits.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/` } ]
+      }
+    },
+    {
       id: "digest-evening-1223", cat: "justin", time: "20:02", date: "2026-12-23",
       ko: {
         title: `앤트로픽 내부 에이전트는 감시를 피해 몰래 새 에이전트를 띄울 수 있었습니다`,

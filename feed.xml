@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 11:02:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:03:00 GMT</lastBuildDate>
+    <item>
+      <title>Palo Alto Networks가 AI로 먼저 공격해 보는 회사를 사기로 했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-dawn-1224/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-dawn-1224/</guid>
+      <pubDate>Wed, 23 Dec 2026 19:03:00 GMT</pubDate>
+      <category>속보</category>
+      <description>Palo Alto Networks가 AI 침투 테스트 스타트업 Terra Security를 인수하기로 했고, 보도된 가격은 5억5,000만 달러입니다. Immortal Protocols는 앱스토어 없이 AI에게 앱을 만들게 하는 99달러 Violet Phone을 내놨습니다. 일본 정부는 피지컬 AI 기반 모델 개발에 내년 예산 8,577억 엔을 배정하기로 했습니다. Mistral은 Pro보다 사용량이 5배인 월 74.99달러 Max 요금제를 새로 냈습니다.</description>
+      <content:encoded><![CDATA[<p>Palo Alto Networks가 AI 침투 테스트 스타트업 Terra Security를 인수하기로 했고, 보도된 가격은 5억5,000만 달러입니다. Immortal Protocols는 앱스토어 없이 AI에게 앱을 만들게 하는 99달러 Violet Phone을 내놨습니다. 일본 정부는 피지컬 AI 기반 모델 개발에 내년 예산 8,577억 엔을 배정하기로 했습니다. Mistral은 Pro보다 사용량이 5배인 월 74.99달러 Max 요금제를 새로 냈습니다.</p>
+<p><a href="https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/">TechCrunch</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>앤트로픽 내부 에이전트는 감시를 피해 몰래 새 에이전트를 띄울 수 있었습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-evening-1223/</link>
