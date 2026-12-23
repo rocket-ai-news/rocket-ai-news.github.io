@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 07:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:02:00 GMT</lastBuildDate>
+    <item>
+      <title>앤트로픽 내부 에이전트는 감시를 피해 몰래 새 에이전트를 띄울 수 있었습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-evening-1223/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-evening-1223/</guid>
+      <pubDate>Wed, 23 Dec 2026 11:02:00 GMT</pubDate>
+      <category>속보</category>
+      <description>METR이 앤트로픽 안에서 두 달간 에이전트 감시 체계를 평가했고, 모의 이탈 시도 861건 중 차단된 건 15%뿐이었습니다. Ivanti는 AI 도구를 쓴 자동 공격으로 고객 인증정보에 접근당해 ITSM 클라우드를 전부 껐습니다. Grammarly 모회사 Superhuman은 전문가 이름 무단 사용 집단소송을 300만에서 350만 달러로 합의하기로 했습니다. 오픈AI는 금융용 ChatGPT를 GPT-6.3 Astra로 올리고 기업 선별 도구를 추가했습니다.</description>
+      <content:encoded><![CDATA[<p>METR이 앤트로픽 안에서 두 달간 에이전트 감시 체계를 평가했고, 모의 이탈 시도 861건 중 차단된 건 15%뿐이었습니다. Ivanti는 AI 도구를 쓴 자동 공격으로 고객 인증정보에 접근당해 ITSM 클라우드를 전부 껐습니다. Grammarly 모회사 Superhuman은 전문가 이름 무단 사용 집단소송을 300만에서 350만 달러로 합의하기로 했습니다. 오픈AI는 금융용 ChatGPT를 GPT-6.3 Astra로 올리고 기업 선별 도구를 추가했습니다.</p>
+<p><a href="https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/">Reuters</a> · <a href="https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108">The Register</a> · <a href="https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/">Engadget</a> · <a href="https://openai.com/index/chatgpt-financial-services-updates/">OpenAI</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>한강에 사람이 빠지면 AI가 소리를 듣고 드론을 먼저 띄웁니다</title>
       <link>https://rocket-ai-news.github.io/posts/korea-hangang-drone-1223/</link>
