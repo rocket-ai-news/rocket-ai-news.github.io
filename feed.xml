@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:29:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:05:00 GMT</lastBuildDate>
+    <item>
+      <title>해커가 AI 에이전트로 금융기관 25곳을 노리는 데 든 모델 비용은 30달러였습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-dawn-1225/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-dawn-1225/</guid>
+      <pubDate>Thu, 24 Dec 2026 19:05:00 GMT</pubDate>
+      <category>속보</category>
+      <description>마이크로소프트는 공격자가 열어 둔 서버 수백 대에서 에이전트 대화를 읽었고, 한 공격자는 닷새 동안 모델을 1만7,000번 넘게 불러 금융기관 주소 25곳을 노리는 데 약 30달러를 썼다고 추정했습니다. 암스테르담 법원은 메타 스마트 글라스의 네덜란드 판매를 멈추라고 했고, 공개된 메타 내부 문서에는 AI 답변이 언론사 방문을 빼앗는다는 직원 걱정이 적혀 있었습니다. 테슬라는 핸들 없는 사이버캡을 일반 구매자에게 처음 넘겼습니다.</description>
+      <content:encoded><![CDATA[<p>마이크로소프트는 공격자가 열어 둔 서버 수백 대에서 에이전트 대화를 읽었고, 한 공격자는 닷새 동안 모델을 1만7,000번 넘게 불러 금융기관 주소 25곳을 노리는 데 약 30달러를 썼다고 추정했습니다. 암스테르담 법원은 메타 스마트 글라스의 네덜란드 판매를 멈추라고 했고, 공개된 메타 내부 문서에는 AI 답변이 언론사 방문을 빼앗는다는 직원 걱정이 적혀 있었습니다. 테슬라는 핸들 없는 사이버캡을 일반 구매자에게 처음 넘겼습니다.</p>
+<p><a href="https://it-sentinel.com/article/behind-the-prompts-what-agentic-attackers-own-conversations-reveal">Microsoft Security Blog</a> · <a href="https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/">TechCrunch</a> · <a href="https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/">TechCrunch</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>[속보] 후속 트럼프 대통령, 중국행 AI 칩 막는 법안에 서명하겠다고 했다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-trump-sign-chip-controls-1225/</link>

@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-dawn-1225", cat: "justin", time: "04:05", date: "2026-12-25",
+      ko: {
+        title: `해커가 AI 에이전트로 금융기관 25곳을 노리는 데 든 모델 비용은 30달러였습니다`,
+        summary: `마이크로소프트는 공격자가 열어 둔 서버 수백 대에서 에이전트 대화를 읽었고, 한 공격자는 닷새 동안 모델을 1만7,000번 넘게 불러 금융기관 주소 25곳을 노리는 데 약 30달러를 썼다고 추정했습니다. 암스테르담 법원은 메타 스마트 글라스의 네덜란드 판매를 멈추라고 했고, 공개된 메타 내부 문서에는 AI 답변이 언론사 방문을 빼앗는다는 직원 걱정이 적혀 있었습니다. 테슬라는 핸들 없는 사이버캡을 일반 구매자에게 처음 넘겼습니다.`,
+        source: `Microsoft, TechCrunch`,
+        blocks: [
+          { label: `대표글`, text: `해커가 AI 에이전트로 금융기관 25곳을 노리는 데 든 모델 비용은 30달러였습니다\n\n📌 방금 들어온 소식\n• 마이크로소프트, 공격자 서버 수백 대에서 에이전트 대화를 읽었습니다\n• 네덜란드 법원, 메타 스마트 글라스 판매를 멈추라고 했습니다\n• 메타 직원들, AI 답변이 언론사 방문을 빼앗는다고 적었습니다\n• 테슬라, 핸들 없는 사이버캡을 일반 구매자에게 처음 넘겼습니다\n\n출처: Microsoft, TechCrunch` },
+          { label: `상세 1`, text: `1. 마이크로소프트는 공격자가 열어 둔 서버 수백 대에서 작업 파일과 에이전트 대화를 읽었습니다.\n한 공격자는 닷새 동안 모델을 1만7,000번 넘게 불러 금융기관 주소 25곳을 노렸습니다.\n토큰은 약 16억 개를 썼지만 캐시 덕분에 모델 비용은 약 30달러로 추정됐습니다.\n다른 서버에서는 데이터베이스 기록 약 1,925만 건을 9분 만에 빼낸 요약도 나왔습니다.\n\n2. 암스테르담 법원은 메타 스마트 글라스를 네덜란드에서 팔지 말라고 했습니다.\n몰래 찍힌 여성 수백 명의 영상이 텔레그램에서 수천 명에게 공유된 증거가 제시됐습니다.\n네덜란드 거주자 녹화를 AI 학습에 쓰는 것도 금지됐습니다.\n어기면 1월 18일부터 하루 최대 10만 유로를 물어야 하고, 메타는 항소하겠다고 했습니다.` },
+          { label: `상세 2`, text: `3. Entrepreneur 소송에서 공개된 메타 내부 문서에는 직원들의 걱정이 적혀 있었습니다.\n한 직원은 AI 답변이 언론사 링크에서 방문자를 빼앗는다고 썼습니다.\n내부 테스트에서는 외부 출처를 단 답변이 0.24%뿐이었다고 소송 측은 주장합니다.\n메타가 웹사이트 71만5,000쪽을 Llama 4 학습에 썼다는 주장도 함께 담겼습니다.\n\n4. 테슬라는 핸들과 페달이 없는 2인승 사이버캡을 일반 구매자에게 처음 넘겼습니다.\n가격은 2만9,990달러에 자율주행 구독료 월 299달러가 따로 붙습니다.\n차는 오스틴·댈러스·마이애미 등 로보택시 승인 지역에서만 달릴 수 있습니다.\n연방 당국은 핸들 없는 차의 안전 인증 과정을 여전히 조사하고 있습니다.` }
+        ],
+        sources: [ { label: `Microsoft Security Blog`, url: `https://it-sentinel.com/article/behind-the-prompts-what-agentic-attackers-own-conversations-reveal` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/` } ]
+      },
+      en: {
+        title: `A hacker targeted 25 financial firms with AI agents for about $30 in model costs`,
+        summary: `Microsoft read agent chats on hundreds of open attacker servers and estimated one attacker spent about $30 over five days making over 17,000 model calls against 25 financial hostnames. An Amsterdam court ordered Meta to stop selling smart glasses in the Netherlands, unsealed Meta messages showed staff warning AI answers pull visits from publishers, and Tesla delivered its steering-wheel-free Cybercab to a first buyer.`,
+        source: `Microsoft, TechCrunch`,
+        blocks: [
+          { label: `Main post`, text: `A hacker targeted 25 financial firms with AI agents for about $30 in model costs\n\n📌 Just in\n• Microsoft read agent chats on hundreds of exposed attacker servers\n• A Dutch court ordered Meta to stop selling its smart glasses\n• Meta staff warned AI answers pull visits away from publishers\n• Tesla handed its steering-wheel-free Cybercab to a first buyer\n\nSource: Microsoft, TechCrunch` },
+          { label: `Detail 1`, text: `1. Microsoft read chats on hundreds of open attacker servers.\nOne made 17,000+ model calls in five days, targeting 25 financial hostnames.\nNearly 1.6B tokens cost about $30, thanks to caching.\nAnother described 19.25M records exported in nine minutes.\n\n2. An Amsterdam court banned Meta glasses sales in the Netherlands.\nHundreds of women were secretly filmed, shared on Telegram.\nTraining AI on Dutch residents' recordings is also barred.\nFines reach €100,000 a day from Jan 18. Meta will appeal.` },
+          { label: `Detail 2`, text: `3. Unsealed Meta messages show staff concern.\nOne wrote AI answers drive traffic from publisher links.\nOnly 0.24% of answers cited outside sources in a cited test.\nIt alleges 715,000 pages trained Llama 4.\n\n4. Tesla delivered its Cybercab, no wheel or pedals, to a first buyer.\nPrice: $29,990 plus $299 a month for autonomy.\nLimited to robotaxi areas: Austin, Dallas, Miami.\nRegulators probe its safety certification.` }
+        ],
+        sources: [ { label: `Microsoft Security Blog`, url: `https://it-sentinel.com/article/behind-the-prompts-what-agentic-attackers-own-conversations-reveal` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/` } ]
+      }
+    },
+    {
       id: "breaking-trump-sign-chip-controls-1225", cat: "breaking", time: "03:29", date: "2026-12-25",
       ko: {
         title: `[속보] 후속 트럼프 대통령, 중국행 AI 칩 막는 법안에 서명하겠다고 했다`,
