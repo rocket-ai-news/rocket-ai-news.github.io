@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:24:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>일본이 로봇 AI 두뇌에 내년 8,577억 엔을 넣기로 했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-japan-frontia-1224/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-japan-frontia-1224/</guid>
+      <pubDate>Thu, 24 Dec 2026 01:00:00 GMT</pubDate>
+      <category>심층</category>
+      <description>일본 경제산업장관과 재무장관이 2027 회계연도 피지컬 AI 기반 모델 개발에 8,577억 엔을 배정하기로 합의했습니다. 올해 3,873억 엔과 합치면 1조2,450억 엔으로, 5년 최대 약 1조 엔으로 거론되던 규모를 2년 만에 넘습니다. 첫 모델 두 종은 지난 18일 나왔지만 아직 글자만 다룹니다.</description>
+      <content:encoded><![CDATA[<p>일본 경제산업장관과 재무장관이 2027 회계연도 피지컬 AI 기반 모델 개발에 8,577억 엔을 배정하기로 합의했습니다. 올해 3,873억 엔과 합치면 1조2,450억 엔으로, 5년 최대 약 1조 엔으로 거론되던 규모를 2년 만에 넘습니다. 첫 모델 두 종은 지난 18일 나왔지만 아직 글자만 다룹니다.</p>
+<p><a href="https://www.unite.ai/frontia-secures-857-7-billion-in-japans-fiscal-2027-development-budget/">Reuters</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>SK하이닉스, AI·반도체 펀드에 100억 달러 넣기로 했다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-sk-hynix-fund-1224/</link>

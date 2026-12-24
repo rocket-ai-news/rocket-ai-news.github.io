@@ -1,5 +1,46 @@
     var POSTS = [
     {
+      id: "deepdive-japan-frontia-1224", cat: "deep", time: "10:00", date: "2026-12-24",
+      ko: {
+        title: `일본이 로봇 AI 두뇌에 내년 8,577억 엔을 넣기로 했습니다`,
+        summary: `일본 경제산업장관과 재무장관이 2027 회계연도 피지컬 AI 기반 모델 개발에 8,577억 엔을 배정하기로 합의했습니다. 올해 3,873억 엔과 합치면 1조2,450억 엔으로, 5년 최대 약 1조 엔으로 거론되던 규모를 2년 만에 넘습니다. 첫 모델 두 종은 지난 18일 나왔지만 아직 글자만 다룹니다.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `대표글`, text: `일본이 로봇 AI 두뇌에 내년 8,577억 엔을 넣기로 했습니다\n\n5년 동안 최대 1조 엔으로 시작한 사업입니다.\n\n그런데 2년 차 예산까지 합치면 벌써 1조2,450억 엔입니다.\n\n아직 로봇은 없고, 나온 모델은 글자만 읽습니다.` },
+          { label: `분석 1`, text: `무슨 일이 있었는지부터 보겠습니다.\n일본 경제산업장관과 재무장관이 12월 23일 예산 협의에서 합의했습니다.\n2027 회계연도에 피지컬 AI 기반 모델 개발에 8,577억 엔을 배정하기로 한 것입니다.\nReuters가 전한 합의입니다.\n다만 이것은 개발 예산 합의이지, 완성된 로봇이 현장에 들어간다는 뜻은 아닙니다.` },
+          { label: `분석 2`, text: `돈이 쓰일 곳은 다섯 분야입니다.\n제조와 돌봄, 의료, 재난 대응, 원전 해체입니다.\n사람이 직접 하기 어렵거나 일손이 모자란 현장이 대상입니다.\n재무장관 가타야마 사쓰키는 성과물을 실제로 쓸 수 있게 하고, 참여 기관들이 힘을 합치라고 요구했다고 Reuters는 전했습니다.\n돈만 주고 끝내지 않겠다는 신호입니다.` },
+          { label: `분석 3`, text: `숫자를 뜯어보면 규모가 보입니다.\n올해 예산은 3,873억 엔이었습니다.\n내년 8,577억 엔은 두 배가 넘습니다.\n두 해를 합치면 1조2,450억 엔입니다.\n사업이 시작될 때 거론된 5년 최대 약 1조 엔을 2년 만에 넘어선 셈입니다.` },
+          { label: `분석 4`, text: `요구액보다는 적게 잡혔습니다.\n경제산업성은 2027 회계연도에 8,964억 엔을 요구했습니다.\n합의된 금액은 그보다 387억 엔 적습니다.\n이 중 4,390억 엔은 새로 만든 경제안보 특별회계에 들어갑니다.\n절반가량이 안보 예산으로 분류된 점도 눈여겨볼 대목입니다.` },
+          { label: `분석 5`, text: `사업 이름은 FRONTia입니다.\n경제산업성과 NEDO가 추진하는 정부 주도 사업으로, 올해 7월 시작했습니다.\n모델 개발은 Noetra가 맡고, 지원 기술은 산업기술종합연구소 AIST가 맡습니다.\nNoetra에는 소프트뱅크와 소니, NEC, 혼다 등 일본 기업 44곳이 출자했습니다.\n2026 회계연도부터 2030 회계연도까지 이어지는 사업입니다.` },
+          { label: `분석 6`, text: `왜 국산 모델을 고집하는지가 핵심입니다.\n경제산업성은 일본 산업 현장에서 쌓이는 데이터를 국내에 지키는 길을 내세웁니다.\n줄어드는 노동력을 메울 피지컬 AI의 토대도 필요합니다.\n전력 자급률이 낮은 일본에서는 AI 전력 소비를 줄이는 일도 과제입니다.\n남의 모델을 빌려 쓰는 대신, 선택지를 국내에 두겠다는 판단입니다.` },
+          { label: `분석 7`, text: `첫 성과는 지난 18일에 나왔습니다.\nNoetra가 1,100억 매개변수 모델과 2,260억 매개변수 모델을 공개했습니다.\n작은 모델은 입력 25만6,000토큰까지 받습니다.\n큰 모델은 입력마다 약 200억 매개변수만 켜는 구조입니다.\n일본어 지시 따르기와 안전성에서 강했다는 것이 회사 평가입니다.` },
+          { label: `분석 8`, text: `다만 한계도 분명합니다.\n두 모델은 아직 글자만 다룹니다.\n이미지와 영상, 음성을 함께 다루는 단계는 2027년 이후 계획입니다.\n이용도 일본 법인·단체의 비영리 목적 신청제로 제한됩니다.\n로봇의 두뇌를 만들겠다는 사업의 첫 결과물이, 아직 눈과 귀가 없는 상태입니다.` },
+          { label: `분석 9`, text: `돈의 큰 덩어리는 계산 장비로 향할 전망입니다.\nNoetra와 엔비디아는 Rubin GPU 2만7,500개와 Vera CPU 1만3,750개를 갖춘 AI 공장을 계획했습니다.\n용량은 140메가와트입니다.\n건설은 2027년 4월 시작, 가동은 2028년 6월 계획으로 보도됐습니다.\n국산 모델을 만들면서 칩은 엔비디아에 기대는 구조입니다.` },
+          { label: `분석 10`, text: `앞으로 볼 지점은 세 가지입니다.\n첫째, 국회에서 2027 회계연도 예산이 그대로 통과하는지입니다.\n둘째, 2030 회계연도까지 총비용이 공개되는지입니다.\n셋째, 글자 모델이 이미지와 센서까지 다루는 모델로 넘어가는지입니다.\n매년 성과물을 공개하고 심사받는 구조라, 다음 공개가 곧 성적표입니다.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.unite.ai/frontia-secures-857-7-billion-in-japans-fiscal-2027-development-budget/` } ]
+      },
+      en: {
+        title: `Japan will put ¥857.7 billion next year into the brain for robot AI`,
+        summary: `Japan's economy and finance ministers agreed to ¥857.7 billion in fiscal 2027 for physical AI foundation models. With this year's ¥387.3 billion, the two-year total is ¥1.245 trillion, past the roughly ¥1 trillion five-year figure discussed at launch. The first two models arrived on December 18 but still handle text only.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `Main post`, text: `Japan will put ¥857.7 billion next year into the brain for robot AI\n\nThe program started as up to ¥1 trillion over five years.\n\nAdd the second year and it is already ¥1.245 trillion.\n\nThere is no robot yet, and the first models read text only.` },
+          { label: `Analysis 1`, text: `Start with what happened.\nJapan's economy and finance ministers agreed in budget talks on December 23.\nFiscal 2027 will carry ¥857.7 billion for physical AI foundation models.\nReuters reported the agreement.\nThis is development funding, not robots arriving on factory floors.` },
+          { label: `Analysis 2`, text: `The money targets five fields.\nManufacturing, nursing care, healthcare, disaster response and nuclear decommissioning.\nThese are places where work is dangerous or workers are scarce.\nFinance Minister Satsuki Katayama asked that results be usable in practice, Reuters reported.\nShe also urged participating organizations to combine their strengths.` },
+          { label: `Analysis 3`, text: `The numbers show the scale.\nThis year's budget was ¥387.3 billion.\nNext year's ¥857.7 billion is more than double.\nTogether the two years come to ¥1.245 trillion.\nThat passes the roughly ¥1 trillion, five-year figure discussed at launch, in just two years.` },
+          { label: `Analysis 4`, text: `It is still less than requested.\nThe economy ministry had asked for ¥896.4 billion for fiscal 2027.\nThe agreed figure is ¥38.7 billion below that.\nOf the total, ¥439 billion sits in a new special account for economic security.\nAbout half the money is classified as security spending.` },
+          { label: `Analysis 5`, text: `The program is called FRONTia.\nIt is led by the economy ministry and NEDO, and started in July.\nNoetra develops the model, while the national institute AIST handles supporting technology.\nNoetra is backed by 44 Japanese companies, including SoftBank, Sony, NEC and Honda.\nThe program runs from fiscal 2026 through fiscal 2030.` },
+          { label: `Analysis 6`, text: `Why insist on a domestic model is the core question.\nThe ministry points to keeping industrial site data inside Japan.\nPhysical AI is also meant to offset a shrinking workforce.\nWith low energy self-sufficiency, cutting AI power use matters too.\nJapan wants its own option instead of renting someone else's model.` },
+          { label: `Analysis 7`, text: `The first results arrived on December 18.\nNoetra released a 110-billion-parameter model and a 226-billion-parameter model.\nThe smaller one accepts inputs up to 256,000 tokens.\nThe larger one activates about 20 billion parameters per input.\nNoetra says both were strong on Japanese instruction following and safety.` },
+          { label: `Analysis 8`, text: `The limits are just as clear.\nBoth models handle text only.\nImages, video and audio integration is planned from 2027 onward.\nUse is limited to Japanese organizations applying for noncommercial purposes.\nThe first output of a robot-brain program has no eyes or ears yet.` },
+          { label: `Analysis 9`, text: `Much of the money will likely go to computing hardware.\nNoetra and NVIDIA plan an AI factory with 27,500 Rubin GPUs and 13,750 Vera CPUs.\nCapacity is put at 140 megawatts.\nConstruction is reported to start in April 2027, with operation from June 2028.\nA domestic model, built on NVIDIA chips.` },
+          { label: `Analysis 10`, text: `Three things to watch next.\nFirst, whether parliament passes the fiscal 2027 budget as agreed.\nSecond, whether the total cost through fiscal 2030 gets published.\nThird, whether text models become models that handle images and sensors.\nResults are released and reviewed every year, so the next release is the report card.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.unite.ai/frontia-secures-857-7-billion-in-japans-fiscal-2027-development-budget/` } ]
+      }
+    },
+    {
       id: "breaking-sk-hynix-fund-1224", cat: "breaking", time: "09:24", date: "2026-12-24", origin_time: "2026-12-24 08:17",
       ko: {
         title: `SK하이닉스, AI·반도체 펀드에 100억 달러 넣기로 했다`,
