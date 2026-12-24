@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-noon-1224", cat: "justin", time: "12:02", date: "2026-12-24",
+      ko: {
+        title: `AI 해킹 대응 요청이 12월 들어 3,000% 늘었다고 Cloudflare가 밝혔습니다`,
+        summary: `Cloudflare는 사이버 공격 대응 요청이 12월 1일 이후 3,000% 늘었다고 밝혔고, 원래 건수는 공개되지 않았습니다. 샘 올트먼은 재앙적 피해를 낼 수 있는 가장 강한 AI를 만드는 소수 기업만 대상으로 하는 연방 기관 신설을 제안했습니다. Nature 연구는 존재하지 않는 논문 인용이 2025년에만 128,193건으로 추정된다고 밝혔습니다. Z.ai는 7,540억 매개변수 GLM-5.4 가중치를 Hugging Face에 공개했습니다.`,
+        source: `TechCrunch, Nature`,
+        blocks: [
+          { label: `대표글`, text: `AI 해킹 대응 요청이 12월 들어 3,000% 늘었다고 Cloudflare가 밝혔습니다\n\n📌 방금 들어온 소식\n• Cloudflare, AI 공격 대응 요청 12월 1일 이후 3,000% 증가\n• 샘 올트먼, 가장 강한 AI만 맡는 연방 기관 신설 제안\n• 존재하지 않는 논문 인용, 2025년만 128,193건으로 추정\n• Z.ai, 7,540억 매개변수 GLM-5.4 가중치 공개, 용량 780GB\n\n출처: TechCrunch, Nature\n\n공격자는 왜 본 서버보다 테스트 서버를 먼저 노릴까요? 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `1. Cloudflare는 사이버 공격 대응팀 REACT에 들어온 요청이 12월 1일 이후 3,000% 늘었다고 밝혔습니다.\n국가 행위자를 포함해 자율 AI 도구로 공격하는 사례가 늘었다는 설명입니다.\n공격은 감시와 패치가 약한 스테이징, 개발, 테스트, QA 사이트부터 노립니다.\n다만 3,000%는 Cloudflare 대응 요청 기준이고, 원래 건수는 공개되지 않았습니다.\n\n2. 오픈AI 최고경영자 샘 올트먼이 AI 전용 연방 기관 신설을 제안했습니다.\n대상은 재앙적 피해를 낼 수 있는 가장 강한 AI를 만드는 소수 기업뿐입니다.\n공통 능력 한계와, 그 너머로 가려면 필요한 안전 근거를 정하자는 안입니다.\n사람보다 얼마나 똑똑해져도 되는지에 결국 한계를 둬야 한다고도 했습니다.` },
+          { label: `상세 2`, text: `3. Nature에 실린 연구는 2025년 가짜 인용이 128,193건으로 추정된다고 밝혔습니다.\narXiv와 bioRxiv, SSRN, PubMed Central 네 곳의 인용 1억1,100만 건을 살폈습니다.\n없는 인용은 2022년 말부터 늘고 2024년 중반에 가장 가파르게 늘었습니다.\n가짜 인용은 이미 유명한 남성 학자에게 공을 돌리는 경향도 보였습니다.\n\n4. Z.ai가 GLM-5.4 가중치를 Hugging Face에 공개했습니다.\n전체 7,540억 매개변수에 기본 파일 용량은 780GB입니다.\n28개 층을 두 번 도는 Loop Transformer 구조가 처음 적용됐습니다.\n연 매출 10억 달러를 넘는 모델 서비스 사업자는 Z.ai 보안 심사를 받아야 합니다.` }
+        ],
+        sources: [ { label: `TechCrunch (Cloudflare)`, url: `https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/` }, { label: `TechCrunch (샘 올트먼)`, url: `https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/` }, { label: `Cornell (가짜 인용)`, url: `https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations` }, { label: `Hugging Face (zai-org/GLM-5.4)`, url: `https://huggingface.co/zai-org/GLM-5.4` } ]
+      },
+      en: {
+        title: `Cloudflare says AI hacking response calls jumped 3,000% in December`,
+        summary: `Cloudflare says response calls rose 3,000% since December 1, and the base number was not disclosed. Sam Altman proposed a federal agency covering only the few labs building the strongest, potentially catastrophic AI. A Nature study estimates 128,193 fake citations to nonexistent papers in 2025. Z.ai published the 754B-parameter GLM-5.4 weights on Hugging Face.`,
+        source: `TechCrunch, Nature`,
+        blocks: [
+          { label: `Main post`, text: `Cloudflare says AI hacking response calls jumped 3,000% in December\n\n📌 Just in\n• Cloudflare: AI attack response calls up 3,000% since December 1\n• Sam Altman proposes a federal agency for the strongest AI only\n• Fake citations to papers that do not exist hit an estimated 128,193 in 2025\n• Z.ai releases 754B GLM-5.4 weights, a 780GB download\n\nSource: TechCrunch, Nature\n\nWhy do attackers hit test servers before production? Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `1. Cloudflare says REACT response calls rose 3,000% since December 1.\nAttackers, including nation-states, use autonomous AI tools.\nStaging, test and QA sites get hit first, where defenses are weakest.\nThat is response calls. The base number was not disclosed.\n\n2. OpenAI CEO Sam Altman proposed a federal agency for AI.\nOnly labs building systems capable of catastrophic harm.\nCommon capability limits, plus safety cases to go beyond them.\nEventually, limits on how smart AI can be versus people.` },
+          { label: `Detail 2`, text: `3. A Nature study estimates 128,193 fake citations in 2025.\n111 million citations checked in four repositories.\nUnmatched citations rose from late 2022, steepest in mid-2024.\nFake references credit prominent male scholars.\n\n4. Z.ai published GLM-5.4 weights on Hugging Face.\n754B parameters, about 780GB.\nIts Loop Transformer runs a 28-layer block twice.\nFirms over $1B revenue need a Z.ai security review.` }
+        ],
+        sources: [ { label: `TechCrunch (Cloudflare)`, url: `https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/` }, { label: `TechCrunch (Sam Altman)`, url: `https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/` }, { label: `Cornell (fake citations)`, url: `https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations` }, { label: `Hugging Face (zai-org/GLM-5.4)`, url: `https://huggingface.co/zai-org/GLM-5.4` } ]
+      }
+    },
+    {
       id: "deepdive-japan-frontia-1224", cat: "deep", time: "10:00", date: "2026-12-24",
       ko: {
         title: `일본이 로봇 AI 두뇌에 내년 8,577억 엔을 넣기로 했습니다`,

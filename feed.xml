@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:02:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 해킹 대응 요청이 12월 들어 3,000% 늘었다고 Cloudflare가 밝혔습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-noon-1224/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-noon-1224/</guid>
+      <pubDate>Thu, 24 Dec 2026 03:02:00 GMT</pubDate>
+      <category>속보</category>
+      <description>Cloudflare는 사이버 공격 대응 요청이 12월 1일 이후 3,000% 늘었다고 밝혔고, 원래 건수는 공개되지 않았습니다. 샘 올트먼은 재앙적 피해를 낼 수 있는 가장 강한 AI를 만드는 소수 기업만 대상으로 하는 연방 기관 신설을 제안했습니다. Nature 연구는 존재하지 않는 논문 인용이 2025년에만 128,193건으로 추정된다고 밝혔습니다. Z.ai는 7,540억 매개변수 GLM-5.4 가중치를 Hugging Face에 공개했습니다.</description>
+      <content:encoded><![CDATA[<p>Cloudflare는 사이버 공격 대응 요청이 12월 1일 이후 3,000% 늘었다고 밝혔고, 원래 건수는 공개되지 않았습니다. 샘 올트먼은 재앙적 피해를 낼 수 있는 가장 강한 AI를 만드는 소수 기업만 대상으로 하는 연방 기관 신설을 제안했습니다. Nature 연구는 존재하지 않는 논문 인용이 2025년에만 128,193건으로 추정된다고 밝혔습니다. Z.ai는 7,540억 매개변수 GLM-5.4 가중치를 Hugging Face에 공개했습니다.</p>
+<p><a href="https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/">TechCrunch (Cloudflare)</a> · <a href="https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/">TechCrunch (샘 올트먼)</a> · <a href="https://news.cornell.edu/stories/2026/12/ai-sometimes-gives-credit-where-its-not-due-research-citations">Cornell (가짜 인용)</a> · <a href="https://huggingface.co/zai-org/GLM-5.4">Hugging Face (zai-org/GLM-5.4)</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>일본이 로봇 AI 두뇌에 내년 8,577억 엔을 넣기로 했습니다</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-japan-frontia-1224/</link>
