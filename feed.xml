@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 03:02:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 07:01:00 GMT</lastBuildDate>
+    <item>
+      <title>카카오톡 AI 비서 이름이 '하츠'로 정해졌습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-kakao-hearts-1224/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-kakao-hearts-1224/</guid>
+      <pubDate>Thu, 24 Dec 2026 07:01:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>카카오가 카나나를 AI 비서 브랜드 '하츠'로 통합해 29일 비공개 베타를 시작하고, 기업용 AX 기업 제논은 코스닥 상장 첫날 공모가보다 약 145% 올랐습니다. 셀렉트스타의 AI 과잉 차단을 줄인 연구는 ICLR 2027에 채택됐고, 첫 리더급 국가과학기술자 17명에 AI·로봇 연구자가 다수 포함됐습니다.</description>
+      <content:encoded><![CDATA[<p>카카오가 카나나를 AI 비서 브랜드 '하츠'로 통합해 29일 비공개 베타를 시작하고, 기업용 AX 기업 제논은 코스닥 상장 첫날 공모가보다 약 145% 올랐습니다. 셀렉트스타의 AI 과잉 차단을 줄인 연구는 ICLR 2027에 채택됐고, 첫 리더급 국가과학기술자 17명에 AI·로봇 연구자가 다수 포함됐습니다.</p>
+<p><a href="https://www.aitimes.com/news/articleView.html?idxno=218821">AI타임스</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218825">AI타임스</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218840">AI타임스</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218830">AI타임스</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>AI 해킹 대응 요청이 12월 들어 3,000% 늘었다고 Cloudflare가 밝혔습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-noon-1224/</link>

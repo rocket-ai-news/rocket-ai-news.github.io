@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "korea-kakao-hearts-1224", cat: "korea", time: "16:01", date: "2026-12-24", origin_time: "2026-12-24 11:20",
+      ko: {
+        title: `카카오톡 AI 비서 이름이 '하츠'로 정해졌습니다`,
+        summary: `카카오가 카나나를 AI 비서 브랜드 '하츠'로 통합해 29일 비공개 베타를 시작하고, 기업용 AX 기업 제논은 코스닥 상장 첫날 공모가보다 약 145% 올랐습니다. 셀렉트스타의 AI 과잉 차단을 줄인 연구는 ICLR 2027에 채택됐고, 첫 리더급 국가과학기술자 17명에 AI·로봇 연구자가 다수 포함됐습니다.`,
+        source: `AI타임스`,
+        blocks: [
+          { label: `대표글`, text: `카카오톡 AI 비서 이름이 '하츠'로 정해졌습니다\n\n📌 오늘의 국내 AI 소식\n• 카카오, 카나나 합친 '하츠' 29일 비공개 베타 시작\n• 제논 코스닥 상장, 첫날 공모가보다 145% 올라\n• 셀렉트스타, AI 과잉 차단 줄인 연구 ICLR 채택\n• 첫 리더급 국가과학기술자 17명에 AI·로봇 연구자 다수\n\n출처: AI타임스\n\n카카오톡 안에서 송금까지 AI에게 맡길 수 있을까요? 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `카카오가 AI 비서 브랜드를 '하츠'로 통합했습니다\n'카나나 스페이스'와 '카나나 인 카카오톡'을 하나로 합쳤습니다.\n오는 29일 비공개 베타를 시작하고, 선정된 테스터만 먼저 씁니다.\n메시지 전송, 지난 대화 검색, 일정 등록을 맡길 수 있습니다.\n선물 추천과 송금, 설정 변경도 주요 기능입니다.\n중요 작업은 이용자 확인을 거쳐 실행됩니다.\n'챗GPT 포 카카오'는 별개로 계속 운영됩니다.\n\n제논이 코스닥에 상장했습니다\n공모가는 8,000원, 총 공모액은 140억8,000만원입니다.\n오전 11시 주가는 공모가보다 약 145% 오른 1만9,590원이었습니다.\n올해 11월까지 매출은 270억9,000만원으로 지난해 연간 매출의 약 2.3배입니다.\n영업이익은 22억원, 영업이익률은 8.1%였습니다.\n공모자금 일부는 자체 AI 데이터센터 구축에 씁니다.` },
+          { label: `상세 2`, text: `셀렉트스타의 AI 가드레일 연구가 ICLR 2027에 채택됐습니다\n기업 정책보다 유해성만 보고 과잉 차단하는 문제를 짚었습니다.\n추가 학습 없이 내부 정책 신호를 반영하는 '정책 게이트'를 제시했습니다.\n라마가드 3-8B 정확도는 19.0%에서 64.3%로 올랐습니다.\ngpt-oss-safeguard도 21.1%에서 67.7%로 개선됐습니다.\n내년 1분기 '다투모 가드'에 적용해 출시할 계획입니다.\n\n첫 리더급 국가과학기술자 17명이 선정됐습니다\n67개 기관에서 158명이 신청해 학계 12명, 산업계 3명, 연구계 2명이 뽑혔습니다.\nAI와 로봇, AI 서버 부품 연구자 등이 포함됐습니다.\n선정자는 최대 5년간 연 1억원을 자율적으로 쓸 수 있습니다.\n정부는 2027년 리더급 20명과 차세대 200명을 추가 선정합니다.` }
+        ],
+        sources: [ { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218821` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218825` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218840` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218830` } ]
+      },
+      en: {
+        title: `KakaoTalk's AI assistant is now called Hearts`,
+        summary: `Kakao merged Kanana into its 'Hearts' AI assistant brand with a closed beta starting on the 29th, and enterprise AX company Xenon rose about 145% over its offer price on its KOSDAQ debut. Selectstar's research on reducing AI over-blocking was accepted at ICLR 2027, and the first 17 leader-level national scientists include many AI and robotics researchers.`,
+        source: `AI Times`,
+        blocks: [
+          { label: `Main post`, text: `KakaoTalk's AI assistant is now called Hearts\n\n📌 Today's AI news from Korea\n• Kakao merges Kanana into 'Hearts', closed beta starts on the 29th\n• Xenon lists on KOSDAQ, up 145% over offer price on day one\n• Selectstar's research on AI over-blocking accepted at ICLR\n• First 17 leader-level national scientists include many AI and robotics researchers\n\nSource: AI Times\n\nCould you hand even money transfers to an AI inside KakaoTalk? More in the comments 👇` },
+          { label: `Detail 1`, text: `Kakao has unified its AI assistant brands under 'Hearts'\n'Kanana Space' and 'Kanana in KakaoTalk' are merged into one.\nA closed beta starts on the 29th, open only to selected testers.\nIt can send messages, search past chats and register schedules.\nGift recommendations, money transfers and settings changes are also key features.\nImportant actions run only after user confirmation.\n'ChatGPT for Kakao' continues to run separately.\n\nXenon has listed on KOSDAQ\nThe offer price was 8,000 won, raising 14.08 billion won in total.\nAt 11 a.m. the stock was about 145% above the offer price, at 19,590 won.\nRevenue through November was 27.09 billion won, about 2.3 times last year's full-year revenue.\nOperating profit was 2.2 billion won, a margin of 8.1%.\nPart of the proceeds will go toward building its own AI data center.` },
+          { label: `Detail 2`, text: `Selectstar's AI guardrail research has been accepted at ICLR 2027\nIt targets over-blocking, where guardrails judge only harmfulness and ignore company policy.\nIt proposes a 'policy gate' that reflects internal policy signals without extra training.\nLlama Guard 3-8B accuracy rose from 19.0% to 64.3%.\ngpt-oss-safeguard also improved from 21.1% to 67.7%.\nThe company plans to apply it to 'Datumo Guard' and launch in Q1 next year.\n\nThe first 17 leader-level national scientists have been selected\n158 applicants from 67 institutions; 12 from academia, 3 from industry and 2 from research institutes were chosen.\nThey include researchers in AI, robotics and AI server components.\nEach can spend 100 million won a year at their own discretion for up to five years.\nIn 2027 the government will select 20 more leader-level and 200 next-generation scientists.` }
+        ],
+        sources: [ { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218821` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218825` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218840` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218830` } ]
+      }
+    },
+    {
       id: "digest-noon-1224", cat: "justin", time: "12:02", date: "2026-12-24",
       ko: {
         title: `AI 해킹 대응 요청이 12월 들어 3,000% 늘었다고 Cloudflare가 밝혔습니다`,
