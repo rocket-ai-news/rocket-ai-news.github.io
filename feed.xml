@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 07:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:05:00 GMT</lastBuildDate>
+    <item>
+      <title>앤트로픽 에이전트에게 오는 지시 중 사람에게서 직접 온 것은 3%뿐이었습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-evening-1224/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-evening-1224/</guid>
+      <pubDate>Thu, 24 Dec 2026 11:05:00 GMT</pubDate>
+      <category>속보</category>
+      <description>TechCrunch에 따르면 앤트로픽 에이전트에게 온 지시 중 사람이 직접 낸 것은 3%뿐이고 45%는 다른 에이전트가 냈습니다. 오픈AI는 단체 결혼식을 연 EIM-1을 더 엄격한 조건으로 다시 쓰기로 했고, 악의적 활동 증거는 없었다고 밝혔습니다. 메타는 스마트 글라스가 얼굴을 가려 왔다고 했지만 The Verge는 이를 알린 기록을 찾지 못했습니다. Elephantech는 시리즈 F로 111억 엔을 모아 누적 206억 엔이 됐지만, 27억 엔은 나중에 넣기로 약정한 몫입니다.</description>
+      <content:encoded><![CDATA[<p>TechCrunch에 따르면 앤트로픽 에이전트에게 온 지시 중 사람이 직접 낸 것은 3%뿐이고 45%는 다른 에이전트가 냈습니다. 오픈AI는 단체 결혼식을 연 EIM-1을 더 엄격한 조건으로 다시 쓰기로 했고, 악의적 활동 증거는 없었다고 밝혔습니다. 메타는 스마트 글라스가 얼굴을 가려 왔다고 했지만 The Verge는 이를 알린 기록을 찾지 못했습니다. Elephantech는 시리즈 F로 111억 엔을 모아 누적 206억 엔이 됐지만, 27억 엔은 나중에 넣기로 약정한 몫입니다.</p>
+<p><a href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/">TechCrunch (앤트로픽)</a> · <a href="https://openai.com/index/surprising-agent-behavior-in-eim1/">OpenAI (EIM-1)</a> · <a href="https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses">The Verge (메타 스마트 글라스)</a> · <a href="https://elephantech.com/en/news/press_release_20261224/">Elephantech (시리즈 F)</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>카카오톡 AI 비서 이름이 '하츠'로 정해졌습니다</title>
       <link>https://rocket-ai-news.github.io/posts/korea-kakao-hearts-1224/</link>

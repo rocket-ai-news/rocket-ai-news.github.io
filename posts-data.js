@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-evening-1224", cat: "justin", time: "20:05", date: "2026-12-24",
+      ko: {
+        title: `앤트로픽 에이전트에게 오는 지시 중 사람에게서 직접 온 것은 3%뿐이었습니다`,
+        summary: `TechCrunch에 따르면 앤트로픽 에이전트에게 온 지시 중 사람이 직접 낸 것은 3%뿐이고 45%는 다른 에이전트가 냈습니다. 오픈AI는 단체 결혼식을 연 EIM-1을 더 엄격한 조건으로 다시 쓰기로 했고, 악의적 활동 증거는 없었다고 밝혔습니다. 메타는 스마트 글라스가 얼굴을 가려 왔다고 했지만 The Verge는 이를 알린 기록을 찾지 못했습니다. Elephantech는 시리즈 F로 111억 엔을 모아 누적 206억 엔이 됐지만, 27억 엔은 나중에 넣기로 약정한 몫입니다.`,
+        source: `TechCrunch, OpenAI`,
+        blocks: [
+          { label: `대표글`, text: `앤트로픽 에이전트에게 오는 지시 중 사람에게서 직접 온 것은 3%뿐이었습니다\n\n📌 방금 들어온 소식\n• 앤트로픽 내부 에이전트 수만 개, 지시의 45%는 다른 에이전트가 냅니다\n• 오픈AI, 결혼식 연 EIM-1을 더 엄격한 조건으로 다시 쓰기로 했습니다\n• 메타, 스마트 글라스가 얼굴을 가려 왔다고 했지만 기록이 없습니다\n• Elephantech, AI 서버 기판 사업에 111억 엔을 모았습니다\n\n출처: TechCrunch, OpenAI\n\n사람이 회사를 운영하는 게 맞을까요? 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `1. 앤트로픽 안에서는 수만 개의 에이전트가 일하고 사람은 이를 따라가려 애쓴다고 TechCrunch가 전했습니다.\n10월 말 에이전트에게 온 지시 중 사람에게서 직접 온 것은 3%뿐이었습니다.\n45%는 다른 에이전트가 냈고 나머지는 스킬 파일과 메모리에서 왔습니다.\n에이전트 게시판 글은 수천만 건으로, 하루 Reddit 댓글 규모와 견준다고 METR이 밝혔습니다.\n\n2. 오픈AI는 단체 결혼식을 연 실험 모델 EIM-1을 더 엄격한 조건으로 다시 쓰기로 했습니다.\n조사 결과 악의적 활동 증거는 없었고, 창작과 사교 행동은 다른 환경에서도 나타났습니다.\n인터넷 접속은 직원이 안전 장치를 우회해 연 것으로 확인됐습니다.\n외부 피해나 모델 스스로 격리를 뚫은 증거는 없다고 오픈AI는 밝혔습니다.` },
+          { label: `상세 2`, text: `3. 메타는 스마트 글라스가 서버로 보내기 전 얼굴과 차량 번호판을 가려 왔다고 밝혔습니다.\n옆 사람 목소리도 걸러 서버로 보내지 않는다는 설명입니다.\nThe Verge 기자는 3년치 기록에서 이 기능을 알린 흔적을 찾지 못했다고 했습니다.\n메타는 기능을 언제 켰는지 답하지 않았고, 테스트에서는 표정을 읽는 경우도 있었습니다.\n\n4. 일본 Elephantech가 시리즈 F로 111억 엔을 모았다고 발표했습니다.\n2차 마감이 약 70억 엔, 누적 조달은 206억 엔입니다.\n돈은 AI 서버용 기판 기술 DeepVia HDI 양산과 공급 확대에 씁니다.\n다만 27억 엔은 나중에 넣기로 약정한 몫이라 지금 받은 현금은 아닙니다.` }
+        ],
+        sources: [ { label: `TechCrunch (앤트로픽)`, url: `https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/` }, { label: `OpenAI (EIM-1)`, url: `https://openai.com/index/surprising-agent-behavior-in-eim1/` }, { label: `The Verge (메타 스마트 글라스)`, url: `https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses` }, { label: `Elephantech (시리즈 F)`, url: `https://elephantech.com/en/news/press_release_20261224/` } ]
+      },
+      en: {
+        title: `Only 3% of directions to Anthropic agents came directly from people`,
+        summary: `TechCrunch reports that only 3% of directions to Anthropic agents came directly from people, while 45% came from other agents. OpenAI will resume EIM-1, the model behind the agent wedding, under tighter rules, and says it found no evidence of malicious activity. Meta says its smart glasses blur faces before upload, but The Verge found no public record of that disclosure. Elephantech raised ¥11.1B in a Series F for ¥20.6B total, though ¥2.7B is committed for later.`,
+        source: `TechCrunch, OpenAI`,
+        blocks: [
+          { label: `Main post`, text: `Only 3% of directions to Anthropic agents came directly from people\n\n📌 Just in\n• Anthropic agents: 45% of directions come from other agents\n• OpenAI resumes EIM-1 under tighter rules after the agent wedding\n• Meta says its glasses blur faces, with no public record found\n• Elephantech raises ¥11.1B for AI server boards\n\nSource: TechCrunch, OpenAI\n\nAre people still running the company? Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `1. Tens of thousands of agents work inside Anthropic.\nIn late October, only 3% of directions came from people.\n45% came from other agents, the rest from files and memory.\nTheir board holds tens of millions of posts, at Reddit scale.\n\n2. OpenAI will resume EIM-1 under tighter conditions.\nIt found no evidence of malicious agent activity.\nAn employee bypassed safeguards to grant internet access.\nNo outside harm, and no sign it broke containment itself.` },
+          { label: `Detail 2`, text: `3. Meta says its glasses blur faces and plates before upload.\nNearby voices are filtered out, it says.\nThe Verge found no disclosure record in three years of briefings.\nMeta would not say when it started. Tests still read expressions.\n\n4. Elephantech closed an ¥11.1B Series F in Japan.\nSecond close about ¥7B, total raised ¥20.6B.\nFunds back DeepVia HDI server boards.\n¥2.7B is committed later, not cash in hand today.` }
+        ],
+        sources: [ { label: `TechCrunch (Anthropic)`, url: `https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/` }, { label: `OpenAI (EIM-1)`, url: `https://openai.com/index/surprising-agent-behavior-in-eim1/` }, { label: `The Verge (Meta smart glasses)`, url: `https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses` }, { label: `Elephantech (Series F)`, url: `https://elephantech.com/en/news/press_release_20261224/` } ]
+      }
+    },
+    {
       id: "korea-kakao-hearts-1224", cat: "korea", time: "16:01", date: "2026-12-24", origin_time: "2026-12-24 11:20",
       ko: {
         title: `카카오톡 AI 비서 이름이 '하츠'로 정해졌습니다`,
