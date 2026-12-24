@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-sk-hynix-fund-1224", cat: "breaking", time: "09:24", date: "2026-12-24", origin_time: "2026-12-24 08:17",
+      ko: {
+        title: `SK하이닉스, AI·반도체 펀드에 100억 달러 넣기로 했다`,
+        summary: `SK하이닉스가 AI·반도체 펀드에 100억 달러를 출자하기로 했습니다. 약 13조4,000억원을 2027년 한 해 분기마다 현금으로 넣고, 외부 펀드를 세워 간접 투자하며 운용사는 따로 고릅니다.`,
+        source: `연합뉴스, Reuters`,
+        blocks: [
+          { label: `대표글`, text: `[속보] SK하이닉스, AI·반도체 펀드에 100억 달러 넣기로 했다\n\nSK하이닉스가 AI·반도체 펀드에 100억 달러를 출자하기로 했습니다.\n약 13조4,000억원을 2027년 한 해 분기마다 현금으로 넣습니다.\n외부 펀드를 세워 간접 투자하고 운용사는 따로 고릅니다.\n\n출처: 연합뉴스, Reuters` },
+          { label: `심층 분석 1`, text: `SK하이닉스는 23일 이사회에서 투자 계획을 승인하고 24일 공시했습니다.\n목적은 AI 산업의 장기 성장에 참여하고 투자 수익을 높이는 것입니다.\n기업 가치를 높이되 주주환원 정책은 바꾸지 않겠다고 밝혔습니다.` },
+          { label: `심층 분석 2`, text: `출자 규모는 100억 달러, 약 13조4,000억원입니다.\n2027년 1월부터 12월까지 분기마다 현금으로 나눠 넣습니다.\n균등하게 나눈다면 분기당 약 3조3,500억원이지만, 회사도 금액과 기간은 바뀔 수 있다고 밝혔습니다.` },
+          { label: `심층 분석 3`, text: `돈을 댈 여력은 메모리 호황에서 나왔습니다.\nSK하이닉스는 올해 3분기에만 영업이익 83조3,338억원을 냈습니다.\n3분기 말 현금은 114조5,000억원, 차입금을 뺀 순현금은 98조7,000억원이었습니다.` },
+          { label: `심층 분석 4`, text: `이번 출자는 올해 1월의 또 다른 100억 달러 계획과는 별개입니다.\n그때는 미국 낸드 자회사 솔리다임을 AI 투자 회사로 바꾸며 최대 100억 달러 출자를 정했습니다.\n그 회사는 10월 말 HYAICO로 이름을 바꾸고 미국 AI 인프라 회사 Penguin Solutions 지분을 3억7,700만 달러에 사들였습니다.` },
+          { label: `심층 분석 5`, text: `외부 펀드 투자가 처음도 아닙니다.\n2018년 일본 Kioxia 인수에 3,950억 엔을 넣었고, 올해 상반기에 출자금을 모두 회수했습니다.\n관전 포인트는 외부 운용사와 실제 투자 대상이 공개되는지입니다.` }
+        ],
+        sources: [ { label: `연합뉴스`, url: `https://en.yna.co.kr/view/AEN20261224000800320` } ]
+      },
+      en: {
+        title: `SK hynix to put $10 billion into an AI and chip fund`,
+        summary: `SK hynix will contribute $10 billion to an AI and semiconductor fund. The roughly 13.4 trillion won will be paid in cash each quarter through 2027, invested indirectly through an external fund with a separate manager.`,
+        source: `Yonhap, Reuters`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] SK hynix to put $10 billion into an AI and chip fund\n\nSK hynix will contribute $10 billion to an AI and semiconductor fund.\nThe roughly 13.4 trillion won will be paid in cash each quarter through 2027.\nIt will invest indirectly through an external fund with a separate manager.\n\nSource: Yonhap, Reuters` },
+          { label: `Deep dive 1`, text: `SK hynix approved the plan at a board meeting on December 23 and disclosed it on December 24.\nThe goal is to share in the AI industry's long-term growth and improve investment returns.\nThe company said shareholder return policy will remain unchanged.` },
+          { label: `Deep dive 2`, text: `The commitment is $10 billion, about 13.4 trillion won.\nCash will be paid in quarterly installments from January to December 2027.\nSplit evenly that is about 3.35 trillion won a quarter, but the company said the amount and period may change.` },
+          { label: `Deep dive 3`, text: `The capacity to pay comes from the memory boom.\nSK hynix posted 83.3338 trillion won in operating profit in the third quarter alone.\nCash stood at 114.5 trillion won at quarter end, with net cash of 98.7 trillion won.` },
+          { label: `Deep dive 4`, text: `This is separate from another $10 billion plan from January.\nSK hynix then reorganized US NAND subsidiary Solidigm into an AI investment company, with up to $10 billion committed.\nRenamed HYAICO in late October, it bought Penguin Solutions shares for $377 million.` },
+          { label: `Deep dive 5`, text: `External fund investing is not new for SK hynix.\nIt put 395 billion yen into the 2018 Kioxia acquisition and recovered its full contribution in the first half of this year.\nWatch for the external manager and the first investment targets to be named.` }
+        ],
+        sources: [ { label: `Yonhap`, url: `https://en.yna.co.kr/view/AEN20261224000800320` } ]
+      }
+    },
+    {
       id: "digest-dawn-1224", cat: "justin", time: "04:03", date: "2026-12-24",
       ko: {
         title: `Palo Alto Networks가 AI로 먼저 공격해 보는 회사를 사기로 했습니다`,

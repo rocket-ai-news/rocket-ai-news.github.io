@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 23 Dec 2026 19:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:24:00 GMT</lastBuildDate>
+    <item>
+      <title>SK하이닉스, AI·반도체 펀드에 100억 달러 넣기로 했다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-sk-hynix-fund-1224/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-sk-hynix-fund-1224/</guid>
+      <pubDate>Thu, 24 Dec 2026 00:24:00 GMT</pubDate>
+      <category>속보</category>
+      <description>SK하이닉스가 AI·반도체 펀드에 100억 달러를 출자하기로 했습니다. 약 13조4,000억원을 2027년 한 해 분기마다 현금으로 넣고, 외부 펀드를 세워 간접 투자하며 운용사는 따로 고릅니다.</description>
+      <content:encoded><![CDATA[<p>SK하이닉스가 AI·반도체 펀드에 100억 달러를 출자하기로 했습니다. 약 13조4,000억원을 2027년 한 해 분기마다 현금으로 넣고, 외부 펀드를 세워 간접 투자하며 운용사는 따로 고릅니다.</p>
+<p><a href="https://en.yna.co.kr/view/AEN20261224000800320">연합뉴스</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>Palo Alto Networks가 AI로 먼저 공격해 보는 회사를 사기로 했습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-dawn-1224/</link>
