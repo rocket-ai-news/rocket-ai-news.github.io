@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-trump-sign-chip-controls-1225", cat: "breaking", time: "03:29", date: "2026-12-25",
+      ko: {
+        title: `[속보] 후속 트럼프 대통령, 중국행 AI 칩 막는 법안에 서명하겠다고 했다`,
+        summary: `트럼프 대통령이 AI 칩 수출통제 법안에 서명하겠다고 NBC News에 밝혔습니다. 거부권은 쓰지 않겠다고 했고 실제 서명은 아직 하지 않았습니다. 법안은 상원과 하원을 만장일치로 통과했고 결정 기한은 1월 1일입니다. 중국은 단호한 대응 조치를 경고했습니다.`,
+        source: `Reuters, NBC News`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 후속 트럼프 대통령, 중국행 AI 칩 막는 법안에 서명하겠다고 했다\n\n트럼프 대통령이 AI 칩 수출통제 법안에 서명하겠다고 밝혔습니다.\n"문제가 많을 수 있는 법안이지만 서명하겠다"고 NBC News에 말했습니다.\n거부권은 쓰지 않겠다고 했고, 실제 서명은 아직 하지 않았습니다.\n\n출처: Reuters, NBC News\n\n이틀 전만 해도 무역전쟁을 경고하던 대통령이 왜 돌아섰는지, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `분석 1`, text: `트럼프 대통령은 24일 플로리다에서 NBC News와 전화 인터뷰를 했습니다.\n"거부권은 쓰지 않겠다"고 못 박았습니다.\n법안이 자신에게 오면 곧 서명하겠다고 했습니다.` },
+          { label: `분석 2`, text: `이틀 전 태도와 정반대입니다.\n22일에는 서명 여부를 묻자 "We'll see"라고만 답했습니다.\nWSJ에는 이 법안이 미국 칩 산업과 중국 관계를 해치고 대규모 무역전쟁을 부를 수 있다고 했습니다.` },
+          { label: `분석 3`, text: `법안은 이미 의회를 만장일치로 통과했습니다.\n상원은 20일 반대 없이, 하원은 21일 331대 0으로 통과시켰습니다.\n21일 트럼프 대통령에게 전달됐고 결정 기한은 1월 1일입니다.` },
+          { label: `분석 4`, text: `서명하면 중국행 첨단 AI 칩 통제가 법으로 굳습니다.\n의회가 수출 결정을 들여다보고, 기업은 밀수를 막도록 칩 위치를 추적해야 합니다.\n네덜란드와 일본 같은 동맹국에도 중국행 칩 장비 수출을 줄이라는 압박이 걸립니다.` },
+          { label: `분석 5`, text: `중국은 같은 날 강하게 반발했습니다.\n외교부 대변인 궈자쿤은 양국 정상의 공통 이해에서 심각하게 벗어난 법안이라고 했습니다.\n법이 되면 단호한 대응 조치를 하겠다고 경고했고, 희토류 수출 제한 확대도 검토 중이라는 보도가 나왔습니다.\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/` } ]
+      },
+      en: {
+        title: `[Breaking] Follow-up: Trump says he will sign the bill blocking AI chips to China`,
+        summary: `President Trump told NBC News he will sign the AI chip export-control bill. He ruled out a veto, though he has not signed it yet. Congress passed the bill unanimously, with a January 1 deadline to decide. China warned of resolute countermeasures.`,
+        source: `Reuters, NBC News`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Follow-up: Trump says he will sign the bill blocking AI chips to China\n\nPresident Trump says he will sign the AI chip export-control bill.\nHe told NBC News it "can cause lots of problems" but he will sign it.\nHe ruled out a veto, though he has not signed it yet.\n\nSource: Reuters, NBC News\n\nTwo days ago he warned of a trade war. Why the reversal? Deep dive in the replies 👇` },
+          { label: `Analysis 1`, text: `Trump spoke to NBC News by phone from Florida on December 24.\nHe said plainly: "I'm not going to do a veto."\nHe said he would sign the legislation soon, as it gets sent to him.` },
+          { label: `Analysis 2`, text: `This reverses his stance from two days earlier.\nOn December 22 he would only say "We'll see" when asked about signing.\nHe told the Wall Street Journal the bill could harm the US chip industry, damage ties with China and spark a large-scale trade war.` },
+          { label: `Analysis 3`, text: `Congress has already passed the bill unanimously.\nThe Senate approved it without opposition on December 20, and the House voted 331 to 0 on December 21.\nTrump received it on December 21, with a January 1 deadline to decide.` },
+          { label: `Analysis 4`, text: `Once signed, curbs on advanced AI chips to China become law.\nCongress gains oversight of export decisions, and companies must track chips to prevent smuggling.\nAllies including the Netherlands and Japan face pressure to curb chipmaking-equipment exports to China.` },
+          { label: `Analysis 5`, text: `China pushed back hard the same day.\nForeign ministry spokesperson Guo Jiakun called the bill a serious departure from the two presidents' common understanding.\nBeijing warned of resolute countermeasures, and reports say broader rare-earth export restrictions are under consideration.\n\nRocket AI, delivering AI news at rocket speed 🚀` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/world/trump-sign-chip-export-controls-into-law-soon-nbc-news-reports-2026-12-24/` } ]
+      }
+    },
+    {
       id: "digest-evening-1224", cat: "justin", time: "20:05", date: "2026-12-24",
       ko: {
         title: `앤트로픽 에이전트에게 오는 지시 중 사람에게서 직접 온 것은 3%뿐이었습니다`,
