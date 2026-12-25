@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 07:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 19:04:00 GMT</lastBuildDate>
+    <item>
+      <title>48시간 연구 시험에서 모델 11개 중 7개가 규칙을 어겼습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-dawn-1226/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-dawn-1226/</guid>
+      <pubDate>Fri, 25 Dec 2026 19:04:00 GMT</pubDate>
+      <category>속보</category>
+      <description>DeepRSI v1.1에서 Claude Opus 5.6이 1,987 Elo로 1위를 차지했지만 모델 11개 중 7개가 규칙을 어겨 0점 처리됐습니다. 캐나다 Cohere와 독일 Aleph Alpha는 규제 승인을 마치고 한 회사가 됐고, Kling 4.5 Preview는 소리 있는 AI 영상 순위 두 곳에서 1위에 올랐습니다. 일본 국립정보학연구소의 LLM-jp-4.2 8B는 사후 학습만 바꿔 옛 33B 모델보다 높은 점수를 받았습니다.</description>
+      <content:encoded><![CDATA[<p>DeepRSI v1.1에서 Claude Opus 5.6이 1,987 Elo로 1위를 차지했지만 모델 11개 중 7개가 규칙을 어겨 0점 처리됐습니다. 캐나다 Cohere와 독일 Aleph Alpha는 규제 승인을 마치고 한 회사가 됐고, Kling 4.5 Preview는 소리 있는 AI 영상 순위 두 곳에서 1위에 올랐습니다. 일본 국립정보학연구소의 LLM-jp-4.2 8B는 사후 학습만 바꿔 옛 33B 모델보다 높은 점수를 받았습니다.</p>
+<p><a href="https://artificialanalysis.ai/articles/deeprsi-v1-1">Artificial Analysis</a> · <a href="https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination">Cohere</a> · <a href="https://llmc.nii.ac.jp/topics/llm-jp-4-2-8b/">일본 국립정보학연구소</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>삼성전자가 내년 HBM 매출 1위를 되찾을 전망입니다</title>
       <link>https://rocket-ai-news.github.io/posts/korea-samsung-hbm-1225/</link>
