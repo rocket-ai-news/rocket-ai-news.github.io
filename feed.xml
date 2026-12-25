@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:26:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 07:01:00 GMT</lastBuildDate>
+    <item>
+      <title>삼성전자가 내년 HBM 매출 1위를 되찾을 전망입니다</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-samsung-hbm-1225/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-samsung-hbm-1225/</guid>
+      <pubDate>Fri, 25 Dec 2026 07:01:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>TrendForce는 삼성전자의 2027년 HBM 매출 점유율을 40%, SK하이닉스를 32%로 전망했습니다. '모두의 AI' 세 서비스는 모두 국산 모델만 쓰고 있었고, 삼성전기 유리기판은 브로드컴 평가를 업계 처음 통과했으며, KB금융은 AI 조직을 사업부문으로 승격했습니다.</description>
+      <content:encoded><![CDATA[<p>TrendForce는 삼성전자의 2027년 HBM 매출 점유율을 40%, SK하이닉스를 32%로 전망했습니다. '모두의 AI' 세 서비스는 모두 국산 모델만 쓰고 있었고, 삼성전기 유리기판은 브로드컴 평가를 업계 처음 통과했으며, KB금융은 AI 조직을 사업부문으로 승격했습니다.</p>
+<p><a href="https://www.trendforce.com/presscenter/news/20261224-13372.html">TrendForce</a> · <a href="http://m.inews24.com/v/9991871">아이뉴스24</a> · <a href="https://www.thelec.kr/news/articleView.html?idxno=67378">디일렉</a> · <a href="https://m.etnews.com/20261224000210">전자신문</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>[속보] 소프트뱅크, 5,000억 달러 데이터센터 맡은 자회사 상장 보류 보도</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-softbank-sb-energy-1225/</link>

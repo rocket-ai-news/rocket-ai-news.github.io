@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "korea-samsung-hbm-1225", cat: "korea", time: "16:01", date: "2026-12-25",
+      ko: {
+        title: `삼성전자가 내년 HBM 매출 1위를 되찾을 전망입니다`,
+        summary: `TrendForce는 삼성전자의 2027년 HBM 매출 점유율을 40%, SK하이닉스를 32%로 전망했습니다. '모두의 AI' 세 서비스는 모두 국산 모델만 쓰고 있었고, 삼성전기 유리기판은 브로드컴 평가를 업계 처음 통과했으며, KB금융은 AI 조직을 사업부문으로 승격했습니다.`,
+        source: `TrendForce, 아이뉴스24, 디일렉, 전자신문`,
+        blocks: [
+          { label: `대표글`, text: `삼성전자가 내년 HBM 매출 1위를 되찾을 전망입니다\n\n📌 오늘의 국내 AI 소식\n• TrendForce, 2027년 HBM 매출 점유율 삼성 40%·SK 32% 전망\n• '모두의 AI' SKT·KT·카카오 모두 국산 모델 100% 적용\n• 삼성전기 유리기판, 브로드컴 평가 업계 처음 통과\n• KB금융, AI 조직을 사업부문으로 승격해 총괄 신설\n\n출처: TrendForce, 아이뉴스24, 디일렉, 전자신문` },
+          { label: `상세 1`, text: `TrendForce가 2027년 HBM 매출 점유율 역전을 전망했습니다\n삼성전자는 2026년 34%에서 2027년 40%로 오를 것으로 봤습니다.\nSK하이닉스는 45%에서 32%로 내려가고, 마이크론은 21%에서 23%로 오릅니다.\n출하량이 아니라 매출 기준이라 가격 협상력이 순위를 가릅니다.\n삼성 HBM4 성능이 안정적이고 Rubin Ultra·MI500 양산이 돕는다고 봤습니다.\nSK하이닉스는 엔비디아 장기 협력으로 HBM4 가격이 낮아 매출 증가가 제한된다고 봤습니다.\n\n'모두의 AI' 세 서비스 모두 국산 모델만 쓰고 있었습니다\nSK텔레콤은 자체 A.X-K2와 업스테이지 솔라를 나눠 씁니다.\nKT는 솔라 프로4를 메인으로 모티프3·믿음·Luxia 4를 기능별로 씁니다.\n카카오는 자체 카나나와 LG AI연구원 엑사원을 질의에 따라 골라 씁니다.\n출시 사흘간 하루 평균 이용자는 200만명을 넘었습니다.` },
+          { label: `상세 2`, text: `삼성전기 유리기판이 브로드컴 초기 신뢰성 평가를 통과했습니다\nAI 칩과 수동부품을 실장한 패키지 완제품 상태로 검증받았습니다.\n패키징과 테스트는 TSMC가 맡았고, 완제품 단계 통과는 업계 처음입니다.\n유리는 열 변형이 적어 대형 기판에 미세 회로를 구현하기 좋습니다.\n다만 양산 공급까지는 추가 평가와 고객사 제품 선택이 남아 있습니다.\n8월 평가 실패로 미뤘던 글라셈 라인 구축도 속도가 붙을 전망입니다.\n양산 목표는 2028년입니다.\n\nKB금융이 AI 조직을 사업부문으로 승격했습니다\n기존 AI·디지털 기능조직을 바꿔 'AI플랫폼부문총괄'을 신설했습니다.\nAI 전환 기획과 데이터 분석, 리테일 전략기획을 한 부서에 모았습니다.\n나뉘어 있던 금융AI센터 두 곳도 하나로 통합합니다.\n지주에는 AI플랫폼 포함 7개 사업부문총괄을 새로 뒀습니다.` }
+        ],
+        sources: [ { label: `TrendForce`, url: `https://www.trendforce.com/presscenter/news/20261224-13372.html` }, { label: `아이뉴스24`, url: `http://m.inews24.com/v/9991871` }, { label: `디일렉`, url: `https://www.thelec.kr/news/articleView.html?idxno=67378` }, { label: `전자신문`, url: `https://m.etnews.com/20261224000210` } ]
+      },
+      en: {
+        title: `Samsung is forecast to reclaim the HBM revenue lead next year`,
+        summary: `TrendForce forecasts Samsung's 2027 HBM revenue share at 40% and SK hynix at 32%. All three 'AI for Everyone' services run only on Korean models, Samsung Electro-Mechanics' glass substrate passed Broadcom's evaluation for the first time in the industry, and KB Financial promoted its AI organization to a business division.`,
+        source: `TrendForce, iNews24, THE ELEC, ETNews`,
+        blocks: [
+          { label: `Main post`, text: `Samsung is forecast to reclaim the HBM revenue lead next year\n\n📌 Today's Korean AI news\n• TrendForce: 2027 HBM revenue share Samsung 40%, SK hynix 32%\n• 'AI for Everyone' SKT, KT and Kakao all use 100% Korean models\n• Samsung Electro-Mechanics glass substrate passes Broadcom test, an industry first\n• KB Financial promotes its AI organization to a business division\n\nSource: TrendForce, iNews24, THE ELEC, ETNews` },
+          { label: `Detail 1`, text: `TrendForce forecast a reversal in 2027 HBM revenue share.\nSamsung is seen rising from 34% in 2026 to 40% in 2027.\nSK hynix falls from 45% to 32%, and Micron rises from 21% to 23%.\nThis is revenue share, not shipments, so pricing power decides the ranking.\nStable Samsung HBM4 performance and the Rubin Ultra and MI500 ramps help.\nSK hynix's long-term NVIDIA partnership keeps its HBM4 pricing lower, limiting revenue growth.\n\nAll three 'AI for Everyone' services run only on Korean models.\nSK telecom splits work between its own A.X-K2 and Upstage Solar.\nKT uses Solar Pro 4 as its main model, with Motif 3, Midm and Luxia 4 by function.\nKakao picks between its own Kanana and LG AI Research's EXAONE by query.\nDaily users topped 2 million on average in the first three days.` },
+          { label: `Detail 2`, text: `Samsung Electro-Mechanics' glass substrate passed Broadcom's initial reliability evaluation.\nIt was tested as a finished package with AI chips and passive components mounted.\nTSMC handled packaging and testing, and passing at finished-package stage is an industry first.\nGlass deforms less under heat, suiting fine circuitry on large substrates.\nFurther evaluations and customer product choices remain before volume supply.\nThe GlaSSEM line build, delayed after an August failure, should now speed up.\nThe mass-production target is 2028.\n\nKB Financial promoted its AI organization to a business division.\nIt created an AI Platform division head from the former AI and digital function.\nAI transition planning, data analysis and retail strategy planning now sit in one department.\nIts two financial AI centers are also being merged into one.\nThe holding company now has seven business division heads, including AI Platform.` }
+        ],
+        sources: [ { label: `TrendForce`, url: `https://www.trendforce.com/presscenter/news/20261224-13372.html` }, { label: `iNews24`, url: `http://m.inews24.com/v/9991871` }, { label: `THE ELEC`, url: `https://www.thelec.kr/news/articleView.html?idxno=67378` }, { label: `ETNews`, url: `https://m.etnews.com/20261224000210` } ]
+      }
+    },
+    {
       id: "breaking-softbank-sb-energy-1225", cat: "breaking", time: "15:26", date: "2026-12-25",
       ko: {
         title: `[속보] 소프트뱅크, 5,000억 달러 데이터센터 맡은 자회사 상장 보류 보도`,
