@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-noon-1225", cat: "justin", time: "12:02", date: "2026-12-25",
+      ko: {
+        title: `앤트로픽 새 Claude가 수학 문제 절반에 답을 거부했습니다`,
+        summary: `앤트로픽은 암호 해독에 쓰일 수 있다며 Claude Opus 5.6의 수학 답변을 막았고, MathArena 시험에서는 문제 절반이 거부됐습니다. Rabbit은 혹평받은 R1에 OS3를 올려 내 컴퓨터 최대 20대의 에이전트를 음성으로 부르게 했고, 할 일 앱 Things는 MCP 공개 베타로 ChatGPT와 Claude를 받기 시작했습니다. 오픈AI는 ChatGPT와 Codex에 효과음과 배경음, 연주 음악과 대사를 겹쳐 만드는 소리 생성을 넣었습니다.`,
+        source: `The Verge, TechCrunch, OpenAI`,
+        blocks: [
+          { label: `대표글`, text: `앤트로픽 새 Claude가 수학 문제 절반에 답을 거부했습니다\n\n📌 방금 들어온 소식\n• 수학자들이 Claude Opus 5.6이 연구를 막는다고 항의했습니다\n• Rabbit R1, 에이전트 20대를 부리는 음성 리모컨이 됐습니다\n• 할 일 앱 Things, ChatGPT와 Claude에 문을 열었습니다\n• ChatGPT와 Codex, 글만으로 효과음을 겹쳐 만들게 됐습니다\n\n출처: The Verge, TechCrunch, OpenAI` },
+          { label: `상세 1`, text: `1. 앤트로픽은 암호 해독에 쓰일 수 있다며 Claude의 수학 답변을 막았습니다.\n연구자 한 명이 MathArena 문제로 시험하자 절반이 거부됐습니다.\n정수론과 대수기하학 질문도 옛 모델 Opus 5.5로 내려갔습니다.\n앤트로픽은 너무 엄격하게 시작해 오탐을 줄여 가겠다고 했습니다.\n\n2. Rabbit은 2024년 혹평받은 R1에 OS3를 올려 다시 살렸다고 했습니다.\nR1은 이제 내 컴퓨터 최대 20대에서 도는 에이전트를 음성으로 부릅니다.\n대기 시간은 출시 때 약 6시간에서 30~40시간으로 늘었다고 합니다.\n새 기기는 만들지 않고 남은 재고만 팔겠다고 했습니다.` },
+          { label: `상세 2`, text: `3. 할 일 앱 Things가 MCP 공개 베타로 ChatGPT와 Claude를 받습니다.\n맥 연결은 할 일 전체를 읽고 정리할 수 있습니다.\n클라우드 연결은 폰에서 할 일을 넣기만 하고 기존 목록은 못 읽습니다.\n쓰려면 Things 3.26으로 올리고 직접 켜야 합니다.\n\n4. 오픈AI는 ChatGPT와 Codex에 소리 생성 모델을 넣었습니다.\n효과음과 배경음, 연주 음악과 대사를 스테레오로 겹쳐 만듭니다.\n유료 요금제 웹과 데스크톱에서 쓸 수 있고 API는 아직 없습니다.\n노래와 목소리 복제, 올린 음성 편집은 지원하지 않습니다.` }
+        ],
+        sources: [ { label: `The Verge`, url: `https://www.spke.com/en/ai/article/15450` }, { label: `The Verge`, url: `https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/` } ]
+      },
+      en: {
+        title: `Anthropic's new Claude refused half of a math benchmark`,
+        summary: `Anthropic blocked Claude Opus 5.6 math answers that could aid codebreaking, and half of MathArena questions were refused in one test. Rabbit revived its R1 with OS3 as a voice remote for agents on up to 20 computers, Things added MCP in public beta for ChatGPT and Claude, and OpenAI added layered sound generation to ChatGPT and Codex.`,
+        source: `The Verge, TechCrunch, OpenAI`,
+        blocks: [
+          { label: `Main post`, text: `Anthropic's new Claude refused half of a math benchmark\n\n📌 Just in\n• Mathematicians say Claude Opus 5.6 blocks their research\n• Rabbit R1 became a voice remote for agents on 20 devices\n• To-do app Things opened its doors to ChatGPT and Claude\n• ChatGPT and Codex can now layer sound from text alone\n\nSource: The Verge, TechCrunch, OpenAI` },
+          { label: `Detail 1`, text: `1. Anthropic blocked Claude math that could aid codebreaking.\nHalf of MathArena questions were refused in one test.\nNumber theory chats fell back to Opus 5.5.\nAnthropic says it will cut false positives.\n\n2. Rabbit revived its poorly reviewed 2024 R1 with OS3.\nIt now voice-controls agents on up to 20 computers.\nStandby rose from about 6 hours to 30 to 40.\nNo new hardware is planned, only limited stock.` },
+          { label: `Detail 2`, text: `3. Things added MCP in public beta for ChatGPT and Claude.\nThe Mac link can read and organize full task lists.\nThe cloud link only adds tasks from your phone.\nIt cannot read existing lists. Opt-in, Things 3.26.\n\n4. OpenAI added sound generation to ChatGPT and Codex.\nIt layers effects, ambience, music and speech.\nPaid plans get it on web and desktop, no API yet.\nSongs, voice cloning and upload edits are unsupported.` }
+        ],
+        sources: [ { label: `The Verge`, url: `https://www.spke.com/en/ai/article/15450` }, { label: `The Verge`, url: `https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/` } ]
+      }
+    },
+    {
       id: "deepdive-microsoft-attacker-agents-1225", cat: "deep", time: "10:00", date: "2026-12-25",
       ko: {
         title: `해커의 AI 에이전트가 금융기관 25곳을 노리는 데 든 돈은 30달러였습니다`,

@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 03:02:00 GMT</lastBuildDate>
+    <item>
+      <title>앤트로픽 새 Claude가 수학 문제 절반에 답을 거부했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-noon-1225/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-noon-1225/</guid>
+      <pubDate>Fri, 25 Dec 2026 03:02:00 GMT</pubDate>
+      <category>속보</category>
+      <description>앤트로픽은 암호 해독에 쓰일 수 있다며 Claude Opus 5.6의 수학 답변을 막았고, MathArena 시험에서는 문제 절반이 거부됐습니다. Rabbit은 혹평받은 R1에 OS3를 올려 내 컴퓨터 최대 20대의 에이전트를 음성으로 부르게 했고, 할 일 앱 Things는 MCP 공개 베타로 ChatGPT와 Claude를 받기 시작했습니다. 오픈AI는 ChatGPT와 Codex에 효과음과 배경음, 연주 음악과 대사를 겹쳐 만드는 소리 생성을 넣었습니다.</description>
+      <content:encoded><![CDATA[<p>앤트로픽은 암호 해독에 쓰일 수 있다며 Claude Opus 5.6의 수학 답변을 막았고, MathArena 시험에서는 문제 절반이 거부됐습니다. Rabbit은 혹평받은 R1에 OS3를 올려 내 컴퓨터 최대 20대의 에이전트를 음성으로 부르게 했고, 할 일 앱 Things는 MCP 공개 베타로 ChatGPT와 Claude를 받기 시작했습니다. 오픈AI는 ChatGPT와 Codex에 효과음과 배경음, 연주 음악과 대사를 겹쳐 만드는 소리 생성을 넣었습니다.</p>
+<p><a href="https://www.spke.com/en/ai/article/15450">The Verge</a> · <a href="https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update">The Verge</a> · <a href="https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/">TechCrunch</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>해커의 AI 에이전트가 금융기관 25곳을 노리는 데 든 돈은 30달러였습니다</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-microsoft-attacker-agents-1225/</link>
