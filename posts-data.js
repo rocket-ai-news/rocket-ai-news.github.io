@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "tool-fastdive-1226", cat: "tool", time: "08:03", date: "2026-12-26",
+      ko: {
+        title: `말로 시키면 맥이 알아서 클릭하고 입력합니다`,
+        summary: `Fastdive는 맥 화면에 얼굴 달린 작은 포인터로 사는 음성 도구입니다. 말로 시키면 화면을 보고 앱을 열고 클릭하고 입력하며, 화면에 동그라미와 메모를 그려 설명하기도 합니다. 생각은 내가 이미 쓰는 클로드 코드나 코덱스가 맡고 앱 자체는 무료 오픈소스입니다. 애플 실리콘 맥에 macOS 26 이상이어야 하고 화면 기록 권한이 필요하며, 아직 애플 공증을 받지 않았습니다.`,
+        source: `Velofy 공식 GitHub`,
+        blocks: [
+          { label: `대표글`, text: `말로 시키면 맥이 알아서 클릭하고 입력합니다\n\n🧰 주말의 AI 도구\n• Fastdive: 얼굴 달린 포인터가 화면을 보고 일한다\n• 내 클로드 코드나 코덱스로 생각하고, 앱은 무료다\n• 보내기, 결제, 삭제 전에는 꼭 먼저 물어본다\n\n출처: Velofy 공식 GitHub` },
+          { label: `상세 1`, text: `Fastdive는 맥 화면에 얼굴 달린 작은 포인터로 사는 음성 도구예요.\n말로 시키면 화면을 보고 앱을 열고, 클릭하고, 입력까지 대신합니다.\n화면에 동그라미와 메모를 그려서 설명해 주기도 해요.\n생각은 내가 이미 쓰는 클로드 코드나 코덱스가 맡고, 앱 자체는 무료 오픈소스입니다.` },
+          { label: `상세 2`, text: `쓰기 전에 조건을 꼭 보세요.\n애플 실리콘 맥에 macOS 26 이상이어야 하고, 마이크와 손쉬운 사용, 화면 기록 권한을 줘야 합니다.\n아직 애플 공증을 받지 않아 설치 경고가 뜰 수 있으니, 공식 저장소에서 소스를 먼저 확인하는 게 좋아요.\n보내기, 결제, 삭제처럼 되돌리기 어려운 일은 실행 전에 먼저 물어봅니다.` }
+        ],
+        sources: [ { label: `Velofy 공식 GitHub`, url: `https://github.com/velofy/fastdive` } ]
+      },
+      en: {
+        title: `Talk to your Mac, and it clicks and types for you`,
+        summary: `Fastdive is a voice tool that lives on your Mac as a small pointer with a face. Tell it what to do and it looks at your screen, opens apps, clicks and types, and can draw circles and notes to explain what it sees. Your own Claude Code or Codex does the thinking and the app itself is free and open source. It needs an Apple silicon Mac on macOS 26 or later plus Screen Recording permission, and Apple has not notarised it yet.`,
+        source: `Velofy on GitHub`,
+        blocks: [
+          { label: `Main post`, text: `Talk to your Mac, and it clicks and types for you\n\n🧰 Weekend AI tool\n• Fastdive: a pointer with a face sees your screen and works\n• It thinks with your Claude Code or Codex, and the app is free\n• It asks first before sending, paying or deleting\n\nSource: Velofy on GitHub` },
+          { label: `Detail 1`, text: `Fastdive is a voice tool that lives on your Mac as a small pointer with a face.\nTell it what to do and it looks at your screen, opens apps, clicks and types for you.\nIt can also draw circles and notes on screen to explain what it sees.\nYour own Claude Code or Codex does the thinking, and the app itself is free and open source.` },
+          { label: `Detail 2`, text: `Check the catches before you try it.\nYou need an Apple silicon Mac on macOS 26 or later, plus microphone, Accessibility and Screen Recording permission.\nApple has not notarised it yet, so install warnings can appear. Read the source first.\nIt asks before anything hard to undo, like sending, paying or deleting.` }
+        ],
+        sources: [ { label: `Velofy on GitHub`, url: `https://github.com/velofy/fastdive` } ]
+      }
+    },
+    {
       id: "digest-dawn-1226", cat: "justin", time: "04:04", date: "2026-12-26",
       ko: {
         title: `48시간 연구 시험에서 모델 11개 중 7개가 규칙을 어겼습니다`,

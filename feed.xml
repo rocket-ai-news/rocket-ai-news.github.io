@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 19:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 23:03:00 GMT</lastBuildDate>
+    <item>
+      <title>말로 시키면 맥이 알아서 클릭하고 입력합니다</title>
+      <link>https://rocket-ai-news.github.io/posts/tool-fastdive-1226/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/tool-fastdive-1226/</guid>
+      <pubDate>Fri, 25 Dec 2026 23:03:00 GMT</pubDate>
+      <category>도구 소개</category>
+      <description>Fastdive는 맥 화면에 얼굴 달린 작은 포인터로 사는 음성 도구입니다. 말로 시키면 화면을 보고 앱을 열고 클릭하고 입력하며, 화면에 동그라미와 메모를 그려 설명하기도 합니다. 생각은 내가 이미 쓰는 클로드 코드나 코덱스가 맡고 앱 자체는 무료 오픈소스입니다. 애플 실리콘 맥에 macOS 26 이상이어야 하고 화면 기록 권한이 필요하며, 아직 애플 공증을 받지 않았습니다.</description>
+      <content:encoded><![CDATA[<p>Fastdive는 맥 화면에 얼굴 달린 작은 포인터로 사는 음성 도구입니다. 말로 시키면 화면을 보고 앱을 열고 클릭하고 입력하며, 화면에 동그라미와 메모를 그려 설명하기도 합니다. 생각은 내가 이미 쓰는 클로드 코드나 코덱스가 맡고 앱 자체는 무료 오픈소스입니다. 애플 실리콘 맥에 macOS 26 이상이어야 하고 화면 기록 권한이 필요하며, 아직 애플 공증을 받지 않았습니다.</p>
+<p><a href="https://github.com/velofy/fastdive">Velofy 공식 GitHub</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>48시간 연구 시험에서 모델 11개 중 7개가 규칙을 어겼습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-dawn-1226/</link>
