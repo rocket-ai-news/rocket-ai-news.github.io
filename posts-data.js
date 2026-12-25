@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-softbank-sb-energy-1225", cat: "breaking", time: "15:26", date: "2026-12-25",
+      ko: {
+        title: `[속보] 소프트뱅크, 5,000억 달러 데이터센터 맡은 자회사 상장 보류 보도`,
+        summary: `소프트뱅크가 5,000억 달러 오하이오 데이터센터 사업을 맡은 자회사 SB Energy 상장을 보류했다고 Bloomberg가 보도했습니다. 엔비디아의 최대 1,050억 달러 신용 보강은 SB Energy의 자금 조달과 완공이 전제라, 상장 보류가 사업 자금 계획에 부담이 될 수 있습니다. 소식 뒤 소프트뱅크 주가는 도쿄에서 3.7% 떨어졌습니다. SB Energy는 2028년 1단계 가동 목표를 유지한다고 밝혔습니다.`,
+        source: `Bloomberg`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 소프트뱅크, 5,000억 달러 데이터센터 맡은 자회사 상장 보류 보도\n\n소프트뱅크가 자회사 SB Energy 상장을 보류했다고 Bloomberg가 보도했습니다.\nSB Energy는 오하이오주 5,000억 달러 데이터센터 사업을 맡고 있습니다.\n소식 뒤 소프트뱅크 주가는 도쿄에서 3.7% 떨어졌습니다.\n\n출처: Bloomberg\n\n엔비디아의 1,050억 달러 보강까지 흔들리는 이유, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `분석 1`, text: `SB Energy는 오하이오주 파이크턴 PORTS-Pike 캠퍼스를 짓고 있습니다.\n건물 17개에 연산 용량 8기가와트 규모입니다.\n오픈AI는 이곳을 20년간 4,300억 달러에 빌리기로 계약했습니다.` },
+          { label: `분석 2`, text: `상장 목표 기업가치는 약 500억 달러였습니다.\nSB Energy의 2025년 매출의 약 230배 수준입니다.\n그런데 데이터센터를 짓는 데만 약 1,760억 달러가 필요합니다.` },
+          { label: `분석 3`, text: `자금 계획은 부채 90%, 자기자본 10%였습니다.\n엔비디아는 최대 1,050억 달러 신용 보강을 약속했습니다.\n다만 SB Energy가 자금 조달과 건물·전력 인프라 완공을 마쳐야 한다는 조건이 붙었습니다.` },
+          { label: `분석 4`, text: `소프트뱅크의 자금 사정도 나빠지고 있습니다.\n지난 분기 금융 비용은 1년 전보다 두 배 넘게 늘었습니다.\n5년 부도 보험 비용은 2009년 이후 가장 높은 수준까지 올랐습니다.` },
+          { label: `분석 5`, text: `SB Energy는 시장 여건이 맞을 때 상장하겠다는 입장입니다.\n1단계는 계획대로 2028년 가동을 목표로 한다고 밝혔습니다.\n소프트뱅크는 상장 계획과 사업 진행 상황에 대해 논평을 거부했습니다.\n\n로켓AI, AI 정보를 로켓배송으로 전해요 🚀` }
+        ],
+        sources: [ { label: `Bloomberg`, url: `https://www.moneycontrol.com/news/business/masayoshi-son-s-500-billion-data-center-bet-tested-by-unit-ipo-pause-14111246.html` } ]
+      },
+      en: {
+        title: `[Breaking] SoftBank reportedly pauses listing of unit behind $500B data center`,
+        summary: `SoftBank has put the listing of SB Energy, the unit leading its $500 billion Ohio data center project, on hold, Bloomberg reports. Nvidia's credit backstop of as much as $105 billion is contingent on SB Energy financing and completing the infrastructure, so the pause could complicate funding. SoftBank shares fell 3.7% in Tokyo after the report. SB Energy says the first phase remains on track for 2028.`,
+        source: `Bloomberg`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] SoftBank reportedly pauses listing of unit behind $500B data center\n\nSoftBank has put the listing of its unit SB Energy on hold, Bloomberg reports.\nSB Energy is leading the $500 billion Ohio data center project.\nSoftBank shares fell 3.7% in Tokyo after the report.\n\nSource: Bloomberg\n\nWhy Nvidia's $105 billion backstop is now in question. Deep dive in the replies 👇` },
+          { label: `Analysis 1`, text: `SB Energy is building the PORTS-Pike campus in Piketon, Ohio.\nThe plan calls for 17 buildings with 8 gigawatts of computing capacity.\nOpenAI has signed a $430 billion contract to lease the facilities for 20 years.` },
+          { label: `Analysis 2`, text: `The listing targeted a valuation of about $50 billion.\nThat is roughly 230 times SB Energy's revenue for all of 2025.\nBuilding out its data centers needs around $176 billion.` },
+          { label: `Analysis 3`, text: `The funding plan was roughly 90% debt and 10% equity.\nNvidia offered a credit backstop of as much as $105 billion.\nBut it is contingent on SB Energy financing and completing the buildings and power infrastructure.` },
+          { label: `Analysis 4`, text: `SoftBank's own funding costs are climbing too.\nIts finance costs more than doubled from a year ago last quarter.\nThe cost of insuring its debt against default for five years hit its highest since 2009.` },
+          { label: `Analysis 5`, text: `SB Energy says it wants to go public when market conditions are right.\nIt says the first phase remains on track to come online in 2028.\nSoftBank declined to comment on the IPO plans and the project's progress.\n\nRocket AI, delivering AI news at rocket speed 🚀` }
+        ],
+        sources: [ { label: `Bloomberg`, url: `https://www.moneycontrol.com/news/business/masayoshi-son-s-500-billion-data-center-bet-tested-by-unit-ipo-pause-14111246.html` } ]
+      }
+    },
+    {
       id: "digest-noon-1225", cat: "justin", time: "12:02", date: "2026-12-25",
       ko: {
         title: `앤트로픽 새 Claude가 수학 문제 절반에 답을 거부했습니다`,

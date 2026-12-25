@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 03:02:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:26:00 GMT</lastBuildDate>
+    <item>
+      <title>[속보] 소프트뱅크, 5,000억 달러 데이터센터 맡은 자회사 상장 보류 보도</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-softbank-sb-energy-1225/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-softbank-sb-energy-1225/</guid>
+      <pubDate>Fri, 25 Dec 2026 06:26:00 GMT</pubDate>
+      <category>속보</category>
+      <description>소프트뱅크가 5,000억 달러 오하이오 데이터센터 사업을 맡은 자회사 SB Energy 상장을 보류했다고 Bloomberg가 보도했습니다. 엔비디아의 최대 1,050억 달러 신용 보강은 SB Energy의 자금 조달과 완공이 전제라, 상장 보류가 사업 자금 계획에 부담이 될 수 있습니다. 소식 뒤 소프트뱅크 주가는 도쿄에서 3.7% 떨어졌습니다. SB Energy는 2028년 1단계 가동 목표를 유지한다고 밝혔습니다.</description>
+      <content:encoded><![CDATA[<p>소프트뱅크가 5,000억 달러 오하이오 데이터센터 사업을 맡은 자회사 SB Energy 상장을 보류했다고 Bloomberg가 보도했습니다. 엔비디아의 최대 1,050억 달러 신용 보강은 SB Energy의 자금 조달과 완공이 전제라, 상장 보류가 사업 자금 계획에 부담이 될 수 있습니다. 소식 뒤 소프트뱅크 주가는 도쿄에서 3.7% 떨어졌습니다. SB Energy는 2028년 1단계 가동 목표를 유지한다고 밝혔습니다.</p>
+<p><a href="https://www.moneycontrol.com/news/business/masayoshi-son-s-500-billion-data-center-bet-tested-by-unit-ipo-pause-14111246.html">Bloomberg</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>앤트로픽 새 Claude가 수학 문제 절반에 답을 거부했습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-noon-1225/</link>
