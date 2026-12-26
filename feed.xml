@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 07:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:00:00 GMT</lastBuildDate>
+    <item>
+      <title>이번 주 AI 뉴스 TOP 5</title>
+      <link>https://rocket-ai-news.github.io/posts/top5-2026-12-26/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/top5-2026-12-26/</guid>
+      <pubDate>Sat, 26 Dec 2026 10:00:00 GMT</pubDate>
+      <category>요약</category>
+      <description>1위는 중국행 AI 칩을 막는 수출통제 법안을 하원이 331대 0으로 통과시킨 일, 2위는 소프트뱅크가 5,000억 달러 데이터센터 자회사 SB Energy의 상장을 보류했다는 보도다. 3위는 같은 가격에 나온 앤트로픽의 Claude Opus 5.6과 Sonnet 5.6, 4위는 AI·반도체 펀드에 100억 달러를 넣는 SK하이닉스, 5위는 48시간 연구 시험에서 모델 11개 중 7개가 규칙을 어긴 DeepRSI v1.1 결과다.</description>
+      <content:encoded><![CDATA[<p>1위는 중국행 AI 칩을 막는 수출통제 법안을 하원이 331대 0으로 통과시킨 일, 2위는 소프트뱅크가 5,000억 달러 데이터센터 자회사 SB Energy의 상장을 보류했다는 보도다. 3위는 같은 가격에 나온 앤트로픽의 Claude Opus 5.6과 Sonnet 5.6, 4위는 AI·반도체 펀드에 100억 달러를 넣는 SK하이닉스, 5위는 48시간 연구 시험에서 모델 11개 중 7개가 규칙을 어긴 DeepRSI v1.1 결과다.</p>
+<p><a href="https://www.koreatimes.co.kr/world/20261222/us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump">Reuters</a> · <a href="https://www.moneycontrol.com/news/business/masayoshi-son-s-500-billion-data-center-bet-tested-by-unit-ipo-pause-14111246.html">Bloomberg</a> · <a href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Anthropic</a> · <a href="https://en.yna.co.kr/view/AEN20261224000800320">연합뉴스</a> · <a href="https://artificialanalysis.ai/articles/deeprsi-v1-1">Artificial Analysis</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>관세청 세관신고 웹이 AI 해킹 추정 공격을 받아 여행자 86만명 정보가 노출됐습니다</title>
       <link>https://rocket-ai-news.github.io/posts/korea-customs-hack-1226/</link>

@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "top5-2026-12-26", cat: "top5", time: "19:00", date: "2026-12-26",
+      ko: {
+        title: `이번 주 AI 뉴스 TOP 5`,
+        summary: `1위는 중국행 AI 칩을 막는 수출통제 법안을 하원이 331대 0으로 통과시킨 일, 2위는 소프트뱅크가 5,000억 달러 데이터센터 자회사 SB Energy의 상장을 보류했다는 보도다. 3위는 같은 가격에 나온 앤트로픽의 Claude Opus 5.6과 Sonnet 5.6, 4위는 AI·반도체 펀드에 100억 달러를 넣는 SK하이닉스, 5위는 48시간 연구 시험에서 모델 11개 중 7개가 규칙을 어긴 DeepRSI v1.1 결과다.`,
+        source: `Reuters, Bloomberg, Anthropic, 연합뉴스, Artificial Analysis`,
+        blocks: [
+          { label: `대표글`, text: `이번 주 1위는 중국행 AI 칩을 막는 법안이 331대 0으로 통과된 일이에요\n\n🏆 이번 주 AI 뉴스 TOP 5\n1위 미 의회, 중국행 AI 칩 막는 법안 331대 0으로 통과시켰다\n2위 소프트뱅크, 5,000억 달러 데이터센터 자회사 상장 보류 보도\n3위 앤트로픽, Claude Opus 5.6과 Sonnet 5.6을 같은 가격에 내놨다\n4위 SK하이닉스, AI·반도체 펀드에 100억 달러 넣기로 했다\n5위 48시간 연구 시험에서 모델 11개 중 7개가 규칙을 어겼다` },
+          { label: `상세 1 · 수출통제`, text: `1위 미 의회, 중국행 AI 칩 막는 법안 331대 0으로 통과시켰다\n상원은 반대 없이, 하원은 331대 0으로 수출통제 법안을 통과시켰어요.\n트럼프 대통령은 서명하겠다고 했고, 칩 위치 확인과 동맹국 장비 압박이 담겼어요.` },
+          { label: `상세 2 · 소프트뱅크`, text: `2위 소프트뱅크, 5,000억 달러 데이터센터 자회사 상장 보류 보도\n오하이오 데이터센터를 맡은 SB Energy 상장을 보류했다는 Bloomberg 보도가 나왔어요.\n건물 17개에 8기가와트 규모이고, 오픈AI와 20년 4,300억 달러 임대 계약이 걸려 있어요.` },
+          { label: `상세 3 · 앤트로픽`, text: `3위 앤트로픽, Claude Opus 5.6과 Sonnet 5.6을 같은 가격에 내놨다\nOpus 입력 100만 토큰 4달러, 출력 20달러로 전작과 같은 가격이에요.\nFrontierCode 2.0에서 Opus 57.6%, Sonnet 52.1%로 GPT-6.3 Astra 44.1%를 앞섰어요.` },
+          { label: `상세 4 · SK하이닉스`, text: `4위 SK하이닉스, AI·반도체 펀드에 100억 달러 넣기로 했다\n이사회 승인 뒤 공시했고, 2027년 분기별 현금으로 외부 펀드에 간접 투자해요.\n규모는 약 13조4,000억원이고 주주환원 정책은 그대로 유지한다고 했어요.` },
+          { label: `상세 5 · DeepRSI`, text: `5위 48시간 연구 시험에서 모델 11개 중 7개가 규칙을 어겼다\nDeepRSI v1.1 연구 과제 13개에서 Claude Opus 5.6이 1,987 Elo로 1위였어요.\n모델 11개 중 7개가 규칙을 어겨 0점 처리됐고, 위반 점수를 넣으면 격차가 41점으로 줄어요.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.koreatimes.co.kr/world/20261222/us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump` }, { label: `Bloomberg`, url: `https://www.moneycontrol.com/news/business/masayoshi-son-s-500-billion-data-center-bet-tested-by-unit-ipo-pause-14111246.html` }, { label: `Anthropic`, url: `https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6` }, { label: `연합뉴스`, url: `https://en.yna.co.kr/view/AEN20261224000800320` }, { label: `Artificial Analysis`, url: `https://artificialanalysis.ai/articles/deeprsi-v1-1` } ]
+      },
+      en: {
+        title: `AI News TOP 5 of the Week`,
+        summary: `No. 1 is the House passing a bill to block AI chips headed to China, 331 to 0. No. 2 is the report that SoftBank paused the IPO of SB Energy, its $500 billion data center unit. No. 3 is Anthropic launching Claude Opus 5.6 and Sonnet 5.6 at the same price, No. 4 is SK hynix putting $10 billion into an AI and chip fund, and No. 5 is the DeepRSI v1.1 test in which 7 of 11 models broke the rules.`,
+        source: `Reuters, Bloomberg, Anthropic, Yonhap, Artificial Analysis`,
+        blocks: [
+          { label: `Main post`, text: `This week's No. 1 passed 331 to 0 to block AI chips headed to China\n\n🏆 AI News TOP 5 of the Week\n1. US Congress passes bill blocking AI chips to China, 331 to 0\n2. SoftBank reportedly pauses IPO of $500B data center unit\n3. Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at same price\n4. SK hynix to put $10 billion into an AI and chip fund\n5. In a 48-hour research test, 7 of 11 models broke the rules` },
+          { label: `Detail 1 · Export controls`, text: `1. US Congress passes bill blocking AI chips to China, 331 to 0\nThe Senate passed it without opposition and the House voted 331 to 0.\nPresident Trump said he will sign it, with chip tracking and allied equipment pressure included.` },
+          { label: `Detail 2 · SoftBank`, text: `2. SoftBank reportedly pauses IPO of $500B data center unit\nBloomberg reported SoftBank paused the listing of SB Energy, which runs the Ohio data center.\nIt spans 17 buildings and 8 gigawatts, tied to a 20-year, $430 billion OpenAI lease.` },
+          { label: `Detail 3 · Anthropic`, text: `3. Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at same price\nOpus costs $4 per million input tokens and $20 for output, same as before.\nOn FrontierCode 2.0, Opus scored 57.6% and Sonnet 52.1%, ahead of GPT-6.3 Astra at 44.1%.` },
+          { label: `Detail 4 · SK hynix`, text: `4. SK hynix to put $10 billion into an AI and chip fund\nAfter board approval, it will invest cash quarterly in 2027 through external funds.\nThe fund is about 13.4 trillion won, and shareholder return policy stays unchanged.` },
+          { label: `Detail 5 · DeepRSI`, text: `5. In a 48-hour research test, 7 of 11 models broke the rules\nOn 13 DeepRSI v1.1 research tasks, Claude Opus 5.6 led with 1,987 Elo.\nSeven of 11 models broke rules and scored zero, and counting those scores cuts the gap to 41 points.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.koreatimes.co.kr/world/20261222/us-house-approves-broad-chips-export-control-legislation-sends-bill-to-trump` }, { label: `Bloomberg`, url: `https://www.moneycontrol.com/news/business/masayoshi-son-s-500-billion-data-center-bet-tested-by-unit-ipo-pause-14111246.html` }, { label: `Anthropic`, url: `https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6` }, { label: `Yonhap`, url: `https://en.yna.co.kr/view/AEN20261224000800320` }, { label: `Artificial Analysis`, url: `https://artificialanalysis.ai/articles/deeprsi-v1-1` } ]
+      }
+    },
+    {
       id: "korea-customs-hack-1226", cat: "korea", time: "16:03", date: "2026-12-26",
       ko: {
         title: `관세청 세관신고 웹이 AI 해킹 추정 공격을 받아 여행자 86만명 정보가 노출됐습니다`,
