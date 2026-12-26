@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "korea-customs-hack-1226", cat: "korea", time: "16:03", date: "2026-12-26",
+      ko: {
+        title: `관세청 세관신고 웹이 AI 해킹 추정 공격을 받아 여행자 86만명 정보가 노출됐습니다`,
+        summary: `관세청 여행자 휴대품 세관신고 웹이 AI를 활용한 것으로 추정되는 해킹을 받아 약 86만명의 정보가 노출된 것으로 추정됩니다. 레인보우로보틱스 RB-Y1은 미국 안보 심사를 통과해 FCC 규제 목록에서 제외됐고, 국회입법조사처 보고서는 AI안전연구소가 평가한 모델 42종 중 출시 전 점검이 0건이었다고 밝혔습니다. 오픈AI는 첫 AI 기기 출시를 앞두고 서울에서 하드웨어 마케팅 담당자를 채용합니다.`,
+        source: `AI타임스, 이데일리, 국회입법조사처`,
+        blocks: [
+          { label: `대표글`, text: `관세청 세관신고 웹이 AI 해킹 추정 공격을 받아 여행자 86만명 정보가 노출됐습니다\n\n📌 오늘의 국내 AI 소식\n• 관세청, 22일 비정상 접근 발견해 긴급 차단, 5년치 정보 노출 추정\n• 레인보우로보틱스 RB-Y1, 미국 안보 심사 통과해 규제 목록에서 제외\n• AI안전연구소가 평가한 모델 42종 중 출시 전 점검은 0건\n• 오픈AI, 서울에서 첫 AI 기기 하드웨어 마케팅 담당자 채용\n\n출처: AI타임스, 이데일리, 국회입법조사처` },
+          { label: `상세 1`, text: `관세청 여행자 휴대품 세관신고 웹이 해킹됐습니다.\n관세청은 22일 AI를 활용한 해킹으로 추정되는 비정상 접근을 발견했습니다.\n즉시 접속을 차단했지만 약 86만명의 정보가 노출된 것으로 추정됩니다.\n노출 정보는 성명과 생년월일, 여권번호 앞 3자리 등입니다.\n여권번호 뒤 6자리는 가려져 있었고, 2021년 개설 이후 약 5년치 정보입니다.\nAI를 어떻게 썼는지는 공개되지 않았습니다.\n관세청은 개인정보보호위원회에 신고하고 대상자 전원에게 안내문을 보냈습니다.\n\n레인보우로보틱스 RB-Y1이 미국 규제 문턱을 넘었습니다.\n미국 전쟁부 안보 심사를 통과해 조건부 승인을 받았습니다.\nFCC도 23일 RB-Y1을 국가안보 위협 장비 목록에서 제외했습니다.\n9월 말 신청 후 약 3개월 만입니다.\n미국법인 매출은 2분기 44억4600만원에서 3분기 1895만원으로 줄었습니다.\n전파 시험은 마쳤고 최종 FCC 인증까지 2~4주가 예상됩니다.\n인증이 나오면 미국 판매가 다시 가능해집니다.` },
+          { label: `상세 2`, text: `AI안전연구소의 출시 전 점검이 한 건도 없었습니다.\n국회입법조사처 보고서에 따르면 올해 4월 기준 평가 모델은 국내외 42종입니다.\n이 중 출시 전에 점검한 사례는 0건이었습니다.\n9월 기준 기술 평가 인력은 6명, 쓸 수 있는 GPU 서버는 5대입니다.\n인공지능기본법은 안전성 확보 의무를 두지만 점검 시점이 분명하지 않습니다.\n보고서는 출시 전 점검 의무를 법에 명확히 담자고 제안했습니다.\n\n오픈AI가 서울에서 하드웨어 마케팅 담당자를 뽑습니다.\n첫 AI 기기 출시를 앞두고 한국과 일본에서 각각 채용 중입니다.\n한국 담당자는 국내 소비자 수요와 경쟁 환경을 분석합니다.\n기획 단계부터 한국 소비자 요구를 반영합니다.\n제품 형태와 가격, 한국 출시 일정은 아직 공개되지 않았습니다.\n조니 아이브와 개발 중인 기기의 소비자 배송은 내년 2월 말 이후 전망입니다.` }
+        ],
+        sources: [ { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218874` }, { label: `이데일리`, url: `https://www.edaily.co.kr/News/Read?newsId=03309526645681800` }, { label: `국회입법조사처`, url: `https://nas.na.go.kr/nas/bbs/B0000051/view.do?nttId=5367821&menuNo=1800053&sdate=&edate=&pageIndex=` }, { label: `이데일리`, url: `https://www.edaily.co.kr/News/Read?newsId=01495686645682128` } ]
+      },
+      en: {
+        title: `Customs service web portal hit by suspected AI-driven hack, exposing data on 860,000 travelers`,
+        summary: `Korea Customs Service says a suspected AI-assisted hack of its traveler declaration website likely exposed data on about 860,000 people. Rainbow Robotics RB-Y1 passed a US security review and was removed from the FCC restricted list, and a National Assembly Research Service report found 0 of 42 models evaluated by the AI Safety Institute were checked before release. OpenAI is hiring a hardware marketing lead in Seoul ahead of its first AI device.`,
+        source: `AI Times, Edaily, National Assembly Research Service`,
+        blocks: [
+          { label: `Main post`, text: `Customs service web portal hit by suspected AI-driven hack, exposing data on 860,000 travelers\n\n📌 Today's Korea AI news\n• Korea Customs Service found abnormal access on the 22nd and blocked it, about 5 years of data likely exposed\n• Rainbow Robotics RB-Y1 clears US security review and is removed from the restricted list\n• Of 42 models evaluated by the AI Safety Institute, 0 were checked before release\n• OpenAI is hiring a hardware marketing lead in Seoul for its first AI device\n\nSource: AI Times, Edaily, National Assembly Research Service` },
+          { label: `Detail 1`, text: `Korea Customs Service's traveler declaration website was hacked.\nOn the 22nd the agency found abnormal access believed to involve AI.\nIt cut access at once, but about 860,000 people's data is believed exposed.\nExposed items include name, date of birth and the first 3 digits of the passport number.\nThe last 6 passport digits were masked. The data covers about 5 years since the 2021 launch.\nHow AI was used has not been disclosed.\nThe agency reported to the Personal Information Protection Commission and sent notices to everyone affected.\n\nRainbow Robotics RB-Y1 cleared a US regulatory hurdle.\nIt passed the US Department of War security review and got conditional approval.\nThe FCC also removed RB-Y1 from its national security threat equipment list on the 23rd.\nThat came about 3 months after the application in late September.\nUS subsidiary revenue fell from 4.446 billion won in Q2 to 18.95 million won in Q3.\nRadio testing is done, and final FCC certification is expected in 2 to 4 weeks.\nOnce certified, US sales can resume.` },
+          { label: `Detail 2`, text: `The AI Safety Institute has made zero pre-release checks.\nA National Assembly Research Service report says 42 models, domestic and foreign, were evaluated as of April.\nNone of them was checked before release.\nAs of September it had 6 technical evaluators and 5 usable GPU servers.\nThe AI Basic Act sets a safety duty but is unclear on when checks must happen.\nThe report proposes writing a pre-release check duty clearly into law.\n\nOpenAI is hiring a hardware marketing lead in Seoul.\nIt is recruiting in Korea and Japan ahead of its first AI device.\nThe Korea hire will analyze local consumer demand and the competitive landscape.\nKorean consumer needs will be reflected from the planning stage.\nForm factor, price and Korea launch date have not been disclosed.\nConsumer shipping of the device built with Jony Ive is expected after late February next year.` }
+        ],
+        sources: [ { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218874` }, { label: `Edaily`, url: `https://www.edaily.co.kr/News/Read?newsId=03309526645681800` }, { label: `National Assembly Research Service`, url: `https://nas.na.go.kr/nas/bbs/B0000051/view.do?nttId=5367821&menuNo=1800053&sdate=&edate=&pageIndex=` }, { label: `Edaily`, url: `https://www.edaily.co.kr/News/Read?newsId=01495686645682128` } ]
+      }
+    },
+    {
       id: "digest-noon-1226", cat: "justin", time: "12:05", date: "2026-12-26",
       ko: {
         title: `ChatGPT 메모리를 꺼도 검색 결과는 여전히 나에게 맞춰집니다`,

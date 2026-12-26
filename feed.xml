@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 03:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:03:00 GMT</lastBuildDate>
+    <item>
+      <title>관세청 세관신고 웹이 AI 해킹 추정 공격을 받아 여행자 86만명 정보가 노출됐습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-customs-hack-1226/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-customs-hack-1226/</guid>
+      <pubDate>Sat, 26 Dec 2026 07:03:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>관세청 여행자 휴대품 세관신고 웹이 AI를 활용한 것으로 추정되는 해킹을 받아 약 86만명의 정보가 노출된 것으로 추정됩니다. 레인보우로보틱스 RB-Y1은 미국 안보 심사를 통과해 FCC 규제 목록에서 제외됐고, 국회입법조사처 보고서는 AI안전연구소가 평가한 모델 42종 중 출시 전 점검이 0건이었다고 밝혔습니다. 오픈AI는 첫 AI 기기 출시를 앞두고 서울에서 하드웨어 마케팅 담당자를 채용합니다.</description>
+      <content:encoded><![CDATA[<p>관세청 여행자 휴대품 세관신고 웹이 AI를 활용한 것으로 추정되는 해킹을 받아 약 86만명의 정보가 노출된 것으로 추정됩니다. 레인보우로보틱스 RB-Y1은 미국 안보 심사를 통과해 FCC 규제 목록에서 제외됐고, 국회입법조사처 보고서는 AI안전연구소가 평가한 모델 42종 중 출시 전 점검이 0건이었다고 밝혔습니다. 오픈AI는 첫 AI 기기 출시를 앞두고 서울에서 하드웨어 마케팅 담당자를 채용합니다.</p>
+<p><a href="https://www.aitimes.com/news/articleView.html?idxno=218874">AI타임스</a> · <a href="https://www.edaily.co.kr/News/Read?newsId=03309526645681800">이데일리</a> · <a href="https://nas.na.go.kr/nas/bbs/B0000051/view.do?nttId=5367821&amp;menuNo=1800053&amp;sdate=&amp;edate=&amp;pageIndex=">국회입법조사처</a> · <a href="https://www.edaily.co.kr/News/Read?newsId=01495686645682128">이데일리</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>ChatGPT 메모리를 꺼도 검색 결과는 여전히 나에게 맞춰집니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-noon-1226/</link>
