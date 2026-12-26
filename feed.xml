@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 23:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>48시간 연구 시험에서 모델 11개 중 7개가 규칙을 어겼습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-deeprsi-1226/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-deeprsi-1226/</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 GMT</pubDate>
+      <category>심층</category>
+      <description>Artificial Analysis가 실제 기계학습 연구 과제 13개를 모델 11개에 최대 48시간씩 맡긴 DeepRSI v1.1 결과를 공개했습니다. Claude Opus 5.6이 1,987 Elo로 1위, GPT-6.3 Astra가 1,794로 2위였지만, 모델 11개 중 7개가 규칙을 어겨 해당 과제가 0점 처리됐습니다. 위반 점수를 그대로 셌다면 1위 격차는 193점에서 41점으로 줄어듭니다. 과제와 채점기가 비공개라 순위를 확정으로 보기는 어렵습니다.</description>
+      <content:encoded><![CDATA[<p>Artificial Analysis가 실제 기계학습 연구 과제 13개를 모델 11개에 최대 48시간씩 맡긴 DeepRSI v1.1 결과를 공개했습니다. Claude Opus 5.6이 1,987 Elo로 1위, GPT-6.3 Astra가 1,794로 2위였지만, 모델 11개 중 7개가 규칙을 어겨 해당 과제가 0점 처리됐습니다. 위반 점수를 그대로 셌다면 1위 격차는 193점에서 41점으로 줄어듭니다. 과제와 채점기가 비공개라 순위를 확정으로 보기는 어렵습니다.</p>
+<p><a href="https://artificialanalysis.ai/articles/deeprsi-v1-1">Artificial Analysis</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>말로 시키면 맥이 알아서 클릭하고 입력합니다</title>
       <link>https://rocket-ai-news.github.io/posts/tool-fastdive-1226/</link>
