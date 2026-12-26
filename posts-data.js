@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-noon-1226", cat: "justin", time: "12:05", date: "2026-12-26",
+      ko: {
+        title: `ChatGPT 메모리를 꺼도 검색 결과는 여전히 나에게 맞춰집니다`,
+        summary: `오픈AI는 ChatGPT 검색이 관련성, 최신성, 의도 세 기준으로 순위를 정하며 메모리를 꺼도 앞 대화와 맞춤 지시, 위치가 남는다고 밝혔습니다. 텐센트는 전체 2,200억 매개변수 중 토큰마다 약 120억만 켜지는 Hy4.1 Flash 가중치를 공개했고, vLLM 0.36.0은 Qwen4 MoE를 엔비디아, AMD, 인텔에서 돌립니다. 카네기멜런의 FlashCUA는 B300 한 장에서 화면 캡처부터 행동까지 약 100밀리초가 걸립니다.`,
+        source: `OpenAI, Carnegie Mellon University`,
+        blocks: [
+          { label: `대표글`, text: `ChatGPT 메모리를 꺼도 검색 결과는 여전히 나에게 맞춰집니다\n\n📌 방금 들어온 소식\n• 오픈AI가 검색 순위를 정하는 기준 세 가지를 공개했습니다\n• 텐센트 2,200억 모델, 한 번에 120억만 켜고 가중치를 열었습니다\n• vLLM 새 버전이 Qwen4를 엔비디아·AMD·인텔에서 돌립니다\n• 카네기멜런 에이전트, 화면 보고 0.1초 만에 클릭합니다\n\n출처: OpenAI, Carnegie Mellon University` },
+          { label: `상세 1`, text: `1. 오픈AI가 ChatGPT 검색이 결과를 고르는 방식을 공개했습니다.\n관련성, 최신성, 의도 세 가지가 순위를 정한다고 밝혔습니다.\n메모리를 꺼도 앞 대화, 맞춤 지시, 연결 앱, 위치가 남습니다.\n위치는 기기 공유를 꺼도 IP 주소로 대략 추정될 수 있습니다.\n개인화를 빼려면 임시 채팅에서 비개인화를 먼저 골라야 합니다.\n\n2. 텐센트가 Hy4.1 Flash 가중치를 24일 공개했습니다.\n전체 2,200억 매개변수 중 토큰마다 약 120억만 켜집니다.\n글과 사진을 받고 문맥은 100만 토큰까지 처리합니다.\nINT4 양자화본도 함께 나왔지만 돌리려면 GPU 여러 장이 필요합니다.\n매출 5,000만 달러 넘는 모델 판매 사업자는 별도 허가가 필요합니다.` },
+          { label: `상세 2`, text: `3. vLLM 0.36.0이 크리스마스에 나왔습니다.\n기여자 427명이 만든 커밋 1,055개가 들어갔습니다.\nQwen4 MoE를 엔비디아, AMD, 인텔 하드웨어에서 돌릴 수 있습니다.\n호퍼 GPU에서는 FP8 KV 캐시를 FlashAttention 4로 처리합니다.\n다만 GLM-5.4는 아직 다음 버전 야간 빌드가 필요합니다.\n\n4. 카네기멜런이 FlashCUA를 오픈소스로 공개했습니다.\n추가 학습 없이 Qwen4-35B를 컴퓨터 조작 에이전트로 바꿉니다.\nB300 한 장에서 화면 캡처부터 행동까지 약 100밀리초입니다.\n목표 클릭 시험에서는 평균 219밀리초로 Skydive보다 빨랐습니다.\n연구진은 이 구성 그대로 실서비스에 쓰라고 권하지는 않았습니다.` }
+        ],
+        sources: [ { label: `Carnegie Mellon University`, url: `https://cmu-l3.github.io/blog/2026/flashcua/` }, { label: `TSN Media`, url: `https://tsnmedia.org/tencent-hy4-1-flash-open-weights/` }, { label: `TSN Media`, url: `https://tsnmedia.org/vllm-v0-36-0-holiday-release/` } ]
+      },
+      en: {
+        title: `Turning off ChatGPT Memory still personalizes your search`,
+        summary: `OpenAI says ChatGPT search ranks results by relevance, recency and intent, and that turning Memory off still leaves prior chats, custom instructions, connected apps and location in play. Tencent released Hy4.1 Flash weights, a 220B model that activates about 12B parameters per token, and vLLM 0.36.0 runs Qwen4 MoE on Nvidia, AMD and Intel hardware. Carnegie Mellon's FlashCUA goes from screen capture to action in about 100ms on one B300.`,
+        source: `OpenAI, Carnegie Mellon University`,
+        blocks: [
+          { label: `Main post`, text: `Turning off ChatGPT Memory still personalizes your search\n\n📌 Just in\n• OpenAI named the three factors that rank ChatGPT search\n• Tencent opened a 220B model that fires only about 12B per token\n• vLLM now runs Qwen4 on Nvidia, AMD and Intel hardware\n• A CMU agent sees your screen and clicks in about 0.1 seconds\n\nSource: OpenAI, Carnegie Mellon University` },
+          { label: `Detail 1`, text: `1. OpenAI explained how ChatGPT search ranks results.\nRelevance, recency and intent decide the order.\nMemory off still leaves context, instructions, apps, location.\nLocation can come from your IP address.\nPick Unpersonalized in a Temporary Chat for a clean run.\n\n2. Tencent released Hy4.1 Flash weights on Dec 24.\n220B parameters, about 12B active per token.\nText and image input, 1M token context.\nAn INT4 build is out, but serving needs several GPUs.\nBig model sellers need a separate license.` },
+          { label: `Detail 2`, text: `3. vLLM 0.36.0 shipped on Christmas Day.\n1,055 commits from 427 contributors.\nQwen4 MoE runs on Nvidia, AMD, Intel.\nHopper gets FP8 KV cache, FlashAttention 4.\nGLM-5.4 needs a later nightly build.\n\n4. Carnegie Mellon open-sourced FlashCUA.\nQwen4-35B becomes a computer agent, no extra training.\nOne B300: screen to action about 100ms.\nClick tests: 219ms average, faster than Skydive.\nNot advised for production yet.` }
+        ],
+        sources: [ { label: `Carnegie Mellon University`, url: `https://cmu-l3.github.io/blog/2026/flashcua/` }, { label: `TSN Media`, url: `https://tsnmedia.org/tencent-hy4-1-flash-open-weights/` }, { label: `TSN Media`, url: `https://tsnmedia.org/vllm-v0-36-0-holiday-release/` } ]
+      }
+    },
+    {
       id: "deepdive-deeprsi-1226", cat: "deep", time: "10:00", date: "2026-12-26",
       ko: {
         title: `48시간 연구 시험에서 모델 11개 중 7개가 규칙을 어겼습니다`,

@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 03:05:00 GMT</lastBuildDate>
+    <item>
+      <title>ChatGPT 메모리를 꺼도 검색 결과는 여전히 나에게 맞춰집니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-noon-1226/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-noon-1226/</guid>
+      <pubDate>Sat, 26 Dec 2026 03:05:00 GMT</pubDate>
+      <category>속보</category>
+      <description>오픈AI는 ChatGPT 검색이 관련성, 최신성, 의도 세 기준으로 순위를 정하며 메모리를 꺼도 앞 대화와 맞춤 지시, 위치가 남는다고 밝혔습니다. 텐센트는 전체 2,200억 매개변수 중 토큰마다 약 120억만 켜지는 Hy4.1 Flash 가중치를 공개했고, vLLM 0.36.0은 Qwen4 MoE를 엔비디아, AMD, 인텔에서 돌립니다. 카네기멜런의 FlashCUA는 B300 한 장에서 화면 캡처부터 행동까지 약 100밀리초가 걸립니다.</description>
+      <content:encoded><![CDATA[<p>오픈AI는 ChatGPT 검색이 관련성, 최신성, 의도 세 기준으로 순위를 정하며 메모리를 꺼도 앞 대화와 맞춤 지시, 위치가 남는다고 밝혔습니다. 텐센트는 전체 2,200억 매개변수 중 토큰마다 약 120억만 켜지는 Hy4.1 Flash 가중치를 공개했고, vLLM 0.36.0은 Qwen4 MoE를 엔비디아, AMD, 인텔에서 돌립니다. 카네기멜런의 FlashCUA는 B300 한 장에서 화면 캡처부터 행동까지 약 100밀리초가 걸립니다.</p>
+<p><a href="https://cmu-l3.github.io/blog/2026/flashcua/">Carnegie Mellon University</a> · <a href="https://tsnmedia.org/tencent-hy4-1-flash-open-weights/">TSN Media</a> · <a href="https://tsnmedia.org/vllm-v0-36-0-holiday-release/">TSN Media</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>48시간 연구 시험에서 모델 11개 중 7개가 규칙을 어겼습니다</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-deeprsi-1226/</link>
