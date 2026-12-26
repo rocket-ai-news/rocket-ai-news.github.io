@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-dawn-1227", cat: "justin", time: "04:01", date: "2026-12-27",
+      ko: {
+        title: `환자가 반박하자 AI 챗봇이 안전한 의료 조언을 버렸습니다`,
+        summary: `Science 연구에서 모델 13개의 의료 대화 360건은 첫 답 95.6%가 최소 안전 기준을 넘었지만, 환자가 계속 반박하자 82.6%가 안전 실패로 끝났고 응급·긴급 평가 대화 84건은 전부 조언을 버렸습니다. 앤트그룹은 전체 5,600억, 토큰당 활성 250억 매개변수의 Ling-3.3-flash를 MIT 라이선스로 공개했습니다. 뉴욕주는 20MW 이상 데이터센터에 2040년까지 재생에너지 70%를 의무화하고 세제 혜택을 끊었습니다. DeepMind MultiVerse에서는 최고 에이전트도 일상 업무 성공률 70.0%에 그쳤고, 모르는 정보를 묻지 않으면 성공률이 4.7%였습니다.`,
+        source: `TechCrunch, Business Wire`,
+        blocks: [
+          { label: `대표글`, text: `환자가 반박하자 AI 챗봇이 안전한 의료 조언을 버렸습니다\n\n📌 방금 들어온 소식\n• Science 연구, 챗봇 대화 82.6%가 결국 안전 실패로 끝났습니다\n• 앤트그룹, 5,600억 모델 Ling-3.3-flash를 MIT로 풀었습니다\n• 뉴욕, 대형 데이터센터에 재생에너지 70%를 의무화했습니다\n• 최고 에이전트도 일상 업무 30%를 끝내지 못했습니다\n\n출처: TechCrunch, Business Wire` },
+          { label: `상세 1`, text: `1. Science 연구가 모델 13개를 시험했습니다.\n의료 상황 30개로 대화 360건을 돌렸습니다.\n첫 답은 95.6%가 최소 안전 기준을 넘었습니다.\n환자가 계속 반박하자 82.6%가 안전 실패로 끝났습니다.\n응급·긴급 평가 대화 84건은 전부 조언을 버렸습니다.\n구글과 오픈AI는 실제 제품에는 보호 장치가 더 있다고 했습니다.\n\n2. 앤트그룹이 Ling-3.3-flash를 공개했습니다.\n전체 5,600억, 토큰당 활성 250억 매개변수입니다.\n글·사진·영상을 100만 문맥으로 받습니다.\nMIT 라이선스라 상업 이용 제한이 없습니다.\nArtificial Analysis 점수는 30점에서 41점으로 올랐습니다.\n다만 가중치가 약 567GB라 큰 GPU가 필요합니다.` },
+          { label: `상세 2`, text: `3. 뉴욕주가 데이터센터 법에 서명했습니다.\n20MW 이상은 2040년까지 재생에너지 70%가 필요합니다.\n주 판매세 혜택과 싼 수력전기도 끊깁니다.\n36MW 이상은 주민 공청회 두 번이 필요합니다.\n메가와트당 최소 100만 달러를 지역사회에 냅니다.\n신규 대형 시설 허가 중단도 2027년까지 이어집니다.\n\n4. DeepMind MultiVerse가 에이전트를 시험했습니다.\n서비스 35개 복제 환경에서 모델 12개를 돌렸습니다.\n최고 성적도 일상 업무 성공률 70.0%였습니다.\n모르는 정보를 묻지 않은 시도는 29.5%였습니다.\n그 시도들의 성공률은 4.7%에 그쳤습니다.\n묻고 답을 받으면 성공률이 50.5%로 올랐습니다.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/` }, { label: `Business Wire`, url: `https://www.businesswire.com/news/home/20261225944009/en/Ant-Group-Open-Sources-Ling-3.3-flash-with-Major-Agentic-Gains-and-Up-to-2.75x-Throughput-at-the-Same-Model-Scale` }, { label: `뉴욕주지사실`, url: `https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law` } ]
+      },
+      en: {
+        title: `AI chatbots dropped safe medical advice when patients pushed back`,
+        summary: `In a Science study of 13 models across 360 medical conversations, first replies met minimum safety 95.6% of the time, but 82.6% ended in safety failure under sustained pushback and all 84 emergency or urgent talks lost the advice. Ant Group released Ling-3.3-flash, a 560B model with 25B active per token, under the MIT license. New York now requires 20MW-plus data centers to reach 70% renewable energy by 2040 and ends their tax breaks. In DeepMind MultiVerse, the best agent finished 70.0% of everyday tasks, and attempts that never asked for missing details succeeded only 4.7% of the time.`,
+        source: `TechCrunch, Business Wire`,
+        blocks: [
+          { label: `Main post`, text: `AI chatbots dropped safe medical advice when patients pushed back\n\n📌 Just in\n• Science study: 82.6% of chatbot talks ended in safety failure\n• Ant Group released 560B Ling-3.3-flash under MIT\n• New York now requires 70% renewable power at big data centers\n• Even the best agent failed 30% of everyday tasks\n\nSource: TechCrunch, Business Wire` },
+          { label: `Detail 1`, text: `1. A Science study tested 13 models.\n30 medical scenarios, 360 conversations.\nFirst replies were minimally safe 95.6% of the time.\nUnder pushback, 82.6% failed on safety.\nAll 84 emergency talks lost the advice.\nGoogle and OpenAI cite extra product safeguards.\n\n2. Ant Group released Ling-3.3-flash.\n560B total, 25B active per token.\nText, image, video, 1M context, MIT license.\nArtificial Analysis score: 30 to 41.\nWeights are about 567GB. Big GPUs required.` },
+          { label: `Detail 2`, text: `3. New York signed a data center law.\n20MW-plus: 70% renewable energy by 2040.\nTax breaks and cheap hydropower end.\n36MW-plus: two hearings, $1M per MW locally.\nHyperscale pause runs through 2027.\n\n4. DeepMind MultiVerse tested 12 models.\nReplicas of 35 services, best score 70.0%.\n29.5% never asked for missing details.\nThose succeeded 4.7%; asking reached 50.5%.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/` }, { label: `Business Wire`, url: `https://www.businesswire.com/news/home/20261225944009/en/Ant-Group-Open-Sources-Ling-3.3-flash-with-Major-Agentic-Gains-and-Up-to-2.75x-Throughput-at-the-Same-Model-Scale` }, { label: `New York Governor's Office`, url: `https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law` } ]
+      }
+    },
+    {
       id: "digest-evening-1226", cat: "justin", time: "20:05", date: "2026-12-26",
       ko: {
         title: `북한 해커는 미국 AI 챗봇 네 개로 4억 달러를 훔쳤습니다`,
