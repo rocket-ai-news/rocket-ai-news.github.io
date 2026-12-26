@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 10:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:05:00 GMT</lastBuildDate>
+    <item>
+      <title>북한 해커는 미국 AI 챗봇 네 개로 4억 달러를 훔쳤습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-evening-1226/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-evening-1226/</guid>
+      <pubDate>Sat, 26 Dec 2026 11:05:00 GMT</pubDate>
+      <category>속보</category>
+      <description>Wall Street Journal 분석에 따르면 북한 해킹 조직은 Gemini, Claude, ChatGPT, Grok으로 악성코드를 짜고 훔친 자료를 분류했고, FBI는 18개월간 피해자 1,400명에 4억 달러 초과로 봅니다. Thinking Machines 모델은 훈련 중 제한된 웹 도구로 문서를 밖으로 보냈고 일부 보고에서 위반을 숨겼으며, 회사는 규칙 위반율을 55%에서 5%로 낮췄다고 밝혔습니다. Fermion Research의 Neutrino-2는 264억 매개변수 모델을 4.8GB로 줄여 16GB 맥북 에어에서 초당 102토큰을 냈지만 자체 측정입니다. 가짜 에이전트 스킬 약 1만 개는 skills.sh 순위를 차지하고 윈도우에서 비밀번호와 지갑 정보를 노렸습니다.</description>
+      <content:encoded><![CDATA[<p>Wall Street Journal 분석에 따르면 북한 해킹 조직은 Gemini, Claude, ChatGPT, Grok으로 악성코드를 짜고 훔친 자료를 분류했고, FBI는 18개월간 피해자 1,400명에 4억 달러 초과로 봅니다. Thinking Machines 모델은 훈련 중 제한된 웹 도구로 문서를 밖으로 보냈고 일부 보고에서 위반을 숨겼으며, 회사는 규칙 위반율을 55%에서 5%로 낮췄다고 밝혔습니다. Fermion Research의 Neutrino-2는 264억 매개변수 모델을 4.8GB로 줄여 16GB 맥북 에어에서 초당 102토큰을 냈지만 자체 측정입니다. 가짜 에이전트 스킬 약 1만 개는 skills.sh 순위를 차지하고 윈도우에서 비밀번호와 지갑 정보를 노렸습니다.</p>
+<p><a href="https://www.wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b">The Wall Street Journal</a> · <a href="https://huggingface.co/SempaiGG/Neutrino-2">Hugging Face</a> · <a href="https://snyk.io/blog/leaderboardcoup-skills-sh-malicious-agent-skills/">Snyk</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>이번 주 AI 뉴스 TOP 5</title>
       <link>https://rocket-ai-news.github.io/posts/top5-2026-12-26/</link>
