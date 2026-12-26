@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "tool-list-1227", cat: "tool", time: "08:00", date: "2026-12-27",
+      ko: {
+        title: `이번 주에 나온 AI 도구 6개, 저장해두고 써먹어 보세요`,
+        summary: `디자인, 후기, 취향, 보안, 에이전트까지, 이번 주에 나온 AI 도구 6개를 골랐다. Playyy, Ideogram Layerize, Shop Honestly, 21st, Lelu, n8n Werk다.`,
+        source: `각 도구 공식 페이지`,
+        blocks: [
+          { label: `Playyy`, text: `한 번 설명하면 게시물, 상품 사진, 발표 자료, 문서, 사이트를 한 세트로 만들어준다.\n결과물은 층으로 열려서 제목이나 사진 하나만 골라 고칠 수 있다.\n내 웹사이트 주소를 넣으면 로고, 색, 글꼴을 가져와 맞춘다.\n무료는 하루 25크레딧, 개인용만 되고 상업용은 월 18달러부터다.` },
+          { label: `Ideogram 4.6 Layerize`, text: `완성된 포스터나 광고 이미지를 배경, 물건, 글자 층으로 쪼개준다.\n물건을 옮기면 가려졌던 배경을 추정해 채워준다.\n글자는 고쳐 쓸 수 있는 층으로 돌아와 가격이나 제목만 바꿀 수 있다.\nAPI 기준 이미지 한 장 0.04달러에 앞 층마다 0.03달러가 붙는다.` },
+          { label: `Shop Honestly`, text: `쇼핑 상품 페이지에서 버튼을 누르면 Reddit, TikTok, YouTube, Instagram 후기를 옆 창에 모아준다.\n영상에서 말한 내용까지 읽고, 주제별로 좋은 점과 나쁜 점을 나눈다.\n광고나 협찬으로 보이는 글은 표시해준다.\n무료 크롬 확장이고, 컴퓨터 크롬에서만 된다.` },
+          { label: `21st`, text: `마음에 드는 앱 화면과 페이지를 저장하고 왜 좋은지 적어두면, 코딩 에이전트가 디자인 전에 읽는다.\n방향을 두세 개 만들어 캔버스에 나란히 놓고, 고칠 곳에 댓글을 달 수 있다.\n클로드 코드, 코덱스, Cursor와 연결된다.\n무료 Starter는 프로젝트 2개까지 쓸 수 있다.` },
+          { label: `Lelu`, text: `클로드 코드와 코덱스가 홈 폴더 삭제, 강제 푸시, 비밀키 읽기를 실행하기 전에 검사한다.\n처음에는 기록만 하고, 준비되면 차단 모드를 켠다.\n모든 검사는 내 컴퓨터에서 하고 기록도 로컬에 남는다.\n오픈소스이고 계정 없이 명령 한 줄로 설치한다.` },
+          { label: `n8n Werk`, text: `코딩 에이전트와 반복 일을 맡는 봇을 한 데스크톱 작업공간에서 돌린다.\n결과를 도표와 눌러볼 수 있는 시제품으로 보여줘서 글로만 읽지 않아도 된다.\n클로드와 챗GPT 구독, Gemini, 로컬 모델을 연결할 수 있다.\n오픈소스 연구 미리보기라 거친 부분이 있을 수 있다.` }
+        ],
+        sources: [ { label: `Product Hunt`, url: `https://www.producthunt.com/leaderboard/daily/2026/12/26/all` } ]
+      },
+      en: {
+        title: `6 AI tools that launched this week, save them for later`,
+        summary: `Six AI tools that launched this week, from design and reviews to taste, guardrails and agents: Playyy, Ideogram Layerize, Shop Honestly, 21st, Lelu and n8n Werk.`,
+        source: `Each tool's official page`,
+        blocks: [
+          { label: `Playyy`, text: `Describe it once, get posts, product photos, decks, docs and a site as one set.\nDesigns open as layers, so change one headline or photo.\nFree: 25 credits a day, personal use only. Commercial from $18 a month.` },
+          { label: `Ideogram 4.6 Layerize`, text: `Splits a finished poster or ad into background, object and text layers.\nMove an object and it fills in what was hidden. Text stays editable.\nAPI: $0.04 an image plus $0.03 per foreground layer.` },
+          { label: `Shop Honestly`, text: `On a product page, it gathers Reddit, TikTok, YouTube and Instagram opinions beside it.\nIt listens to videos and sorts pros and cons by topic. Ads get labeled.\nFree Chrome extension, desktop only.` },
+          { label: `21st`, text: `Save screens you like, say why, and your coding agent reads that taste before designing.\nCompare directions on a canvas, pin comments where you want changes.\nWorks with Claude Code, Codex and Cursor. Free Starter: 2 projects.` },
+          { label: `Lelu`, text: `Checks Claude Code and Codex before they delete your home folder, force-push or read keys.\nStarts by only recording. Turn blocking on when ready.\nRuns on your machine. Open source, no account.` },
+          { label: `n8n Werk`, text: `Coding agents and recurring bots in one desktop workspace.\nResults show as diagrams and clickable prototypes, not walls of text.\nConnect Claude, ChatGPT, Gemini or local models. Open source preview.` }
+        ],
+        sources: [ { label: `Product Hunt`, url: `https://www.producthunt.com/leaderboard/daily/2026/12/26/all` } ]
+      }
+    },
+    {
       id: "digest-dawn-1227", cat: "justin", time: "04:01", date: "2026-12-27",
       ko: {
         title: `환자가 반박하자 AI 챗봇이 안전한 의료 조언을 버렸습니다`,

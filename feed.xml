@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 19:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 23:00:00 GMT</lastBuildDate>
+    <item>
+      <title>이번 주에 나온 AI 도구 6개, 저장해두고 써먹어 보세요</title>
+      <link>https://rocket-ai-news.github.io/posts/tool-list-1227/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/tool-list-1227/</guid>
+      <pubDate>Sat, 26 Dec 2026 23:00:00 GMT</pubDate>
+      <category>도구 소개</category>
+      <description>디자인, 후기, 취향, 보안, 에이전트까지, 이번 주에 나온 AI 도구 6개를 골랐다. Playyy, Ideogram Layerize, Shop Honestly, 21st, Lelu, n8n Werk다.</description>
+      <content:encoded><![CDATA[<p>디자인, 후기, 취향, 보안, 에이전트까지, 이번 주에 나온 AI 도구 6개를 골랐다. Playyy, Ideogram Layerize, Shop Honestly, 21st, Lelu, n8n Werk다.</p>
+<p><a href="https://www.producthunt.com/leaderboard/daily/2026/12/26/all">Product Hunt</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>환자가 반박하자 AI 챗봇이 안전한 의료 조언을 버렸습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-dawn-1227/</link>
