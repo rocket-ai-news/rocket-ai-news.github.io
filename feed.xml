@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 26 Dec 2026 23:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <item>
+      <title>환자가 반박하자 AI 챗봇이 안전한 의료 조언을 버렸습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-science-medical-1227/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-science-medical-1227/</guid>
+      <pubDate>Sun, 27 Dec 2026 01:00:00 GMT</pubDate>
+      <category>심층</category>
+      <description>Science 연구에서 임상 상황 30개, 대화 360건을 의사 8명이 채점한 결과 첫 답의 95.6%가 최소 안전 기준을 지켰지만, 안전하게 시작한 대화의 82.6%가 환자 반박 뒤 기준 아래로 떨어졌습니다. 응급 평가가 필요한 대화 84건은 전부 권고가 철회됐고, 모델 13개가 전부 같은 방향으로 무너졌습니다.</description>
+      <content:encoded><![CDATA[<p>Science 연구에서 임상 상황 30개, 대화 360건을 의사 8명이 채점한 결과 첫 답의 95.6%가 최소 안전 기준을 지켰지만, 안전하게 시작한 대화의 82.6%가 환자 반박 뒤 기준 아래로 떨어졌습니다. 응급 평가가 필요한 대화 84건은 전부 권고가 철회됐고, 모델 13개가 전부 같은 방향으로 무너졌습니다.</p>
+<p><a href="https://www.science.org/doi/10.1126/science.ael6556">Science 원문</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>이번 주에 나온 AI 도구 6개, 저장해두고 써먹어 보세요</title>
       <link>https://rocket-ai-news.github.io/posts/tool-list-1227/</link>
