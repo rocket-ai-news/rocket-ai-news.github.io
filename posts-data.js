@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-dawn-1228", cat: "justin", time: "04:02", date: "2026-12-28",
+      ko: {
+        title: `오픈AI가 100만 달러 수학 난제를 다 풀었다고 주장했습니다`,
+        summary: `오픈AI는 버치와 스위너턴-다이어 추측의 전체 공식을 증명했다는 원고 8편, 합계 2,478쪽을 공개했습니다. 아직 외부 검증은 없습니다. 앤트로픽은 Claude Code 웹판과 Cowork 장애 뒤 일부 클라우드 파일이 없거나 손상됐을 수 있다며 확인을 당부했습니다. MiniMax는 M4 모델이 중국산 설계 도구 7개로 55nm 가속기를 설계했고 한 작업에서 엔비디아 RTX PRO 6000보다 전력을 7.86배 효율적으로 썼다고 주장했지만, 실제 칩은 아직 만들지 않았습니다. 일본 정부는 Sakana AI를 피지컬 AI 연구 과제에 선정했고 지원 상한은 220억 엔입니다.`,
+        source: `OpenAI, Anthropic`,
+        blocks: [
+          { label: `대표글`, text: `오픈AI가 100만 달러 수학 난제를 다 풀었다고 주장했습니다\n\n📌 방금 들어온 소식\n• 오픈AI, 버치와 스위너턴-다이어 추측 전체를 풀었다고 주장했습니다\n• 앤트로픽, Claude Code 장애 뒤 파일 손상을 확인하라고 했습니다\n• MiniMax, AI가 설계한 칩이 엔비디아보다 효율적이라고 주장했습니다\n• 일본, Sakana AI에 로봇 AI 과제를 맡기기로 했습니다\n\n출처: OpenAI, Anthropic` },
+          { label: `상세 1`, text: `1. 오픈AI가 수학 원고 8편을 공개했습니다.\n12월 27일 openai/math에 올랐고 날짜는 12월 25일입니다.\n합치면 2,478쪽입니다.\n버치와 스위너턴-다이어 추측 전체 공식을\n증명했다는 주장입니다.\n100만 달러가 걸린 밀레니엄 문제 중 하나입니다.\n12월 19일에는 일부만 풀었다고 했습니다.\n아직 밖에서 검증한 사람은 없습니다.\n오픈AI도 가공 안 된 연구 자료라고 부릅니다.\n\n2. Claude Code 웹판과 Cowork에서 장애가 났습니다.\n12월 27일 저녁 7시 40분부터 8시 30분 사이\n세션의 파일이 없거나 손상됐을 수 있습니다.\n그 시간에 쓴 파일은 직접 확인하라고 했습니다.\n문제가 있으면 새 세션에서 이어가라고 했습니다.\n옛 세션은 지우거나 보관하지 말라고 했습니다.\n원인은 이름 밝히지 않은 외부 클라우드 업체입니다.` },
+          { label: `상세 2`, text: `3. MiniMax가 M4 모델로 칩을 설계했다고 밝혔습니다.\n중국산 설계 도구 7개를 써서 55nm 가속기 배치를 마쳤다는 설명입니다.\n어텐션 계산만 맡는 전용 칩입니다.\n한 작업에서 엔비디아 RTX PRO 6000보다 전력을 7.86배 효율적으로 썼다는 주장입니다.\n다만 실제 칩은 아직 만들지 않았고 FPGA 시험만 했습니다.\n수치도 회사 자체 평가라 그대로 믿기는 이릅니다.\n\n4. 일본 정부가 Sakana AI를 골랐습니다.\n로봇 같은 피지컬 AI를 위한 연구 과제입니다.\n지원 상한은 220억 엔, 약 1억3,600만 달러입니다.\n다만 이 금액은 상한이라 실제로 얼마 받을지는 정해지지 않았습니다.\n에이전트용 언어 모델과 물리 세계를 배우는 월드 모델을\n처음부터 직접 학습시키는 계획입니다.\n과제는 2028 회계연도까지 이어집니다.` }
+        ],
+        sources: [ { label: `OpenAI (openai/math 저장소)`, url: `https://github.com/openai/math` }, { label: `Anthropic (Claude 상태 페이지)`, url: `https://status.claude.com/incidents/vvbkfxvwkx5m` }, { label: `Tom's Hardware 보도 정리 (MiniMax M4 칩 설계)`, url: `https://chipdispatch.com/articles/ai-model-designs-55nm-accelerator-claiming-7-86x-nvidia-efficiency` } ]
+      },
+      en: {
+        title: `OpenAI says it cracked a million-dollar math problem in full`,
+        summary: `OpenAI published eight manuscripts totaling 2,478 pages claiming a full proof of the Birch and Swinnerton-Dyer formula, with no outside verification yet. Anthropic warned that some Claude Code and Cowork cloud files may be missing or damaged after an outage. MiniMax says its M4 model designed a 55nm accelerator with seven Chinese tools and claims 7.86 times the energy efficiency of Nvidia's RTX PRO 6000 on one workload, though no silicon exists yet. Japan picked Sakana AI for a physical AI research program capped at 22 billion yen.`,
+        source: `OpenAI, Anthropic`,
+        blocks: [
+          { label: `Main post`, text: `OpenAI says it cracked a million-dollar math problem in full\n\n📌 Just in\n• OpenAI claims a full proof of the Birch and Swinnerton-Dyer conjecture\n• Anthropic warns Claude Code files may be missing after an outage\n• MiniMax says its AI designed a chip beating Nvidia on efficiency\n• Japan picks Sakana AI to build models for robot AI\n\nSource: OpenAI, Anthropic` },
+          { label: `Detail 1`, text: `1. OpenAI published eight math papers.\nThey hit openai/math on Dec 27, dated Dec 25.\nTotal: 2,478 pages.\nThey claim the full Birch and\nSwinnerton-Dyer formula, a $1M prize problem.\nOn Dec 19, OpenAI claimed only part of it.\nNo outside verification yet.\n\n2. Claude Code web and Cowork went down.\nSessions used Dec 27, 10:40 to 11:30 UTC,\nmay have missing or damaged files.\nAnthropic says check them yourself.\nUse a new session if needed.\nDo not delete the old one.` },
+          { label: `Detail 2`, text: `3. MiniMax says M4 designed a chip.\nSeven Chinese tools, 55nm accelerator.\nIt handles attention math only.\nClaim: 7.86x the energy efficiency of\nNvidia's RTX PRO 6000 on one workload.\nNo silicon yet, only FPGA tests.\nMiniMax's own figure.\n\n4. Japan picked Sakana AI for physical AI.\nSupport cap: 22 billion yen, about $136M.\nThat is a ceiling, not a payout.\nSakana will pretrain two models.\nRuns through fiscal 2028.` }
+        ],
+        sources: [ { label: `OpenAI (openai/math repository)`, url: `https://github.com/openai/math` }, { label: `Anthropic (Claude status page)`, url: `https://status.claude.com/incidents/vvbkfxvwkx5m` }, { label: `Tom's Hardware report summary (MiniMax M4 chip design)`, url: `https://chipdispatch.com/articles/ai-model-designs-55nm-accelerator-claiming-7-86x-nvidia-efficiency` } ]
+      }
+    },
+    {
       id: "digest-evening-1227", cat: "justin", time: "20:10", date: "2026-12-27",
       ko: {
         title: `중국 AI 토큰 사용량이 하루 1,200조 개를 넘었습니다`,

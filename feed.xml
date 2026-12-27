@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:10:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 19:02:00 GMT</lastBuildDate>
+    <item>
+      <title>오픈AI가 100만 달러 수학 난제를 다 풀었다고 주장했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-dawn-1228/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-dawn-1228/</guid>
+      <pubDate>Sun, 27 Dec 2026 19:02:00 GMT</pubDate>
+      <category>속보</category>
+      <description>오픈AI는 버치와 스위너턴-다이어 추측의 전체 공식을 증명했다는 원고 8편, 합계 2,478쪽을 공개했습니다. 아직 외부 검증은 없습니다. 앤트로픽은 Claude Code 웹판과 Cowork 장애 뒤 일부 클라우드 파일이 없거나 손상됐을 수 있다며 확인을 당부했습니다. MiniMax는 M4 모델이 중국산 설계 도구 7개로 55nm 가속기를 설계했고 한 작업에서 엔비디아 RTX PRO 6000보다 전력을 7.86배 효율적으로 썼다고 주장했지만, 실제 칩은 아직 만들지 않았습니다. 일본 정부는 Sakana AI를 피지컬 AI 연구 과제에 선정했고 지원 상한은 220억 엔입니다.</description>
+      <content:encoded><![CDATA[<p>오픈AI는 버치와 스위너턴-다이어 추측의 전체 공식을 증명했다는 원고 8편, 합계 2,478쪽을 공개했습니다. 아직 외부 검증은 없습니다. 앤트로픽은 Claude Code 웹판과 Cowork 장애 뒤 일부 클라우드 파일이 없거나 손상됐을 수 있다며 확인을 당부했습니다. MiniMax는 M4 모델이 중국산 설계 도구 7개로 55nm 가속기를 설계했고 한 작업에서 엔비디아 RTX PRO 6000보다 전력을 7.86배 효율적으로 썼다고 주장했지만, 실제 칩은 아직 만들지 않았습니다. 일본 정부는 Sakana AI를 피지컬 AI 연구 과제에 선정했고 지원 상한은 220억 엔입니다.</p>
+<p><a href="https://github.com/openai/math">OpenAI (openai/math 저장소)</a> · <a href="https://status.claude.com/incidents/vvbkfxvwkx5m">Anthropic (Claude 상태 페이지)</a> · <a href="https://chipdispatch.com/articles/ai-model-designs-55nm-accelerator-claiming-7-86x-nvidia-efficiency">Tom's Hardware 보도 정리 (MiniMax M4 칩 설계)</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>중국 AI 토큰 사용량이 하루 1,200조 개를 넘었습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-evening-1227/</link>
