@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "korea-hbm4e-1227", cat: "korea", time: "16:03", date: "2026-12-27",
+      ko: {
+        title: `SK하이닉스가 업계 처음으로 HBM4E 8단 양산을 시작했습니다`,
+        summary: `SK하이닉스가 32GB HBM4E 8단 제품 양산을 업계 처음으로 시작했습니다. 정부는 모두의 AI와 연계한 에이전트 실증을 내년 1월 말 설명회로 본격화하고 내년 예산 2500억원을 투입합니다. 행정안전부는 CCTV 학습데이터 9만4000장과 침수·어린이 유인 탐지모델 2종을 공개하고, 국세청은 내부망 AI 4종으로 마스킹 작업을 한 건 평균 2시간에서 1분 이내로 줄였습니다.`,
+        source: `전자신문`,
+        blocks: [
+          { label: `대표글`, text: `SK하이닉스가 업계 처음으로 HBM4E 8단 양산을 시작했습니다\n\n📌 오늘의 국내 AI 소식\n• SK하이닉스, 32GB HBM4E 8단 조기 양산, 속도 핀당 16Gbps 이상\n• 정부, 모두의 AI 에이전트 실증 내년 1월 말 설명회, 예산 2500억원\n• 행안부, CCTV 학습데이터 9만4000장과 탐지모델 2종 내일 공개\n• 국세청, 내부망 AI 4종 운영, 마스킹 2시간 작업이 1분 이내로\n\n출처: 전자신문` },
+          { label: `상세 1`, text: `SK하이닉스가 HBM4E 8단 양산을 업계 처음으로 시작했습니다.\n32Gb D램 칩 8개를 쌓은 32GB 제품입니다.\n지난 6월 12단 샘플을 공급한 뒤 고객 수요가 8단으로 옮겨가자 양산 시점을 앞당겼습니다.\n핀당 속도는 16Gbps 이상이고 전력 효율은 HBM4보다 20% 이상 좋아졌습니다.\n삼성전자는 내년 상반기 양산을, 마이크론은 내년 하반기 양산을 목표로 합니다.\n\n정부가 모두의 AI에 공공과 민간 에이전트를 모읍니다.\n내년 1월 말 사업설명회에서 에이전트 개발과 실증 방향을 공개합니다.\n내년 예산은 2500억원으로 GPU 사용료 1700억원, 특화 서비스 500억원 등이 담겼습니다.\n공공 AI 서비스는 올해 22개, 내년 8개를 연계할 계획입니다.\n민간 에이전트 마켓플레이스 등록 도구도 올해 말 300개에서 내년 1000개 이상으로 늘립니다.` },
+          { label: `상세 2`, text: `행정안전부가 재난안전 CCTV 데이터와 탐지모델을 내일 공개합니다.\n개인정보가 없는 학습데이터 9만4000장을 먼저 내놓습니다.\n침수 탐지와 어린이 약취·유인 탐지 모델 2종도 함께 공개합니다.\n확보한 전체 데이터는 침수 7만4994장 등 8개 유형 22만여 장입니다.\n나머지는 가명처리를 마친 뒤 내년 1분기 안에 추가로 공개합니다.\n\n국세청이 내부 업무망에 AI 서비스 4종을 운영하고 있습니다.\n업무매뉴얼 검색, 스마트 마스킹, 소장 작성지원, 자동번역입니다.\n판결문 개인정보 마스킹은 한 건에 평균 2시간에서 1분 이내로 줄었습니다.\n도입 후 두 달간 아낀 업무시간은 998시간으로 집계됐습니다.\n과세정보 보호를 위해 내부망과 외부 인터넷망은 물리적으로 분리했습니다.` }
+        ],
+        sources: [ { label: `전자신문`, url: `https://m.etnews.com/20261227000005` }, { label: `전자신문`, url: `https://m.etnews.com/20261227000004` }, { label: `전자신문`, url: `https://www.etnews.com/20261227000064` }, { label: `전자신문`, url: `https://m.etnews.com/20261227000013` } ]
+      },
+      en: {
+        title: `SK hynix starts industry-first mass production of 8-layer HBM4E`,
+        summary: `SK hynix has started mass production of its 32GB 8-layer HBM4E, an industry first. The government will expand agent pilots linked to its AI for All service with a 250 billion won budget next year. The interior ministry is releasing 94,000 CCTV training images and two detection models, and the tax agency runs four internal AI services that cut masking work from about 2 hours to under 1 minute per case.`,
+        source: `ETNews`,
+        blocks: [
+          { label: `Main post`, text: `SK hynix starts industry-first mass production of 8-layer HBM4E\n\n📌 Today's Korea AI news\n• SK hynix mass-produces 32GB 8-layer HBM4E early, 16Gbps+ per pin\n• Government AI for All agent pilots: briefing late Jan, 250B won budget\n• Interior ministry to release 94,000 CCTV images and 2 detection models tomorrow\n• Tax agency runs 4 internal AI services, 2-hour masking cut to under 1 minute\n\nSource: ETNews` },
+          { label: `Detail 1`, text: `SK hynix has started mass production of 8-layer HBM4E, an industry first.\nIt is a 32GB product stacking eight 32Gb DRAM chips.\nAfter shipping 12-layer samples in June, customer demand shifted to 8 layers, so it moved up the production date.\nSpeed is 16Gbps or more per pin, with power efficiency over 20% better than HBM4.\nSamsung Electronics targets mass production in the first half of next year, and Micron in the second half.\n\nThe government is gathering public and private agents under AI for All.\nIt will present the agent development and pilot direction at a briefing in late January.\nNext year's budget is 250 billion won, including 170 billion won for GPU usage and 50 billion won for specialized services.\nIt plans to link 22 public AI services this year and 8 next year.\nRegistration tools in the private agent marketplace will grow from 300 at the end of this year to over 1,000 next year.` },
+          { label: `Detail 2`, text: `The Ministry of the Interior and Safety will release disaster-safety CCTV data and detection models tomorrow.\nIt starts with 94,000 training images that contain no personal information.\nTwo detection models, for flooding and for child abduction and luring, will be released with them.\nThe full dataset is about 220,000 images across 8 types, including 74,994 flooding images.\nThe rest will be released within the first quarter of next year after pseudonymization.\n\nThe National Tax Service runs 4 AI services on its internal network.\nThey are manual search, smart masking, complaint drafting support, and automatic translation.\nMasking personal information in a court ruling fell from about 2 hours to under 1 minute per case.\nWork time saved in the two months after launch totaled 998 hours.\nTo protect tax data, the internal network is physically separated from the external internet.` }
+        ],
+        sources: [ { label: `ETNews`, url: `https://m.etnews.com/20261227000005` }, { label: `ETNews`, url: `https://m.etnews.com/20261227000004` }, { label: `ETNews`, url: `https://www.etnews.com/20261227000064` }, { label: `ETNews`, url: `https://m.etnews.com/20261227000013` } ]
+      }
+    },
+    {
       id: "digest-noon-1227", cat: "justin", time: "12:04", date: "2026-12-27",
       ko: {
         title: `Claude가 연구 데이터를 말없이 지웠다는 주장이 나왔습니다`,

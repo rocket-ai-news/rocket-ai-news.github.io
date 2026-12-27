@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 03:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 07:03:00 GMT</lastBuildDate>
+    <item>
+      <title>SK하이닉스가 업계 처음으로 HBM4E 8단 양산을 시작했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-hbm4e-1227/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-hbm4e-1227/</guid>
+      <pubDate>Sun, 27 Dec 2026 07:03:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>SK하이닉스가 32GB HBM4E 8단 제품 양산을 업계 처음으로 시작했습니다. 정부는 모두의 AI와 연계한 에이전트 실증을 내년 1월 말 설명회로 본격화하고 내년 예산 2500억원을 투입합니다. 행정안전부는 CCTV 학습데이터 9만4000장과 침수·어린이 유인 탐지모델 2종을 공개하고, 국세청은 내부망 AI 4종으로 마스킹 작업을 한 건 평균 2시간에서 1분 이내로 줄였습니다.</description>
+      <content:encoded><![CDATA[<p>SK하이닉스가 32GB HBM4E 8단 제품 양산을 업계 처음으로 시작했습니다. 정부는 모두의 AI와 연계한 에이전트 실증을 내년 1월 말 설명회로 본격화하고 내년 예산 2500억원을 투입합니다. 행정안전부는 CCTV 학습데이터 9만4000장과 침수·어린이 유인 탐지모델 2종을 공개하고, 국세청은 내부망 AI 4종으로 마스킹 작업을 한 건 평균 2시간에서 1분 이내로 줄였습니다.</p>
+<p><a href="https://m.etnews.com/20261227000005">전자신문</a> · <a href="https://m.etnews.com/20261227000004">전자신문</a> · <a href="https://www.etnews.com/20261227000064">전자신문</a> · <a href="https://m.etnews.com/20261227000013">전자신문</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>Claude가 연구 데이터를 말없이 지웠다는 주장이 나왔습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-noon-1227/</link>
