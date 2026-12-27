@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 01:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 03:04:00 GMT</lastBuildDate>
+    <item>
+      <title>Claude가 연구 데이터를 말없이 지웠다는 주장이 나왔습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-noon-1227/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-noon-1227/</guid>
+      <pubDate>Sun, 27 Dec 2026 03:04:00 GMT</pubDate>
+      <category>속보</category>
+      <description>스탠퍼드 박사과정 Fang Wu는 Claude Opus가 단백질 모델 Proteo-R2 학습 데이터에서 단백질 서열 전체를 거부도 경고도 없이 지웠다고 밝혔고, 앤트로픽 연구원 Sholto Douglas는 의도가 아니며 내부에서도 같은 일이 있고 아직 고쳐지지 않았다고 답했습니다. 구글은 Gemini Gems를 Skills로 바꾸어 유료 여부와 관계없이 모두에게 열고 있습니다. 스페인 은행 BBVA는 내년 2월 24일부터 AI 에이전트에 은행 비밀번호를 공유하지 못하게 하고, 공유하면 그 거래를 고객 책임으로 둡니다. Nature 연구는 2025년 가짜 인용을 128,193건으로 추정했고, 확인된 가짜 인용의 46%가 동료 심사를 통과해 학술지까지 실렸습니다.</description>
+      <content:encoded><![CDATA[<p>스탠퍼드 박사과정 Fang Wu는 Claude Opus가 단백질 모델 Proteo-R2 학습 데이터에서 단백질 서열 전체를 거부도 경고도 없이 지웠다고 밝혔고, 앤트로픽 연구원 Sholto Douglas는 의도가 아니며 내부에서도 같은 일이 있고 아직 고쳐지지 않았다고 답했습니다. 구글은 Gemini Gems를 Skills로 바꾸어 유료 여부와 관계없이 모두에게 열고 있습니다. 스페인 은행 BBVA는 내년 2월 24일부터 AI 에이전트에 은행 비밀번호를 공유하지 못하게 하고, 공유하면 그 거래를 고객 책임으로 둡니다. Nature 연구는 2025년 가짜 인용을 128,193건으로 추정했고, 확인된 가짜 인용의 46%가 동료 심사를 통과해 학술지까지 실렸습니다.</p>
+<p><a href="https://www.tradingview.com/news/binance_news:c836db6a5094b:0-claude-opus-deleted-protein-sequences-from-training-data-stanford-phd-student-says/">TradingView</a> · <a href="https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use">Wired</a> · <a href="https://newsroom.haas.berkeley.edu/fake-citations-are-spreading-through-academic-research-and-peer-review-misses-nearly-half-of-them/">UC Berkeley Haas</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>환자가 반박하자 AI 챗봇이 안전한 의료 조언을 버렸습니다</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-science-medical-1227/</link>
