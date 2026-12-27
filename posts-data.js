@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-evening-1227", cat: "justin", time: "20:10", date: "2026-12-27",
+      ko: {
+        title: `중국 AI 토큰 사용량이 하루 1,200조 개를 넘었습니다`,
+        summary: `중국 국가데이터국은 11월 말 기준 하루 평균 토큰 사용량이 1,200조 개를 넘었다고 밝혔고, 이는 6월의 두 배가 넘는 수치입니다. OpenMOSS는 사람 시연 없이 시뮬레이션 강화학습만으로 학습한 270억 매개변수 로봇 모델 ETA-RL-27B를 공개했습니다. 알리바바는 참고 녹음 최대 3개를 섞어 가수의 음색과 억양까지 흉내 내는 음악 모델 HappyShrimp 2.0을, 엔비디아는 Blender 코드로 3D 장면을 만드는 nano-code2video를 공개했습니다.`,
+        source: `People's Daily, The Decoder`,
+        blocks: [
+          { label: `대표글`, text: `중국 AI 토큰 사용량이 하루 1,200조 개를 넘었습니다\n\n📌 방금 들어온 소식\n• 중국, 하루 토큰 사용량이 1,200조 개를 넘었습니다\n• OpenMOSS, 사람 시연 없이 배운 로봇 모델을 공개했습니다\n• 알리바바, 가수 목소리를 흉내 내는 음악 모델을 냈습니다\n• 엔비디아, 코드로 3D 영화를 만드는 도구를 공개했습니다\n\n출처: People's Daily, The Decoder\n\n40초 영상에 4,518달러가 든 이유, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `1. 중국 국가데이터국이 새 수치를 냈습니다.\n11월 말 기준 하루 평균 토큰 사용량이\n1,200조 개를 넘었다고 Xinhua가 전했습니다.\n6월 500조 개의 두 배가 넘습니다.\n2024년 초 1,000억 개와 비교하면 12,000배입니다.\n토큰은 모델이 처리하는 가장 작은 단위입니다.\n사용자 수나 매출을 뜻하는 수치는 아닙니다.\n정부는 내년 토큰 측정과 과금 기준을 만들 계획입니다.\n\n2. OpenMOSS가 ETA-RL-27B를 공개했습니다.\n270억 매개변수 로봇 에이전트입니다.\n사람 시연 데이터 없이 시뮬레이션 강화학습만 썼다고 합니다.\n시뮬레이션 과제 438개 성공률은 79.27%입니다.\n처음 보는 과제 묶음에서는 76.00%였습니다.\n다만 전부 팀 자체 측정이고 실제 로봇 보장은 없습니다.\n가중치는 Apache 2.0으로 내려받을 수 있습니다.` },
+          { label: `상세 2`, text: `3. 알리바바가 HappyShrimp 2.0을 냈습니다.\n참고 녹음 최대 3개를 섞어 곡을 만듭니다.\n가수 음색뿐 아니라 창법과 발음, 지역 억양까지\n흉내 낸다고 알리바바는 설명합니다.\n한 번에 최대 10분짜리 곡을 만들 수 있습니다.\n한국어와 영어로도 노래할 수 있습니다.\nAPI 가격은 곡당 0.2위안, 참고 음원이 있으면 0.4위안입니다.\n남의 목소리를 쓸 때는 허락을 받아야 합니다.\n\n4. 엔비디아가 nano-code2video를 공개했습니다.\n에이전트가 Blender 코드를 써서 3D 장면을 만듭니다.\n픽셀이 아니라 나중에 고칠 수 있는 장면이 남습니다.\n40초짜리 비 오는 랠리 영상 제작 기록도 공개됐습니다.\n에이전트 세션 515개와 토큰 62억8천만 개가 들었습니다.\n모델 비용만 4,518.60달러였습니다.\nGPU 비용은 따로입니다.` }
+        ],
+        sources: [ { label: `People's Daily`, url: `https://peoplesdaily.pdnews.cn/china/er/30053860370` } ]
+      },
+      en: {
+        title: `China now uses more than 1,200 trillion AI tokens a day`,
+        summary: `China's data agency says daily token use passed 1,200 trillion in late November, more than double June's level. OpenMOSS released ETA-RL-27B, a 27B robot agent trained only in simulation with no human demonstrations. Alibaba launched HappyShrimp 2.0, a music model that mixes up to three recordings and copies a singer's tone and accent, and NVIDIA open-sourced nano-code2video, which builds editable 3D scenes from Blender code.`,
+        source: `People's Daily, The Decoder`,
+        blocks: [
+          { label: `Main post`, text: `China now uses more than 1,200 trillion AI tokens a day\n\n📌 Just in\n• China tops 1,200 trillion AI tokens a day\n• OpenMOSS releases a robot model trained with no human demos\n• Alibaba launches a music model that mimics a singer's voice\n• NVIDIA open-sources a tool that builds 3D films from code\n\nSource: People's Daily, The Decoder\n\nWhy a 40-second film cost $4,518, full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `1. China's data agency shared a new figure.\nDaily token use passed 1,200 trillion in late November.\nThat is over double June's 500 trillion.\nIt is 12,000 times early 2024's 100 billion.\nThe count is not users or revenue.\n\n2. OpenMOSS released ETA-RL-27B, a 27B robot agent.\nIt trained only in simulation, the team says,\nwith zero human demonstrations.\nIt scored 79.27% on 438 simulated tasks.\nOn unseen tasks it scored 76.00%.\nAll figures are the team's own.` },
+          { label: `Detail 2`, text: `3. Alibaba released HappyShrimp 2.0.\nIt mixes up to three recordings into a song.\nIt copies tone, technique and accents.\nTracks run to 10 minutes, in Korean too.\nThe API costs 0.2 yuan a track, 0.4 with references.\n\n4. NVIDIA open-sourced nano-code2video.\nAgents write Blender code for 3D scenes.\nThe scene stays editable, not just pixels.\nA 40s film took 515 agent sessions.\nModel costs alone were $4,518.60, GPU aside.` }
+        ],
+        sources: [ { label: `People's Daily`, url: `https://peoplesdaily.pdnews.cn/china/er/30053860370` } ]
+      }
+    },
+    {
       id: "korea-hbm4e-1227", cat: "korea", time: "16:03", date: "2026-12-27",
       ko: {
         title: `SK하이닉스가 업계 처음으로 HBM4E 8단 양산을 시작했습니다`,

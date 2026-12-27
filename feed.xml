@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 07:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:10:00 GMT</lastBuildDate>
+    <item>
+      <title>중국 AI 토큰 사용량이 하루 1,200조 개를 넘었습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-evening-1227/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-evening-1227/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:10:00 GMT</pubDate>
+      <category>속보</category>
+      <description>중국 국가데이터국은 11월 말 기준 하루 평균 토큰 사용량이 1,200조 개를 넘었다고 밝혔고, 이는 6월의 두 배가 넘는 수치입니다. OpenMOSS는 사람 시연 없이 시뮬레이션 강화학습만으로 학습한 270억 매개변수 로봇 모델 ETA-RL-27B를 공개했습니다. 알리바바는 참고 녹음 최대 3개를 섞어 가수의 음색과 억양까지 흉내 내는 음악 모델 HappyShrimp 2.0을, 엔비디아는 Blender 코드로 3D 장면을 만드는 nano-code2video를 공개했습니다.</description>
+      <content:encoded><![CDATA[<p>중국 국가데이터국은 11월 말 기준 하루 평균 토큰 사용량이 1,200조 개를 넘었다고 밝혔고, 이는 6월의 두 배가 넘는 수치입니다. OpenMOSS는 사람 시연 없이 시뮬레이션 강화학습만으로 학습한 270억 매개변수 로봇 모델 ETA-RL-27B를 공개했습니다. 알리바바는 참고 녹음 최대 3개를 섞어 가수의 음색과 억양까지 흉내 내는 음악 모델 HappyShrimp 2.0을, 엔비디아는 Blender 코드로 3D 장면을 만드는 nano-code2video를 공개했습니다.</p>
+<p><a href="https://peoplesdaily.pdnews.cn/china/er/30053860370">People's Daily</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>SK하이닉스가 업계 처음으로 HBM4E 8단 양산을 시작했습니다</title>
       <link>https://rocket-ai-news.github.io/posts/korea-hbm4e-1227/</link>
