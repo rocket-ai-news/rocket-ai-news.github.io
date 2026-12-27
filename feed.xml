@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 19:02:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 22:22:00 GMT</lastBuildDate>
+    <item>
+      <title>[속보] 후속 트럼프 대통령, AI 칩 법안에 서명하지 않겠다고 했다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-trump-unsigned-chip-controls-1228/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-trump-unsigned-chip-controls-1228/</guid>
+      <pubDate>Sun, 27 Dec 2026 22:22:00 GMT</pubDate>
+      <category>속보</category>
+      <description>트럼프 대통령이 중국행 AI 칩 법안에 서명하지 않겠다고 밝혔습니다. 사흘 전 서명하겠다고 한 입장을 뒤집었습니다. 거부권도 쓰지 않아 법안은 1월 1일 서명 없이 법이 됩니다.</description>
+      <content:encoded><![CDATA[<p>트럼프 대통령이 중국행 AI 칩 법안에 서명하지 않겠다고 밝혔습니다. 사흘 전 서명하겠다고 한 입장을 뒤집었습니다. 거부권도 쓰지 않아 법안은 1월 1일 서명 없이 법이 됩니다.</p>
+<p><a href="https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/">Reuters</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>오픈AI가 100만 달러 수학 난제를 다 풀었다고 주장했습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-dawn-1228/</link>

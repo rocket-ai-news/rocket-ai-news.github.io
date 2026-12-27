@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "breaking-trump-unsigned-chip-controls-1228", cat: "breaking", time: "07:22", date: "2026-12-28",
+      ko: {
+        title: `[속보] 후속 트럼프 대통령, AI 칩 법안에 서명하지 않겠다고 했다`,
+        summary: `트럼프 대통령이 중국행 AI 칩 법안에 서명하지 않겠다고 밝혔습니다. 사흘 전 서명하겠다고 한 입장을 뒤집었습니다. 거부권도 쓰지 않아 법안은 1월 1일 서명 없이 법이 됩니다.`,
+        source: `Reuters, AP`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 후속 트럼프 대통령, AI 칩 법안에 서명하지 않겠다고 했다\n\n트럼프 대통령이 중국행 AI 칩 법안에 서명하지 않겠다고 밝혔습니다.\n사흘 전 서명하겠다고 한 입장을 뒤집었습니다.\n거부권도 쓰지 않아 법안은 1월 1일 서명 없이 법이 됩니다.\n\n출처: Reuters, AP` },
+          { label: `분석 1`, text: `트럼프 대통령은 27일 소셜미디어에 입장을 올렸습니다.\n법안이 불필요하고 중국과의 관계를 심각하게 해친다고 했습니다.\n그러면서도 거부권은 쓰지 않고 법안이 나아가게 하겠다고 했습니다.` },
+          { label: `분석 2`, text: `사흘 전 태도와 정반대입니다.\n24일 NBC News에는 문제가 많을 수 있지만 서명하겠다고 했습니다.\n이제 법안을 "잘못된 법안"이라고 부르며 서명을 거부했습니다.` },
+          { label: `분석 3`, text: `법안은 이미 의회를 만장일치로 통과했습니다.\n상원은 반대 없이, 하원은 331대 0으로 통과시켰습니다.\n대통령이 서명도 거부권도 쓰지 않으면 1월 1일 법이 됩니다.` },
+          { label: `분석 4`, text: `법이 되면 중국행 첨단 AI 칩 통제가 굳어집니다.\n수출 칩에는 위치 확인 기술을 넣거나 우회를 막을 장치가 필요합니다.\n엔비디아의 더 앞선 Blackwell 칩은 중국에 팔 수 없게 됩니다.` },
+          { label: `분석 5`, text: `트럼프 대통령은 중국이 미국 농산물 구매 약속을 접었다고 주장했습니다.\n농민과 납세자가 피해를 볼 것이라고도 했습니다.\n중국은 이미 법안에 항의했고 보복 가능성도 거론됩니다.` },
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/` } ]
+      },
+      en: {
+        title: `[Breaking] Follow-up: Trump says he will not sign the AI chip bill`,
+        summary: `President Trump says he will not sign the AI chip bill aimed at China. He reversed the pledge he made three days earlier. With no veto either, the bill becomes law unsigned on January 1.`,
+        source: `Reuters, AP`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Follow-up: Trump says he will not sign the AI chip bill\n\nPresident Trump says he will not sign the AI chip bill aimed at China.\nHe reversed the pledge he made three days earlier.\nWith no veto either, the bill becomes law unsigned on January 1.\n\nSource: Reuters, AP` },
+          { label: `Analysis 1`, text: `Trump posted his decision on social media on December 27.\nHe called the bill unnecessary and damaging to ties with China.\nYet he said he would let the legislation move forward without a veto.` },
+          { label: `Analysis 2`, text: `This reverses his stance from three days earlier.\nOn December 24 he told NBC News he would sign it despite the problems.\nNow he calls it misguided legislation and refuses his signature.` },
+          { label: `Analysis 3`, text: `Congress has already passed the bill unanimously.\nThe Senate approved it without opposition, and the House voted 331 to 0.\nIf Trump neither signs nor vetoes it, it becomes law on January 1.` },
+          { label: `Analysis 4`, text: `Once law, curbs on advanced AI chips to China harden.\nExported chips must carry location verification or other anti-diversion safeguards.\nNvidia's more advanced Blackwell chips cannot be sold to China.` },
+          { label: `Analysis 5`, text: `Trump claimed China has dropped its pledge to buy American farm goods.\nHe warned farmers and taxpayers would be hurt.\nBeijing has already protested the bill, and retaliation is being discussed.` },
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/` } ]
+      }
+    },
+    {
       id: "digest-dawn-1228", cat: "justin", time: "04:02", date: "2026-12-28",
       ko: {
         title: `오픈AI가 100만 달러 수학 난제를 다 풀었다고 주장했습니다`,
