@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-noon-1228", cat: "justin", time: "12:03", date: "2026-12-28",
+      ko: {
+        title: `구글이 Gemini가 암호를 깨는 일을 막기 시작했습니다`,
+        summary: `구글이 Gemini Carbon과 Neon에 암호 해독 차단 장치를 적용하기 시작했습니다. BYD는 차 약 300만 대에 도심 주행 보조를 평생 무료로 풀고, 중국에서는 결제사 50곳 넘게 AI 해커의 공격을 받았으며, 텐센트는 고칠 수 있는 3D 세계 모델 Hy World 3를 내놨습니다.`,
+        source: `Reuters, Notebookcheck`,
+        blocks: [
+          { label: `대표글`, text: `구글이 Gemini가 암호를 깨는 일을 막기 시작했습니다\n\n📌 방금 들어온 소식\n• 구글, Gemini Carbon·Neon에 암호 해독 차단 장치를 겁니다\n• BYD, 차 300만 대에 도심 주행 보조를 평생 무료로 풉니다\n• 중국 결제사 50곳 넘게 AI 해커의 공격을 받았습니다\n• 텐센트, 글 한 줄로 고칠 수 있는 3D 세계를 만들었습니다\n\n출처: Reuters, Notebookcheck\n\n암호를 지키는 AI와 암호를 노리는 AI, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `1. 구글이 Gemini에 암호 해독 차단 장치를 걸기 시작했습니다.\n대상은 최신 모델 Carbon과 Neon입니다.\n널리 쓰는 암호를 깨는 요청을 막습니다.\n암호의 수학적 가정을 약하게 만드는 연구도 막습니다.\n대신 양자내성 암호로 코드를 옮기는 일은 계속 돕습니다.\n보안 점검과 암호 교과서 공부도 허용합니다.\n구글은 정상 요청까지 가끔 막힐 수 있다고 인정했습니다.\n12월 2일 미국 NSA와 CISA가 양자내성 암호 전환을 서두르라고 권고한 뒤 나온 조치입니다.\n\n2. BYD가 도심 주행 보조를 평생 무료로 풀기 시작했습니다.\n대상은 God's Eye C를 단 차 약 300만 대입니다.\n12월 27일 Han과 Song Pro 등부터 나눠 배포합니다.\n내년 2월 말까지 세 차례로 넓힙니다.\n라이다 없이 카메라 12개와 레이더로 돕니다.\n다만 폭우와 어두운 곳에서는 약하다고 BYD가 밝혔습니다.\n여전히 레벨 2라 운전자가 핸들을 잡아야 합니다.` },
+          { label: `상세 2`, text: `3. 중국 결제사 50곳 넘게 AI 해커의 공격을 받았습니다.\nCaixin이 12월 26일 업계 관계자를 인용해 보도했습니다.\n최근 공격은 12월 24일 밤에 일어났습니다.\n해커는 내부 관리 시스템의 빈틈으로 들어가 코드를 바꿨습니다.\n그다음 은행에 무단 송금 지시를 보냈습니다.\n한 회사는 수백만 위안을 잃었습니다.\n중국 중앙은행이 경고를 내고 은행들이 추가 확인 절차를 요구했습니다.\n\n4. 텐센트가 고칠 수 있는 3D 세계 모델 Hy World 3를 내놨습니다.\n글이나 사진, 파노라마를 넣으면 탐험할 수 있는 3D 장면이 됩니다.\n코딩 에이전트가 물건을 따로 떼어내 옮기거나 바꿉니다.\n게임 개발과 VR, 로봇 가상 환경에 쓰겠다는 계획입니다.\n텐센트 자체 비교에서는 경쟁 모델보다 앞섰습니다.\n다만 도형 정확도는 자기 기준에도 못 미쳤다고 밝혔습니다.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/` }, { label: `Notebookcheck`, url: `https://www.notebookcheck.net/BYD-makes-its-Tesla-FSD-competitor-free-for-life-in-largest-OTA-update-in-industry.1489386.0.html` }, { label: `The Straits Times (Caixin 보도)`, url: `https://www.straitstimes.com/asia/east-asia/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports` }, { label: `The Decoder`, url: `https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/` } ]
+      },
+      en: {
+        title: `Google has started stopping Gemini from breaking encryption`,
+        summary: `Google is rolling out cryptanalysis safeguards on Gemini Carbon and Neon. BYD is giving free city driving assist to about 3 million cars, AI hackers hit more than 50 Chinese payment firms, and Tencent released Hy World 3, an editable 3D world model.`,
+        source: `Reuters, Notebookcheck`,
+        blocks: [
+          { label: `Main post`, text: `Google has started stopping Gemini from breaking encryption\n\n📌 Just in\n• Google adds cryptanalysis blocks to Gemini Carbon and Neon\n• BYD gives free city driving assist to about 3 million cars\n• AI hackers hit more than 50 Chinese payment firms\n• Tencent builds 3D worlds you can rearrange object by object\n\nSource: Reuters, Notebookcheck\n\nAI guarding encryption, and AI attacking it. Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `1. Google is adding cryptanalysis safeguards to Gemini Carbon and Neon.\nBreaking widely used cryptography gets blocked, as does weakening its math.\nPost-quantum migration and security reviews stay allowed.\nNormal requests may sometimes be refused, Google admits.\n\n2. BYD is giving city driving assist away for life.\nAbout 3 million cars, in three batches through late February.\nNo LiDAR, just 12 cameras and radar.\nWeaker in heavy rain and low light, BYD says.\nStill Level 2, hands on the wheel.` },
+          { label: `Detail 2`, text: `3. AI hackers hit over 50 Chinese payment firms, Caixin reported.\nThe latest wave came December 24.\nAttackers changed internal code and sent banks unauthorized transfer orders.\nOne firm lost several million yuan.\n\n4. Tencent released Hy World 3, an editable 3D world model.\nText or a photo becomes an explorable 3D scene.\nA coding agent separates objects to move or swap.\nIts geometry fell short of Tencent's own standard.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/` }, { label: `Notebookcheck`, url: `https://www.notebookcheck.net/BYD-makes-its-Tesla-FSD-competitor-free-for-life-in-largest-OTA-update-in-industry.1489386.0.html` }, { label: `The Straits Times (Caixin report)`, url: `https://www.straitstimes.com/asia/east-asia/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports` }, { label: `The Decoder`, url: `https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/` } ]
+      }
+    },
+    {
       id: "deepdive-openai-bsd-1228", cat: "justin", time: "10:01", date: "2026-12-28",
       ko: {
         title: `오픈AI가 100만 달러 수학 난제를 전부 풀었다고 주장했습니다`,

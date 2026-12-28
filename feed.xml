@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 28 Dec 2026 01:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:03:00 GMT</lastBuildDate>
+    <item>
+      <title>구글이 Gemini가 암호를 깨는 일을 막기 시작했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-noon-1228/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-noon-1228/</guid>
+      <pubDate>Mon, 28 Dec 2026 03:03:00 GMT</pubDate>
+      <category>속보</category>
+      <description>구글이 Gemini Carbon과 Neon에 암호 해독 차단 장치를 적용하기 시작했습니다. BYD는 차 약 300만 대에 도심 주행 보조를 평생 무료로 풀고, 중국에서는 결제사 50곳 넘게 AI 해커의 공격을 받았으며, 텐센트는 고칠 수 있는 3D 세계 모델 Hy World 3를 내놨습니다.</description>
+      <content:encoded><![CDATA[<p>구글이 Gemini Carbon과 Neon에 암호 해독 차단 장치를 적용하기 시작했습니다. BYD는 차 약 300만 대에 도심 주행 보조를 평생 무료로 풀고, 중국에서는 결제사 50곳 넘게 AI 해커의 공격을 받았으며, 텐센트는 고칠 수 있는 3D 세계 모델 Hy World 3를 내놨습니다.</p>
+<p><a href="https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/">Reuters</a> · <a href="https://www.notebookcheck.net/BYD-makes-its-Tesla-FSD-competitor-free-for-life-in-largest-OTA-update-in-industry.1489386.0.html">Notebookcheck</a> · <a href="https://www.straitstimes.com/asia/east-asia/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports">The Straits Times (Caixin 보도)</a> · <a href="https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/">The Decoder</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>오픈AI가 100만 달러 수학 난제를 전부 풀었다고 주장했습니다</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-openai-bsd-1228/</link>
