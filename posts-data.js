@@ -1,5 +1,54 @@
     var POSTS = [
     {
+      id: "deepdive-openai-bsd-1228", cat: "justin", time: "10:01", date: "2026-12-28",
+      ko: {
+        title: `오픈AI가 100만 달러 수학 난제를 전부 풀었다고 주장했습니다`,
+        summary: `오픈AI는 버치와 스위너턴-다이어 추측의 전체 공식을 증명했다는 원고 8편, 합계 2,478쪽을 공개했습니다. 일주일 전 개수 부분만 주장했던 데서 선행 계수 공식까지 넓힌 것입니다. MIT의 Andrew Sutherland가 진행 중인 컴퓨터 검증은 88개 중 70개가 통과했고 거부된 것은 없지만, 본정리의 무거운 검사 2개가 아직 돌고 있으며 명제가 추측과 같은 말인지는 사람이 판단해야 합니다.`,
+        source: `OpenAI, MIT`,
+        blocks: [
+          { label: `대표글`, text: `오픈AI가 100만 달러 수학 난제를 전부 풀었다고 주장했습니다\n\n일주일 전에는 상금이 걸린 부분만 풀었다고 했습니다.\n그런데 원고 8편, 2,478쪽을 새로 내놓으며 나머지 공식까지 증명했다고 합니다.\n\n컴퓨터 검증은 88개 중 70개가 통과했습니다.\n남은 18개와, 그보다 어려운 질문이 있습니다.` },
+          { label: `분석 1`, text: `무슨 일이 있었는지부터 보겠습니다.\n\n오픈AI는 12월 25일자로 수학 저장소 openai/math에 원고 8편을 추가했습니다.\n공개는 12월 27일이었고, 발표는 과학자 Dan Roberts의 짧은 글 하나가 전부였습니다.\n\n주장은 이렇습니다.\n모든 아벨 다양체에 대해, L함수의 선행 계수가 버치와 스위너턴-다이어 공식이 예측한 값과 정확히 같다는 것입니다.` },
+          { label: `분석 2`, text: `이 추측이 무엇인지 짧게 짚겠습니다.\n\n타원곡선은 y² = x³ + ax + b 꼴의 방정식입니다.\n분수 해가 몇 개나 되는지가 핵심 질문입니다.\n\n각 곡선에는 L함수라는 짝꿍 함수가 있습니다.\n추측은 L함수가 1 근처에서 어떻게 행동하는지가 분수 해의 개수를 알려준다고 말합니다.\n1960년대 초 Bryan Birch와 Peter Swinnerton-Dyer가 컴퓨터 계산으로 발견한 패턴입니다.` },
+          { label: `분석 3`, text: `추측은 두 부분으로 나뉩니다.\n\n첫째는 개수입니다.\nL함수가 1에서 몇 번 0이 되는지가 해의 독립적인 묶음 수, 즉 랭크와 같다는 것입니다.\nClay 연구소의 100만 달러 상금은 이 부분에만 걸려 있습니다.\n\n둘째는 정확한 값입니다.\n그 앞에 붙는 계수가 주기, 레귤레이터 등 다섯 가지 양으로 만든 공식과 같아야 합니다.\n상금 문제보다 강한 주장입니다.` },
+          { label: `분석 4`, text: `일주일 사이 무슨 일이 있었는지가 이 소식의 핵심입니다.\n\n12월 19일 오픈AI는 개수 부분만 증명했다고 발표했습니다.\n스스로도 선행 계수는 일반적으로 정하지 못했다고 적었습니다.\n\n6일 뒤인 12월 25일 원고는 그 빈칸까지 채웠다고 주장합니다.\n범위도 넓어졌습니다.\n타원곡선만이 아니라 모든 수체 위의 모든 아벨 다양체가 대상입니다.` },
+          { label: `분석 5`, text: `핵심 수치를 보겠습니다.\n\n원고 8편 합계 2,478쪽입니다.\n그중 4편, 1,943쪽은 오픈AI가 새로 만들었다는 이론, 합성 산술 코호몰로지에 쓰였습니다.\n최종 정리를 담은 논문은 99쪽입니다.\n\n컴퓨터가 검사할 수 있는 Lean 증명은 본정리 기준 255만 줄이 넘습니다.\n일주일 전 개수 부분 증명도 209만 줄이었습니다.` },
+          { label: `분석 6`, text: `검증은 MIT의 Andrew Sutherland가 맡아 진행 중입니다.\n\n결과 11개를 각각 8가지 방식으로 검사해 총 88개입니다.\n12월 27일 마지막 갱신 기준 70개가 통과했고, 거부된 것은 없습니다.\n2개 결과는 8개를 전부 통과했습니다.\n본정리는 가장 무거운 검사 2개가 아직 돌고 있습니다.\n\n검사 기계는 메모리 384GB짜리인데, 두 검사 프로그램이 각각 150GB 넘게 써서 거의 가득 찼습니다.` },
+          { label: `분석 7`, text: `배경도 중요합니다.\n\n이 공식은 AI 이전에는 랭크 0이나 1인 특정 곡선족에서만 증명돼 있었습니다.\n수론의 많은 결과가 이 추측이 참이라는 가정 아래 증명돼 있습니다.\n그래서 참으로 확정되면 그 가정들이 한꺼번에 풀립니다.\n\nClay 연구소는 12월 23일, 19일 발표를 리만 가설 증명 주장과 견줄 만한 사건이라고 했습니다.\n동시에 사람의 엄밀한 이해까지는 험난할 것이라고 경고했습니다.` },
+          { label: `분석 8`, text: `왜 중요한지는 속도입니다.\n\n사람 심사자는 6일 안에 2,478쪽을 읽을 수 없습니다.\n그런데 소프트웨어 검사는 몇 시간 만에 대부분을 통과시켰습니다.\n\n오픈AI는 이 원고를 다듬어진 논문이 아니라 가공 안 된 연구 자료라고 부릅니다.\n이름을 밝히지 않은 내부 모델이 썼고, 동료 심사는 아직 없습니다.\n수학을 만드는 속도가 읽는 속도를 앞지르기 시작한 것입니다.` },
+          { label: `분석 9`, text: `반론과 리스크도 분명합니다.\n\nSutherland 본인이 적었듯, 검사는 코드가 주어진 명제를 증명하는지만 확인합니다.\n그 명제가 정말 버치와 스위너턴-다이어 추측과 같은 말인지는 사람이 읽고 판단해야 합니다.\n\n과거에도 코드와 주장이 어긋난 적이 있습니다.\n11월 Kevin Buzzard는 오픈AI 원고 약 38편의 코드가 본정리를 진술조차 하지 않는다고 셌습니다.\n이번에는 오픈AI 안내서가 개수와 공식을 모두 본정리에 넣었다고 밝히고 있습니다.` },
+          { label: `분석 10`, text: `앞으로의 관전 포인트는 세 가지입니다.\n\n첫째, 남은 검사 18개, 특히 본정리의 무거운 검사 2개가 통과하는지입니다.\n둘째, 수론 전문가가 명제 자체를 읽고 추측과 같다고 인정하는지입니다.\n셋째, Clay 상금 규칙입니다.\n심사 있는 학술지 게재와 2년 이상 대기, 수학계의 일반적 수용이 필요합니다.\n\n증명이 맞다면 상금보다 큰 변화가 옵니다.\nAI가 만든 수학을 사람이 어떻게 받아들일지가 다음 문제입니다.` },
+        ],
+        sources: [
+          { label: `OpenAI (openai/math 기록)`, url: `https://github.com/openai/math/blob/main/history.md` },
+          { label: `Andrew Sutherland, MIT (검증 현황)`, url: `https://math.mit.edu/~drew/full-bsd/` },
+          { label: `Clay Mathematics Institute (2026-12-23 발표)`, url: `https://www.claymath.org/news/millennium-prize-problems-update-2/` }
+        ]
+      },
+      en: {
+        title: `OpenAI says it cracked a million-dollar math problem in full`,
+        summary: `OpenAI published eight manuscripts totaling 2,478 pages claiming a full proof of the Birch and Swinnerton-Dyer formula, extending its count-only claim from a week earlier to the leading coefficient. Machine verification by Andrew Sutherland at MIT has passed 70 of 88 checks with none rejected, but the main theorem's two heaviest checks are still running, and whether the formal statement matches the conjecture is a human judgment.`,
+        source: `OpenAI, MIT`,
+        blocks: [
+          { label: `Main post`, text: `OpenAI says it cracked a million-dollar math problem in full\n\nA week ago it claimed only the part with the prize on it.\nNow eight new papers, 2,478 pages, claim the rest of the formula too.\n\nComputer checks: 70 of 88 passed so far.\nEighteen remain, plus a harder question.` },
+          { label: `Analysis 1`, text: `First, what happened.\n\nOpenAI added eight manuscripts to its math repository, openai/math, dated December 25.\nThey went public on December 27, announced only by a short post from scientist Dan Roberts.\n\nThe claim: for every abelian variety, the leading coefficient of its L-function is exactly the value the Birch and Swinnerton-Dyer formula predicts.` },
+          { label: `Analysis 2`, text: `A quick word on the conjecture itself.\n\nAn elliptic curve is an equation like y² = x³ + ax + b.\nThe core question is how many fraction solutions it has.\n\nEach curve has a companion L-function.\nThe conjecture says how that function behaves near 1 reveals the count of solutions.\nBryan Birch and Peter Swinnerton-Dyer spotted the pattern with computer calculations in the early 1960s.` },
+          { label: `Analysis 3`, text: `The conjecture has two parts.\n\nFirst, the count.\nHow many times the L-function vanishes at 1 should equal the rank, the number of independent families of solutions.\nThe Clay Institute's $1 million prize covers only this part.\n\nSecond, the exact value.\nThe coefficient in front must match a formula built from five quantities, including the period and the regulator.\nThat is a stronger claim than the prize problem.` },
+          { label: `Analysis 4`, text: `What changed in one week is the heart of this story.\n\nOn December 19, OpenAI claimed only the count.\nIts own notes said the leading coefficient was left undetermined in general.\n\nSix days later, the December 25 papers claim to fill that gap.\nThe scope grew too.\nNot just elliptic curves, but every abelian variety over every number field.` },
+          { label: `Analysis 5`, text: `The key numbers.\n\nEight papers, 2,478 pages in total.\nFour of them, 1,943 pages, build a new theory OpenAI calls synthetic arithmetic cohomology.\nThe paper with the final theorem is 99 pages.\n\nThe computer-checkable Lean proof behind the main theorem runs past 2.55 million lines.\nThe count-only proof a week earlier was already 2.09 million.` },
+          { label: `Analysis 6`, text: `Verification is under way by Andrew Sutherland at MIT.\n\nEleven results, eight checks each, 88 in total.\nAs of the last update on December 27, 70 had passed and none had rejected a proof.\nTwo results passed all eight.\nThe main theorem still has its two heaviest checks running.\n\nThe check machines have 384 GB of memory, and two checkers using over 150 GB each nearly filled one.` },
+          { label: `Analysis 7`, text: `The background matters too.\n\nBefore AI, the formula was proved only for particular families of rank zero or one.\nMany results in number theory are proved assuming this conjecture holds.\nIf it is confirmed, all those assumptions clear at once.\n\nOn December 23 the Clay Institute called the December 19 release an event of comparable importance to the claimed Riemann hypothesis proof.\nIt also warned the road to rigorous human understanding will be arduous.` },
+          { label: `Analysis 8`, text: `Why this matters is speed.\n\nNo human referee can read 2,478 pages in six days.\nSoftware checks cleared most of the proof within hours.\n\nOpenAI calls these manuscripts raw research data, not polished papers.\nAn unnamed internal model wrote them, and there has been no peer review.\nMathematics is now being produced faster than mathematicians can read it.` },
+          { label: `Analysis 9`, text: `The counterarguments are clear too.\n\nAs Sutherland himself notes, the checks only confirm the code proves the statement it was given.\nA person still has to read that statement and agree it really is the Birch and Swinnerton-Dyer conjecture.\n\nCode and claim have come apart before.\nIn November, Kevin Buzzard counted about 38 OpenAI papers whose code did not even state the main theorem.\nThis time OpenAI's guide says both the count and the formula are in the main Lean theorem.` },
+          { label: `Analysis 10`, text: `Three things to watch.\n\nFirst, the remaining 18 checks, especially the two heavy ones on the main theorem.\nSecond, whether number theorists read the statement and accept it matches the conjecture.\nThird, the Clay prize rules.\nThey require a refereed journal, a wait of at least two years, and general acceptance.\n\nIf it holds, the change is bigger than the prize.` },
+        ],
+        sources: [
+          { label: `OpenAI (openai/math history)`, url: `https://github.com/openai/math/blob/main/history.md` },
+          { label: `Andrew Sutherland, MIT (verification status)`, url: `https://math.mit.edu/~drew/full-bsd/` },
+          { label: `Clay Mathematics Institute (Dec 23 update)`, url: `https://www.claymath.org/news/millennium-prize-problems-update-2/` }
+        ]
+      }
+    },
+    {
       id: "breaking-trump-unsigned-chip-controls-1228", cat: "breaking", time: "07:22", date: "2026-12-28",
       ko: {
         title: `[속보] 후속 트럼프 대통령, AI 칩 법안에 서명하지 않겠다고 했다`,
