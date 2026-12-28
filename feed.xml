@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 28 Dec 2026 03:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:59:00 GMT</lastBuildDate>
+    <item>
+      <title>춘천에 4조원짜리 AI 데이터센터가 들어섭니다</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-chuncheon-aidc-1228/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-chuncheon-aidc-1228/</guid>
+      <pubDate>Mon, 28 Dec 2026 06:59:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>코람코 컨소시엄이 춘천 240MW AI 데이터센터 사업계획 평가를 통과해 총 3조9376억원을 들여 80MW 건물 3개 동을 단계적으로 짓습니다. 정부는 내년 3870억원을 투입해 GPU 약 6000장을 빌려 기업과 대학, 연구기관을 지원합니다. 카카오모빌리티는 서울시 자율주행 운송플랫폼 사업자에 재선정돼 레벨4 무인운행 표준 구축에 속도를 냅니다. 프렌들리AI는 해킹으로 고객 이메일과 이름 등이 유출돼 긴급 차단과 개인정보위 신고를 마쳤습니다.</description>
+      <content:encoded><![CDATA[<p>코람코 컨소시엄이 춘천 240MW AI 데이터센터 사업계획 평가를 통과해 총 3조9376억원을 들여 80MW 건물 3개 동을 단계적으로 짓습니다. 정부는 내년 3870억원을 투입해 GPU 약 6000장을 빌려 기업과 대학, 연구기관을 지원합니다. 카카오모빌리티는 서울시 자율주행 운송플랫폼 사업자에 재선정돼 레벨4 무인운행 표준 구축에 속도를 냅니다. 프렌들리AI는 해킹으로 고객 이메일과 이름 등이 유출돼 긴급 차단과 개인정보위 신고를 마쳤습니다.</p>
+<p><a href="https://www.aitimes.com/news/articleView.html?idxno=218910">AI타임스</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218924">AI타임스</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218919">AI타임스</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218923">AI타임스</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>구글이 Gemini가 암호를 깨는 일을 막기 시작했습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-noon-1228/</link>

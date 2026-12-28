@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "korea-chuncheon-aidc-1228", cat: "korea", time: "15:59", date: "2026-12-28",
+      ko: {
+        title: `춘천에 4조원짜리 AI 데이터센터가 들어섭니다`,
+        summary: `코람코 컨소시엄이 춘천 240MW AI 데이터센터 사업계획 평가를 통과해 총 3조9376억원을 들여 80MW 건물 3개 동을 단계적으로 짓습니다. 정부는 내년 3870억원을 투입해 GPU 약 6000장을 빌려 기업과 대학, 연구기관을 지원합니다. 카카오모빌리티는 서울시 자율주행 운송플랫폼 사업자에 재선정돼 레벨4 무인운행 표준 구축에 속도를 냅니다. 프렌들리AI는 해킹으로 고객 이메일과 이름 등이 유출돼 긴급 차단과 개인정보위 신고를 마쳤습니다.`,
+        source: `AI타임스`,
+        blocks: [
+          { label: `대표글`, text: `춘천에 4조원짜리 AI 데이터센터가 들어섭니다\n\n📌 오늘의 국내 AI 소식\n• 코람코 컨소시엄, 춘천 240MW 데이터센터 사업계획 통과\n• 정부, 내년 GPU 약 6000장 빌려 산학연 지원, 3870억원 투입\n• 카카오모빌리티, 서울 자율주행 플랫폼 재선정, 레벨4 대비\n• 프렌들리AI, 해킹으로 고객 정보 유출, 긴급 차단 조치\n\n출처: AI타임스` },
+          { label: `상세 1`, text: `코람코 컨소시엄이 춘천 AI 데이터센터 사업계획 평가를 통과했습니다.\n총사업비는 3조9376억원, 규모는 240MW입니다.\n28만4949㎡ 부지에 80MW 데이터센터 3개 동을 단계적으로 짓습니다.\n2027년 착공해 2029년 운영을 시작하고 2032년 전체 준공이 목표입니다.\nLG전자와 LS일렉트릭이 냉각과 전력 인프라를 맡습니다.\n\n정부가 내년 3870억원을 들여 GPU 약 6000장을 빌립니다.\n자체 확보가 어려운 기업과 대학, 연구기관의 AI 개발을 지원합니다.\nGPU 공급사 몫이 3845억원 내외로 대부분을 차지합니다.\n운영기관 모집 접수는 내년 1월 14일부터 25일까지입니다.\n사업 기간은 협약일부터 내년 12월 31일까지입니다.` },
+          { label: `상세 2`, text: `카카오모빌리티가 서울시 자율주행 운송플랫폼 사업자에 재선정됐습니다.\n지난 2년간 카카오 T로 서울 자율주행 서비스를 운영해 왔습니다.\n강남 심야 자율차는 올해 3월부터 자체 기술 차량으로 운행 중입니다.\n2024년 9월부터 지난달 말까지 수요는 약 2만9000건이었습니다.\n재선정을 계기로 레벨4 무인운행 표준 구축에 속도를 냅니다.\n\n프렌들리AI에서 해킹으로 고객 정보가 유출됐습니다.\n공격자는 지난 17일 오픈소스 소프트웨어 취약점으로 침입했습니다.\n이메일과 이름, API 키 생성 일시와 토큰 사용량 등이 복사됐습니다.\n비밀번호와 API 키, 업로드한 모델은 유출되지 않았다고 밝혔습니다.\n회사는 22일 사고를 확인하고 차단과 개인정보위 신고를 마쳤습니다.` }
+        ],
+        sources: [ { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218910` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218924` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218919` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218923` } ]
+      },
+      en: {
+        title: `A 4 trillion won AI data center is coming to Chuncheon`,
+        summary: `A Koramco-led consortium passed the business plan review for a 240MW AI data center in Chuncheon, investing 3.9376 trillion won to build three 80MW buildings in stages. The government will spend 387 billion won next year to lease about 6,000 GPUs for companies, universities and research institutes. Kakao Mobility was reselected as Seoul's autonomous driving transport platform operator and will speed up level 4 driverless standards. FriendliAI suffered a hack that leaked customer emails and names, and has blocked access and reported to the privacy regulator.`,
+        source: `AI Times`,
+        blocks: [
+          { label: `Main post`, text: `A 4 trillion won AI data center is coming to Chuncheon\n\n📌 Today's Korean AI news\n• Koramco consortium passes business plan review for 240MW Chuncheon data center\n• Government to lease about 6,000 GPUs next year for industry, academia and research, 387 billion won\n• Kakao Mobility reselected for Seoul autonomous driving platform, prepares for level 4\n• FriendliAI hacked, customer data leaked, access blocked urgently\n\nSource: AI Times` },
+          { label: `Detail 1`, text: `A Koramco-led consortium passed the business plan review for an AI data center in Chuncheon.\nTotal investment is 3.9376 trillion won for 240MW.\nThree 80MW buildings will be built in stages on a 284,949 square meter site.\nConstruction starts in 2027, operations begin in 2029, and full completion is targeted for 2032.\nLG Electronics and LS Electric will handle cooling and power infrastructure.\n\nThe government will spend 387 billion won next year to lease about 6,000 GPUs.\nThey will support AI development at companies, universities and research institutes that cannot secure their own.\nGPU suppliers account for most of it, at around 384.5 billion won.\nApplications for operating institutions open January 14 and close January 25 next year.\nThe project runs from the agreement date through December 31 next year.` },
+          { label: `Detail 2`, text: `Kakao Mobility was reselected as Seoul's autonomous driving transport platform operator.\nIt has run Seoul's autonomous driving service through Kakao T for the past two years.\nThe Gangnam late-night robotaxi has run on its own technology since March this year.\nFrom September 2024 to the end of last month, demand was about 29,000 rides.\nThe reselection lets it speed up building level 4 driverless standards.\n\nFriendliAI suffered a hack that leaked customer information.\nThe attacker broke in on the 17th through a vulnerability in open source software.\nEmails, names, API key creation times and token usage were copied.\nThe company says passwords, API keys and uploaded models were not leaked.\nIt confirmed the incident on the 22nd, blocked access and reported to the privacy regulator.` }
+        ],
+        sources: [ { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218910` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218924` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218919` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218923` } ]
+      }
+    },
+    {
       id: "digest-noon-1228", cat: "justin", time: "12:03", date: "2026-12-28",
       ko: {
         title: `구글이 Gemini가 암호를 깨는 일을 막기 시작했습니다`,
