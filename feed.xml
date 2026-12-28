@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:59:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:07:00 GMT</lastBuildDate>
+    <item>
+      <title>침입자가 Mistral AI 작업 공간에 들어가 코드와 키를 볼 수 있었습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-evening-1228/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-evening-1228/</guid>
+      <pubDate>Mon, 28 Dec 2026 11:07:00 GMT</pubDate>
+      <category>속보</category>
+      <description>Mistral AI는 11월 3일과 4일에 만든 Vibe 임시 작업 공간 일부에 침입이 있었다고 뒤늦게 알렸습니다. 중국은 81개 조항 AI법 초안을 최고 입법기관에서 처음 심의하기 시작했고, 젠슨 황은 엔비디아를 프런티어 모델 회사로 만들겠다고 했으며, Mercor 실험에서는 사람이 쓴 캡션이 AI 캡션을 74% 비율로 이겼습니다.</description>
+      <content:encoded><![CDATA[<p>Mistral AI는 11월 3일과 4일에 만든 Vibe 임시 작업 공간 일부에 침입이 있었다고 뒤늦게 알렸습니다. 중국은 81개 조항 AI법 초안을 최고 입법기관에서 처음 심의하기 시작했고, 젠슨 황은 엔비디아를 프런티어 모델 회사로 만들겠다고 했으며, Mercor 실험에서는 사람이 쓴 캡션이 AI 캡션을 74% 비율로 이겼습니다.</p>
+<p><a href="https://securityreview.com/news/mistral-warns-vibe-users-that-november-intrusion-may-have-exposed-github-code">SecurityReview</a> · <a href="https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/">Reuters</a> · <a href="https://www.techspot.com/news/115117-nvidia-jensen-huang-company-frontier-ai-model-company.html">TechSpot</a> · <a href="https://www.mercor.com/blog/ai-still-cant-win-a-caption-contest/">Mercor</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>춘천에 4조원짜리 AI 데이터센터가 들어섭니다</title>
       <link>https://rocket-ai-news.github.io/posts/korea-chuncheon-aidc-1228/</link>

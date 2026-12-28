@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-evening-1228", cat: "justin", time: "20:07", date: "2026-12-28",
+      ko: {
+        title: `침입자가 Mistral AI 작업 공간에 들어가 코드와 키를 볼 수 있었습니다`,
+        summary: `Mistral AI는 11월 3일과 4일에 만든 Vibe 임시 작업 공간 일부에 침입이 있었다고 뒤늦게 알렸습니다. 중국은 81개 조항 AI법 초안을 최고 입법기관에서 처음 심의하기 시작했고, 젠슨 황은 엔비디아를 프런티어 모델 회사로 만들겠다고 했으며, Mercor 실험에서는 사람이 쓴 캡션이 AI 캡션을 74% 비율로 이겼습니다.`,
+        source: `Reuters, TechSpot`,
+        blocks: [
+          { label: `대표글`, text: `침입자가 Mistral AI 작업 공간에 들어가 코드와 키를 볼 수 있었습니다\n\n📌 방금 들어온 소식\n• Mistral, Vibe 작업 공간 침입을 뒤늦게 알렸습니다\n• 중국, 81개 조항 AI법 초안을 처음 심의합니다\n• 젠슨 황, 엔비디아를 모델 회사로 만들겠다고 했습니다\n• 사람 캡션, AI를 74% 비율로 이겼습니다\n\n출처: Reuters, TechSpot\n\n코드와 키, 법과 모델, 그리고 웃음까지 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `1. 침입자가 Mistral AI의 Vibe 작업 공간에 들어갔습니다.\n대상은 11월 3일과 4일에 만든 임시 클라우드 작업 공간 일부입니다.\nGitHub 코드와 올린 파일, 대화 기록이 들어 있을 수 있었습니다.\n비밀번호와 API 키를 넣어 뒀다면 함께 노출될 수 있었습니다.\nMistral은 무엇이 복사됐는지 확인하지 못했다고 밝혔습니다.\n영향받은 사용자에게는 12월 24일에 메일을 보냈습니다.\n27일에는 몇 시간 안에 막고 훔친 시스템 자격 증명을 폐기했다고 했습니다.\n\n2. 중국이 AI법 초안을 최고 입법기관에 처음 올렸습니다.\n28일 전국인민대표대회 상무위원회에서 첫 심의를 시작했습니다.\n초안은 6장 81개 조항으로 이뤄졌습니다.\n위험 수준을 나눠 규제하는 체계를 제안합니다.\n안전 의무를 지키지 않아 위험을 만들면 법적 책임을 묻습니다.\n아직 법이 된 것은 아니고 조항 전문도 공개되지 않았습니다.` },
+          { label: `상세 2`, text: `3. 젠슨 황이 엔비디아를 프런티어 AI 모델 회사로 만들겠다고 했습니다.\nNo Priors 팟캐스트에서 밝힌 계획입니다.\n언어, 피지컬 AI, 로봇, 자율주행, 생물학 다섯 분야 모델을 만듭니다.\n언어를 빼면 이미 선두라고 주장했습니다.\n언어 모델 Nemotron 4는 선두에 아주 가깝게 만들겠다고 했습니다.\nPerplexity와 Mistral, Cognition이 기본 모델을 분야별로 다듬습니다.\n\n4. 사람이 쓴 캡션이 AI 캡션을 74% 비율로 이겼습니다.\nMercor가 New Yorker 만평 캡션 대회를 시험했습니다.\nGPT-6.2 Astra가 만평 141개에 캡션을 썼습니다.\n과거 결선 진출자와 우승자 40명이 사람 캡션과 비교했습니다.\n사람 캡션은 7점 만점에 3.2점으로 AI보다 1점 높았습니다.\nAI 심사위원은 반대로 AI 캡션을 훨씬 자주 골랐습니다.` }
+        ],
+        sources: [ { label: `SecurityReview`, url: `https://securityreview.com/news/mistral-warns-vibe-users-that-november-intrusion-may-have-exposed-github-code` }, { label: `Reuters`, url: `https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/` }, { label: `TechSpot`, url: `https://www.techspot.com/news/115117-nvidia-jensen-huang-company-frontier-ai-model-company.html` }, { label: `Mercor`, url: `https://www.mercor.com/blog/ai-still-cant-win-a-caption-contest/` } ]
+      },
+      en: {
+        title: `An intruder got into Mistral AI workspaces holding code and keys`,
+        summary: `Mistral AI disclosed late that some Vibe workspaces created November 3 and 4 were breached. China began its first review of an 81-article draft AI law, Jensen Huang said Nvidia will become a frontier model company, and in a Mercor test human captions beat AI captions 74% of the time.`,
+        source: `Reuters, TechSpot`,
+        blocks: [
+          { label: `Main post`, text: `An intruder got into Mistral AI workspaces holding code and keys\n\n📌 Just in\n• Mistral told Vibe users late about a workspace intrusion\n• China starts reviewing an 81-article draft AI law\n• Jensen Huang says Nvidia will become a model company\n• Human captions beat AI captions 74% of the time\n\nSource: Reuters, TechSpot\n\nCode and keys, law and models, and humor. Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `1. An intruder entered Mistral's Vibe workspaces.\nOnly some created November 3 and 4 were at risk.\nThey could hold GitHub code, files, history and stored keys.\nMistral cannot confirm what was copied.\nAffected users were emailed December 24.\nMistral says it contained access within hours.\n\n2. China put a draft AI law before its top legislature.\nFirst review began December 28.\n81 articles, six chapters, tiered regulation.\nFailing safety duties would bring liability.\nIt is not law yet.` },
+          { label: `Detail 2`, text: `3. Jensen Huang: Nvidia will become a frontier model company.\nModels span language, robots, driving, biology, physical AI.\nHuang claims the lead in all but language.\nNemotron 4 should close that gap.\n\n4. Human captions beat AI 74% of the time.\nMercor used 141 New Yorker cartoons.\nForty past finalists judged GPT-6.2 Astra.\nHumans scored 3.2 of 7, a point above AI.\nAI judges preferred AI captions.` }
+        ],
+        sources: [ { label: `SecurityReview`, url: `https://securityreview.com/news/mistral-warns-vibe-users-that-november-intrusion-may-have-exposed-github-code` }, { label: `Reuters`, url: `https://www.reuters.com/technology/china-submits-draft-ai-bill-top-legislature-first-review-xinhua-reports-2026-12-28/` }, { label: `TechSpot`, url: `https://www.techspot.com/news/115117-nvidia-jensen-huang-company-frontier-ai-model-company.html` }, { label: `Mercor`, url: `https://www.mercor.com/blog/ai-still-cant-win-a-caption-contest/` } ]
+      }
+    },
+    {
       id: "korea-chuncheon-aidc-1228", cat: "korea", time: "15:59", date: "2026-12-28",
       ko: {
         title: `춘천에 4조원짜리 AI 데이터센터가 들어섭니다`,
