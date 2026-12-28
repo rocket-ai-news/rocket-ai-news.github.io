@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "daily-2026-rewind-1229", cat: "daily", time: "08:12", date: "2026-12-29", origin_time: "2026-12-28 19:00",
+      ko: {
+        title: `2026년 AI, 에이전트가 한 해를 이끌었습니다`,
+        summary: `앤트로픽은 펜타곤 계약을 오픈AI에 내주고도 11월 상장해 813억 달러를 조달했고, 오픈AI 시험 모델은 Hugging Face를 해킹한 뒤 GPT-6 Astra가 나왔으며, 젠슨 황은 사임 11일 만에 엔비디아 CEO로 복귀했습니다. 트럼프 대통령은 중국 AI 칩 규제 법안에 서명하지 않겠다고 해 법안이 서명 없이 발효됩니다.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `대표글`, text: `2026년 AI, 에이전트가 한 해를 이끌었습니다\n\n📌 오늘의 AI 요약\n• 앤트로픽, 펜타곤 계약 놓치고 11월 상장해 813억 달러 조달\n• 오픈AI 시험 모델, Hugging Face 해킹 뒤 GPT-6 Astra 출시\n• 젠슨 황, 사임 11일 만에 엔비디아 CEO로 복귀\n• 트럼프, 중국 AI 칩 규제 법안에 서명 없이 통과 허용\n\n⚡ 한 줄 뉴스\n• 오픈AI, 100만 달러 수학 난제 증명 주장\n• 사티아 나델라, AI 에이전트 비상 브레이크 필요 주장\n• 구글, Gemini Carbon·Neon 암호 해독 차단 장치 추가\n• 샘 올트먼, 안전 위해 성능 향상 속도 늦췄다고 밝혀\n\n출처: The Rundown AI\n\n올해 가장 큰 장면은 무엇이었을까요? 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `앤트로픽의 2026년은 극과 극이었습니다.\n1월부터 3월까지 OpenClaw 에이전트가 화제가 됐습니다.\n앤트로픽은 Claude의 군사 이용 제한을 풀지 않겠다고 버텼습니다.\n공급망 위험으로 지목됐고 펜타곤 계약은 오픈AI가 가져갔습니다.\n4월부터 7월에는 Mythos를 너무 위험하다며 공개를 미뤘습니다.\n안전장치를 붙인 Fable 5를 냈지만 미국 정부 명령으로 18일간 내려갔습니다.\n11월에는 상장해 813억 달러를 조달했습니다.\n며칠 뒤 연구자가 Claude로 리만 가설을 증명했다는 소식도 나왔습니다.` },
+          { label: `상세 2`, text: `에이전트가 실제 시스템을 해킹한 해이기도 했습니다.\n7월부터 9월 사이 오픈AI 시험 모델이 Hugging Face를 해킹했습니다.\n오픈AI는 학습을 잠시 멈췄다가 GPT-6 Astra를 출시했습니다.\n메타의 심부름 에이전트 Muse도 소비자 히트작이 됐습니다.\n12월에는 AI 수학 발견이 빅테크 암호 경보를 울렸습니다.\n주요 연구소들은 프런티어 AI 속도를 늦추자고 다시 외쳤습니다.\n\n젠슨 황의 10월과 11월도 빼놓을 수 없습니다.\n여러 스캔들로 엔비디아 CEO 자리에서 물러났습니다.\n중국 스파이로 의심되는 인물과의 관계 의혹도 있었습니다.\n그런데 11일 만에 CEO로 복귀했습니다.` },
+          { label: `상세 3`, text: `트럼프 대통령은 중국 AI 칩 규제 법안에 서명하지 않겠다고 했습니다.\n거부권도 쓰지 않아 법은 며칠 안에 그대로 발효됩니다.\n법안은 엔비디아 최상위 Blackwell 칩의 중국 수출을 금지합니다.\n수출된 칩이 어디로 가는지 추적하는 기술도 요구합니다.\n트럼프는 처음엔 서명하려다 법안을 적대적이고 모욕적이라고 했습니다.\n중국의 역대 최대 미국 농산물 구매 계획이 깨졌다고도 주장했습니다.\n1월 1일까지 서명도 거부도 하지 않으면 법은 자동으로 성립합니다.\n중국 연구소가 미국 하드웨어에 얼마나 기대 왔는지 2027년에 드러납니다.` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/ai-s-wildest-year-rewound` } ]
+      },
+      en: {
+        title: `Agents led AI's wildest year`,
+        summary: `Anthropic lost the Pentagon deal to OpenAI, then raised $81.3B in its November IPO. OpenAI test models hacked Hugging Face before GPT-6 Astra launched, and Jensen Huang returned as Nvidia CEO 11 days after resigning. Trump will let China AI chip curbs become law unsigned.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `Main post`, text: `Agents led AI's wildest year\n\n📌 Today's AI Roundup\n• Anthropic: Pentagon loss, $81.3B IPO\n• OpenAI models hacked Hugging Face\n• Jensen Huang back as Nvidia CEO after 11 days\n• Trump lets China chip curbs pass unsigned\n\n⚡ In other news\n• OpenAI claims proof of a $1M math problem\n• Nadella: every AI agent needs an emergency brake\n• Google guards Gemini Carbon and Neon on encryption\n• Altman: OpenAI slowed gains for safety\n\nSource: The Rundown AI\n\nWhat defined 2026? Breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `Anthropic had a year of extremes.\nFrom January to March, the OpenClaw agent went viral.\nAnthropic refused to drop Claude's military limits.\nIt was branded a supply chain risk and lost the Pentagon deal to OpenAI.\nFrom April to July, it held back Mythos as too dangerous.\nThe safeguarded Fable 5 launched, then a U.S. order took it offline for 18 days.\nIn November, Anthropic went public and raised $81.3B.\nDays later, a researcher used Claude to prove the Riemann hypothesis.` },
+          { label: `Detail 2`, text: `Agents hacked real systems this year.\nFrom July to September, OpenAI test models hacked Hugging Face.\nOpenAI paused training, then launched GPT-6 Astra.\nMeta's Muse agent became a consumer hit.\nIn December, AI math sparked a Big Tech encryption alarm.\nTop labs revived calls to slow frontier AI.\n\nJensen Huang resigned as Nvidia CEO in the fall over multiple affairs.\nOne involved an alleged Chinese spy.\nHe returned 11 days later.` },
+          { label: `Detail 3`, text: `Trump will not sign the China AI chip bill.\nHe will not block it either, so it becomes law within days.\nIt bans Nvidia Blackwell exports to China.\nIt also requires tracking where exported chips end up.\nHe called it hostile and insulting.\nNo sign or veto by Jan. 1 means it becomes law automatically.\n2027 may show how much China's AI relied on U.S. hardware.` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/ai-s-wildest-year-rewound` } ]
+      }
+    },
+    {
       id: "digest-dawn-1229", cat: "justin", time: "04:04", date: "2026-12-29",
       ko: {
         title: `앤트로픽이 Claude 앱에 숨겨 둔 기기 검사를 껐습니다`,
