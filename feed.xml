@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 27 Dec 2026 22:22:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 01:01:00 GMT</lastBuildDate>
+    <item>
+      <title>오픈AI가 100만 달러 수학 난제를 전부 풀었다고 주장했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-openai-bsd-1228/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-openai-bsd-1228/</guid>
+      <pubDate>Mon, 28 Dec 2026 01:01:00 GMT</pubDate>
+      <category>속보</category>
+      <description>오픈AI는 버치와 스위너턴-다이어 추측의 전체 공식을 증명했다는 원고 8편, 합계 2,478쪽을 공개했습니다. 일주일 전 개수 부분만 주장했던 데서 선행 계수 공식까지 넓힌 것입니다. MIT의 Andrew Sutherland가 진행 중인 컴퓨터 검증은 88개 중 70개가 통과했고 거부된 것은 없지만, 본정리의 무거운 검사 2개가 아직 돌고 있으며 명제가 추측과 같은 말인지는 사람이 판단해야 합니다.</description>
+      <content:encoded><![CDATA[<p>오픈AI는 버치와 스위너턴-다이어 추측의 전체 공식을 증명했다는 원고 8편, 합계 2,478쪽을 공개했습니다. 일주일 전 개수 부분만 주장했던 데서 선행 계수 공식까지 넓힌 것입니다. MIT의 Andrew Sutherland가 진행 중인 컴퓨터 검증은 88개 중 70개가 통과했고 거부된 것은 없지만, 본정리의 무거운 검사 2개가 아직 돌고 있으며 명제가 추측과 같은 말인지는 사람이 판단해야 합니다.</p>
+<p><a href="https://github.com/openai/math/blob/main/history.md">OpenAI (openai/math 기록)</a> · <a href="https://math.mit.edu/~drew/full-bsd/">Andrew Sutherland, MIT (검증 현황)</a> · <a href="https://www.claymath.org/news/millennium-prize-problems-update-2/">Clay Mathematics Institute (2026-12-23 발표)</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>[속보] 후속 트럼프 대통령, AI 칩 법안에 서명하지 않겠다고 했다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-trump-unsigned-chip-controls-1228/</link>
