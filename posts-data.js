@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-dawn-1229", cat: "justin", time: "04:04", date: "2026-12-29",
+      ko: {
+        title: `앤트로픽이 Claude 앱에 숨겨 둔 기기 검사를 껐습니다`,
+        summary: `앤트로픽은 Claude Desktop에 숨겨 둔 기기 검사를 제거했습니다. 이 검사는 시스템 조회 153건으로 136개 항목 보고서를 만들었고, 회사는 계정 농장을 잡는 사기 방지 시험이며 대화 내용은 읽지 않았다고 밝혔습니다. Springer Nature는 24일 보안 사고 뒤 Nature와 SpringerLink를 닫았고 이번 주부터 단계적으로 다시 엽니다. 텐센트 Hypa는 코딩 에이전트 틀로 시뮬레이션 로봇을 움직여 성공률을 34.0%에서 64.7%로, 처음 보는 주방 로봇은 23%에서 46%로 올렸고, Higgsfield MCP 3.0은 Claude와 ChatGPT 안에서 영상 편집, 3D, 3초에서 10분 음악, 2개에서 9개 층 이미지 편집을 지원합니다.`,
+        source: `Gizmodo, Springer Nature`,
+        blocks: [
+          { label: `대표글`, text: `앤트로픽이 Claude 앱에 숨겨 둔 기기 검사를 껐습니다\n\n📌 방금 들어온 소식\n• Claude Desktop, 숨은 기기 검사를 제거했습니다\n• Nature 출판사, 보안 사고로 사이트를 닫았습니다\n• 텐센트, 코딩 에이전트로 로봇을 움직였습니다\n• Higgsfield, Claude 안에서 영상과 음악을 만듭니다\n\n출처: Gizmodo, Springer Nature\n\n숨은 검사와 닫힌 논문 사이트, 로봇과 창작 도구까지 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `1. 앤트로픽이 Claude Desktop의 숨은 기기 검사를 껐습니다.\n암호화된 파일이 로그인 뒤 서버 열쇠로 풀리는 구조였습니다.\n오프라인 실행에서는 시스템 조회 153건을 했습니다.\n하드웨어와 보안 설정 등 136개 항목 보고서가 나왔습니다.\n앤트로픽은 계정 농장과 재판매를 잡는 시험이었다고 했습니다.\n대화 내용은 읽지 않았고 시험을 껐다고 밝혔습니다.\n28일 업데이트에서는 파일 자체를 제거했습니다.\n\n2. Nature 출판사 Springer Nature가 사이트를 닫았습니다.\n24일에 보안 사고 흔적을 찾고 시스템을 스스로 멈췄습니다.\nNature와 SpringerLink, BioMed Central이 열리지 않습니다.\n논문 투고 시스템도 함께 멈춘 상태입니다.\n회사는 연구 기록이 영향을 받았다는 증거는 없다고 했습니다.\n이번 주부터 단계적으로 다시 열 계획입니다.` },
+          { label: `상세 2`, text: `3. 텐센트가 코딩 에이전트 틀로 로봇을 움직였습니다.\nHypa는 Claude Code와 Codex 틀을 그대로 씁니다.\n로봇 도구 다섯 개만 연결해 상태를 보고 움직입니다.\n시뮬레이션 성공률은 34.0%에서 64.7%로 올랐습니다.\n처음 보는 주방 로봇에서도 23%에서 46%가 됐습니다.\n전부 시뮬레이션 결과이고 실제 로봇 시험이 다음입니다.\n\n4. Higgsfield가 Claude와 ChatGPT용 MCP 3.0을 냈습니다.\n대화 안에서 영상을 자르고 고칠 수 있습니다.\n글과 사진으로 3D 모델도 만듭니다.\n음악은 3초에서 10분까지 만들 수 있습니다.\n사진 한 장은 2개에서 9개 층으로 나눠 고칩니다.\n스타일과 반복 설정은 두 앱에서 함께 씁니다.` }
+        ],
+        sources: [ { label: `Gizmodo`, url: `https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174` }, { label: `Springer Nature`, url: `https://securitynewsfeed.com/posts/springer-nature-cybersecurity-incident-nature-springerlink-offline-december-2026/` }, { label: `Tencent Hypa`, url: `https://ifai.io/en/news/tencent-hypa-scales-digital-agents-to-robots` }, { label: `Higgsfield`, url: `https://www.higgsfield.company/creator-hub/changelog/2026-12` } ]
+      },
+      en: {
+        title: `Anthropic switched off a hidden device check in the Claude app`,
+        summary: `Anthropic removed a hidden device check from Claude Desktop that ran 153 system queries and built a 136-field report; the company called it an anti-fraud test and said it did not read chats. Springer Nature shut Nature and SpringerLink after a December 24 security incident and plans a phased return this week. Tencent's Hypa coding-agent harness drove simulated robots, lifting success from 34.0% to 64.7% and an unseen kitchen robot from 23% to 46%. Higgsfield MCP 3.0 brings video editing, 3D, music from 3 seconds to 10 minutes, and 2 to 9 image layers into Claude and ChatGPT.`,
+        source: `Gizmodo, Springer Nature`,
+        blocks: [
+          { label: `Main post`, text: `Anthropic switched off a hidden device check in the Claude app\n\n📌 Just in\n• Claude Desktop drops its hidden device check\n• Nature publisher shuts sites after a security incident\n• Tencent drives robots with a coding agent harness\n• Higgsfield makes video and music inside Claude\n\nSource: Gizmodo, Springer Nature\n\nA hidden check, closed journal sites, robots and creative tools. Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `1. Anthropic killed a hidden Claude check.\nAn encrypted file unlocked after login.\nOffline, it made 153 system queries.\n136 hardware and security fields followed.\nIt was an anti-fraud test, Anthropic said.\nChats were not read, it said.\nThe Dec 28 update removed it.\n\n2. Springer Nature shut its journal sites.\nIncident signs appeared Dec 24.\nNature and SpringerLink stayed offline.\nManuscript submission stopped too.\nResearch records show no impact evidence.\nPhased access returns this week.` },
+          { label: `Detail 2`, text: `3. Tencent drove robots via coding tools.\nHypa reuses Claude Code and Codex.\nFive tools report state and move it.\nSimulation success rose 34.0% to 64.7%.\nAn unseen kitchen robot rose 23% to 46%.\nAll simulated. Real tests are next.\n\n4. Higgsfield released MCP 3.0.\nIt works in Claude and ChatGPT.\nVideo editing happens in chat.\nText and photos become 3D models.\nMusic: 3 seconds to 10 minutes.\nPhotos split into 2-9 layers.` }
+        ],
+        sources: [ { label: `Gizmodo`, url: `https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174` }, { label: `Springer Nature`, url: `https://securitynewsfeed.com/posts/springer-nature-cybersecurity-incident-nature-springerlink-offline-december-2026/` }, { label: `Tencent Hypa`, url: `https://ifai.io/en/news/tencent-hypa-scales-digital-agents-to-robots` }, { label: `Higgsfield`, url: `https://www.higgsfield.company/creator-hub/changelog/2026-12` } ]
+      }
+    },
+    {
       id: "digest-evening-1228", cat: "justin", time: "20:07", date: "2026-12-28",
       ko: {
         title: `침입자가 Mistral AI 작업 공간에 들어가 코드와 키를 볼 수 있었습니다`,

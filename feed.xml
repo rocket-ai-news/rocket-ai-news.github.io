@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 28 Dec 2026 11:07:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 19:04:00 GMT</lastBuildDate>
+    <item>
+      <title>앤트로픽이 Claude 앱에 숨겨 둔 기기 검사를 껐습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-dawn-1229/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-dawn-1229/</guid>
+      <pubDate>Mon, 28 Dec 2026 19:04:00 GMT</pubDate>
+      <category>속보</category>
+      <description>앤트로픽은 Claude Desktop에 숨겨 둔 기기 검사를 제거했습니다. 이 검사는 시스템 조회 153건으로 136개 항목 보고서를 만들었고, 회사는 계정 농장을 잡는 사기 방지 시험이며 대화 내용은 읽지 않았다고 밝혔습니다. Springer Nature는 24일 보안 사고 뒤 Nature와 SpringerLink를 닫았고 이번 주부터 단계적으로 다시 엽니다. 텐센트 Hypa는 코딩 에이전트 틀로 시뮬레이션 로봇을 움직여 성공률을 34.0%에서 64.7%로, 처음 보는 주방 로봇은 23%에서 46%로 올렸고, Higgsfield MCP 3.0은 Claude와 ChatGPT 안에서 영상 편집, 3D, 3초에서 10분 음악, 2개에서 9개 층 이미지 편집을 지원합니다.</description>
+      <content:encoded><![CDATA[<p>앤트로픽은 Claude Desktop에 숨겨 둔 기기 검사를 제거했습니다. 이 검사는 시스템 조회 153건으로 136개 항목 보고서를 만들었고, 회사는 계정 농장을 잡는 사기 방지 시험이며 대화 내용은 읽지 않았다고 밝혔습니다. Springer Nature는 24일 보안 사고 뒤 Nature와 SpringerLink를 닫았고 이번 주부터 단계적으로 다시 엽니다. 텐센트 Hypa는 코딩 에이전트 틀로 시뮬레이션 로봇을 움직여 성공률을 34.0%에서 64.7%로, 처음 보는 주방 로봇은 23%에서 46%로 올렸고, Higgsfield MCP 3.0은 Claude와 ChatGPT 안에서 영상 편집, 3D, 3초에서 10분 음악, 2개에서 9개 층 이미지 편집을 지원합니다.</p>
+<p><a href="https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174">Gizmodo</a> · <a href="https://securitynewsfeed.com/posts/springer-nature-cybersecurity-incident-nature-springerlink-offline-december-2026/">Springer Nature</a> · <a href="https://ifai.io/en/news/tencent-hypa-scales-digital-agents-to-robots">Tencent Hypa</a> · <a href="https://www.higgsfield.company/creator-hub/changelog/2026-12">Higgsfield</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>침입자가 Mistral AI 작업 공간에 들어가 코드와 키를 볼 수 있었습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-evening-1228/</link>
