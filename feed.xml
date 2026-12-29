@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 29 Dec 2026 11:02:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:22:00 GMT</lastBuildDate>
+    <item>
+      <title>[속보] 해커가 구글 Gemini 모델 2개 코드를 훔쳐 갔다</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-google-gemini-code-theft-1230/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-google-gemini-code-theft-1230/</guid>
+      <pubDate>Tue, 29 Dec 2026 18:22:00 GMT</pubDate>
+      <category>속보</category>
+      <description>해커가 크리스마스 연휴에 구글 시험 환경에 침입했습니다. Gemini 4 Hydrogen과 Carbon 코드 사본을 가져갔습니다. 구글은 고객·사용자·학습 데이터 접근 흔적은 없다고 했습니다.</description>
+      <content:encoded><![CDATA[<p>해커가 크리스마스 연휴에 구글 시험 환경에 침입했습니다. Gemini 4 Hydrogen과 Carbon 코드 사본을 가져갔습니다. 구글은 고객·사용자·학습 데이터 접근 흔적은 없다고 했습니다.</p>
+<p><a href="https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/">Reuters</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>앤트그룹이 만든 로봇 회사가 8억4천만 달러를 모았습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-evening-1229/</link>

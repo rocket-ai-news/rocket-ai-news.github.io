@@ -1,5 +1,38 @@
     var POSTS = [
     {
+      id: "breaking-google-gemini-code-theft-1230", cat: "breaking", time: "03:22", date: "2026-12-30", origin_time: "2026-12-29 23:21",
+      ko: {
+        title: `[속보] 해커가 구글 Gemini 모델 2개 코드를 훔쳐 갔다`,
+        summary: `해커가 크리스마스 연휴에 구글 시험 환경에 침입했습니다. Gemini 4 Hydrogen과 Carbon 코드 사본을 가져갔습니다. 구글은 고객·사용자·학습 데이터 접근 흔적은 없다고 했습니다.`,
+        source: `Reuters, Google`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 해커가 구글 Gemini 모델 2개 코드를 훔쳐 갔다\n\n해커가 크리스마스 연휴에 구글 시험 환경에 침입했습니다.\nGemini 4 Hydrogen과 Carbon 코드 사본을 가져갔습니다.\n구글은 고객·사용자·학습 데이터 접근 흔적은 없다고 했습니다.\n\n출처: Reuters, Google` },
+          { label: `분석 1`, text: `침입은 12월 24일과 25일에 일어났습니다.\n공격자는 직원 자격 증명과 관련된 취약점을 이용했습니다.\nGemini 모델을 올려 둔 분리된 클라우드 시험 환경에 들어갔습니다.` },
+          { label: `분석 2`, text: `구글 보안팀은 공격자의 접근을 차단했습니다.\n모델 변조나 내부자 개입 흔적은 없다고 했습니다.\n미공개 차세대 모델에 접근한 정황도 없다고 밝혔습니다.` },
+          { label: `분석 3`, text: `모회사 알파벳은 이를 중대한 사이버 사고로 공시했습니다.\n미국 증권거래위원회 Form 8-K의 Item 1.05 항목입니다.\n알파벳 주가는 장중 2% 가까이 떨어졌다가 낙폭을 줄였습니다.` },
+          { label: `분석 4`, text: `아직 모르는 것은 훔쳐 간 코드의 범위입니다.\n구글은 코드라고만 했고 가중치 포함 여부는 밝히지 않았습니다.\n추론 시스템 코드인지, 학습 결과인 가중치인지에 따라 심각도가 갈립니다.` },
+          { label: `분석 5`, text: `전문가들은 이번 사건을 첫 공개 사례로 봅니다.\n대형 실리콘밸리 기업의 AI 기술 도난이 알려진 것은 처음이라는 평가입니다.\n이틀 전 Mistral도 시험 환경 보안 사고를 공개했습니다.` },
+          { label: `분석 6`, text: `구글은 다른 AI 기업 모델을 노린 시도도 있었다고 했습니다.\n수사기관과 함께 공격자를 찾고 있습니다.\n2월 9일 미 하원 청문회에서는 구글 CEO도 AI 안전 질문을 받습니다.` },
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/` } ]
+      },
+      en: {
+        title: `[Breaking] Hacker stole code from two Google Gemini models`,
+        summary: `A hacker broke into a Google testing environment over Christmas. The attacker took copies of Gemini 4 Hydrogen and Carbon code. Google says customer, user and training data show no signs of access.`,
+        source: `Reuters, Google`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Hacker stole code from two Google Gemini models\n\nA hacker broke into a Google testing environment over Christmas.\nThe attacker took copies of Gemini 4 Hydrogen and Carbon code.\nGoogle says customer, user and training data show no signs of access.\n\nSource: Reuters, Google` },
+          { label: `Analysis 1`, text: `The intrusion happened on December 24 and 25.\nThe attacker exploited a vulnerability involving an employee credential.\nIt entered a standalone cloud testing environment hosting Gemini models.` },
+          { label: `Analysis 2`, text: `Google security teams blocked the attacker's access.\nThe company reports no signs of model tampering or insider involvement.\nIt also sees no indication that unreleased models were accessed.` },
+          { label: `Analysis 3`, text: `Parent company Alphabet disclosed a material cybersecurity incident.\nIt filed Form 8-K under Item 1.05 with the SEC.\nAlphabet shares fell nearly 2% intraday before paring losses.` },
+          { label: `Analysis 4`, text: `The scope of the stolen code remains unknown.\nGoogle said code, without saying whether weights were included.\nInference system code and trained weights carry very different risks.` },
+          { label: `Analysis 5`, text: `Experts call this the first disclosed case of its kind.\nNo major Silicon Valley firm's AI technology theft was publicly known before.\nMistral disclosed a testing environment incident two days earlier.` },
+          { label: `Analysis 6`, text: `Google says other AI companies' models have also been targeted.\nIt is working with law enforcement to identify the attacker.\nGoogle's CEO faces AI safety questions at a February 9 House hearing.` },
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/` } ]
+      }
+    },
+    {
       id: "digest-evening-1229", cat: "justin", time: "20:02", date: "2026-12-29", origin_time: "2026-12-29 11:00",
       ko: {
         title: `앤트그룹이 만든 로봇 회사가 8억4천만 달러를 모았습니다`,
