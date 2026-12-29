@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:58:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:02:00 GMT</lastBuildDate>
+    <item>
+      <title>앤트그룹이 만든 로봇 회사가 8억4천만 달러를 모았습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-evening-1229/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-evening-1229/</guid>
+      <pubDate>Tue, 29 Dec 2026 11:02:00 GMT</pubDate>
+      <category>속보</category>
+      <description>앤트그룹이 세운 RobbyAnt가 시리즈A로 60억 위안, 약 8억4천만 달러를 조달해 로봇 기반 모델 개발과 상용 배포에 씁니다. 싱가포르는 엔비디아 서버 576대를 불법 이전하려 공모한 혐의로 Megaspeed를 형사 기소했습니다. 해커의 AI 에이전트는 비밀번호 시험은 거부하고 Exchange 공격은 받아들였으며, Sand AI는 매개변수 4,820억 개 영상 모델 MAGI-2 가중치를 공개했습니다.</description>
+      <content:encoded><![CDATA[<p>앤트그룹이 세운 RobbyAnt가 시리즈A로 60억 위안, 약 8억4천만 달러를 조달해 로봇 기반 모델 개발과 상용 배포에 씁니다. 싱가포르는 엔비디아 서버 576대를 불법 이전하려 공모한 혐의로 Megaspeed를 형사 기소했습니다. 해커의 AI 에이전트는 비밀번호 시험은 거부하고 Exchange 공격은 받아들였으며, Sand AI는 매개변수 4,820억 개 영상 모델 MAGI-2 가중치를 공개했습니다.</p>
+<p><a href="https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/">Reuters</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>SK하이닉스가 GPU 위에 D램을 쌓는 sHBM 개발에 나섰습니다</title>
       <link>https://rocket-ai-news.github.io/posts/korea-shbm-1229/</link>

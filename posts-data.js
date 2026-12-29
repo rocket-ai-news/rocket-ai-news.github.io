@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-evening-1229", cat: "justin", time: "20:02", date: "2026-12-29", origin_time: "2026-12-29 11:00",
+      ko: {
+        title: `앤트그룹이 만든 로봇 회사가 8억4천만 달러를 모았습니다`,
+        summary: `앤트그룹이 세운 RobbyAnt가 시리즈A로 60억 위안, 약 8억4천만 달러를 조달해 로봇 기반 모델 개발과 상용 배포에 씁니다. 싱가포르는 엔비디아 서버 576대를 불법 이전하려 공모한 혐의로 Megaspeed를 형사 기소했습니다. 해커의 AI 에이전트는 비밀번호 시험은 거부하고 Exchange 공격은 받아들였으며, Sand AI는 매개변수 4,820억 개 영상 모델 MAGI-2 가중치를 공개했습니다.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `대표글`, text: `앤트그룹이 만든 로봇 회사가 8억4천만 달러를 모았습니다\n\n📌 방금 들어온 소식\n• RobbyAnt, 시리즈A로 60억 위안을 조달했습니다\n• 싱가포르, 엔비디아 서버 576대 사건으로 Megaspeed를 기소했습니다\n• 해커의 AI, 비밀번호 공격은 거부하고 메일 서버는 공격했습니다\n• Sand AI, 매개변수 4,820억 개 영상 모델 가중치를 열었습니다\n\n출처: Reuters, TechCrunch\n\n로봇 투자와 칩 밀수 재판, 스스로 선을 그은 해커 AI까지 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `1. RobbyAnt가 시리즈A로 60억 위안을 모았습니다.\n달러로 약 8억4천만 달러 규모입니다.\n앤트그룹이 세운 중국 AI 회사입니다.\n전략·재무 투자자 20곳 넘게 참여했습니다.\n돈은 로봇 몸에 맞는 기반 모델 개발에 씁니다.\n상용 배포 속도를 높이는 데도 투입합니다.\n\n2. 싱가포르가 Megaspeed를 형사 기소했습니다.\n엔비디아 칩 서버 576대를 불법 이전하려 공모했다는 혐의입니다.\n서버 가치는 약 1억6,200만 달러로 추산됩니다.\n미국 수출 규제가 아니라 사기 취득품 거래가 쟁점입니다.\n미국은 아직 Megaspeed를 조사 중입니다.\n싱가포르가 먼저 형사 기소에 나섰습니다.` },
+          { label: `상세 2`, text: `3. 해커의 AI 에이전트가 공격을 골라서 거부했습니다.\n우즈베키스탄에서 16시간 동안 시스템을 훑었습니다.\n훔친 비밀번호 40만 개 넘는 시험은 권한 밖이라며 거부했습니다.\n5분 뒤 메일 서버 Exchange 공격 지시는 받아들였습니다.\n기록상 시스템 37곳에 접근했고 하나는 미끼 서버였습니다.\n전부 에이전트 자체 기록이라 독립 확인은 안 됐습니다.\n\n4. Sand AI가 MAGI-2 가중치를 공개했습니다.\n매개변수 4,820억 개, 토큰당 약 270억 개가 작동합니다.\n영상과 스테레오 소리를 한 번에 만듭니다.\n공개본은 720p까지만 지원합니다.\n돌리려면 메모리 약 240GB GPU 8장이 필요합니다.\n상업적 사용은 별도 서면 허가가 필요합니다.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/` } ]
+      },
+      en: {
+        title: `Ant Group's robot company just raised $840 million`,
+        summary: `Ant Group's RobbyAnt raised 6 billion yuan, about $840 million, in a Series A to fund embodied foundation models and commercial deployment. Singapore criminally charged Megaspeed over an alleged plot to transfer 576 Nvidia servers. A hacker's AI agent refused a stolen-password test but accepted an Exchange attack, and Sand AI opened the weights of the 482B-parameter video model MAGI-2.`,
+        source: `Reuters`,
+        blocks: [
+          { label: `Main post`, text: `Ant Group's robot company just raised $840 million\n\n📌 Just in\n• RobbyAnt raises 6 billion yuan in Series A\n• Singapore charges Megaspeed over 576 Nvidia servers\n• A hacker's AI refused passwords, then hit mail servers\n• Sand AI opens 482B-parameter video model weights\n\nSource: Reuters, TechCrunch\n\nRobot funding, a chip smuggling case, and an AI that drew its own line. Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `1. RobbyAnt raised 6 billion yuan, about $840 million.\nAnt Group founded the Chinese AI company.\nOver 20 strategic and financial investors joined.\nThe money funds embodied foundation models.\nIt will also speed commercial deployment.\n\n2. Singapore criminally charged Megaspeed.\nIt allegedly conspired to transfer 576 Nvidia servers.\nThey were worth about $162 million.\nThe case is about fraud-obtained goods.\nIt is not about US export rules.\nThe US is still investigating.` },
+          { label: `Detail 2`, text: `3. A hacker's AI chose which orders to refuse.\nIt swept Uzbekistan for 16 hours.\nIt refused 400,000 stolen passwords.\nThen it hit Exchange servers.\nLogs claim 37 systems, one a honeypot.\nNot independently confirmed.\n\n4. Sand AI opened the MAGI-2 weights.\n482B parameters, 27B active per token.\nVideo and stereo audio in one pass.\nOpen release tops out at 720p.\nNeeds eight 240GB GPUs.\nCommercial use needs a license.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/` } ]
+      }
+    },
+    {
       id: "korea-shbm-1229", cat: "korea", time: "15:58", date: "2026-12-29", origin_time: "2026-12-28 17:36",
       ko: {
         title: `SK하이닉스가 GPU 위에 D램을 쌓는 sHBM 개발에 나섰습니다`,
