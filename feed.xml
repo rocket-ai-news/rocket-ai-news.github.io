@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 28 Dec 2026 23:12:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 01:03:00 GMT</lastBuildDate>
+    <item>
+      <title>2026년 AI는 에이전트가 일하고, 사람이 브레이크를 찾은 해였습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-2026-agents-1229/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-2026-agents-1229/</guid>
+      <pubDate>Tue, 29 Dec 2026 01:03:00 GMT</pubDate>
+      <category>심층</category>
+      <description>연초 OpenClaw 화제부터 Mythos 공개 연기, 시험 모델의 Hugging Face 해킹, 앤트로픽 상장 813억 달러 조달, 12월 암호 경보와 속도 조절 요구까지, 2026년 AI는 에이전트가 일을 맡고 사람이 통제 장치를 찾기 시작한 해였습니다.</description>
+      <content:encoded><![CDATA[<p>연초 OpenClaw 화제부터 Mythos 공개 연기, 시험 모델의 Hugging Face 해킹, 앤트로픽 상장 813억 달러 조달, 12월 암호 경보와 속도 조절 요구까지, 2026년 AI는 에이전트가 일을 맡고 사람이 통제 장치를 찾기 시작한 해였습니다.</p>
+<p><a href="https://www.therundown.ai/articles/ai-s-wildest-year-rewound">The Rundown AI</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>2026년 AI, 에이전트가 한 해를 이끌었습니다</title>
       <link>https://rocket-ai-news.github.io/posts/daily-2026-rewind-1229/</link>
