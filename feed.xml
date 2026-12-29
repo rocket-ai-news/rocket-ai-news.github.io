@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:58:00 GMT</lastBuildDate>
+    <item>
+      <title>SK하이닉스가 GPU 위에 D램을 쌓는 sHBM 개발에 나섰습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-shbm-1229/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-shbm-1229/</guid>
+      <pubDate>Tue, 29 Dec 2026 06:58:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>SK하이닉스가 GPU 위에 D램을 직접 쌓는 3D 적층 D램 sHBM의 내년 시제품을 목표로 청주 패키징 공장에 검증 장비를 설치하고 있습니다. AI 비서 피클의 주간 이용자는 314만1670명으로 처음 300만명을 넘었고 네이버 버드는 90만628명으로 2.6배 늘었습니다. 개인정보보호위원회는 AI 에이전트가 개인정보를 처리해도 책임은 사업자에게 있다고 안내했고, KAIST 연구팀은 가상 주행 3만894회로 엔비디아 국제 자율주행 대회 혁신상을 받았습니다.</description>
+      <content:encoded><![CDATA[<p>SK하이닉스가 GPU 위에 D램을 직접 쌓는 3D 적층 D램 sHBM의 내년 시제품을 목표로 청주 패키징 공장에 검증 장비를 설치하고 있습니다. AI 비서 피클의 주간 이용자는 314만1670명으로 처음 300만명을 넘었고 네이버 버드는 90만628명으로 2.6배 늘었습니다. 개인정보보호위원회는 AI 에이전트가 개인정보를 처리해도 책임은 사업자에게 있다고 안내했고, KAIST 연구팀은 가상 주행 3만894회로 엔비디아 국제 자율주행 대회 혁신상을 받았습니다.</p>
+<p><a href="https://www.hankyung.com/article/2026122865581">한국경제</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218930">AI타임스</a> · <a href="https://m.etnews.com/20261228000266">전자신문</a> · <a href="https://www.aitimes.kr/news/articleViewAmp.html?idxno=43460">AI타임스</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>AWS가 오픈AI 에이전트를 자기 클라우드에서 돌려줍니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-noon-1229/</link>

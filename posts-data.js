@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "korea-shbm-1229", cat: "korea", time: "15:58", date: "2026-12-29", origin_time: "2026-12-28 17:36",
+      ko: {
+        title: `SK하이닉스가 GPU 위에 D램을 쌓는 sHBM 개발에 나섰습니다`,
+        summary: `SK하이닉스가 GPU 위에 D램을 직접 쌓는 3D 적층 D램 sHBM의 내년 시제품을 목표로 청주 패키징 공장에 검증 장비를 설치하고 있습니다. AI 비서 피클의 주간 이용자는 314만1670명으로 처음 300만명을 넘었고 네이버 버드는 90만628명으로 2.6배 늘었습니다. 개인정보보호위원회는 AI 에이전트가 개인정보를 처리해도 책임은 사업자에게 있다고 안내했고, KAIST 연구팀은 가상 주행 3만894회로 엔비디아 국제 자율주행 대회 혁신상을 받았습니다.`,
+        source: `한국경제, AI타임스, 전자신문`,
+        blocks: [
+          { label: `대표글`, text: `SK하이닉스가 GPU 위에 D램을 쌓는 sHBM 개발에 나섰습니다\n\n📌 오늘의 국내 AI 소식\n• SK하이닉스, 3D 적층 D램 sHBM 내년 시제품 목표\n• 피클 주간 이용자 314만명, 네이버 버드 90만명\n• 개인정보위, AI 에이전트 개인정보 책임은 사업자\n• KAIST, 가상 주행 3만894회로 엔비디아 대회 혁신상\n\n출처: 한국경제, AI타임스, 전자신문` },
+          { label: `상세 1`, text: `SK하이닉스가 GPU 위에 D램을 직접 쌓는 3D 적층 D램을 sHBM으로 이름 붙였습니다.\n내년 시제품을 목표로 청주 패키징 공장에 성능 검증 장비를 설치하고 있습니다.\n삼성전자는 zHBM, 마이크론은 vHBM으로 같은 기술 경쟁에 나섰습니다.\n목표는 데이터 입출력 통로 7만 개 이상으로, HBM4의 2048개보다 34배 넘게 많습니다.\n상용화 시점은 2030년 전후로 예상됩니다.\n\nAI 비서 피클의 주간 활성 이용자가 314만1670명으로 처음 300만명을 넘었습니다.\n12월 21일부터 27일까지 집계로, 전주보다 17.1% 늘었습니다.\n네이버 버드는 90만628명으로 한 주 만에 2.6배 늘었습니다.\n다만 버드 일간 이용자는 행사 마지막 날 31만여명에서 27일 20만여명으로 줄었습니다.\n수치는 한국인 스마트폰 이용자 5139만명을 기준으로 한 표본 추정입니다.` },
+          { label: `상세 2`, text: `개인정보보호위원회가 에이전틱 AI 개인정보 처리 안내서를 냈습니다.\nAI가 자율적으로 개인정보를 처리해도 책임은 사업자에게 있다고 못 박았습니다.\n에이전트에는 일에 필요한 최소한의 권한과 정보만 줘야 합니다.\n기억한 개인정보는 이용자가 직접 확인하고 수정하고 삭제할 수 있어야 합니다.\n되돌리기 어려운 행동은 사람이 먼저 검토하고 승인하도록 안내했습니다.\n\nKAIST 연구팀이 엔비디아 국제 자율주행 대회에서 혁신상을 받았습니다.\n가상 도로에서 3만894회 운전하며 스스로 주행 능력을 높인 방식입니다.\n데이터 선별부터 정밀지도 자동 생성, 모방학습, 강화학습까지 하나로 묶었습니다.\n9개국 도로를 재현한 평가에서 총 2128점, 장면당 평균 0.678점을 기록했습니다.\n혁신상은 성능 순위와 별개로 개발 체계의 독창성을 인정받은 결과입니다.` }
+        ],
+        sources: [ { label: `한국경제`, url: `https://www.hankyung.com/article/2026122865581` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218930` }, { label: `전자신문`, url: `https://m.etnews.com/20261228000266` }, { label: `AI타임스`, url: `https://www.aitimes.kr/news/articleViewAmp.html?idxno=43460` } ]
+      },
+      en: {
+        title: `SK hynix is stacking DRAM on top of GPUs with sHBM`,
+        summary: `SK hynix is installing verification equipment at its Cheongju packaging plant, aiming for a prototype next year of sHBM, a 3D stacked DRAM built directly on top of the GPU. Weekly users of the AI assistant Pickle reached 3,141,670, passing 3 million for the first time, while Naver Bird grew 2.6 times to 900,628. The Personal Information Protection Commission said businesses stay responsible even when AI agents process personal data, and a KAIST team won an innovation award at Nvidia's international autonomous driving competition after 30,894 virtual drives.`,
+        source: `Korea Economic Daily, AI Times, ETNews`,
+        blocks: [
+          { label: `Main post`, text: `SK hynix is stacking DRAM on top of GPUs with sHBM\n\n📌 Today's Korean AI news\n• SK hynix targets a prototype of sHBM, 3D stacked DRAM, next year\n• Pickle hits 3.14 million weekly users, Naver Bird 900,000\n• Privacy commission: businesses are responsible for AI agents' personal data handling\n• KAIST wins Nvidia competition innovation award with 30,894 virtual drives\n\nSource: Korea Economic Daily, AI Times, ETNews` },
+          { label: `Detail 1`, text: `SK hynix named its 3D stacked DRAM, which puts DRAM directly on top of the GPU, sHBM.\nIt is installing performance verification equipment at its Cheongju packaging plant, aiming for a prototype next year.\nSamsung Electronics (zHBM) and Micron (vHBM) have joined the same technology race.\nThe goal is more than 70,000 data input/output paths, over 34 times the 2,048 of HBM4.\nCommercialization is expected around 2030.\n\nWeekly active users of the AI assistant Pickle reached 3,141,670, passing 3 million for the first time.\nThat is for December 21 to 27, up 17.1% from the previous week.\nNaver Bird grew 2.6 times in a week to 900,628.\nHowever, Bird's daily users fell from about 310,000 on the last day of the event to about 200,000 on the 27th.\nThe figures are sample-based estimates based on 51.39 million Korean smartphone users.` },
+          { label: `Detail 2`, text: `The Personal Information Protection Commission issued a guide on personal data handling in agentic AI.\nIt made clear that businesses remain responsible even when AI processes personal data autonomously.\nAgents should be given only the minimum permissions and information needed for the task.\nUsers must be able to check, correct and delete the personal data an agent remembers.\nFor actions that are hard to undo, a human should review and approve first.\n\nA KAIST team won an innovation award at Nvidia's international autonomous driving competition.\nIts method improved driving skill on its own over 30,894 drives on virtual roads.\nIt combined data selection, automatic HD map generation, imitation learning and reinforcement learning into one pipeline.\nIn an evaluation recreating roads in nine countries, it scored 2,128 points in total, averaging 0.678 per scene.\nThe innovation award recognizes the originality of the development framework, separate from the performance ranking.` }
+        ],
+        sources: [ { label: `Korea Economic Daily`, url: `https://www.hankyung.com/article/2026122865581` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218930` }, { label: `ETNews`, url: `https://m.etnews.com/20261228000266` }, { label: `AI Times`, url: `https://www.aitimes.kr/news/articleViewAmp.html?idxno=43460` } ]
+      }
+    },
+    {
       id: "digest-noon-1229", cat: "justin", time: "12:03", date: "2026-12-29", origin_time: "2026-12-28 09:00",
       ko: {
         title: `AWS가 오픈AI 에이전트를 자기 클라우드에서 돌려줍니다`,
