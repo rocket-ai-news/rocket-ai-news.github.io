@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-dawn-1230", cat: "justin", time: "04:02", date: "2026-12-30", origin_time: "2026-12-29 02:20",
+      ko: {
+        title: `소니가 PlayStation 이용자 정보를 AI 학습에 쓸 수 있게 바꿨습니다`,
+        summary: `소니가 PlayStation 개인정보 처리 방침에 AI 학습 조항을 넣었지만 거부 방법은 뚜렷하지 않습니다. AGIBOT은 표정 30가지 넘게 짓는 공연용 휴머노이드 NORA를 공개했습니다. 텐센트는 2026년 1월부터 11월까지 중국산 Enflame 칩과 서비스를 21억6,500만 위안어치 샀습니다. Senior SWE-bench에서는 짧은 지시만 주면 코딩 AI의 최고 점수가 34.6%에 그쳤습니다.`,
+        source: `Polygon, AGIBOT`,
+        blocks: [
+          { label: `대표글`, text: `소니가 PlayStation 이용자 정보를 AI 학습에 쓸 수 있게 바꿨습니다\n\n📌 방금 들어온 소식\n• 소니, 거부 방법이 뚜렷하지 않은 AI 학습 조항을 넣었습니다\n• AGIBOT, 표정 30가지 넘는 공연 로봇 NORA를 공개했습니다\n• 텐센트, 중국산 AI 칩을 11개월간 21억6,500만 위안 샀습니다\n• 코딩 AI, 지시가 짧으면 최고 점수가 34.6%에 그쳤습니다\n\n출처: Polygon, AGIBOT\n\n게임 데이터부터 무대 로봇, 중국 칩과 코딩 시험까지 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `1. 소니가 PlayStation 개인정보 처리 방침을 바꿨습니다.\n개인정보를 AI와 머신러닝 모델 개발·학습에 쓸 수 있다고 적었습니다.\n새 방침은 2026년 9월 29일부터 적용됐다고 합니다.\n이용자에게 알리는 메일은 12월 말에야 왔습니다.\nAI 학습만 따로 거부하는 방법은 뚜렷하게 보이지 않습니다.\n소니는 거부 방법 문의에 아직 답하지 않았습니다.\n\n2. AGIBOT이 공연용 휴머노이드 NORA를 공개했습니다.\n키 1.74m, 몸무게 49kg인 콘셉트 모델입니다.\n움직일 수 있는 관절 축이 최대 103개입니다.\n얼굴 표정은 30가지 넘게 지을 수 있다고 합니다.\n발레와 피아노, 노래와 무술 공연을 내세웠습니다.\n상용 버전은 2027년에 내놓을 계획입니다.` },
+          { label: `상세 2`, text: `3. 텐센트가 중국산 AI 칩 구매를 크게 늘렸습니다.\n2026년 1월부터 11월까지 Enflame 칩과 서비스를 샀습니다.\n금액은 21억6,500만 위안입니다.\n이는 Enflame 같은 사업 매출의 86.17%입니다.\n2028년 말까지 칩을 공급받는 방안도 추진 중입니다.\n미국 규제가 막힌 엔비디아 칩의 빈자리를 메우는 움직임입니다.\n\n4. 짧은 지시만 주면 코딩 AI 점수가 크게 떨어졌습니다.\nSenior SWE-bench는 실제 업무처럼 짧게 과제를 줬습니다.\n모델 18개, 과제 95개를 세 번씩 시험했습니다.\n동작만 보면 Claude Opus 5가 60.7%로 가장 높았습니다.\n코드 품질까지 합치면 최고 점수는 34.6%였습니다.\n힌트를 주면 동작 성공률은 24.6%포인트 올랐습니다.` },
+        ],
+        sources: [ { label: `Polygon`, url: `https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/` }, { label: `AGIBOT`, url: `https://agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx` }, { label: `TrendForce`, url: `https://www.trendforce.com/news/2026/12/29/news-tencent-steps-up-enflame-ai-chip-purchases-eyes-supply-through-2028-as-nvidia-access-narrows/` } ]
+      },
+      en: {
+        title: `Sony changed its rules so PlayStation data can train AI`,
+        summary: `Sony added AI training terms to the PlayStation privacy policy with no clear opt-out. AGIBOT unveiled NORA, a performing humanoid with over 30 facial expressions. Tencent bought 2.165 billion yuan of Chinese Enflame chips and services from January to November 2026. On Senior SWE-bench, coding AI topped out at 34.6% when given short instructions.`,
+        source: `Polygon, AGIBOT`,
+        blocks: [
+          { label: `Main post`, text: `Sony changed its rules so PlayStation data can train AI\n\n📌 Just in\n• Sony added AI training terms with no clear opt-out\n• AGIBOT unveiled NORA, a performing humanoid robot\n• Tencent bought 2.165 billion yuan of Chinese AI chips\n• Coding AI topped out at 34.6% on short instructions\n\nSource: Polygon, AGIBOT\n\nGame data, a stage robot, Chinese chips and a coding test. Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `1. Sony changed the PlayStation privacy policy.\nIt may use personal data to train AI models.\nIt took effect September 29, 2026.\nPlayers got the email in late December.\nNo clear AI opt-out was provided.\nSony has not answered opt-out questions.\n\n2. AGIBOT unveiled NORA, a performing humanoid.\nIt stands 1.74m and weighs 49kg.\nIt has up to 103 degrees of freedom.\nIt claims over 30 facial expressions.\nIt performs ballet, piano and martial arts.\nA commercial version is planned for 2027.` },
+          { label: `Detail 2`, text: `3. Tencent bought far more Chinese AI chips.\nEnflame sales hit 2.165 billion yuan by November.\nThat was 86.17% of its category sales.\nSupply through 2028 is also proposed.\n\n4. Short briefs lowered coding AI scores.\nSenior SWE-bench tested 18 models, 95 tasks.\nClaude Opus 5 led on working code at 60.7%.\nWith code quality, the top score was 34.6%.\nHints added 24.6 points to working code.` },
+        ],
+        sources: [ { label: `Polygon`, url: `https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/` }, { label: `AGIBOT`, url: `https://agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx` }, { label: `TrendForce`, url: `https://www.trendforce.com/news/2026/12/29/news-tencent-steps-up-enflame-ai-chip-purchases-eyes-supply-through-2028-as-nvidia-access-narrows/` } ]
+      }
+    },
+    {
       id: "breaking-google-gemini-code-theft-1230", cat: "breaking", time: "03:22", date: "2026-12-30", origin_time: "2026-12-29 23:21",
       ko: {
         title: `[속보] 해커가 구글 Gemini 모델 2개 코드를 훔쳐 갔다`,

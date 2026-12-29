@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:22:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 19:02:00 GMT</lastBuildDate>
+    <item>
+      <title>소니가 PlayStation 이용자 정보를 AI 학습에 쓸 수 있게 바꿨습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-dawn-1230/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-dawn-1230/</guid>
+      <pubDate>Tue, 29 Dec 2026 19:02:00 GMT</pubDate>
+      <category>속보</category>
+      <description>소니가 PlayStation 개인정보 처리 방침에 AI 학습 조항을 넣었지만 거부 방법은 뚜렷하지 않습니다. AGIBOT은 표정 30가지 넘게 짓는 공연용 휴머노이드 NORA를 공개했습니다. 텐센트는 2026년 1월부터 11월까지 중국산 Enflame 칩과 서비스를 21억6,500만 위안어치 샀습니다. Senior SWE-bench에서는 짧은 지시만 주면 코딩 AI의 최고 점수가 34.6%에 그쳤습니다.</description>
+      <content:encoded><![CDATA[<p>소니가 PlayStation 개인정보 처리 방침에 AI 학습 조항을 넣었지만 거부 방법은 뚜렷하지 않습니다. AGIBOT은 표정 30가지 넘게 짓는 공연용 휴머노이드 NORA를 공개했습니다. 텐센트는 2026년 1월부터 11월까지 중국산 Enflame 칩과 서비스를 21억6,500만 위안어치 샀습니다. Senior SWE-bench에서는 짧은 지시만 주면 코딩 AI의 최고 점수가 34.6%에 그쳤습니다.</p>
+<p><a href="https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/">Polygon</a> · <a href="https://agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx">AGIBOT</a> · <a href="https://www.trendforce.com/news/2026/12/29/news-tencent-steps-up-enflame-ai-chip-purchases-eyes-supply-through-2028-as-nvidia-access-narrows/">TrendForce</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>[속보] 해커가 구글 Gemini 모델 2개 코드를 훔쳐 갔다</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-google-gemini-code-theft-1230/</link>
