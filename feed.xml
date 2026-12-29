@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 29 Dec 2026 01:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:03:00 GMT</lastBuildDate>
+    <item>
+      <title>AWS가 오픈AI 에이전트를 자기 클라우드에서 돌려줍니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-noon-1229/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-noon-1229/</guid>
+      <pubDate>Tue, 29 Dec 2026 03:03:00 GMT</pubDate>
+      <category>속보</category>
+      <description>AWS는 Bedrock Managed Agents로 오픈AI Codex 틀을 대신 돌려 주며, 추론과 세션 상태는 Bedrock에 남고 인증은 AWS IAM을 씁니다. 미리보기는 네 개 지역에서 열려 있고 별도 요금은 없습니다. 구글은 Codex와 Claude Code로 만든 앱도 AI Studio에 무료로 올려 주는 방안을 예고했고, Dexmal은 매개변수 50억 개 로봇 모델 DM1-Flash를, Ant Digital은 8억 개 문서 모델 DT-OCR-1.0 가중치를 공개했습니다.</description>
+      <content:encoded><![CDATA[<p>AWS는 Bedrock Managed Agents로 오픈AI Codex 틀을 대신 돌려 주며, 추론과 세션 상태는 Bedrock에 남고 인증은 AWS IAM을 씁니다. 미리보기는 네 개 지역에서 열려 있고 별도 요금은 없습니다. 구글은 Codex와 Claude Code로 만든 앱도 AI Studio에 무료로 올려 주는 방안을 예고했고, Dexmal은 매개변수 50억 개 로봇 모델 DM1-Flash를, Ant Digital은 8억 개 문서 모델 DT-OCR-1.0 가중치를 공개했습니다.</p>
+<p><a href="https://aws.amazon.com/bedrock/managed-agents-openai/">AWS</a> · <a href="https://github.com/dexmal/opendm">Dexmal</a> · <a href="https://github.com/ant-research/DT-OCR">Ant Digital</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>2026년 AI는 에이전트가 일하고, 사람이 브레이크를 찾은 해였습니다</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-2026-agents-1229/</link>

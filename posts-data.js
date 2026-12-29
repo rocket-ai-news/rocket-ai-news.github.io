@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-noon-1229", cat: "justin", time: "12:03", date: "2026-12-29", origin_time: "2026-12-28 09:00",
+      ko: {
+        title: `AWS가 오픈AI 에이전트를 자기 클라우드에서 돌려줍니다`,
+        summary: `AWS는 Bedrock Managed Agents로 오픈AI Codex 틀을 대신 돌려 주며, 추론과 세션 상태는 Bedrock에 남고 인증은 AWS IAM을 씁니다. 미리보기는 네 개 지역에서 열려 있고 별도 요금은 없습니다. 구글은 Codex와 Claude Code로 만든 앱도 AI Studio에 무료로 올려 주는 방안을 예고했고, Dexmal은 매개변수 50억 개 로봇 모델 DM1-Flash를, Ant Digital은 8억 개 문서 모델 DT-OCR-1.0 가중치를 공개했습니다.`,
+        source: `AWS, Dexmal`,
+        blocks: [
+          { label: `대표글`, text: `AWS가 오픈AI 에이전트를 자기 클라우드에서 돌려줍니다\n\n📌 방금 들어온 소식\n• AWS, 오픈AI Codex 틀을 Bedrock에서 운영합니다\n• 구글, 다른 회사 코딩 도구 앱도 무료로 올려줍니다\n• Dexmal, 생각하는 로봇 모델을 공개했습니다\n• Ant, 문서 읽는 작은 OCR 모델을 열었습니다\n\n출처: AWS, Dexmal\n\n클라우드에서 도는 에이전트와 무료 배포, 로봇과 문서 모델까지 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `1. AWS가 오픈AI 에이전트 운영법을 공개했습니다.\nBedrock Managed Agents는 Codex 틀을 대신 돌립니다.\n추론과 세션 상태는 Bedrock에 남습니다.\n명령과 로컬 도구는 내 컴퓨터에서 실행됩니다.\n인증은 오픈AI 키 대신 AWS IAM을 씁니다.\n미리보기는 네 개 지역에서 열려 있습니다.\n미리보기 기간에는 별도 요금이 없습니다.\n\n2. 구글이 외부 코딩 도구 배포를 예고했습니다.\nCodex와 Claude Code로 만든 앱도 대상입니다.\nAI Studio에 완전히 무료로 올린다고 했습니다.\nAntigravity와 Open Code도 함께 언급됐습니다.\n지금은 초기 접근 시험 단계입니다.\n출시 날짜와 한도는 아직 공개되지 않았습니다.` },
+          { label: `상세 2`, text: `3. Dexmal이 로봇 모델 DM1-Flash를 공개했습니다.\n매개변수 50억 개, Apache 2.0 라이선스입니다.\n생각 모드와 빠른 모드를 한 모델이 지원합니다.\n회사 평가에서 실제 과제 178개 중 62.92%를 풀었습니다.\n534회 시도에서 336회 성공한 수치입니다.\n전부 회사 자체 평가이고 외부 검증은 없습니다.\n\n4. Ant Digital이 DT-OCR-1.0 가중치를 열었습니다.\n매개변수 8억 개의 작은 문서 모델입니다.\n글과 표, 수식을 읽어 Markdown으로 바꿉니다.\n회사 측정에서 OmniDocBench 97.83점을 받았습니다.\n1,651쪽 평가에서 비교 모델 중 1위였습니다.\nApache 2.0이라 상업적 사용도 가능합니다.` }
+        ],
+        sources: [ { label: `AWS`, url: `https://aws.amazon.com/bedrock/managed-agents-openai/` }, { label: `Dexmal`, url: `https://github.com/dexmal/opendm` }, { label: `Ant Digital`, url: `https://github.com/ant-research/DT-OCR` } ]
+      },
+      en: {
+        title: `AWS now runs OpenAI agents inside its own cloud`,
+        summary: `AWS now runs the OpenAI Codex harness for you through Bedrock Managed Agents; inference and sessions stay on Bedrock and auth uses AWS IAM. The preview covers four regions with no separate fee. Google previewed free AI Studio deploys for apps built in Codex and Claude Code, Dexmal released the 5B-parameter robot model DM1-Flash, and Ant Digital opened the weights of the 0.8B document model DT-OCR-1.0.`,
+        source: `AWS, Dexmal`,
+        blocks: [
+          { label: `Main post`, text: `AWS now runs OpenAI agents inside its own cloud\n\n📌 Just in\n• AWS runs the OpenAI Codex harness on Bedrock\n• Google will host rival coding tool apps free\n• Dexmal releases a robot model that thinks first\n• Ant opens a small model that reads documents\n\nSource: AWS, Dexmal\n\nAgents in the cloud, free deploys, a robot and a document model. Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `1. AWS published its OpenAI agent guide.\nBedrock runs the Codex harness for you.\nInference and sessions stay on Bedrock.\nCommands run on your own compute.\nAuth uses AWS IAM, not an OpenAI key.\nPreview: four regions, no separate fee.\n\n2. Google previewed deploys from rival tools.\nApps built in Codex and Claude Code count.\nThey deploy to AI Studio completely free.\nAntigravity and Open Code were named too.\nIt is in early access testing now.\nNo launch date or limits yet.` },
+          { label: `Detail 2`, text: `3. Dexmal released robot model DM1-Flash.\n5B parameters, Apache 2.0.\nThinking and fast modes in one model.\n62.92% on 178 real tasks.\n336 successes in 534 trials.\nVendor-run, no outside check yet.\n\n4. Ant Digital opened DT-OCR-1.0 weights.\nA small 0.8B document model.\nIt reads text, tables and formulas.\nAnt measured 97.83 on OmniDocBench.\nFirst among compared models on 1,651 pages.\nApache 2.0 allows commercial use.` }
+        ],
+        sources: [ { label: `AWS`, url: `https://aws.amazon.com/bedrock/managed-agents-openai/` }, { label: `Dexmal`, url: `https://github.com/dexmal/opendm` }, { label: `Ant Digital`, url: `https://github.com/ant-research/DT-OCR` } ]
+      }
+    },
+    {
       id: "deepdive-2026-agents-1229", cat: "deep", time: "10:03", date: "2026-12-29", origin_time: "2026-12-28 19:00",
       ko: {
         title: `2026년 AI는 에이전트가 일하고, 사람이 브레이크를 찾은 해였습니다`,
