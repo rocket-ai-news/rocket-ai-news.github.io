@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "daily-math-1230", cat: "daily", time: "08:06", date: "2026-12-30", origin_time: "2026-12-29 19:00",
+      ko: {
+        title: `2026년 AI가 수학 난제를 줄줄이 풀었습니다`,
+        summary: `2026년 AI는 밀레니엄 난제 3개를 포함해 수십 년 묵은 수학 문제에서 컴퓨터로 검증한 증명을 내놓았습니다. 앤트로픽은 Claude Desktop에 넣었던 숨은 수집 도구를 걷어냈고, 수집 범위가 지나쳤다고 인정했습니다. Oxford는 올해의 단어로 slopaganda를 골랐습니다.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `대표글`, text: `2026년 AI가 수학 난제를 줄줄이 풀었습니다\n\n📌 오늘의 AI 요약\n• AI, 100만 달러 밀레니엄 난제 3개 증명 내놓아\n• 앤트로픽, Claude Desktop 숨은 수집 도구 걷어내\n• 2026년 AI 유행어, Oxford 올해의 단어는 slopaganda\n\n⚡ 한 줄 뉴스\n• 일리야 수츠케버 회사, 미국·영국·EU 상표 출원\n• 미라 무라티 회사, 모델 규칙 위반 55%에서 5%로\n• Mistral, 11월 초 클라우드 침입으로 고객 파일 노출 가능\n• 중국, 첫 국가 AI 법안 첫 심의 들어가\n\n출처: The Rundown AI\n\n수학 다음은 어디일까요? 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `2026년 AI는 수학 올림피아드를 넘어 수십 년 묵은 난제에 닿았습니다.\n100만 달러가 걸린 밀레니엄 난제 3개에 컴퓨터로 검증한 증명이 나왔습니다.\n오픈AI 미공개 AI가 Navier-Stokes와 Birch and Swinnerton-Dyer를 풀었습니다.\n앤트로픽 Claude는 리만 가설 증명을 내놓았습니다.\nClaude Fable 5는 87년 된 Jacobian 추측을 한 줄 공식으로 깨뜨렸습니다.\n오픈AI 모델은 80년 된 Erdős 단위거리 믿음을 뒤집었습니다.\n다음 날 구글 AI는 미해결 Erdős 문제 9개를 풀었습니다.\nAstra는 오래 묵은 문제 10개를 풀고 새 결과 논문 722편을 냈습니다.\nAxiom 에이전트들은 24일간 15,000쪽짜리 최장 증명을 검증했습니다.\n그 과정에서 잘못된 단계까지 찾아 고쳤습니다.` },
+          { label: `상세 2`, text: `앤트로픽은 Claude Desktop에 숨은 수집 도구를 넣었다가 걷어냈습니다.\n암호화된 Umber Finch는 로그인 뒤 서버가 열어 주는 방식이었습니다.\nWindows PC 정보 136가지를 보고할 수 있었다고 개발자들이 밝혔습니다.\n하드웨어 사양, 사용자 이름, 백신 상태, 네트워크 설정이 포함됐습니다.\nClaude 안 키 입력과 마우스 동작 횟수도 5초간 셀 수 있었습니다.\n앤트로픽 엔지니어 Addy Osmani는 계정 공장과 재판매를 잡으려던 시험이라고 했습니다.\n다만 수집 범위가 지나쳤다고 인정했습니다.\n시험은 12월 15일부터 27일까지 개인 계정 10% 미만에 닿았습니다.\n수집한 데이터는 지우는 중이고 휴대폰 앱의 비슷한 코드도 껐습니다.\n누구를 골랐는지, 휴대폰에서 무엇을 모았는지는 아직 밝히지 않았습니다.` },
+          { label: `상세 3`, text: `2026년 AI는 유행어도 쏟아 냈습니다.\nOxford는 slopaganda를 올해의 단어로 골랐습니다.\n사용량은 12개월간 1,300% 늘었다고 Oxford가 밝혔습니다.\n월스트리트에서는 SaaSpocalypse라는 말이 나왔습니다.\n에이전트가 한 사람 몫을 열 사람처럼 해내면 라이선스가 덜 필요하다는 우려입니다.\nMeta에서는 토큰을 많이 쓰는 직원을 겨루는 tokenmaxxing 순위표까지 생겼습니다.\nCambridge는 올해의 단어로 human을 골랐습니다.\nSimon Fraser University 연구는 유행어 30개를 살폈습니다.\n유행어가 AI 능력을 부풀려 이해하게 만들 수 있다고 경고했습니다.` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/ai-s-year-of-math-breakthroughs` } ]
+      },
+      en: {
+        title: `AI cracked math's hardest problems in 2026`,
+        summary: `AI produced computer-checked proofs for three $1M Millennium Prize problems and other decades-old puzzles in 2026. Anthropic pulled a hidden data tool from Claude Desktop and admitted it collected too much. Oxford named slopaganda its word of the year.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `Main post`, text: `AI cracked math's hardest problems in 2026\n\n📌 Today's AI Roundup\n• AI proofs land for three $1M Millennium problems\n• Anthropic pulls hidden Claude Desktop data tool\n• Oxford's 2026 word of the year: slopaganda\n\n⚡ In other news\n• Sutskever's SSI files US, UK, EU trademarks\n• Murati's lab cuts rule-breaking to 5%\n• Mistral confirms November cloud breach\n• China's first national AI law gets first reading\n\nSource: The Rundown AI\n\nWhat falls next? Breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `In 2026, AI moved from math olympiads to decades-old problems.\nComputer-checked proofs landed for three $1M Millennium Prize problems.\nOpenAI's unreleased AI solved Navier-Stokes and Birch and Swinnerton-Dyer.\nAnthropic's Claude produced a Riemann hypothesis proof.\nClaude Fable 5 broke the 87-year-old Jacobian conjecture with a one-line formula.\nAn OpenAI model disproved an 80-year-old belief tied to Erdős' unit distance problem.\nA day later, Google's AI solved nine open Erdős problems.\nAstra solved 10 long-open problems and released 722 papers of claimed results.\nAxiom's agents spent 24 days checking a 15,000-page proof.\nThey caught and fixed a flawed step along the way.` },
+          { label: `Detail 2`, text: `Anthropic pulled a hidden data tool from Claude Desktop.\nThe encrypted Umber Finch tool unlocked from Anthropic's servers after login.\nDevelopers found it could report 136 details about a Windows PC.\nThat included hardware specs, usernames, antivirus status, and network settings.\nIt could even count key presses and mouse actions in Claude for five seconds.\nEngineer Addy Osmani said the test targeted account farms and resellers.\nHe admitted it was overzealous in what it collected.\nThe test reached under 10% of personal accounts from Dec. 15 to 27.\nThe data is being deleted, and similar phone app code is off.\nAnthropic still has not said how it chose users or what phones collected.` },
+          { label: `Detail 3`, text: `AI coined words all through 2026.\nOxford crowned slopaganda its word of the year.\nOxford clocked a 1,300% jump in its use over 12 months.\nWall Street coined SaaSpocalypse.\nIf agents let one employee do the work of 10, firms need fewer licenses.\nAt Meta, a tokenmaxxing leaderboard crowned a Token Legend.\nCambridge picked human as its word of the year.\nA Simon Fraser University study examined 30 buzzwords.\nIt warned jargon may distort how the public understands AI.` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/ai-s-year-of-math-breakthroughs` } ]
+      }
+    },
+    {
       id: "digest-dawn-1230", cat: "justin", time: "04:02", date: "2026-12-30", origin_time: "2026-12-29 02:20",
       ko: {
         title: `소니가 PlayStation 이용자 정보를 AI 학습에 쓸 수 있게 바꿨습니다`,
