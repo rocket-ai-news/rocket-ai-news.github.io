@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-dawn-1231", cat: "justin", time: "04:00", date: "2026-12-31", origin_time: "2026-12-31 04:00",
+      ko: {
+        title: `상사 없는 AI 팀이 고정 팀보다 싸고 잘했습니다`,
+        summary: `Microsoft Research Asia의 SMAT는 상사 없는 코딩 에이전트 팀으로 숨은 테스트 73.05%를 통과해 고정 32명 팀의 64.14%를 넘었고 비용도 더 적었습니다. ByteDance는 규칙까지 정하는 월드 모델 SeedWorld 1.0 Preview를 공개했습니다. 오픈AI는 Codex Cloud에 아이폰·아이패드용 실시간 앱 미리보기를 넣었고, Pudu Robotics는 약 1억5천만 달러를 새로 모았습니다.`,
+        source: `Microsoft Research Asia, ByteDance Seed`,
+        blocks: [
+          { label: `대표글`, text: `상사 없는 AI 팀이 고정 팀보다 싸고 잘했습니다\n\n📌 방금 들어온 소식\n• Microsoft 연구, 상사 없는 코딩 에이전트 팀이 73.05%를 통과했습니다\n• ByteDance, 규칙까지 정하는 SeedWorld를 공개했습니다\n• 오픈AI, 아이폰에서 앱 미리보기를 바로 돌립니다\n• Pudu Robotics, 약 1억5천만 달러를 새로 모았습니다\n\n출처: Microsoft Research Asia, ByteDance Seed` },
+          { label: `상세 1`, text: `1. 상사 없는 AI 팀이 더 싸고 잘했습니다.\nMicrosoft Research Asia 연구팀이 SMAT를 공개했습니다.\n에이전트 누구나 동료를 부르고 쉬게 하고 내보낼 수 있습니다.\n가장 어려운 프로그램 5개를 다시 만드는 시험이었습니다.\n3시간 동안 숨은 테스트 73.05%를 통과했습니다.\n고정 32명 팀은 64.14%에 그쳤습니다.\n비용도 1,731달러로 3,051달러보다 적었습니다.\n\n2. ByteDance가 규칙까지 정하는 세계를 내놨습니다.\nSeedWorld 1.0 Preview가 공개됐습니다.\n공간 배치와 물체 움직임, 카메라와 사건 순서를 따로 정합니다.\n키보드와 마우스, 말로 실시간 조작할 수 있습니다.\n공개 벤치마크 5개에서 기존 최고 기록을 넘었다고 합니다.\n지금은 초대받은 기업만 쓸 수 있습니다.` },
+          { label: `상세 2`, text: `3. 아이폰에서 앱을 만들어 바로 눌러봅니다.\n오픈AI가 Codex Cloud에 실시간 미리보기를 넣었습니다.\n앱을 말로 설명하면 대화 옆에 화면이 뜹니다.\n버튼 위치가 싫으면 말로 고치고 다시 눌러봅니다.\nPlus와 Pro, Business 이용자가 쓸 수 있습니다.\n실제로 설치하려면 아직 Mac과 Xcode가 필요합니다.\n\n4. Pudu Robotics가 약 1억5천만 달러를 모았습니다.\n투자 뒤 기업 가치는 20억 달러를 넘었다고 합니다.\n새 로봇 제품과 생산 확대에 돈을 쓰겠다고 했습니다.\n지금까지 로봇 15만 대 넘게 출하했다고 밝혔습니다.\n100개국 넘는 곳에서 사업 중이라고 합니다.` },
+        ],
+        sources: [ { label: `Kivorent`, url: `https://kivorent.news/stories/microsoft-smat-self-managing-agent-teams` }, { label: `ByteDance Seed`, url: `https://seed.bytedance.com/en/blog/world-model-seedworld-launch` }, { label: `SiliconANGLE`, url: `https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/` }, { label: `PR Newswire`, url: `https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976377.html` } ]
+      },
+      en: {
+        title: `A bossless AI team beat a fixed crew for less money`,
+        summary: `Microsoft Research Asia's SMAT, a bossless team of coding agents, passed 73.05% of hidden tests against 64.14% for a fixed 32-agent team, at lower cost. ByteDance unveiled SeedWorld 1.0 Preview, a world model whose rules you can program. OpenAI added live app previews for iPhone and iPad to Codex Cloud, and Pudu Robotics raised about $150 million in new funding.`,
+        source: `Microsoft Research Asia, ByteDance Seed`,
+        blocks: [
+          { label: `Main post`, text: `A bossless AI team beat a fixed crew for less money\n\n📌 Just in\n• Microsoft study: bossless coding agents passed 73.05%\n• ByteDance unveiled SeedWorld, a world you can program\n• OpenAI now previews iPhone apps live in Codex Cloud\n• Pudu Robotics raised about $150 million in new funding\n\nSource: Microsoft Research Asia, ByteDance Seed` },
+          { label: `Detail 1`, text: `1. A bossless AI team worked better for less.\nMicrosoft Research Asia published SMAT.\nAny agent can recruit, pause or retire teammates.\nSMAT passed 73.05% of hidden tests in three hours.\nA fixed 32-agent team reached 64.14%.\nSMAT cost $1,731, against $3,051.\n\n2. ByteDance lets you program a world's rules.\nSeedWorld 1.0 Preview is now out.\nLayout, motion, camera and events are set separately.\nByteDance says it beat prior bests on five benchmarks.\nAccess is for invited enterprise partners only.` },
+          { label: `Detail 2`, text: `3. Build an iPhone app and tap it right away.\nOpenAI added live previews to Codex Cloud.\nDescribe an app and it appears beside the chat.\nPlus, Pro and Business users can use it now.\nInstalling still needs a Mac with Xcode.\n\n4. Pudu Robotics raised about $150 million.\nIts valuation now exceeds $2 billion.\nPudu says it has shipped over 150,000 robots.\nIt operates in more than 100 countries and regions.` },
+        ],
+        sources: [ { label: `Kivorent`, url: `https://kivorent.news/stories/microsoft-smat-self-managing-agent-teams` }, { label: `ByteDance Seed`, url: `https://seed.bytedance.com/en/blog/world-model-seedworld-launch` }, { label: `SiliconANGLE`, url: `https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/` }, { label: `PR Newswire`, url: `https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976377.html` } ]
+      }
+    },
+    {
       id: "breaking-spacex-anthropic-grok-1231", cat: "breaking", time: "03:26", date: "2026-12-31", origin_time: "2026-12-31 01:54",
       ko: {
         title: `[속보] SpaceX, 앤트로픽 AI로 Grok 몰래 학습시켰다는 보도`,

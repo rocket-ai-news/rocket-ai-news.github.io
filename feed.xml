@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:26:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <item>
+      <title>상사 없는 AI 팀이 고정 팀보다 싸고 잘했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-dawn-1231/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-dawn-1231/</guid>
+      <pubDate>Wed, 30 Dec 2026 19:00:00 GMT</pubDate>
+      <category>속보</category>
+      <description>Microsoft Research Asia의 SMAT는 상사 없는 코딩 에이전트 팀으로 숨은 테스트 73.05%를 통과해 고정 32명 팀의 64.14%를 넘었고 비용도 더 적었습니다. ByteDance는 규칙까지 정하는 월드 모델 SeedWorld 1.0 Preview를 공개했습니다. 오픈AI는 Codex Cloud에 아이폰·아이패드용 실시간 앱 미리보기를 넣었고, Pudu Robotics는 약 1억5천만 달러를 새로 모았습니다.</description>
+      <content:encoded><![CDATA[<p>Microsoft Research Asia의 SMAT는 상사 없는 코딩 에이전트 팀으로 숨은 테스트 73.05%를 통과해 고정 32명 팀의 64.14%를 넘었고 비용도 더 적었습니다. ByteDance는 규칙까지 정하는 월드 모델 SeedWorld 1.0 Preview를 공개했습니다. 오픈AI는 Codex Cloud에 아이폰·아이패드용 실시간 앱 미리보기를 넣었고, Pudu Robotics는 약 1억5천만 달러를 새로 모았습니다.</p>
+<p><a href="https://kivorent.news/stories/microsoft-smat-self-managing-agent-teams">Kivorent</a> · <a href="https://seed.bytedance.com/en/blog/world-model-seedworld-launch">ByteDance Seed</a> · <a href="https://siliconangle.com/2026/12/28/openais-codex-cloud-adds-support-for-live-app-previews-on-iphones-and-ipads/">SiliconANGLE</a> · <a href="https://www.prnewswire.com/news-releases/pudu-robotics-secures-approximately-us150-million-in-new-funding-post-money-valuation-exceeds-us2-billion-302976377.html">PR Newswire</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>[속보] SpaceX, 앤트로픽 AI로 Grok 몰래 학습시켰다는 보도</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-spacex-anthropic-grok-1231/</link>
