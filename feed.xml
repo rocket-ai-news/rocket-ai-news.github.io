@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 29 Dec 2026 23:06:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:04:00 GMT</lastBuildDate>
+    <item>
+      <title>2026년, AI가 수학 난제를 줄줄이 풀었습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-math-2026-1230/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-math-2026-1230/</guid>
+      <pubDate>Wed, 30 Dec 2026 01:04:00 GMT</pubDate>
+      <category>심층</category>
+      <description>2026년 AI는 100만 달러 밀레니엄 난제 3개에 컴퓨터로 검증한 증명을 내놓았고, 87년 된 Jacobian 추측은 한 줄 공식으로 무너졌습니다. 오픈AI는 수학 논문 722편을 한 번에 공개했고, Axiom은 15,000쪽짜리 최장 증명을 24일 만에 기계로 검증했습니다. 다만 아무도 이해하지 못하는 증명과 공로 다툼이 새 숙제로 남았습니다.</description>
+      <content:encoded><![CDATA[<p>2026년 AI는 100만 달러 밀레니엄 난제 3개에 컴퓨터로 검증한 증명을 내놓았고, 87년 된 Jacobian 추측은 한 줄 공식으로 무너졌습니다. 오픈AI는 수학 논문 722편을 한 번에 공개했고, Axiom은 15,000쪽짜리 최장 증명을 24일 만에 기계로 검증했습니다. 다만 아무도 이해하지 못하는 증명과 공로 다툼이 새 숙제로 남았습니다.</p>
+<p><a href="https://www.therundown.ai/articles/ai-s-year-of-math-breakthroughs">The Rundown AI</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>2026년 AI가 수학 난제를 줄줄이 풀었습니다</title>
       <link>https://rocket-ai-news.github.io/posts/daily-math-1230/</link>
