@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "korea-ai-call-1230", cat: "korea", time: "15:58", date: "2026-12-30", origin_time: "2026-12-30 12:46",
+      ko: {
+        title: `AI 비서가 대신 건 전화, 이제 상담사가 먼저 끊을 수 있습니다`,
+        summary: `정부가 공공기관 상담사가 AI 에이전트 전화를 판단해 끊을 수 있는 기준을 처음 마련했습니다. 래블업은 글 여러 부분을 한꺼번에 쓰는 모델 미르를 공개했고, 엘리스그룹은 부산 산업단지에 엣지 AI 데이터센터를 구축했습니다. 이 대통령은 경로당을 찾아가 모두의 AI를 가르치는 방문교육을 제안했습니다.`,
+        source: `AI타임스`,
+        blocks: [
+          { label: `대표글`, text: `AI 비서가 대신 건 전화, 이제 상담사가 먼저 끊을 수 있습니다\n\n📌 오늘의 국내 AI 소식\n• 정부, 공공기관 AI 전화 상담 종료 기준 처음 마련\n• 래블업, 글 여러 부분을 한꺼번에 쓰는 모델 '미르' 공개\n• 엘리스그룹, 부산 산업단지에 엣지 AI 데이터센터 구축\n• 이 대통령, 경로당 찾아가 '모두의 AI' 가르치자 제안\n\n출처: AI타임스\n\nAI 비서 이용자가 두 달 만에 50배로 늘어난 이유부터 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `정부가 공공기관 상담사가 AI 에이전트 전화를 판단해 끊을 수 있는 기준을 처음 마련했습니다.\nAI임을 밝히지 않거나 같은 질문을 반복하거나 욕설을 하면 상담을 종료할 수 있습니다.\n다만 재난이나 감염병처럼 생명과 신체가 위험한 긴급 신고는 먼저 받아야 합니다.\n주요 개인 AI 에이전트 주간 이용자는 이달 약 117만명으로, 10월 약 2만3000명의 50배 수준입니다.\n상담 노동자 708명 조사에서는 공공부문 18.2%가 종료 권한이 아예 없다고 답했습니다.\n\n래블업이 처음부터 직접 만든 디퓨전 언어 모델 '미르'를 공개했습니다.\n매개변수 약 119억개로, 엔비디아 B200 64장에서 약 2880억 토큰을 사전 학습했습니다.\n글을 하나씩 쓰지 않고 여러 부분을 한꺼번에 생성해 정제하는 방식입니다.\n자체 측정에서 코드 완성은 기존 방식보다 3.4배, 대화는 1.8배가량 빨랐습니다.\n연구용 프리뷰 2종이 아파치 2.0 라이선스로 공개돼 상업적 이용도 가능합니다.` },
+          { label: `상세 2`, text: `엘리스그룹이 부산 명지녹산 산업단지에 최초의 엣지 AI 데이터센터를 구축했습니다.\n지난 28일 개소했고 내년 2월 정식 서비스를 시작합니다.\n학습과 검증에는 H200 GPU 32장, 실시간 추론에는 국산 NPU 144장을 씁니다.\n입주기업은 시중 클라우드보다 50% 이상 저렴하게 쓸 수 있습니다.\n내년에는 전국 거점 산업단지 2곳에 추가로 구축할 예정입니다.\n\n이재명 대통령이 경로당과 학교를 찾아가 '모두의 AI'를 가르치자고 제안했습니다.\n29일 국무회의에서 가르칠 인력을 일자리 사업으로 양성해 배치하는 방안을 꺼냈습니다.\n해외 기업의 무료 AI에만 기대면 독과점으로 요금이 오르거나 접근이 막힐 수 있다고 경고했습니다.\n한국의 AI 역량을 양강 국가에 이은 3위 정도로 평가하며 독자 생태계를 강조했습니다.\n강사 선발부터 현장 파견까지 시스템으로 고민하라고 주문했습니다.` }
+        ],
+        sources: [ { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=219001` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218991` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218997` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=218980` } ]
+      },
+      en: {
+        title: `AI assistants make the call, now counselors can hang up first`,
+        summary: `The government has set its first standard for public agency counselors to judge and end calls placed by AI agents. Lablup released Mir, a model that writes several parts of a text at once, and Elice Group built an edge AI data center in a Busan industrial complex. President Lee proposed visiting senior centers to teach everyone's AI in person.`,
+        source: `AI Times`,
+        blocks: [
+          { label: `Main post`, text: `AI assistants make the call, now counselors can hang up first\n\n📌 Today's Korean AI news\n• Government sets first standard for ending AI calls at public agencies\n• Lablup releases 'Mir,' a model that writes several parts of a text at once\n• Elice Group builds an edge AI data center in a Busan industrial complex\n• President Lee proposes visiting senior centers to teach 'AI for Everyone'\n\nSource: AI Times\n\nFirst, why users of AI assistants grew 50 times in two months. Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `The government has set its first standard for public agency counselors to judge and end calls from AI agents.\nCounselors can end a call if the caller does not disclose it is an AI, repeats the same question or uses abusive language.\nHowever, emergency reports where life or safety is at risk, such as disasters or infectious diseases, must be taken first.\nWeekly users of major personal AI agents reached about 1.17 million this month, 50 times the roughly 23,000 in October.\nIn a survey of 708 call center workers, 18.2% in the public sector said they have no authority to end a call at all.\n\nLablup released Mir, a diffusion language model it built from scratch.\nIt has about 11.9 billion parameters and was pretrained on about 288 billion tokens on 64 Nvidia B200 GPUs.\nInstead of writing one piece at a time, it generates and refines several parts of a text at once.\nIn its own measurements, code completion was about 3.4 times faster than the conventional approach and chat about 1.8 times.\nTwo research previews are released under the Apache 2.0 license, so commercial use is allowed.` },
+          { label: `Detail 2`, text: `Elice Group built its first edge AI data center in the Myeongji Noksan industrial complex in Busan.\nIt opened on the 28th and starts full service in February next year.\nIt uses 32 H200 GPUs for training and validation and 144 domestic NPUs for real-time inference.\nTenant companies can use it for at least 50% less than commercial clouds.\nIt plans to build two more in hub industrial complexes nationwide next year.\n\nPresident Lee Jae-myung proposed visiting senior centers and schools to teach 'AI for Everyone.'\nAt the cabinet meeting on the 29th, he floated training instructors through a jobs program and deploying them.\nHe warned that relying only on free AI from foreign companies could mean higher prices or blocked access once they dominate the market.\nHe rated Korea's AI capability at about third place behind the two leading nations and stressed a homegrown ecosystem.\nHe asked officials to design a system covering everything from selecting instructors to dispatching them on site.` }
+        ],
+        sources: [ { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=219001` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218991` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218997` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=218980` } ]
+      }
+    },
+    {
       id: "breaking-oracle-broadcom-jalapeno-1230", cat: "breaking", time: "13:25", date: "2026-12-30", origin_time: "2026-12-30 11:52",
       ko: {
         title: `[속보] 오라클, 브로드컴에서 157억 달러 빌려 오픈AI 칩 산다는 보도`,

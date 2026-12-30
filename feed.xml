@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 04:25:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:58:00 GMT</lastBuildDate>
+    <item>
+      <title>AI 비서가 대신 건 전화, 이제 상담사가 먼저 끊을 수 있습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-ai-call-1230/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-ai-call-1230/</guid>
+      <pubDate>Wed, 30 Dec 2026 06:58:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>정부가 공공기관 상담사가 AI 에이전트 전화를 판단해 끊을 수 있는 기준을 처음 마련했습니다. 래블업은 글 여러 부분을 한꺼번에 쓰는 모델 미르를 공개했고, 엘리스그룹은 부산 산업단지에 엣지 AI 데이터센터를 구축했습니다. 이 대통령은 경로당을 찾아가 모두의 AI를 가르치는 방문교육을 제안했습니다.</description>
+      <content:encoded><![CDATA[<p>정부가 공공기관 상담사가 AI 에이전트 전화를 판단해 끊을 수 있는 기준을 처음 마련했습니다. 래블업은 글 여러 부분을 한꺼번에 쓰는 모델 미르를 공개했고, 엘리스그룹은 부산 산업단지에 엣지 AI 데이터센터를 구축했습니다. 이 대통령은 경로당을 찾아가 모두의 AI를 가르치는 방문교육을 제안했습니다.</p>
+<p><a href="https://www.aitimes.com/news/articleView.html?idxno=219001">AI타임스</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218991">AI타임스</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218997">AI타임스</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=218980">AI타임스</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>[속보] 오라클, 브로드컴에서 157억 달러 빌려 오픈AI 칩 산다는 보도</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-oracle-broadcom-jalapeno-1230/</link>
