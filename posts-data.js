@@ -1,5 +1,42 @@
     var POSTS = [
     {
+      id: "breaking-spacex-anthropic-grok-1231", cat: "breaking", time: "03:26", date: "2026-12-31", origin_time: "2026-12-31 01:54",
+      ko: {
+        title: `[속보] SpaceX, 앤트로픽 AI로 Grok 몰래 학습시켰다는 보도`,
+        summary: `SpaceX 엔지니어들이 앤트로픽 AI 모델을 몰래 써서 자사 챗봇 Grok을 학습시켰다는 보도입니다. 앤트로픽이 항의하자 지난달 직원 접근이 끊겼고, 수백 명이 참여한 학습 프로젝트도 중단됐습니다.`,
+        source: `Reuters, The New York Times`,
+        blocks: [
+          { label: `대표글`, text: `[속보] SpaceX, 앤트로픽 AI로 Grok 몰래 학습시켰다는 보도\n\nSpaceX 엔지니어들이 앤트로픽 AI 모델을 몰래 썼다고 합니다.\n그 답변으로 자사 챗봇 Grok을 학습시켰다는 보도입니다.\n앤트로픽이 항의하자 지난달 직원 접근이 끊겼습니다.\n\n출처: Reuters, The New York Times\n\n수백 명이 참여한 학습 프로젝트까지 중단됐습니다.` },
+          { label: `분석 1`, text: `The New York Times가 수요일에 보도했습니다.\n현직과 전직 직원들의 말을 인용했습니다.\nSpaceX와 앤트로픽은 Reuters 질의에 바로 답하지 않았습니다.` },
+          { label: `분석 2`, text: `방식은 증류라고 부릅니다.\n한 AI 모델의 답변을 다른 모델 학습에 쓰는 방식입니다.\n앤트로픽과 대부분 AI 회사는 이용 약관에서 이를 금지합니다.` },
+          { label: `분석 3`, text: `SpaceX는 1년 넘게 Claude로 Grok을 개선했다고 합니다.\n코딩 과제 예시를 100만 개 모으는 프로젝트도 있었습니다.\n중단될 때까지 10만 개를 모았다는 보도입니다.` },
+          { label: `분석 4`, text: `앤트로픽은 올해 1월에도 한 번 접근을 끊었습니다.\n일부 엔지니어는 개인 계정으로 우회했다고 합니다.\nBlackbox AI 같은 제3자 서비스도 썼다는 보도입니다.` },
+          { label: `분석 5`, text: `지난달 앤트로픽 고위 임원들이 SpaceX에 항의했습니다.\nSpaceX와 Tesla 직원에게 접근이 즉시 비활성화됐습니다.\n수백 명이 Grok을 학습시키던 프로젝트도 중단됐습니다.` },
+          { label: `분석 6`, text: `Tesla와 일부 SpaceX 엔지니어는 며칠 뒤 접근을 되찾았습니다.\nGrok 학습에 관여한 사람들은 영구 차단됐다고 합니다.\n앤트로픽은 SpaceX의 모델 사용을 감사할 권리도 얻었습니다.` },
+          { label: `분석 7`, text: `두 회사는 경쟁하면서도 돈으로는 깊이 얽혀 있습니다.\n앤트로픽은 SpaceX 데이터센터를 빌려 쓰고 있습니다.\n2029년까지 최대 1,205억 달러를 낼 수 있는 계약입니다.` },
+          { label: `분석 8`, text: `보도가 나온 수요일 오전 SpaceX 주가는 3% 넘게 내렸습니다.\n다음 관전 포인트는 두 회사의 공식 입장과 감사 결과입니다.\nNYT는 별도로 SpaceX AI 부문을 저작권 소송 중입니다.` },
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/` } ]
+      },
+      en: {
+        title: `[Breaking] SpaceX secretly trained Grok on Anthropic AI, report says`,
+        summary: `SpaceX engineers covertly used Anthropic AI models to train chatbot Grok, a report says. After Anthropic complained, staff access was cut last month and projects involving hundreds of workers were shut down.`,
+        source: `Reuters, The New York Times`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] SpaceX secretly trained Grok on Anthropic AI, report says\n\nSpaceX engineers covertly used Anthropic AI models, a report says.\nThey used the answers to train SpaceX chatbot Grok.\nAfter Anthropic complained, staff access was cut last month.\n\nSource: Reuters, The New York Times\n\nProjects involving hundreds of workers were also shut down.` },
+          { label: `Analysis 1`, text: `The New York Times reported the story on Wednesday.\nIt cited current and former employees.\nSpaceX and Anthropic did not immediately respond to Reuters.` },
+          { label: `Analysis 2`, text: `The method is called distillation.\nIt uses one AI model's answers to train another model.\nAnthropic and most AI companies ban it in their terms.` },
+          { label: `Analysis 3`, text: `SpaceX used Claude to improve Grok for more than a year.\nOne project aimed to collect one million coding examples.\nIt had gathered 100,000 before it was stopped, the report says.` },
+          { label: `Analysis 4`, text: `Anthropic had already cut off access once in January.\nSome engineers then used personal accounts to get back in.\nThey also used third-party services such as Blackbox AI.` },
+          { label: `Analysis 5`, text: `Last month, senior Anthropic leaders complained to SpaceX.\nSpaceX and Tesla staff were told access was disabled at once.\nProjects with hundreds of workers training Grok were shut down.` },
+          { label: `Analysis 6`, text: `Tesla and some SpaceX engineers regained access days later.\nThose who trained Grok were permanently barred, the report says.\nAnthropic also won the right to audit SpaceX model use.` },
+          { label: `Analysis 7`, text: `The rivals are also deeply tied together by money.\nAnthropic rents data center capacity from SpaceX.\nIt could pay up to $120.5 billion through 2029.` },
+          { label: `Analysis 8`, text: `SpaceX shares fell more than 3% on Wednesday morning.\nWatch for official statements from both companies and the audit.\nThe Times is separately suing SpaceX's AI unit over copyright.` },
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/` } ]
+      }
+    },
+    {
       id: "digest-evening-1230", cat: "justin", time: "20:02", date: "2026-12-30", origin_time: "2026-12-29 20:00",
       ko: {
         title: `메타 AI 총괄이 비공개 자리에서 사람을 멍청하다고 했습니다`,

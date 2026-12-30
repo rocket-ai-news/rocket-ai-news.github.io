@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 11:02:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:26:00 GMT</lastBuildDate>
+    <item>
+      <title>[속보] SpaceX, 앤트로픽 AI로 Grok 몰래 학습시켰다는 보도</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-spacex-anthropic-grok-1231/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-spacex-anthropic-grok-1231/</guid>
+      <pubDate>Wed, 30 Dec 2026 18:26:00 GMT</pubDate>
+      <category>속보</category>
+      <description>SpaceX 엔지니어들이 앤트로픽 AI 모델을 몰래 써서 자사 챗봇 Grok을 학습시켰다는 보도입니다. 앤트로픽이 항의하자 지난달 직원 접근이 끊겼고, 수백 명이 참여한 학습 프로젝트도 중단됐습니다.</description>
+      <content:encoded><![CDATA[<p>SpaceX 엔지니어들이 앤트로픽 AI 모델을 몰래 써서 자사 챗봇 Grok을 학습시켰다는 보도입니다. 앤트로픽이 항의하자 지난달 직원 접근이 끊겼고, 수백 명이 참여한 학습 프로젝트도 중단됐습니다.</p>
+<p><a href="https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/">Reuters</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>메타 AI 총괄이 비공개 자리에서 사람을 멍청하다고 했습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-evening-1230/</link>
