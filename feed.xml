@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:58:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 11:02:00 GMT</lastBuildDate>
+    <item>
+      <title>메타 AI 총괄이 비공개 자리에서 사람을 멍청하다고 했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-evening-1230/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-evening-1230/</guid>
+      <pubDate>Wed, 30 Dec 2026 11:02:00 GMT</pubDate>
+      <category>속보</category>
+      <description>메타 AI 총괄 Alexandr Wang이 비공개 모임에서 사람을 멍청하다고 한 녹음이 공개돼 사과했습니다. 기업 에이전트 78%는 사람 승인 없이 민감한 일을 하고, Oh My Pi는 보안 수정 요청을 26일간 놓쳤습니다. Moore Threads는 메모리 96GB 그래픽카드를 공개했습니다.</description>
+      <content:encoded><![CDATA[<p>메타 AI 총괄 Alexandr Wang이 비공개 모임에서 사람을 멍청하다고 한 녹음이 공개돼 사과했습니다. 기업 에이전트 78%는 사람 승인 없이 민감한 일을 하고, Oh My Pi는 보안 수정 요청을 26일간 놓쳤습니다. Moore Threads는 메모리 96GB 그래픽카드를 공개했습니다.</p>
+<p><a href="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/">TechCrunch</a> · <a href="https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later">VentureBeat</a> · <a href="https://soyacincau.com/2026/12/30/moore-threads-mtt-s180-96gb-mtt-x500-192gb-gpu/">SoyaCincau</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>AI 비서가 대신 건 전화, 이제 상담사가 먼저 끊을 수 있습니다</title>
       <link>https://rocket-ai-news.github.io/posts/korea-ai-call-1230/</link>

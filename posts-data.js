@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-evening-1230", cat: "justin", time: "20:02", date: "2026-12-30", origin_time: "2026-12-29 20:00",
+      ko: {
+        title: `메타 AI 총괄이 비공개 자리에서 사람을 멍청하다고 했습니다`,
+        summary: `메타 AI 총괄 Alexandr Wang이 비공개 모임에서 사람을 멍청하다고 한 녹음이 공개돼 사과했습니다. 기업 에이전트 78%는 사람 승인 없이 민감한 일을 하고, Oh My Pi는 보안 수정 요청을 26일간 놓쳤습니다. Moore Threads는 메모리 96GB 그래픽카드를 공개했습니다.`,
+        source: `TechCrunch, VentureBeat`,
+        blocks: [
+          { label: `대표글`, text: `메타 AI 총괄이 비공개 자리에서 사람을 멍청하다고 했습니다\n\n📌 방금 들어온 소식\n• Alexandr Wang, 비공개 발언 녹음이 공개돼 사과했습니다\n• 기업 에이전트 78%, 사람 승인 없이 민감한 일을 합니다\n• Oh My Pi, 보안 수정 요청을 26일간 아무도 못 봤습니다\n• Moore Threads, 메모리 96GB 그래픽카드를 공개했습니다\n\n출처: TechCrunch, VentureBeat` },
+          { label: `상세 1`, text: `1. 메타 AI 총괄의 비공개 발언이 공개됐습니다.\nAlexandr Wang은 지난여름 창업자 모임에서 말했습니다.\nAI가 사람보다 사업도 돈벌이도 잘할 거라 했습니다.\n사람을 멍청하다고 하고 비하 표현도 썼습니다.\n녹음은 45분 분량으로 보도됐습니다.\nWang은 표현을 사과했지만 맥락이 잘렸다고 했습니다.\n\n2. 기업 에이전트 대부분이 승인 없이 움직입니다.\nVentureBeat가 11월에 조사했습니다.\n운영 중 에이전트가 있는 응답자 69명이 기준입니다.\n78%는 민감한 일을 승인 없이 하는 에이전트가 있다고 답했습니다.\n외부 메시지 52%, 권한 변경 29%였습니다.\n결제까지 하는 경우도 12%였습니다.` },
+          { label: `상세 2`, text: `3. AI 봇이 찾은 보안 수정을 사람이 놓쳤습니다.\nOh My Pi 리뷰 봇 roboomp가 12월 1일 표시했습니다.\n관리자 결정이 필요하다는 표시였습니다.\n아무도 못 본 사이 26일이 지났습니다.\n연구자가 허가받은 시험에서 그 틈을 파고들었습니다.\n메인 브랜치를 직접 바꿀 열쇠까지 얻었습니다.\n\n4. 중국 Moore Threads가 96GB 카드를 공개했습니다.\nMTT S180은 12월 29일 베이징에서 공개됐습니다.\n메모리는 RTX 5090의 32GB보다 3배 많습니다.\n대역폭은 920GB/s라고 회사가 밝혔습니다.\n가격과 출시일은 아직 나오지 않았습니다.\n실제 게임 성능도 검증되지 않았습니다.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/` }, { label: `VentureBeat`, url: `https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later` }, { label: `SoyaCincau`, url: `https://soyacincau.com/2026/12/30/moore-threads-mtt-s180-96gb-mtt-x500-192gb-gpu/` } ]
+      },
+      en: {
+        title: `Meta's AI chief called humans stupid in private`,
+        summary: `A private recording of Meta AI chief Alexandr Wang calling humans stupid surfaced and he apologized. 78% of firms let agents do sensitive work without approval, Oh My Pi missed a security fix for 26 days, and Moore Threads unveiled a 96GB graphics card.`,
+        source: `TechCrunch, VentureBeat`,
+        blocks: [
+          { label: `Main post`, text: `Meta's AI chief called humans stupid in private\n\n📌 Just in\n• Alexandr Wang apologized after a private recording surfaced\n• 78% of firms let agents act without human approval\n• Oh My Pi missed a security fix request for 26 days\n• Moore Threads unveiled a 96GB graphics card\n\nSource: TechCrunch, VentureBeat` },
+          { label: `Detail 1`, text: `1. Meta's AI chief spoke differently in private.\nAlexandr Wang addressed founders last summer.\nHe said AI would beat humans at business.\nHe called humans stupid and used a slur.\nWang apologized but said context was cut.\n\n2. Most production agents act without approval.\nVentureBeat surveyed firms in November.\nBase: 69 respondents with agents live.\n78% had an agent doing sensitive work unapproved.\nExternal messages 52%, permissions 29%, payments 12%.` },
+          { label: `Detail 2`, text: `3. An AI bot flagged a fix, humans missed it.\nOh My Pi bot roboomp flagged it Dec 1.\nNobody saw the flag for 26 days.\nA researcher used the flaw in an authorized test.\nHe got a key to change the main branch.\n\n4. Moore Threads unveiled a 96GB card.\nThe MTT S180 appeared in Beijing Dec 29.\nMemory triples the RTX 5090's 32GB.\nThe company claims 920GB/s bandwidth.\nPrice, date and gaming results are unknown.` }
+        ],
+        sources: [ { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/` }, { label: `VentureBeat`, url: `https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later` }, { label: `SoyaCincau`, url: `https://soyacincau.com/2026/12/30/moore-threads-mtt-s180-96gb-mtt-x500-192gb-gpu/` } ]
+      }
+    },
+    {
       id: "korea-ai-call-1230", cat: "korea", time: "15:58", date: "2026-12-30", origin_time: "2026-12-30 12:46",
       ko: {
         title: `AI 비서가 대신 건 전화, 이제 상담사가 먼저 끊을 수 있습니다`,
