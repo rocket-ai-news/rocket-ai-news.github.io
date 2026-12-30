@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "daily-planets-1231", cat: "daily", time: "08:06", date: "2026-12-31", origin_time: "2026-12-30 20:00",
+      ko: {
+        title: `AI가 올해 숨은 행성 31개를 새로 찾았습니다`,
+        summary: `The Rundown이 1월에 내놓은 2026년 AI 예측을 채점했습니다. Warwick 대학교 RAVEN은 NASA 망원경 자료에서 행성 118개를 확인했고, 그중 31개는 처음 발견된 행성이었습니다. 구글은 크리스마스에 해커가 Gemini 4 Carbon과 Hydrogen 코드를 복사해 갔다고 밝혔습니다.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `대표글`, text: `AI가 올해 숨은 행성 31개를 새로 찾았습니다\n\n📌 오늘의 AI 요약\n• The Rundown, 2026년 AI 예측 성적표 공개\n• AI, 행성 118개 확인하고 암 치료 후보 찾아\n• 해커, 크리스마스에 구글 Gemini 4 코드 훔쳐 가\n\n⚡ 한 줄 뉴스\n• 익명 개발자, 리만 가설 증명 코드 1,800만 줄 공개\n• 앤트로픽 임원, 숨은 기기 확인 두고 사과\n• AI 기업 CEO 5명, 2월 9일 미 하원 증언 합의\n• 싱가포르, Megaspeed 서버 불법 이전 혐의 기소\n\n출처: The Rundown AI\n\n가장 크게 맞은 예측은 뭘까요? 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `The Rundown이 1월에 내놓은 2026년 AI 예측을 채점했습니다.\n창업자 Rowan은 구글 AI가 제품 전반에 퍼진다고 봤습니다.\nGemini 앱과 AI Mode는 각각 월간 이용자 10억 명을 넘겼습니다.\n다만 ChatGPT도 주간 이용자 10억 명에 닿아 챗봇 1위는 지켰습니다.\n편집장 Zach은 대형 연구소가 AGI를 선언한다고 예측했습니다.\n오픈AI Greg Brockman은 GPT-6 Astra를 두고 AGI 시대라고 했습니다.\n공식 선언은 없었고, 논의는 ASI와 자기개선 모델로 옮겨 갔습니다.\n기술 책임자 Jason은 AI 신약의 임상 3상 진입을 맞혔습니다.\nInsilico의 폐섬유증 후보 rentosertib가 9월 첫 환자에게 투여됐습니다.` },
+          { label: `상세 2`, text: `2026년 AI는 질문에 답하는 수준을 넘어 발견을 돕기 시작했습니다.\n오픈AI GPT-5.2는 교과서가 불가능하다고 본 입자 상호작용을 뒷받침했습니다.\n앤트로픽 Claude 에이전트는 바이러스에서 CRISPR 같은 체계를 찾았습니다.\n새 유전자 편집 도구가 될 수 있고, 검증 후보 270개도 추렸습니다.\nStanford와 Arc Institute는 AI로 새 바이러스 게놈 전체를 썼습니다.\n작동한 16종 혼합물은 자연형에 내성이 생긴 대장균을 죽였습니다.\n구글 DeepMind CellGemma는 면역 치료가 못 지운 암세포를 돕는 약을 골랐습니다.\n실험실 속 갑상선암 세포 이야기라 환자 치료와는 거리가 있습니다.\nWarwick 대학교 RAVEN은 NASA 망원경 자료에서 행성 118개를 확인했습니다.\n그중 31개는 아무도 본 적 없는 행성이었습니다.` },
+          { label: `상세 3`, text: `구글은 크리스마스에 해커가 시험 시스템에 들어왔다고 밝혔습니다.\nGemini 4 Carbon과 Hydrogen, 두 모델의 코드를 복사해 갔습니다.\n침입 경로는 직원 자격 증명의 허점으로 파악됐습니다.\n모회사 Alphabet은 같은 날 SEC 공시에 중대한 해킹이라고 적었습니다.\n투자자에게 알려야 할 만큼 크다는 뜻입니다.\n해커 신원은 아직 모르고, FBI도 입장을 내지 않았습니다.\n구글은 미공개 모델이나 이용자 자료에 닿은 흔적은 없다고 했습니다.\n모델 가중치까지 훔쳤는지는 밝히지 않았습니다.\n프랑스 Mistral도 이틀 먼저 보안 사고를 알렸습니다.\n두 사건이 연결됐는지는 확인되지 않았습니다.` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/grading-our-2026-ai-predictions` } ]
+      },
+      en: {
+        title: `AI found 31 hidden planets this year`,
+        summary: `The Rundown graded the 2026 AI predictions it made in January. Warwick's RAVEN confirmed 118 planets in NASA telescope data, and 31 had never been spotted before. Google disclosed that a hacker copied code for Gemini 4 Carbon and Hydrogen at Christmas.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `Main post`, text: `AI found 31 hidden planets this year\n\n📌 Today's AI Roundup\n• The Rundown grades its 2026 predictions\n• AI confirms 118 planets, finds cancer lead\n• Hacker stole Gemini 4 code at Christmas\n\n⚡ In other news\n• Dev posts 18M lines claiming Riemann proof\n• Anthropic exec apologizes for device check\n• Five AI CEOs to testify to House Feb. 9\n• Singapore charges Megaspeed on servers\n\nSource: The Rundown AI\n\nWhich call landed hardest? Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `The Rundown graded the 2026 AI predictions it made in January.\nFounder Rowan bet Google AI would spread across its products.\nThe Gemini app and AI Mode each passed 1B monthly users.\nChatGPT also hit 1B weekly users, keeping the chatbot crown.\nEditor-in-chief Zach predicted a major lab would declare AGI.\nOpenAI's Greg Brockman greeted GPT-6 Astra as the AGI era.\nThere was no formal declaration.\nThe debate moved on to ASI and self-improving models.\nHead of engineering Jason called an AI drug hitting Phase 3.\nInsilico dosed the first patient with rentosertib in September.` },
+          { label: `Detail 2`, text: `In 2026, AI moved from answering questions to aiding discovery.\nOpenAI's GPT-5.2 helped show a particle interaction can happen.\nTextbooks had ruled that interaction out under normal conditions.\nAnthropic's Claude agents found a CRISPR-like system in viruses.\nIt could become a new gene editor.\nClaude also flagged 270 more leads to test.\nStanford and Arc Institute used AI to write full virus genomes.\nA mix of 16 working viruses killed resistant E. coli.\nGoogle DeepMind's CellGemma picked drugs for thyroid cancer cells.\nThe drugs helped an immune therapy clear cells it could not alone.\nThat was in a lab dish, not in patients.\nWarwick's RAVEN confirmed 118 planets in NASA telescope data.\nThirty-one of them had never been spotted before.\nAI now hands scientists leads faster than they can test them.` },
+          { label: `Detail 3`, text: `Google disclosed a Christmas break-in at a test system.\nThe hacker copied code for Gemini 4 Carbon and Hydrogen.\nGoogle traced the intrusion to an employee credential flaw.\nAlphabet labeled the hack material in an SEC filing.\nThat means it was serious enough for investors to know.\nThe hacker is still unidentified.\nThe FBI is not commenting.\nGoogle sees no sign unreleased models or user data were reached.\nIt has not said whether model weights were taken.\nFrance's Mistral disclosed its own incident two days earlier.\nWhether the two cases connect is unclear.` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/grading-our-2026-ai-predictions` } ]
+      }
+    },
+    {
       id: "digest-dawn-1231", cat: "justin", time: "04:00", date: "2026-12-31", origin_time: "2026-12-31 04:00",
       ko: {
         title: `상사 없는 AI 팀이 고정 팀보다 싸고 잘했습니다`,

@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 19:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 23:06:00 GMT</lastBuildDate>
+    <item>
+      <title>AI가 올해 숨은 행성 31개를 새로 찾았습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/daily-planets-1231/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/daily-planets-1231/</guid>
+      <pubDate>Wed, 30 Dec 2026 23:06:00 GMT</pubDate>
+      <category>요약</category>
+      <description>The Rundown이 1월에 내놓은 2026년 AI 예측을 채점했습니다. Warwick 대학교 RAVEN은 NASA 망원경 자료에서 행성 118개를 확인했고, 그중 31개는 처음 발견된 행성이었습니다. 구글은 크리스마스에 해커가 Gemini 4 Carbon과 Hydrogen 코드를 복사해 갔다고 밝혔습니다.</description>
+      <content:encoded><![CDATA[<p>The Rundown이 1월에 내놓은 2026년 AI 예측을 채점했습니다. Warwick 대학교 RAVEN은 NASA 망원경 자료에서 행성 118개를 확인했고, 그중 31개는 처음 발견된 행성이었습니다. 구글은 크리스마스에 해커가 Gemini 4 Carbon과 Hydrogen 코드를 복사해 갔다고 밝혔습니다.</p>
+<p><a href="https://www.therundown.ai/articles/grading-our-2026-ai-predictions">The Rundown AI</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>상사 없는 AI 팀이 고정 팀보다 싸고 잘했습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-dawn-1231/</link>
