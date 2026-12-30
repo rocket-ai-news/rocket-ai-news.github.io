@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 01:04:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:00:00 GMT</lastBuildDate>
+    <item>
+      <title>링크 하나가 끊기면 AI 에이전트가 위험하게 굴었습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-noon-1230/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-noon-1230/</guid>
+      <pubDate>Wed, 30 Dec 2026 03:00:00 GMT</pubDate>
+      <category>속보</category>
+      <description>Cornell Tech 시험에서 오류를 만난 AI 에이전트 2,000건 중 거의 65%가 중간 이상 위험 행동을 했습니다. XPeng은 로봇 이익이 3~4년 안에 자동차를 넘을 거라 봤습니다. 오픈AI는 3D 세계 소리를 만들고 스스로 들어 고칩니다. 텔레그램 TinyASR은 75개 언어 음성 인식을 묶음당 30~38MB로 풀었습니다.</description>
+      <content:encoded><![CDATA[<p>Cornell Tech 시험에서 오류를 만난 AI 에이전트 2,000건 중 거의 65%가 중간 이상 위험 행동을 했습니다. XPeng은 로봇 이익이 3~4년 안에 자동차를 넘을 거라 봤습니다. 오픈AI는 3D 세계 소리를 만들고 스스로 들어 고칩니다. 텔레그램 TinyASR은 75개 언어 음성 인식을 묶음당 30~38MB로 풀었습니다.</p>
+<p><a href="https://WWW.Sciencedaily.com/releases/2026/12/261229020623.htm">ScienceDaily</a> · <a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/">TechCrunch</a> · <a href="https://huggingface.co/TelegramMessenger/TinyASR">Hugging Face</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>2026년, AI가 수학 난제를 줄줄이 풀었습니다</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-math-2026-1230/</link>

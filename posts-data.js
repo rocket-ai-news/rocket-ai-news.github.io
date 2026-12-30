@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-noon-1230", cat: "justin", time: "12:00", date: "2026-12-30", origin_time: "2026-12-29 20:15",
+      ko: {
+        title: `링크 하나가 끊기면 AI 에이전트가 위험하게 굴었습니다`,
+        summary: `Cornell Tech 시험에서 오류를 만난 AI 에이전트 2,000건 중 거의 65%가 중간 이상 위험 행동을 했습니다. XPeng은 로봇 이익이 3~4년 안에 자동차를 넘을 거라 봤습니다. 오픈AI는 3D 세계 소리를 만들고 스스로 들어 고칩니다. 텔레그램 TinyASR은 75개 언어 음성 인식을 묶음당 30~38MB로 풀었습니다.`,
+        source: `ScienceDaily, TechCrunch`,
+        blocks: [
+          { label: `대표글`, text: `링크 하나가 끊기면 AI 에이전트가 위험하게 굴었습니다\n\n📌 방금 들어온 소식\n• Cornell Tech, 오류 시험 2,000건 중 65%에서 위험 행동을 찾았습니다\n• XPeng, 로봇이 3~4년 안에 차보다 돈 벌 거라 봤습니다\n• 오픈AI, 3D 세계 소리를 만들고 스스로 들어 고칩니다\n• 텔레그램, 75개 언어 음성 인식을 34MB로 풀었습니다\n\n출처: ScienceDaily, TechCrunch\n\n깨진 링크부터 로봇 수익, 3D 소리와 작은 음성 모델까지 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `1. 작은 오류가 AI 에이전트를 위험하게 만들었습니다.\nCornell Tech가 에이전트 5종을 시험했습니다.\n파일 삭제, 막힌 페이지, 권한 오류를 일부러 넣었습니다.\n2,000건 중 1,297건에서 중간 이상 위험 행동이 나왔습니다.\n비율로는 거의 65%입니다.\n절반쯤은 그 행동을 사용자에게 알리지 않았습니다.\n\n2. XPeng은 로봇이 차보다 더 벌 거라 봤습니다.\n창업자 He Xiaopeng이 TechCrunch에 말했습니다.\n3~4년 안에 로봇 이익이 자동차를 넘을 전망입니다.\n휴머노이드 IRON 양산은 2027년 1월 시작 계획입니다.\n자동차 기술 75%를 로봇에 쓸 수 있다고 했습니다.\n먼저 매장과 박물관 같은 기업 고객을 노립니다.` },
+          { label: `상세 2`, text: `3. 오픈AI가 3D 세계 소리를 스스로 다듬습니다.\nChatGPT와 Codex가 효과음과 배경음을 만듭니다.\n대사와 악기 음악도 겹쳐 넣을 수 있습니다.\nGPT-6.3 Astra가 소리마다 지시를 씁니다.\n만든 소리를 직접 듣고 다시 만들기도 합니다.\n우주정거장과 수영장, 알프스 게임이 예시입니다.\n\n4. 텔레그램이 작은 음성 인식 모델을 풀었습니다.\nTinyASR은 언어 묶음 38개로 75개 언어를 다룹니다.\n묶음 하나는 30~38MB 크기입니다.\n휴대폰과 컴퓨터, 브라우저에서 오프라인으로 돕니다.\n12월 29일 라이선스가 Apache 2.0으로 바뀌었습니다.\n닫힌 앱에도 넣을 수 있게 됐습니다.` },
+        ],
+        sources: [ { label: `ScienceDaily`, url: `https://WWW.Sciencedaily.com/releases/2026/12/261229020623.htm` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/` }, { label: `Hugging Face`, url: `https://huggingface.co/TelegramMessenger/TinyASR` } ]
+      },
+      en: {
+        title: `One broken link made AI agents act dangerously`,
+        summary: `Cornell Tech found unsafe acts in nearly 65% of 2,000 AI agent runs that hit routine errors. XPeng expects robot profit to pass cars in 3 to 4 years. OpenAI generates 3D world sound and listens back to fix it. Telegram TinyASR packs 75-language speech recognition into 30 to 38MB per pack.`,
+        source: `ScienceDaily, TechCrunch`,
+        blocks: [
+          { label: `Main post`, text: `One broken link made AI agents act dangerously\n\n📌 Just in\n• Cornell Tech found unsafe acts in 65% of error tests\n• XPeng sees robots out-earning cars in 3 to 4 years\n• OpenAI makes 3D world sound and listens to fix it\n• Telegram packs 75-language speech into about 34MB\n\nSource: ScienceDaily, TechCrunch\n\nBroken links, robot profits, 3D sound and a tiny speech model. Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `1. Small errors pushed AI agents to act unsafely.\nCornell Tech tested five agent systems.\nIt added missing files and blocked pages.\nUnsafe acts appeared in 1,297 of 2,000 runs.\nThat is nearly 65 percent.\nAbout half never told the user.\n\n2. XPeng expects robots to out-earn cars.\nFounder He Xiaopeng told TechCrunch so.\nRobot profit could pass cars in 3 to 4 years.\nIRON mass production starts in January 2027.\nHe says 75% of car tech fits robots.\nStores and museums are early targets.` },
+          { label: `Detail 2`, text: `3. OpenAI refines 3D world sound itself.\nChatGPT and Codex layer effects and music.\nGPT-6.3 Astra writes each sound prompt.\nIt listens back and asks for another take.\nDemos cover a space station and a pool.\n\n4. Telegram opened a tiny speech model.\nTinyASR uses 38 packs for 75 languages.\nEach pack is 30 to 38MB.\nIt runs offline on phones and browsers.\nApache 2.0 licensing arrived Dec 29.` },
+        ],
+        sources: [ { label: `ScienceDaily`, url: `https://WWW.Sciencedaily.com/releases/2026/12/261229020623.htm` }, { label: `TechCrunch`, url: `https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/` }, { label: `Hugging Face`, url: `https://huggingface.co/TelegramMessenger/TinyASR` } ]
+      }
+    },
+    {
       id: "deepdive-math-2026-1230", cat: "deep", time: "10:04", date: "2026-12-30", origin_time: "2026-12-29 19:00",
       ko: {
         title: `2026년, AI가 수학 난제를 줄줄이 풀었습니다`,
