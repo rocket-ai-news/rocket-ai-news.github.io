@@ -1,5 +1,42 @@
     var POSTS = [
     {
+      id: "breaking-oracle-broadcom-jalapeno-1230", cat: "breaking", time: "13:25", date: "2026-12-30", origin_time: "2026-12-30 11:52",
+      ko: {
+        title: `[속보] 오라클, 브로드컴에서 157억 달러 빌려 오픈AI 칩 산다는 보도`,
+        summary: `오라클이 브로드컴에서 최대 157억 달러를 빌린다고 합니다. 그 돈으로 오픈AI가 설계한 Jalapeño 칩을 산다는 보도입니다. 오라클이 칩을 소유해 오픈AI에 다시 빌려줄 수도 있습니다.`,
+        source: `Reuters, The Information`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 오라클, 브로드컴에서 157억 달러 빌려 오픈AI 칩 산다는 보도\n\n오라클이 브로드컴에서 최대 157억 달러를 빌린다고 합니다.\n그 돈으로 오픈AI가 설계한 Jalapeño 칩을 산다는 보도입니다.\n오라클이 칩을 소유해 오픈AI에 다시 빌려줄 수도 있습니다.\n\n출처: Reuters, The Information` },
+          { label: `분석 1`, text: `The Information이 화요일에 이 구조를 보도했습니다.\n사정에 밝은 사람들을 인용한 보도입니다.\n오픈AI에는 이런 방식의 자금 조달이 처음이라고 합니다.` },
+          { label: `분석 2`, text: `오라클이 살 칩의 총액은 대출 한도를 넘을 수도 있습니다.\nReuters는 보도를 독자적으로 확인하지 못했다고 했습니다.\n오라클과 브로드컴, 오픈AI는 모두 응답하지 않았습니다.` },
+          { label: `분석 3`, text: `대출 조건은 오라클 공시에 이미 나와 있습니다.\n최대 157억 달러, 고정금리 연 5.5%입니다.\n2029년 3월 29일까지 나눠 빌릴 수 있습니다.` },
+          { label: `분석 4`, text: `빌린 돈은 각 인출분마다 5년에 걸쳐 갚습니다.\n분기마다 20회 나눠 갚는 구조입니다.\n산 장비에는 돈을 댄 쪽이 1순위 담보권을 갖습니다.\n11월 30일 기준으로 아직 빌린 돈은 없었습니다.` },
+          { label: `분석 5`, text: `브로드컴 공시에도 같은 금액의 대출이 있습니다.\n10월에 이름 밝히지 않은 고객에게 최대 157억 달러를 빌려주기로 했습니다.\n두 회사 모두 상대 이름을 공시에 적지 않았습니다.` },
+          { label: `분석 6`, text: `Jalapeño는 오픈AI와 브로드컴이 지난 6월 공개한 칩입니다.\n오픈AI가 설계한 첫 자체 AI 칩입니다.\nChatGPT 같은 서비스의 답변을 만드는 추론 작업용입니다.` },
+          { label: `분석 7`, text: `엇갈리는 대목은 돈을 대는 곳입니다.\n지난 12월 15일 Semafor는 엔비디아가 돈을 댄다고 보도했습니다.\n이번 보도는 브로드컴이라고 합니다.\n어느 쪽도 회사 확인은 아직 없습니다.` },
+          { label: `분석 8`, text: `구조가 맞다면 칩을 함께 만든 브로드컴이 돈까지 댑니다.\n오라클은 칩을 사서 소유하고 오픈AI에 빌려줍니다.\n오픈AI는 칩값 전액을 한 번에 내지 않아도 됩니다.\n다음 관전 포인트는 회사 확인과 실제 인출 여부입니다.` },
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/` } ]
+      },
+      en: {
+        title: `[Breaking] Oracle to borrow $15.7B from Broadcom to buy OpenAI chips, report says`,
+        summary: `Oracle has arranged to borrow up to $15.7 billion from Broadcom. The money would buy OpenAI-designed Jalapeño chips, a report says. Oracle could own the chips and lease them back to OpenAI.`,
+        source: `Reuters, The Information`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Oracle to borrow $15.7B from Broadcom to buy OpenAI chips, report says\n\nOracle has arranged to borrow up to $15.7 billion from Broadcom.\nThe money would buy OpenAI-designed Jalapeño chips, a report says.\nOracle could own the chips and lease them back to OpenAI.\n\nSource: Reuters, The Information` },
+          { label: `Analysis 1`, text: `The Information reported the arrangement on Tuesday.\nIt cited people familiar with the matter.\nIt is the first financing arrangement of this kind for OpenAI.` },
+          { label: `Analysis 2`, text: `Oracle's total chip purchases could exceed the loan amount.\nReuters said it could not immediately verify the report.\nOracle, Broadcom and OpenAI did not respond to requests for comment.` },
+          { label: `Analysis 3`, text: `The loan terms were already in Oracle's filing.\nThe facility is up to $15.7 billion at a fixed 5.5% rate.\nOracle can draw it in tranches through March 29, 2029.` },
+          { label: `Analysis 4`, text: `Each draw is repaid over five years.\nRepayment runs in 20 quarterly installments.\nThe lender holds first-priority liens on the equipment bought.\nNothing had been drawn as of November 30.` },
+          { label: `Analysis 5`, text: `Broadcom's filing shows a loan of the same size.\nIn October it agreed to lend an unnamed customer up to $15.7 billion.\nNeither company named the other in its filing.` },
+          { label: `Analysis 6`, text: `Jalapeño was unveiled by OpenAI and Broadcom in June.\nIt is OpenAI's first custom-designed AI chip.\nIt is built for inference, the work of answering queries in apps like ChatGPT.` },
+          { label: `Analysis 7`, text: `The disputed point is who provides the money.\nOn December 15, Semafor reported that Nvidia was the lender.\nThe new report says Broadcom.\nNeither account has company confirmation yet.` },
+          { label: `Analysis 8`, text: `If the structure holds, Broadcom helps design the chip and funds it.\nOracle buys and owns the chips, then leases them to OpenAI.\nOpenAI avoids paying the full chip bill upfront.\nWatch for company confirmation and the first actual draw.` },
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/` } ]
+      }
+    },
+    {
       id: "digest-noon-1230", cat: "justin", time: "12:00", date: "2026-12-30", origin_time: "2026-12-29 20:15",
       ko: {
         title: `링크 하나가 끊기면 AI 에이전트가 위험하게 굴었습니다`,

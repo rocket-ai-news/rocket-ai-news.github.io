@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 04:25:00 GMT</lastBuildDate>
+    <item>
+      <title>[속보] 오라클, 브로드컴에서 157억 달러 빌려 오픈AI 칩 산다는 보도</title>
+      <link>https://rocket-ai-news.github.io/posts/breaking-oracle-broadcom-jalapeno-1230/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/breaking-oracle-broadcom-jalapeno-1230/</guid>
+      <pubDate>Wed, 30 Dec 2026 04:25:00 GMT</pubDate>
+      <category>속보</category>
+      <description>오라클이 브로드컴에서 최대 157억 달러를 빌린다고 합니다. 그 돈으로 오픈AI가 설계한 Jalapeño 칩을 산다는 보도입니다. 오라클이 칩을 소유해 오픈AI에 다시 빌려줄 수도 있습니다.</description>
+      <content:encoded><![CDATA[<p>오라클이 브로드컴에서 최대 157억 달러를 빌린다고 합니다. 그 돈으로 오픈AI가 설계한 Jalapeño 칩을 산다는 보도입니다. 오라클이 칩을 소유해 오픈AI에 다시 빌려줄 수도 있습니다.</p>
+<p><a href="https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/">Reuters</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>링크 하나가 끊기면 AI 에이전트가 위험하게 굴었습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-noon-1230/</link>
