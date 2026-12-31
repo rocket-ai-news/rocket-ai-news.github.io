@@ -1,5 +1,40 @@
     var POSTS = [
     {
+      id: "breaking-nvidia-samsung-electro-0101", cat: "breaking", time: "03:24", date: "2027-01-01", origin_time: "2026-12-31 15:54",
+      ko: {
+        title: `[속보] 엔비디아, 삼성전기 기판 공장에 9조 원 넣는다는 보도`,
+        summary: `엔비디아가 삼성전기 생산시설 확충에 약 9조 원을 투자한다는 보도입니다. 세종에 약 7조 원, 부산에 약 2조 원이 들어가고 양사는 이달 안에 계약을 맺을 예정이라고 합니다.`,
+        source: `한국경제, KED Global`,
+        blocks: [
+          { label: `대표글`, text: `[속보] 엔비디아, 삼성전기 기판 공장에 9조 원 넣는다는 보도\n\n엔비디아가 삼성전기 생산시설 확충에 약 9조 원을 투자한다고 합니다.\n세종에 약 7조 원, 부산에 약 2조 원이 들어간다는 보도입니다.\n양사는 이달 안에 계약을 맺을 예정이라고 합니다.\n\n출처: 한국경제\n\n2029년 가동을 목표로 새 공장까지 짓는다고 합니다.` },
+          { label: `분석 1`, text: `한국경제가 12월 31일 업계 소식통을 인용해 보도했습니다.\n엔비디아와 삼성전기의 공식 발표는 아직 없습니다.\n그래서 확정된 계약이 아니라 보도로 봐야 합니다.` },
+          { label: `분석 2`, text: `투자 대상은 AI 반도체용 고성능 기판 FC-BGA 생산시설입니다.\n세종사업장에 약 7조 원이 들어간다고 합니다.\n부산사업장에는 약 2조 원이 배정됐다는 보도입니다.` },
+          { label: `분석 3`, text: `FC-BGA는 칩과 회로기판을 잇는 패키지 기판입니다.\n전원과 신호를 칩에 전달하는 핵심 부품입니다.\nAI 칩 수요가 늘면서 기판 공급 부족이 심해졌습니다.` },
+          { label: `분석 4`, text: `두 회사의 협력은 이미 공식 발표된 상태입니다.\n지난해 10월 세종과 부산 전용 라인 공동투자를 발표했습니다.\n12월에는 엔비디아 경영진이 세종사업장을 찾았습니다.` },
+          { label: `분석 5`, text: `그때 차세대 GPU 루빈용 기판 샘플 투입이 시작됐습니다.\n양산 목표는 올해 하반기로 알려져 있습니다.\n이번 보도는 그 공동투자 규모를 9조 원으로 전한 것입니다.` },
+          { label: `분석 6`, text: `삼성전기는 이르면 올해 1분기 새 공장을 착공한다고 합니다.\n첫 가동 목표는 2029년입니다.\n투자 방식과 기존 증설 계획과의 겹침은 아직 공개되지 않았습니다.` },
+          { label: `분석 7`, text: `관전 포인트는 이달 계약과 양사 공식 발표입니다.\n국내 증시는 연말 휴장이라 주가 반응도 아직 없습니다.\n금액이 공시로 확인되는지가 다음 확인 지점입니다.` },
+        ],
+        sources: [ { label: `KED Global`, url: `https://www.kedglobal.com/corporate-investment/newsView/ked202612310010` } ]
+      },
+      en: {
+        title: `[Breaking] Nvidia to put 9 trillion won into Samsung Electro-Mechanics plants, report says`,
+        summary: `Nvidia will invest about 9 trillion won in Samsung Electro-Mechanics capacity, a report says. About 7 trillion won would go to Sejong and 2 trillion won to Busan, with a deal expected in January.`,
+        source: `The Korea Economic Daily, KED Global`,
+        blocks: [
+          { label: `Main post`, text: `[Breaking] Nvidia to put 9 trillion won into Samsung Electro-Mechanics plants, report says\n\nNvidia will invest about 9 trillion won in Samsung Electro-Mechanics capacity, a report says.\nAbout 7 trillion won would go to Sejong and 2 trillion won to Busan.\nThe two companies are expected to sign a deal in January.\n\nSource: The Korea Economic Daily, KED Global\n\nNew factories would target operation in 2029.` },
+          { label: `Analysis 1`, text: `The Korea Economic Daily reported the plan on December 31.\nIt cited industry sources.\nNeither Nvidia nor Samsung Electro-Mechanics has confirmed it yet.` },
+          { label: `Analysis 2`, text: `The money would expand FC-BGA substrate capacity for AI chips.\nAbout 7 trillion won is earmarked for the Sejong plant.\nAbout 2 trillion won would go to the Busan plant.` },
+          { label: `Analysis 3`, text: `FC-BGA substrates connect a chip to its circuit board.\nThey carry power and signals to the chip.\nSupply has tightened as AI chip demand keeps rising.` },
+          { label: `Analysis 4`, text: `The partnership itself is already official.\nIn October, the two firms announced joint investment in dedicated lines.\nNvidia executives visited the Sejong plant in December.` },
+          { label: `Analysis 5`, text: `That visit started sample loading for Rubin GPU substrates.\nMass production is targeted for the second half of this year.\nThe new report puts the joint investment at 9 trillion won.` },
+          { label: `Analysis 6`, text: `Construction of new factories could start in the first quarter.\nOperation is targeted for 2029.\nThe form of the investment has not been disclosed.` },
+          { label: `Analysis 7`, text: `Watch for the January contract and official statements.\nKorean markets were closed for year-end, so shares have not reacted.\nA regulatory filing would confirm the amount.` },
+        ],
+        sources: [ { label: `KED Global`, url: `https://www.kedglobal.com/corporate-investment/newsView/ked202612310010` } ]
+      }
+    },
+    {
       id: "digest-evening-1231", cat: "justin", time: "20:02", date: "2026-12-31", origin_time: "2026-12-31 20:02",
       ko: {
         title: `작년에 세운 로봇 회사 가치가 10억 달러를 넘었습니다`,
