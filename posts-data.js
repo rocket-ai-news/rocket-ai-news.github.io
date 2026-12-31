@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-evening-1231", cat: "justin", time: "20:02", date: "2026-12-31", origin_time: "2026-12-31 20:02",
+      ko: {
+        title: `작년에 세운 로봇 회사 가치가 10억 달러를 넘었습니다`,
+        summary: `2025년 세워진 Manifold AI는 3억 위안(약 4,500만 달러) 넘게 모아 기업 가치가 10억 달러를 넘었고, 누적 조달액은 10억 위안을 넘었지만 고객과 매출은 공개 자료에 없습니다. China Telecom의 Xing4.1-Flash는 화웨이 Ascend 910C 8,192장으로 학습한 2,850억 매개변수 모델로, Apache 2.0으로 공개됐고 맥락 길이는 100만 토큰, 파일은 약 572GB입니다. Kimi는 도구 약 20개를 PubMed, Open Targets 등 생물 의학 데이터베이스 10곳 넘게 연결했고, 구글은 이용이 적다며 Pixel Camera Coach를 1월 31일 종료합니다.`,
+        source: `Dealroom, TechNode`,
+        blocks: [
+          { label: `대표글`, text: `작년에 세운 로봇 회사 가치가 10억 달러를 넘었습니다\n\n📌 방금 들어온 소식\n• Manifold AI, 3억 위안 넘게 모아 기업 가치 10억 달러 초과\n• China Telecom, 엔비디아 칩 없이 학습한 모델을 공개했습니다\n• Kimi, 연구 도구 20개와 생물 의학 데이터베이스를 연결했습니다\n• 구글, 이용이 적다며 Pixel Camera Coach를 종료합니다\n\n출처: Dealroom, TechNode` },
+          { label: `상세 1`, text: `1. Manifold AI 가치가 10억 달러를 넘었습니다.\n2025년 세워진 베이징 회사입니다.\n이번에 3억 위안이 넘는 돈을 모았습니다.\n약 4,500만 달러 규모입니다.\n누적 조달액은 10억 위안을 넘었다고 합니다.\n로봇이 움직이기 전에 물리 세계를 흉내 내는 모델을 만듭니다.\n다만 유료 고객과 매출은 공개 자료로 확인되지 않았습니다.\n\n2. China Telecom이 엔비디아 칩 없이 학습한 모델을 공개했습니다.\nXing4.1-Flash는 매개변수가 2,850억 개입니다.\n한 번에 켜지는 매개변수는 170억 개입니다.\nHuawei Ascend 910C 칩 8,192장으로 학습했다고 합니다.\n맥락 길이는 100만 토큰입니다.\n가중치는 Apache 2.0으로 공개됐습니다.\n내려받는 파일만 약 572GB입니다.` },
+          { label: `상세 2`, text: `3. Kimi가 생명 과학 연구 도구 묶음을 냈습니다.\n전문 연구 도구 약 20개를 넣었습니다.\n생물 의학 데이터베이스 10곳 넘게 연결했습니다.\nPubMed와 Open Targets 등이 포함됩니다.\n문헌 조사와 데이터 분석을 돕는다고 합니다.\nKimi Work와 Kimi.com에서 쓸 수 있습니다.\n\n4. 구글이 Pixel Camera Coach를 종료합니다.\nPixel 10과 Pixel 11에서 쓸 수 있던 기능입니다.\n사진 구도와 조명을 제안해 주던 기능입니다.\n구글은 이용이 적었다고 밝혔습니다.\n내년 1월 31일부터 쓸 수 없습니다.\n기존 사진과 영상에는 영향이 없습니다.` },
+        ],
+        sources: [ { label: `Dealroom`, url: `https://dealroom.co/news/185899-manifold-ai-raises-45m-series-a1-at-1b-valuation-for-robot-brains/` }, { label: `TSN`, url: `https://tsnmedia.org/xing4-1-flash-open-weights/` }, { label: `TechNode`, url: `https://technode.com/2026/12/30/moonshot-ai-brings-kimi-into-drug-discovery-with-new-life-sciences-toolkit/` }, { label: `9to5Google`, url: `https://9to5google.com/2026/12/29/pixel-10-11-camera-coach/` } ]
+      },
+      en: {
+        title: `A robot startup founded last year is now worth over $1 billion`,
+        summary: `Manifold AI, founded in 2025, raised over 300 million yuan (about $45M) at a valuation above $1B, with over 1B yuan raised in total, though customers and revenue are not in public filings. China Telecom's Xing4.1-Flash has 285B parameters with 17B active, was trained on 8,192 Huawei Ascend 910C chips, and ships under Apache 2.0 with a 1M-token context and a download of about 572GB. Kimi's life sciences toolkit bundles about 20 tools and links to 10+ biomedical databases including PubMed and Open Targets, and Google is ending Pixel Camera Coach on January 31 over limited use.`,
+        source: `Dealroom, TechNode`,
+        blocks: [
+          { label: `Main post`, text: `A robot startup founded last year is now worth over $1 billion\n\n📌 Just in\n• Manifold AI raised over 300 million yuan at a $1B+ valuation\n• China Telecom released a model trained without Nvidia chips\n• Kimi connected 20 research tools to biomedical databases\n• Google is ending Pixel Camera Coach over limited use\n\nSource: Dealroom, TechNode` },
+          { label: `Detail 1`, text: `1. Manifold AI is valued above $1 billion.\nFounded in 2025, it raised over 300 million yuan, about $45 million.\nTotal raised passed 1 billion yuan, it says.\nIts models simulate physics before robots act.\nCustomers and revenue are not in public filings.\n\n2. China Telecom trained a model without Nvidia chips.\nXing4.1-Flash: 285 billion parameters, 17 billion active.\nIt says 8,192 Huawei Ascend 910C chips trained it.\nContext is 1 million tokens, weights Apache 2.0.\nDownload is about 572GB.` },
+          { label: `Detail 2`, text: `3. Kimi launched a life sciences toolkit.\nIt packs about 20 research tools and connects to 10+ biomedical databases, including PubMed and Open Targets.\nIt helps with literature reviews and data analysis.\nIt is in Kimi Work and on Kimi.com.\n\n4. Google is ending Pixel Camera Coach.\nIt suggested framing and lighting on Pixel 10 and 11 phones.\nGoogle said it saw limited use.\nIt disappears January 31, with photos unaffected.` },
+        ],
+        sources: [ { label: `Dealroom`, url: `https://dealroom.co/news/185899-manifold-ai-raises-45m-series-a1-at-1b-valuation-for-robot-brains/` }, { label: `TSN`, url: `https://tsnmedia.org/xing4-1-flash-open-weights/` }, { label: `TechNode`, url: `https://technode.com/2026/12/30/moonshot-ai-brings-kimi-into-drug-discovery-with-new-life-sciences-toolkit/` }, { label: `9to5Google`, url: `https://9to5google.com/2026/12/29/pixel-10-11-camera-coach/` } ]
+      }
+    },
+    {
       id: "korea-frontier-ai-1231", cat: "korea", time: "15:59", date: "2026-12-31", origin_time: "2026-12-30 16:00",
       ko: {
         title: `정부가 4조6,450억원을 대고 민간이 이끄는 AI 회사를 세웁니다`,

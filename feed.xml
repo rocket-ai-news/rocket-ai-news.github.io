@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:59:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:02:00 GMT</lastBuildDate>
+    <item>
+      <title>작년에 세운 로봇 회사 가치가 10억 달러를 넘었습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-evening-1231/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-evening-1231/</guid>
+      <pubDate>Thu, 31 Dec 2026 11:02:00 GMT</pubDate>
+      <category>속보</category>
+      <description>2025년 세워진 Manifold AI는 3억 위안(약 4,500만 달러) 넘게 모아 기업 가치가 10억 달러를 넘었고, 누적 조달액은 10억 위안을 넘었지만 고객과 매출은 공개 자료에 없습니다. China Telecom의 Xing4.1-Flash는 화웨이 Ascend 910C 8,192장으로 학습한 2,850억 매개변수 모델로, Apache 2.0으로 공개됐고 맥락 길이는 100만 토큰, 파일은 약 572GB입니다. Kimi는 도구 약 20개를 PubMed, Open Targets 등 생물 의학 데이터베이스 10곳 넘게 연결했고, 구글은 이용이 적다며 Pixel Camera Coach를 1월 31일 종료합니다.</description>
+      <content:encoded><![CDATA[<p>2025년 세워진 Manifold AI는 3억 위안(약 4,500만 달러) 넘게 모아 기업 가치가 10억 달러를 넘었고, 누적 조달액은 10억 위안을 넘었지만 고객과 매출은 공개 자료에 없습니다. China Telecom의 Xing4.1-Flash는 화웨이 Ascend 910C 8,192장으로 학습한 2,850억 매개변수 모델로, Apache 2.0으로 공개됐고 맥락 길이는 100만 토큰, 파일은 약 572GB입니다. Kimi는 도구 약 20개를 PubMed, Open Targets 등 생물 의학 데이터베이스 10곳 넘게 연결했고, 구글은 이용이 적다며 Pixel Camera Coach를 1월 31일 종료합니다.</p>
+<p><a href="https://dealroom.co/news/185899-manifold-ai-raises-45m-series-a1-at-1b-valuation-for-robot-brains/">Dealroom</a> · <a href="https://tsnmedia.org/xing4-1-flash-open-weights/">TSN</a> · <a href="https://technode.com/2026/12/30/moonshot-ai-brings-kimi-into-drug-discovery-with-new-life-sciences-toolkit/">TechNode</a> · <a href="https://9to5google.com/2026/12/29/pixel-10-11-camera-coach/">9to5Google</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>정부가 4조6,450억원을 대고 민간이 이끄는 AI 회사를 세웁니다</title>
       <link>https://rocket-ai-news.github.io/posts/korea-frontier-ai-1231/</link>
