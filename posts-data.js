@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "korea-frontier-ai-1231", cat: "korea", time: "15:59", date: "2026-12-31", origin_time: "2026-12-30 16:00",
+      ko: {
+        title: `정부가 4조6,450억원을 대고 민간이 이끄는 AI 회사를 세웁니다`,
+        summary: `정부가 내년에 4조6,450억원을 출자해 민간 지분 70% 이상인 프론티어AI 기업을 출범시킵니다. 카카오는 AI 결제와 계약 전 사람 승인을 의무화했고, 네이버 버드는 대화로 매장 관리를 돕기 시작했습니다. 중기부는 중소기업 100개사에 AI 사업화 100억원을 지원합니다.`,
+        source: `AI타임스`,
+        blocks: [
+          { label: `대표글`, text: `정부가 4조6,450억원을 대고 민간이 이끄는 AI 회사를 세웁니다\n\n📌 오늘의 국내 AI 소식\n• 정부, 4조6,450억원 출자해 프론티어AI 기업 출범 추진\n• 카카오, AI 결제·계약 전 사람 승인 의무화\n• 네이버 버드, 대화로 쿠폰·리뷰·매출 관리 지원\n• 중기부, 중소기업 100개사에 AI 사업화 100억원 지원\n\n출처: AI타임스\n\n민간 지분 70% 이상인 이 회사가 어떤 모델을 만들지부터 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `정부가 내년에 4조6,450억원을 출자해 민관이 함께 투자하는 프론티어AI 기업을 출범시킵니다.\n공모와 평가를 거쳐 민간 컨소시엄을 고르고, 지분은 공공 30% 이하와 민간 70% 이상으로 나눕니다.\n내년에는 세계 최상위 오픈 모델, 중장기적으로는 폐쇄형까지 포함한 최상위 모델과 겨루는 것이 목표입니다.\n개발한 모델은 국방과 안보, 첨단과학기술, 국가 기간산업에 먼저 적용합니다.\n정부는 내년에 GPU 3만3,000장도 나눠 주는데, 프론티어AI와 독자 AI 모델에 1만3,000장이 돌아갑니다.\n\n카카오가 AI 에이전트가 결제와 계약, 데이터 삭제를 할 때 사람 승인을 먼저 받게 했습니다.\n되돌리기 어려운 작업을 AI 판단에만 맡기지 않겠다는 기준을 강화한 것입니다.\n새 윤리 원칙 SPIRIT과 이행 체계 NORMA를 담은 보고서를 31일 발간했습니다.\n자율 에이전트는 목적과 권한, 최대 피해 범위를 미리 기록해야 합니다.\n보고서에는 카카오 등 8개 사의 활동 46건이 담겼습니다.` },
+          { label: `상세 2`, text: `네이버 AI 비서 버드가 스마트플레이스와 연동돼 매장 관리를 돕기 시작했습니다.\n사업주는 대화만으로 업체 정보를 고치고 마케팅과 주요 통계 확인을 처리할 수 있습니다.\n쿠폰은 혜택과 사용 기간만 입력하면 버드가 만들어 등록하고 중단까지 처리합니다.\n리뷰 반응을 물으면 요약해 보여 주고, 답글 초안도 요청할 수 있습니다.\nPOS를 연동한 음식점은 요일별 매출과 가장 많이 팔린 메뉴도 확인할 수 있습니다.\n\n중기부가 중소기업이 가진 데이터로 AI 서비스를 만들도록 100억원을 지원합니다.\n내년에 서비스 분야 중소기업 100개사를 골라 데이터 가공부터 시장 진출까지 연계합니다.\n신규 기업 85개사와 고도화 기업 15개사 안팎이 대상입니다.\n데이터 표준화와 라벨링, AI 학습과 GPU 활용 비용을 지원합니다.\n참여기업은 내년 2월 별도 공고로 모집하고 4월부터 추진합니다.` },
+        ],
+        sources: [ { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=219023` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=219057` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=219046` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=219066` } ]
+      },
+      en: {
+        title: `South Korea will fund a private-led AI company with 4.645 trillion won`,
+        summary: `Next year the government will invest 4.645 trillion won to launch a frontier AI company with at least 70% private ownership. Kakao now requires human approval before AI payments and contracts, and Naver Bird started helping manage stores through chat. The SME ministry will back AI commercialization at 100 small firms with 10 billion won.`,
+        source: `AI Times`,
+        blocks: [
+          { label: `Main post`, text: `South Korea will fund a private-led AI company with 4.645 trillion won\n\n📌 Today's Korea AI news\n• Government to invest 4.645 trillion won in a frontier AI company\n• Kakao requires human approval before AI payments and contracts\n• Naver Bird now helps manage stores through chat: coupons, reviews, sales\n• SME ministry backs AI commercialization at 100 firms with 10 billion won\n\nSource: AI Times\n\nDetails on what models this company, at least 70% privately owned, will build are in the replies 👇` },
+          { label: `Detail 1`, text: `Next year the government will invest 4.645 trillion won to launch a frontier AI company funded jointly by the public and private sectors.\nA private consortium will be chosen through an open call and evaluation, with public ownership capped at 30% and private ownership at 70% or more.\nThe goal for next year is to compete with the world's top open models, and over the medium to long term with top models including closed ones.\nModels it develops will be applied first to defense and security, advanced science and technology, and key national industries.\nThe government will also allocate 33,000 GPUs next year, with 13,000 going to frontier AI and independent AI models.\n\nKakao now requires human approval before AI agents make payments, sign contracts or delete data.\nIt tightens the standard that hard-to-reverse actions should not be left to AI judgment alone.\nOn the 31st it published a report with its new ethics principles SPIRIT and implementation framework NORMA.\nAutonomous agents must record their purpose, permissions and maximum scope of harm in advance.\nThe report covers 46 activities by 8 companies including Kakao.` },
+          { label: `Detail 2`, text: `Naver's AI assistant Bird now links with Smart Place to help manage stores.\nOwners can edit business info and handle marketing and key stats just by chatting.\nFor coupons, enter only the benefit and validity period, and Bird creates, registers and even stops them.\nAsk about review reactions and it summarizes them, and it can draft replies on request.\nRestaurants with POS linked can also check sales by weekday and best-selling menu items.\n\nThe SME ministry will put 10 billion won into building AI services from small firms' own data.\nNext year it will pick 100 service-sector SMEs and support them from data processing to market entry.\nTargets are about 85 new firms and 15 upgrading firms.\nIt covers data standardization and labeling, AI training and GPU usage costs.\nParticipants will be recruited by a separate notice in February next year, with work starting in April.` },
+        ],
+        sources: [ { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=219023` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=219057` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=219046` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=219066` } ]
+      }
+    },
+    {
       id: "digest-noon-1231", cat: "justin", time: "12:01", date: "2026-12-31", origin_time: "2026-12-31 12:01",
       ko: {
         title: `샤오미 로봇 2대가 20시간 동안 상자 3,294개를 접었습니다`,

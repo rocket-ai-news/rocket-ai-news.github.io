@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:59:00 GMT</lastBuildDate>
+    <item>
+      <title>정부가 4조6,450억원을 대고 민간이 이끄는 AI 회사를 세웁니다</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-frontier-ai-1231/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-frontier-ai-1231/</guid>
+      <pubDate>Thu, 31 Dec 2026 06:59:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>정부가 내년에 4조6,450억원을 출자해 민간 지분 70% 이상인 프론티어AI 기업을 출범시킵니다. 카카오는 AI 결제와 계약 전 사람 승인을 의무화했고, 네이버 버드는 대화로 매장 관리를 돕기 시작했습니다. 중기부는 중소기업 100개사에 AI 사업화 100억원을 지원합니다.</description>
+      <content:encoded><![CDATA[<p>정부가 내년에 4조6,450억원을 출자해 민간 지분 70% 이상인 프론티어AI 기업을 출범시킵니다. 카카오는 AI 결제와 계약 전 사람 승인을 의무화했고, 네이버 버드는 대화로 매장 관리를 돕기 시작했습니다. 중기부는 중소기업 100개사에 AI 사업화 100억원을 지원합니다.</p>
+<p><a href="https://www.aitimes.com/news/articleView.html?idxno=219023">AI타임스</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=219057">AI타임스</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=219046">AI타임스</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=219066">AI타임스</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>샤오미 로봇 2대가 20시간 동안 상자 3,294개를 접었습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-noon-1231/</link>
