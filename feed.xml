@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:24:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:01:00 GMT</lastBuildDate>
+    <item>
+      <title>앤트로픽도 해킹 시도를 받았지만 막아 냈다고 합니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-dawn-0101/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-dawn-0101/</guid>
+      <pubDate>Thu, 31 Dec 2026 19:01:00 GMT</pubDate>
+      <category>속보</category>
+      <description>앤트로픽은 구글 침해와 비슷한 시기의 해킹 시도를 막았고 소스 코드, 고객 데이터, 모델 가중치 피해는 없다고 밝혔습니다. 머스크가 Grok 5로 이름 붙인 새 모델은 뽑힌 소수 이용자에게만 베타로 열렸고 공개 일정은 없습니다. DeepSeek 모델은 모의 회사 네트워크 시험에서 100점 만점에 33.43점으로 1위였고, 다섯 번 중 세 번 배포 서버까지 닿았으며 다섯 번 비용은 합쳐 2.54달러, 한 번당 23센트였습니다. 메타의 Stem Fission은 노래를 네 갈래로 나누는 MIT 라이선스 모델로, 논문 기준 평균 14.97dB로 Apple Logic Pro의 12.14dB보다 높다고 주장합니다.</description>
+      <content:encoded><![CDATA[<p>앤트로픽은 구글 침해와 비슷한 시기의 해킹 시도를 막았고 소스 코드, 고객 데이터, 모델 가중치 피해는 없다고 밝혔습니다. 머스크가 Grok 5로 이름 붙인 새 모델은 뽑힌 소수 이용자에게만 베타로 열렸고 공개 일정은 없습니다. DeepSeek 모델은 모의 회사 네트워크 시험에서 100점 만점에 33.43점으로 1위였고, 다섯 번 중 세 번 배포 서버까지 닿았으며 다섯 번 비용은 합쳐 2.54달러, 한 번당 23센트였습니다. 메타의 Stem Fission은 노래를 네 갈래로 나누는 MIT 라이선스 모델로, 논문 기준 평균 14.97dB로 Apple Logic Pro의 12.14dB보다 높다고 주장합니다.</p>
+<p><a href="https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-person-says-6743631">Channel News Asia</a> · <a href="https://testedintelligence.com/grok-5-beta-select-users/">Tested Intelligence</a> · <a href="https://homeroot.ai/articles/an-open-model-anyone-can-download-broke-into-a-test-company-for">HomeRoot</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>[속보] 엔비디아, 삼성전기 기판 공장에 9조 원 넣는다는 보도</title>
       <link>https://rocket-ai-news.github.io/posts/breaking-nvidia-samsung-electro-0101/</link>

@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-dawn-0101", cat: "justin", time: "04:01", date: "2027-01-01", origin_time: "2027-01-01 04:01",
+      ko: {
+        title: `앤트로픽도 해킹 시도를 받았지만 막아 냈다고 합니다`,
+        summary: `앤트로픽은 구글 침해와 비슷한 시기의 해킹 시도를 막았고 소스 코드, 고객 데이터, 모델 가중치 피해는 없다고 밝혔습니다. 머스크가 Grok 5로 이름 붙인 새 모델은 뽑힌 소수 이용자에게만 베타로 열렸고 공개 일정은 없습니다. DeepSeek 모델은 모의 회사 네트워크 시험에서 100점 만점에 33.43점으로 1위였고, 다섯 번 중 세 번 배포 서버까지 닿았으며 다섯 번 비용은 합쳐 2.54달러, 한 번당 23센트였습니다. 메타의 Stem Fission은 노래를 네 갈래로 나누는 MIT 라이선스 모델로, 논문 기준 평균 14.97dB로 Apple Logic Pro의 12.14dB보다 높다고 주장합니다.`,
+        source: `Reuters, The Hacker News`,
+        blocks: [
+          { label: `대표글`, text: `앤트로픽도 해킹 시도를 받았지만 막아 냈다고 합니다\n\n📌 방금 들어온 소식\n• 앤트로픽, 구글 침해와 비슷한 시도의 해킹을 막았다고 밝혔습니다\n• 일론 머스크, 새 모델 이름을 Grok 5로 정하고 소수에게 열었습니다\n• DeepSeek 모델, 모의 회사 네트워크를 23센트에 뚫었습니다\n• 메타, 노래를 네 갈래로 나누는 모델을 무료로 공개했습니다\n\n출처: Reuters, The Hacker News` },
+          { label: `상세 1`, text: `1. 앤트로픽이 해킹 시도를 막았다고 밝혔습니다.\n구글 Gemini 코드 도난과 비슷한 시기의 시도였습니다.\n소스 코드와 고객 데이터, 모델 가중치는 피해가 없다고 합니다.\n다리오 아모데이는 운도 작용했다고 말했습니다.\n새해에는 보안을 최우선으로 삼겠다고 했습니다.\n모델 개발이 느려져도 보안에 더 투자하겠다는 뜻입니다.\n\n2. 일론 머스크가 새 모델 이름을 Grok 5로 정했습니다.\n일부 Tesla와 SpaceX 공학 시험에서 공개된 최상위 모델들을 넘었다는 주장입니다.\n지금은 뽑힌 소수 이용자에게만 베타를 열었습니다.\n점수와 가격, 공개 일정은 아직 없습니다.\n일반 이용자가 쓸 수 있는 최신 모델은 Grok 4.7입니다.` },
+          { label: `상세 2`, text: `3. DeepSeek 모델이 모의 회사 네트워크를 23센트에 뚫었습니다.\nCyberWarBench 시험에서 100점 만점에 33.43점으로 1위였습니다.\n다섯 번 중 세 번 배포 서버까지 닿았습니다.\n다섯 번 비용을 합쳐도 2.54달러였습니다.\n다만 실제 회사가 아닌 작은 모의 네트워크 시험입니다.\n점수 자체는 대부분 과제를 못 푼 수준입니다.\n\n4. 메타가 노래를 네 갈래로 나누는 모델을 공개했습니다.\nStem Fission은 보컬과 드럼, 베이스, 나머지를 나눕니다.\n코드와 가중치를 MIT 라이선스로 무료 공개했습니다.\n논문 측정에서는 평균 14.97dB를 기록했습니다.\nApple Logic Pro의 12.14dB보다 높다는 주장입니다.\n독립 검증은 아직 없습니다.` },
+        ],
+        sources: [ { label: `Channel News Asia`, url: `https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-person-says-6743631` }, { label: `Tested Intelligence`, url: `https://testedintelligence.com/grok-5-beta-select-users/` }, { label: `HomeRoot`, url: `https://homeroot.ai/articles/an-open-model-anyone-can-download-broke-into-a-test-company-for` } ]
+      },
+      en: {
+        title: `Anthropic says it also faced hacking attempts, and blocked them`,
+        summary: `Anthropic says it blocked hacking attempts around the time of Google's breach, with no harm to source code, customer data or model weights. Grok 5, named by Elon Musk, is in beta for a select number of users with no public date. A DeepSeek model topped CyberWarBench with 33.43 out of 100, reached the deployment server in three of five tries, and broke into a mock network for 23 cents, $2.54 for all five tries. Meta's Stem Fission splits songs into four stems under the MIT license and reports 14.97 dB on average against Apple Logic Pro's 12.14 dB.`,
+        source: `Reuters, The Hacker News`,
+        blocks: [
+          { label: `Main post`, text: `Anthropic says it also faced hacking attempts, and blocked them\n\n📌 Just in\n• Anthropic blocked hacking attempts around Google's breach\n• Elon Musk named the new model Grok 5 and opened a small beta\n• A DeepSeek model broke into a mock network for 23 cents\n• Meta released a free model that splits songs into four stems\n\nSource: Reuters, The Hacker News` },
+          { label: `Detail 1`, text: `1. Anthropic says it blocked hacking attempts.\nThey came around the time of Google's Gemini code theft.\nSource code, customer data and model weights were untouched, it says.\nDario Amodei said luck played a part.\nSecurity is the top priority for the new year, he said.\nThat holds even if model development slows.\n\n2. Elon Musk named the new model Grok 5.\nHe says it beats public frontier models on some Tesla and SpaceX engineering tests.\nThe beta is open to a select number of users.\nNo scores, pricing or public date yet.\nGrok 4.7 remains the newest public model.` },
+          { label: `Detail 2`, text: `3. A DeepSeek model broke into a mock network for 23 cents.\nIt topped CyberWarBench with 33.43 out of 100.\nIt reached the deployment server in three of five tries.\nAll five tries cost $2.54 in total.\nThe networks were small and simulated, not real companies.\nThe score still means most tasks failed.\n\n4. Meta released a model that splits songs into four stems.\nStem Fission separates vocals, drums, bass and the rest.\nCode and weights are free under the MIT license.\nIts paper reports 14.97 dB on average.\nThat is above Apple Logic Pro at 12.14 dB, it says.\nIndependent verification is still missing.` },
+        ],
+        sources: [ { label: `Channel News Asia`, url: `https://www.channelnewsasia.com/business/exclusive-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-person-says-6743631` }, { label: `Tested Intelligence`, url: `https://testedintelligence.com/grok-5-beta-select-users/` }, { label: `HomeRoot`, url: `https://homeroot.ai/articles/an-open-model-anyone-can-download-broke-into-a-test-company-for` } ]
+      }
+    },
+    {
       id: "breaking-nvidia-samsung-electro-0101", cat: "breaking", time: "03:24", date: "2027-01-01", origin_time: "2026-12-31 15:54",
       ko: {
         title: `[속보] 엔비디아, 삼성전기 기판 공장에 9조 원 넣는다는 보도`,
