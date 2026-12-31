@@ -1,5 +1,46 @@
     var POSTS = [
     {
+      id: "deepdive-science-2026-1231", cat: "deep", time: "10:11", date: "2026-12-31", origin_time: "2026-12-30 20:00",
+      ko: {
+        title: `2026년, AI가 과학 발견을 쏟아 냈습니다`,
+        summary: `2026년 AI는 숨은 행성 31개를 새로 찾았고, 앤트로픽 Claude는 CRISPR를 닮은 새 효소 체계 단서를 하루도 안 돼 찾았습니다. 구글 DeepMind CellGemma는 암 치료 후보를 가상 실험으로 골랐고, AI가 설계한 약 rentosertib는 임상 3상에 들어갔습니다. 이제 병목은 발견이 아니라 검증입니다.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `대표글`, text: `2026년, AI가 과학 발견을 쏟아 냈습니다 🔭\n\n숨은 행성 31개를 새로 찾았고, CRISPR를 닮은 새 효소 체계도 발견했습니다.\nAI가 설계한 약은 임상 3상에 들어갔습니다.\n\n그런데 이제 병목은 발견이 아니라 검증입니다.` },
+          { label: `분석 1`, text: `먼저 올해 무슨 일이 있었는지 보겠습니다.\n2026년 AI는 과학 질문에 답하는 도구에서 발견을 돕는 동료로 옮겨 갔습니다.\n천문학에서는 망원경 자료에서 행성을 찾아냈습니다.\n생물학에서는 새 효소 체계와 새 바이러스 게놈이 나왔습니다.\n의학에서는 암 치료 후보와 임상 3상에 든 AI 설계 약이 등장했습니다.\n한 분야의 우연이 아니라 여러 분야에서 동시에 벌어진 일입니다.` },
+          { label: `분석 2`, text: `행성부터 보겠습니다.\n영국 Warwick 대학교의 RAVEN은 NASA TESS 망원경 자료를 다시 읽었습니다.\n별 220만 개 넘게, 첫 4년치 관측 자료였습니다.\n16일 안에 별을 한 바퀴 도는 가까운 행성에 집중했습니다.\n그 결과 행성 118개를 검증했고, 그중 31개는 새로 발견한 행성이었습니다.\n품질 좋은 후보도 2,000개 넘게 추렸고, 약 1,000개는 처음 나온 후보였습니다.` },
+          { label: `분석 3`, text: `숫자보다 중요한 것은 지도를 그렸다는 점입니다.\n태양과 비슷한 별의 약 9~10%가 가까운 행성을 품고 있었습니다.\n이 값은 NASA Kepler 결과와 맞으면서도 오차는 최대 10배 작았습니다.\n행성이 거의 없어야 한다고 본 영역의 행성도 처음 직접 셌습니다.\n그런 행성은 태양 같은 별의 0.08%에서만 나타났습니다.\nAI가 행성을 찾는 데서 그치지 않고, 얼마나 흔한지까지 재기 시작했습니다.` },
+          { label: `분석 4`, text: `생물학에서는 Claude가 하루도 안 돼 단서를 찾았습니다.\n앤트로픽은 에이전트 약 950개를 21시간 돌렸고, 토큰 2억1,000만 개를 썼습니다.\nClaude는 역전사효소 20만 개 넘게 모아 후보 체계 3,500개를 추렸습니다.\n그중 20개를 골라 사람이 읽을 보고서로 만들었습니다.\n한 에이전트는 세균을 감염시키는 바이러스에서 CRISPR와 닮은 반복 배열을 봤습니다.\n앤트로픽은 이 체계를 ART라고 부르지만, 정확한 기능은 아직 모릅니다.` },
+          { label: `분석 5`, text: `바이러스를 새로 쓰는 일도 있었습니다.\nStanford와 Arc Institute 연구진은 Evo 모델로 바이러스 게놈 전체를 설계했습니다.\n합성해 시험한 285개 중 16개가 실제로 작동했습니다.\n일부는 원래 바이러스보다 빨리 복제됐습니다.\n이 16종을 섞자 자연형에 내성이 생긴 대장균을 죽였습니다.\n다만 연구진은 사람과 동물, 식물을 감염시키는 바이러스는 학습에서 뺐습니다.` },
+          { label: `분석 6`, text: `암 연구에서는 구글 DeepMind의 CellGemma가 나왔습니다.\n세포 상태 5억6,400만 개 넘게 학습한 모델입니다.\n연구진은 약 15,000개와 유전자 약 20,000개를 놓고 가상 실험을 100만 번 넘게 돌렸습니다.\n그렇게 고른 약이 갑상선암 세포 표면의 표적을 늘렸습니다.\n그 뒤 면역 치료 세포가 혼자서는 못 지우던 암세포를 없앴습니다.\n다만 실험실 접시 속 결과라 환자 치료와는 아직 거리가 있습니다.` },
+          { label: `분석 7`, text: `약 쪽에서는 한 걸음 더 나간 사례가 있습니다.\nInsilico의 rentosertib는 9월 임상 3상 첫 환자에게 투여됐습니다.\n특발성 폐섬유증 환자를 대상으로, 중국 47개 기관에서 320명을 모집할 계획입니다.\n52주 동안 하루 한 번 먹는 약과 가짜 약을 비교합니다.\n표적인 TNIK는 AI가 찾아낸 것으로, 이전에는 섬유증과 연결되지 않았습니다.\n아직 어느 나라에서도 승인받지 않은 시험 중인 약입니다.` },
+          { label: `분석 8`, text: `왜 중요할까요.\n과학에서 비싼 단계는 가설을 세우고 후보를 좁히는 일이었습니다.\nAI는 그 앞단을 몇 주에서 몇 시간으로 줄이고 있습니다.\nClaude의 후보 추리기는 전문가에게 몇 주에서 몇 달 걸리는 분석을 하루 안에 했습니다.\nCellGemma는 실제 실험 전에 100만 번 넘게 가상 실험을 돌렸습니다.\n이제 과학자는 후보가 없어서 막히는 게 아니라, 검증할 손이 모자라 막힙니다.` },
+          { label: `분석 9`, text: `반론도 분명합니다.\n첫째, 실험실 접시에서 된 일이 환자에게 되는 일은 아닙니다.\n둘째, ART처럼 기능도 모르는 발견은 새 유전자 편집 도구라고 단정할 수 없습니다.\n셋째, 회사 발표와 사전 공개 논문이 많아 독립 검증이 뒤따라야 합니다.\n넷째, 바이러스를 설계하는 기술은 치료와 위험 양쪽에 쓰일 수 있습니다.\n발견 속도가 안전장치와 검증 규칙보다 빨라지는 것이 진짜 리스크입니다.` },
+          { label: `분석 10`, text: `2027년 관전 포인트는 세 가지입니다.\n첫째, rentosertib 임상 3상이 실제 환자에서 효과를 보이는지입니다.\n둘째, ART의 기능이 밝혀져 새 편집 도구로 이어지는지입니다.\n셋째, 행성 후보 2,000개 중 후속 관측으로 몇 개가 확정되는지입니다.\n2026년 AI는 답을 잘하는 기계에서 질문을 던지는 동료가 됐습니다.\n다음 해에는 그 질문을 얼마나 빨리 검증하느냐가 승부처입니다.` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/grading-our-2026-ai-predictions` } ]
+      },
+      en: {
+        title: `In 2026, AI started making scientific discoveries`,
+        summary: `In 2026, AI found 31 new hidden planets, and Anthropic's Claude surfaced a lead on a CRISPR-like enzyme system in under a day. Google DeepMind's CellGemma picked cancer-treatment candidates through virtual experiments, and the AI-designed drug rentosertib entered Phase 3. The bottleneck is now verification, not discovery.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `Main post`, text: `In 2026, AI started making scientific discoveries 🔭\n\nIt found 31 hidden planets and a CRISPR-like enzyme system.\nA drug designed with AI entered Phase 3 trials.\n\nNow the bottleneck is not discovery. It is verification.\nHere is why.` },
+          { label: `Analysis 1`, text: `First, what actually happened this year.\nIn 2026, AI moved from answering science questions to helping make discoveries.\nIn astronomy, it pulled planets out of telescope data.\nIn biology, it surfaced a new enzyme system and new virus genomes.\nIn medicine, it produced a cancer lead and a Phase 3 drug candidate.\nThis was not one field getting lucky. It happened across fields at once.` },
+          { label: `Analysis 2`, text: `Start with the planets.\nThe University of Warwick built RAVEN to reread NASA TESS telescope data.\nIt covered more than 2.2 million stars from the first four years.\nThe team focused on close-in planets orbiting in under 16 days.\nRAVEN validated 118 planets, including 31 newly detected ones.\nIt also flagged over 2,000 high-quality candidates, nearly 1,000 of them new.` },
+          { label: `Analysis 3`, text: `The bigger result was the map, not just the count.\nAbout 9 to 10% of Sun-like stars host a close-in planet.\nThat matched NASA Kepler results with uncertainties up to ten times smaller.\nThe team also counted planets in a zone where theory says they should be scarce.\nThose planets appear around just 0.08% of Sun-like stars.\nAI is no longer just finding planets. It is measuring how common they are.` },
+          { label: `Analysis 4`, text: `In biology, Claude found its lead in under a day.\nAnthropic ran roughly 950 agents for 21 hours, using 210 million tokens.\nClaude gathered over 200,000 reverse transcriptases and picked 3,500 candidate systems.\nIt narrowed those to 20 and wrote human-readable reports.\nOne agent spotted a CRISPR-like repeat array in a bacteria-infecting virus.\nAnthropic calls the system ART, but its exact function is still unknown.` },
+          { label: `Analysis 5`, text: `Researchers also wrote whole virus genomes with AI.\nStanford and Arc Institute used Evo models to design new viruses.\nOf 285 synthesized and tested, 16 actually worked.\nSome replicated faster than the original virus.\nA mix of the 16 killed E. coli that had grown resistant to the natural version.\nFor safety, the team excluded viruses that infect humans, animals, or plants from training.` },
+          { label: `Analysis 6`, text: `In cancer research, Google DeepMind released CellGemma.\nThe model trained on more than 564 million cell states.\nResearchers ran over a million virtual simulations across 15,000 drugs and nearly 20,000 genes.\nThe drugs it picked raised a target marker on thyroid cancer cells.\nImmune therapy cells then eliminated tumor cells they could not clear alone.\nThat was still in a lab dish, far from treating patients.` },
+          { label: `Analysis 7`, text: `Drug discovery went one step further.\nInsilico dosed the first Phase 3 patient with rentosertib in September.\nThe trial targets idiopathic pulmonary fibrosis and plans 320 patients at 47 centers in China.\nIt compares a once-daily pill with placebo over 52 weeks.\nAI identified the target, TNIK, which had never been linked to fibrosis before.\nThe drug is still investigational and approved nowhere yet.` },
+          { label: `Analysis 8`, text: `Why does this matter?\nThe expensive part of science was forming hypotheses and narrowing candidates.\nAI is compressing that front end from weeks to hours.\nClaude did analysis in a day that can take an expert weeks to months.\nCellGemma ran over a million simulations before any lab test.\nScientists are no longer blocked by a lack of leads. They are blocked by hands to test them.` },
+          { label: `Analysis 9`, text: `The counterarguments are real.\nFirst, what works in a lab dish does not automatically work in patients.\nSecond, ART cannot be called a new gene editor while its function is unknown.\nThird, many claims come from company posts and preprints that still need independent checks.\nFourth, designing viruses can serve treatment or harm.\nThe real risk is discovery outrunning safeguards and verification rules.` },
+          { label: `Analysis 10`, text: `Three things to watch in 2027.\nFirst, whether rentosertib actually helps patients in Phase 3.\nSecond, whether ART's function turns it into a real editing tool.\nThird, how many of the 2,000 planet candidates get confirmed by follow-up observations.\nIn 2026, AI became a colleague that asks questions, not just a machine that answers.\nNext year, the race is how fast those questions can be verified.` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/grading-our-2026-ai-predictions` } ]
+      }
+    },
+    {
       id: "daily-planets-1231", cat: "daily", time: "08:06", date: "2026-12-31", origin_time: "2026-12-30 20:00",
       ko: {
         title: `AI가 올해 숨은 행성 31개를 새로 찾았습니다`,

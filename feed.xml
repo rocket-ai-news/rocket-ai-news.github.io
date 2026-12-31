@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 30 Dec 2026 23:06:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:11:00 GMT</lastBuildDate>
+    <item>
+      <title>2026년, AI가 과학 발견을 쏟아 냈습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-science-2026-1231/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-science-2026-1231/</guid>
+      <pubDate>Thu, 31 Dec 2026 01:11:00 GMT</pubDate>
+      <category>심층</category>
+      <description>2026년 AI는 숨은 행성 31개를 새로 찾았고, 앤트로픽 Claude는 CRISPR를 닮은 새 효소 체계 단서를 하루도 안 돼 찾았습니다. 구글 DeepMind CellGemma는 암 치료 후보를 가상 실험으로 골랐고, AI가 설계한 약 rentosertib는 임상 3상에 들어갔습니다. 이제 병목은 발견이 아니라 검증입니다.</description>
+      <content:encoded><![CDATA[<p>2026년 AI는 숨은 행성 31개를 새로 찾았고, 앤트로픽 Claude는 CRISPR를 닮은 새 효소 체계 단서를 하루도 안 돼 찾았습니다. 구글 DeepMind CellGemma는 암 치료 후보를 가상 실험으로 골랐고, AI가 설계한 약 rentosertib는 임상 3상에 들어갔습니다. 이제 병목은 발견이 아니라 검증입니다.</p>
+<p><a href="https://www.therundown.ai/articles/grading-our-2026-ai-predictions">The Rundown AI</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>AI가 올해 숨은 행성 31개를 새로 찾았습니다</title>
       <link>https://rocket-ai-news.github.io/posts/daily-planets-1231/</link>
