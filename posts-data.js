@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-noon-1231", cat: "justin", time: "12:01", date: "2026-12-31", origin_time: "2026-12-31 12:01",
+      ko: {
+        title: `샤오미 로봇 2대가 20시간 동안 상자 3,294개를 접었습니다`,
+        summary: `Xiaomi의 로봇 모델 Xiaomi-Robotics-2는 전기차 공장에서 로봇 2대로 20시간 동안 상자 3,294개를 접었고, 처음 보는 일 200개 넘게 해냈다고 합니다. 보안 회사 Wakefield는 AI 에이전트가 26년 된 Linux 구멍으로 약 2시간 만에 관리자 권한을 얻었다고 공개했습니다. 알리바바 Qwen-Image-3.5는 100번 고쳐도 버티는 이미지 모델이고, 앤트로픽은 Opus 5.6 기업 대화를 기본 30일 보관으로 바꿨습니다.`,
+        source: `Xiaomi Robotics, SiliconANGLE`,
+        blocks: [
+          { label: `대표글`, text: `샤오미 로봇 2대가 20시간 동안 상자 3,294개를 접었습니다\n\n📌 방금 들어온 소식\n• Xiaomi-Robotics-2, 처음 보는 일 200개 넘게 해냈습니다\n• AI 에이전트, 26년 된 Linux 구멍으로 관리자 권한을 땄습니다\n• 알리바바 Qwen, 100번 고쳐도 버티는 이미지 모델을 냈습니다\n• 앤트로픽, Opus 5.6 대화는 기본 30일 보관합니다\n\n출처: Xiaomi Robotics, SiliconANGLE` },
+          { label: `상세 1`, text: `1. 샤오미 로봇이 공장에서 20시간을 버텼습니다.\nXiaomi가 로봇 모델 Xiaomi-Robotics-2를 공개했습니다.\n전기차 공장에서 로봇 2대가 상자 3,294개를 접었습니다.\n처음 보는 환경에서 일 200개 넘게 해냈다고 합니다.\n채점한 과제 48개에서는 성공률이 54.2%였습니다.\n아직 모델을 내려받을 수는 없습니다.\n오픈소스와 API 제공을 계획 중이라고 합니다.\n\n2. AI 에이전트가 26년 된 Linux 구멍을 팠습니다.\n보안 회사 Wakefield가 12월 29일 내용을 공개했습니다.\n에이전트가 약 2시간 만에 관리자 권한을 얻었습니다.\n비밀번호를 묻기도 전에 끝났다고 합니다.\n다만 먼저 그 컴퓨터에서 명령을 칠 수 있어야 합니다.\n수정본은 12월 8일 나왔지만 안 깐 곳이 많다고 합니다.` },
+          { label: `상세 2`, text: `3. 알리바바가 100번 고쳐도 버티는 그림 모델을 냈습니다.\nQwen-Image-3.5는 생성과 수정을 한 모델로 합니다.\n참고 이미지를 최대 10장까지 한 번에 받습니다.\n투명 배경인 RGBA 이미지도 바로 만듭니다.\n한국어를 포함해 수십 개 언어를 그릴 수 있습니다.\n같은 날 음성 모델 Qwen-Audio-4도 나왔습니다.\n\n4. 앤트로픽이 Opus 5.6 대화 보관을 기본으로 바꿨습니다.\n기업 고객 대화도 기본 30일 보관합니다.\n저장하지 않기로 한 계약도 자동으로 적용되지 않습니다.\n내부용이면 따로 승인을 받아야 합니다.\nOpus 5.5는 기존처럼 저장 없이 쓸 수 있습니다.\n일반 이용자 앱에는 변화가 없습니다.` },
+        ],
+        sources: [ { label: `Xiaomi Robotics`, url: `https://robotics.xiaomi.com/xiaomi-robotics-2.html` }, { label: `SiliconANGLE`, url: `https://siliconangle.com/2026/12/29/26-year-old-gnu-c-library-bug-can-give-local-users-root-on-most-major-linux-distributions/` }, { label: `Qwen`, url: `https://qwen.ai/blog?id=qwen-image-3.5` }, { label: `The Decoder`, url: `https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/` } ]
+      },
+      en: {
+        title: `Two Xiaomi robots folded 3,294 boxes over 20 hours`,
+        summary: `Xiaomi says its Xiaomi-Robotics-2 model ran two robots at an EV factory that folded 3,294 boxes over 20 hours and handled 200+ unseen tasks. Security firm Wakefield said AI agents turned a 26-year-old Linux bug into root access in about two hours. Alibaba's Qwen-Image-3.5 survives 100+ edit rounds, and Anthropic now keeps Opus 5.6 business chats for 30 days by default.`,
+        source: `Xiaomi Robotics, SiliconANGLE`,
+        blocks: [
+          { label: `Main post`, text: `Two Xiaomi robots folded 3,294 boxes over 20 hours\n\n📌 Just in\n• Xiaomi-Robotics-2 handled 200+ unseen tasks, Xiaomi says\n• AI agents turned a 26-year-old Linux bug into root access\n• Alibaba Qwen image model survives 100+ edit rounds\n• Anthropic now keeps Opus 5.6 chats for 30 days by default\n\nSource: Xiaomi Robotics, SiliconANGLE` },
+          { label: `Detail 1`, text: `1. Xiaomi robots worked a 20-hour factory shift.\nTwo robots folded 3,294 boxes at its EV factory.\nXiaomi says Robotics-2 handled 200+ unseen tasks.\nOn 48 scored tasks, success was 54.2%.\nIt is not downloadable yet, with open source planned.\n\n2. AI agents dug up a 26-year-old Linux hole.\nWakefield published the details on Dec 29.\nIts agents gained root in about two hours.\nAn attacker still needs local command access first.\nA Dec 8 fix exists, but many systems lack it.` },
+          { label: `Detail 2`, text: `3. Alibaba built an image model for 100+ edits.\nQwen-Image-3.5 generates and edits in one model.\nIt takes up to 10 reference images at once.\nIt outputs transparent RGBA images.\nQwen-Audio-4 also launched that day.\n\n4. Anthropic changed Opus 5.6 storage defaults.\nBusiness chats are now kept 30 days.\nZero-retention deals need explicit approval.\nOpus 5.5 still works without storage.\nConsumer apps are unchanged.` },
+        ],
+        sources: [ { label: `Xiaomi Robotics`, url: `https://robotics.xiaomi.com/xiaomi-robotics-2.html` }, { label: `SiliconANGLE`, url: `https://siliconangle.com/2026/12/29/26-year-old-gnu-c-library-bug-can-give-local-users-root-on-most-major-linux-distributions/` }, { label: `Qwen`, url: `https://qwen.ai/blog?id=qwen-image-3.5` }, { label: `The Decoder`, url: `https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/` } ]
+      }
+    },
+    {
       id: "deepdive-science-2026-1231", cat: "deep", time: "10:11", date: "2026-12-31", origin_time: "2026-12-30 20:00",
       ko: {
         title: `2026년, AI가 과학 발견을 쏟아 냈습니다`,

@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 01:11:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:01:00 GMT</lastBuildDate>
+    <item>
+      <title>샤오미 로봇 2대가 20시간 동안 상자 3,294개를 접었습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-noon-1231/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-noon-1231/</guid>
+      <pubDate>Thu, 31 Dec 2026 03:01:00 GMT</pubDate>
+      <category>속보</category>
+      <description>Xiaomi의 로봇 모델 Xiaomi-Robotics-2는 전기차 공장에서 로봇 2대로 20시간 동안 상자 3,294개를 접었고, 처음 보는 일 200개 넘게 해냈다고 합니다. 보안 회사 Wakefield는 AI 에이전트가 26년 된 Linux 구멍으로 약 2시간 만에 관리자 권한을 얻었다고 공개했습니다. 알리바바 Qwen-Image-3.5는 100번 고쳐도 버티는 이미지 모델이고, 앤트로픽은 Opus 5.6 기업 대화를 기본 30일 보관으로 바꿨습니다.</description>
+      <content:encoded><![CDATA[<p>Xiaomi의 로봇 모델 Xiaomi-Robotics-2는 전기차 공장에서 로봇 2대로 20시간 동안 상자 3,294개를 접었고, 처음 보는 일 200개 넘게 해냈다고 합니다. 보안 회사 Wakefield는 AI 에이전트가 26년 된 Linux 구멍으로 약 2시간 만에 관리자 권한을 얻었다고 공개했습니다. 알리바바 Qwen-Image-3.5는 100번 고쳐도 버티는 이미지 모델이고, 앤트로픽은 Opus 5.6 기업 대화를 기본 30일 보관으로 바꿨습니다.</p>
+<p><a href="https://robotics.xiaomi.com/xiaomi-robotics-2.html">Xiaomi Robotics</a> · <a href="https://siliconangle.com/2026/12/29/26-year-old-gnu-c-library-bug-can-give-local-users-root-on-most-major-linux-distributions/">SiliconANGLE</a> · <a href="https://qwen.ai/blog?id=qwen-image-3.5">Qwen</a> · <a href="https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/">The Decoder</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>2026년, AI가 과학 발견을 쏟아 냈습니다</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-science-2026-1231/</link>
