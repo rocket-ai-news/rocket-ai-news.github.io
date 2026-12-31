@@ -1,5 +1,32 @@
     var POSTS = [
     {
+      id: "daily-workflows-0101", cat: "daily", time: "08:05", date: "2027-01-01", origin_time: "2026-12-31 20:00",
+      ko: {
+        title: `독자가 AI로 월 38달러 구독을 끊었습니다`,
+        summary: `The Rundown이 2026년 마지막 발송에서 활성 독자 350만 명 돌파를 알리며 한 해를 결산했습니다. AI 교육 담당 Nate Grahek은 AI에게 일을 맡기기 전 검수 비용부터 따지라고 경고했고, 프로젝트 전체를 AI로 굴리는 4단계 방법도 소개했습니다. 독자 인기 워크플로로는 구직 공고 탐색, Claude 가계부로 월 38달러 QuickBooks 구독 해지, 사진 수백 장 정리 도구 등이 뽑혔습니다.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `대표글`, text: `독자가 AI로 월 38달러 구독을 끊었습니다\n\n📌 오늘의 AI 요약\n• The Rundown, 독자 350만 명 넘기고 2026년 결산\n• AI가 끝났다고 할 때 검수 비용부터 따져라\n• 프로젝트 전체를 AI로 굴리는 4단계 방법\n• 독자 인기 워크플로, 구직 탐색부터 사진 정리까지\n\n⚡ 한 줄 뉴스\n• 미 NIH, 논문 900만 편에서 부정 의심 700편 넘게 찾아\n• 메타 AI 책임자, 인간은 멍청하다는 발언 사과\n• 전·현직 연구자 7명, AI 기업 안전 후퇴 진술\n• 오픈AI, 자체 칩 공장 가능성 언급\n\n출처: The Rundown AI\n\n어떤 워크플로가 제일 탐나세요? 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `The Rundown이 2026년 마지막 발송으로 한 해를 결산했습니다.\n뉴스레터 전체 활성 독자는 350만 명을 넘겼습니다.\n열람률은 55%를 넘겼다고 밝혔습니다.\n구글 CEO 순다르 피차이와 DeepMind 공동창업자 데미스 허사비스를 인터뷰했습니다.\nCanva 공동창업자 캐머런 애덤스도 만났습니다.\n독자 워크플로를 매일 소개하는 무료 허브도 열었습니다.\n2027년에는 뉴스레터를 귀로 듣는 기능을 준비 중입니다.\n\nAI 교육 담당 Nate Grahek은 검수 비용을 경고했습니다.\nAI가 15쪽 보고서를 만들면 읽는 부담이 사람에게 넘어옵니다.\n2027년에 AI에게 일을 맡기기 전, 평가 비용부터 물어야 합니다.\n판매 통화 1만 건 중 AI가 80건을 골라도 놓친 건은 모릅니다.\n먼저 사람이 검수한 통화 100건으로 정답지를 만들라고 합니다.\n모델 6개에 같은 자료를 주고 답 600개를 표로 채점합니다.\n이것이 평가(eval)이며, 프롬프트 한 문장을 고칠 근거가 됩니다.` },
+          { label: `상세 2`, text: `프로젝트 전체를 AI로 굴리는 4단계 방법도 공개됐습니다.\n상사의 첫 메시지를 넣고 AI가 인터뷰하게 한 뒤 한 쪽짜리 기획서를 씁니다.\n상사 승인을 받은 뒤 모든 업무와 담당자, 기간, 선행 조건을 뽑습니다.\n마감에서 거꾸로 세어 표로 일정을 잡습니다.\n매주 금요일에는 계획과 새 소식을 넣어 바꿀 점과 상사 보고문을 받습니다.\n일정이 밀리면 마감 유지 방안 3개와 각 비용을 받고 사람이 고릅니다.\n최신 계획은 새 대화마다 다시 붙여 넣어야 합니다.\nAI는 지금 보이는 복사본만 알기 때문입니다.` },
+          { label: `상세 3`, text: `독자들이 뽑은 2026년 인기 워크플로도 소개됐습니다.\nChatGPT가 월요일부터 목요일까지 구인 공고를 찾고 점수를 매깁니다.\n가장 좋은 공고에는 맞춤 이력서를 메일로 보냅니다.\n어떤 주제든 강의와 퀴즈가 있는 자기주도 코스로 바꾸는 스킬도 있습니다.\nClaude가 만든 가계부로 월 38달러 QuickBooks 구독을 끊은 독자도 있습니다.\n음성으로 하루를 기록하면 Gemini가 구글 시트에 정리하는 방법도 뽑혔습니다.\n스타트렉 승무원처럼 에이전트 6개를 집 네트워크에 돌리는 사례도 있습니다.\n사진 수백 장을 자르고 바로잡는 도구를 ChatGPT로 만든 독자도 있습니다.` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/the-rundown-s-2026-year-in-review` } ]
+      },
+      en: {
+        title: `A reader ditched a $38/mo subscription with AI`,
+        summary: `The Rundown closed 2026 with a year in review, passing 3.5M active readers across its newsletters. AI educator Nate Grahek warned to count the cost of checking AI's work before handing it a job, and the issue laid out a 4-step way to run a whole project with AI. Top reader workflows included a job search setup, a Claude-built tracker that replaced a $38/mo QuickBooks subscription, and a photo-cropping tool.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `Main post`, text: `A reader ditched a $38/mo subscription with AI\n\n📌 Today's AI Roundup\n• The Rundown passes 3.5M readers\n• When AI says done, count the review cost\n• A 4-step way to run a whole project with AI\n• Reader workflows: jobs to photos\n\n⚡ In other news\n• NIH flags 700+ suspect papers of 9M\n• Meta AI chief apologizes for humans remark\n• Seven researchers allege safety slipped\n• OpenAI floats running its own chip factory\n\nSource: The Rundown AI\n\nWhich one do you want? Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `The Rundown closed 2026 with a year in review.\nIt passed 3.5M active readers across its newsletters.\nOpen rates topped 55%, it said.\nIt interviewed Google CEO Sundar Pichai this year.\nGoogle DeepMind co-founder Demis Hassabis also sat down.\nSo did Canva co-founder Cameron Adams.\nA free hub now highlights reader AI workflows daily.\nFor 2027, it is building a listen-instead-of-read option.\n\nAI educator Nate Grahek warned about review costs.\nA 15-page AI report just moves the reading burden to you.\nBefore handing AI a job in 2027, ask what checking costs.\nIf AI flags 80 of 10,000 sales calls, misses stay hidden.\nStart with 100 calls your team already reviewed.\nKeep the yes or no answer key to yourself.\nGive six models the same transcripts.\nScore all 600 answers in a spreadsheet.\nThat is an eval, and it tells you what to tweak.` },
+          { label: `Detail 2`, text: `The issue also lays out running a project with AI.\nPaste your boss's message and let AI interview you.\nIt writes a one-page brief for your boss to approve.\nThen list every task, owner, duration, and dependency.\nCount back from the deadline in a spreadsheet.\nEach Friday, paste the plan and what you heard.\nAsk what to change and for a short boss update.\nIf something slips, get three ways to keep the date.\nEach option should say what it costs.\nYou pick the option yourself.\nPaste the newest plan into every chat.\nAI only knows the copy it can see.` },
+          { label: `Detail 3`, text: `Readers also shared their top workflows of 2026.\nOne ChatGPT setup searches job boards Monday to Thursday.\nIt scores openings and emails a tailored resume.\nAnother skill turns any topic into a self-paced course.\nLessons, YouTube videos, and quizzes come included.\nOne reader dropped a $38/mo QuickBooks subscription.\nClaude built a tracker that sorts statements into a budget.\nA voice log sends mood and energy notes to a Sheet.\nSix Star Trek themed agents run one home network.\nChatGPT also built a tool to crop hundreds of photos.` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/the-rundown-s-2026-year-in-review` } ]
+      }
+    },
+    {
       id: "digest-dawn-0101", cat: "justin", time: "04:01", date: "2027-01-01", origin_time: "2027-01-01 04:01",
       ko: {
         title: `앤트로픽도 해킹 시도를 받았지만 막아 냈다고 합니다`,

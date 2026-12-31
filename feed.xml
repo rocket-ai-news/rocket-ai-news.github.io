@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 19:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:05:00 GMT</lastBuildDate>
+    <item>
+      <title>독자가 AI로 월 38달러 구독을 끊었습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/daily-workflows-0101/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/daily-workflows-0101/</guid>
+      <pubDate>Thu, 31 Dec 2026 23:05:00 GMT</pubDate>
+      <category>요약</category>
+      <description>The Rundown이 2026년 마지막 발송에서 활성 독자 350만 명 돌파를 알리며 한 해를 결산했습니다. AI 교육 담당 Nate Grahek은 AI에게 일을 맡기기 전 검수 비용부터 따지라고 경고했고, 프로젝트 전체를 AI로 굴리는 4단계 방법도 소개했습니다. 독자 인기 워크플로로는 구직 공고 탐색, Claude 가계부로 월 38달러 QuickBooks 구독 해지, 사진 수백 장 정리 도구 등이 뽑혔습니다.</description>
+      <content:encoded><![CDATA[<p>The Rundown이 2026년 마지막 발송에서 활성 독자 350만 명 돌파를 알리며 한 해를 결산했습니다. AI 교육 담당 Nate Grahek은 AI에게 일을 맡기기 전 검수 비용부터 따지라고 경고했고, 프로젝트 전체를 AI로 굴리는 4단계 방법도 소개했습니다. 독자 인기 워크플로로는 구직 공고 탐색, Claude 가계부로 월 38달러 QuickBooks 구독 해지, 사진 수백 장 정리 도구 등이 뽑혔습니다.</p>
+<p><a href="https://www.therundown.ai/articles/the-rundown-s-2026-year-in-review">The Rundown AI</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>앤트로픽도 해킹 시도를 받았지만 막아 냈다고 합니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-dawn-0101/</link>
