@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:14:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:05:00 GMT</lastBuildDate>
+    <item>
+      <title>우주 데이터센터 위성 8만8,000개가 승인됐습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-evening-0101/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-evening-0101/</guid>
+      <pubDate>Fri, 01 Jan 2027 11:05:00 GMT</pubDate>
+      <category>속보</category>
+      <description>미국 FCC가 Starcloud에 궤도 데이터센터 위성 최대 8만8,000개를 승인했고, 구글은 Gemini 3.8·3.6 Flash API 유료 가격을 오늘부터 두 배로 올렸습니다. 오픈AI는 1월 6일 음성 모델 API를, 14일 GPT-4o와 GPT-4.1 계열 API를 종료합니다. 앤트로픽은 Claude Desktop 숨은 점검 도구를 두고 구독자 2명에게 집단소송을 당했습니다.</description>
+      <content:encoded><![CDATA[<p>미국 FCC가 Starcloud에 궤도 데이터센터 위성 최대 8만8,000개를 승인했고, 구글은 Gemini 3.8·3.6 Flash API 유료 가격을 오늘부터 두 배로 올렸습니다. 오픈AI는 1월 6일 음성 모델 API를, 14일 GPT-4o와 GPT-4.1 계열 API를 종료합니다. 앤트로픽은 Claude Desktop 숨은 점검 도구를 두고 구독자 2명에게 집단소송을 당했습니다.</p>
+<p><a href="https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/">Engadget</a> · <a href="https://llmsranked.com/news/gemini-3-8-flash-price-doubles/">LLMs Ranked</a> · <a href="https://www.sumtok.com/en/news/openai-api-shutdowns-january-2027-tts-gpt-4o-gpt-4-1">SumTok</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>SK하이닉스가 노광장비에 9조3,135억원을 씁니다</title>
       <link>https://rocket-ai-news.github.io/posts/korea-sk-hynix-asml-0101/</link>

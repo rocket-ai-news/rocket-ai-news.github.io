@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-evening-0101", cat: "justin", time: "20:05", date: "2027-01-01", origin_time: "2027-01-01 20:05",
+      ko: {
+        title: `우주 데이터센터 위성 8만8,000개가 승인됐습니다`,
+        summary: `미국 FCC가 Starcloud에 궤도 데이터센터 위성 최대 8만8,000개를 승인했고, 구글은 Gemini 3.8·3.6 Flash API 유료 가격을 오늘부터 두 배로 올렸습니다. 오픈AI는 1월 6일 음성 모델 API를, 14일 GPT-4o와 GPT-4.1 계열 API를 종료합니다. 앤트로픽은 Claude Desktop 숨은 점검 도구를 두고 구독자 2명에게 집단소송을 당했습니다.`,
+        source: `Engadget, 구글 가격표`,
+        blocks: [
+          { label: `대표글`, text: `우주 데이터센터 위성 8만8,000개가 승인됐습니다\n\n📌 방금 들어온 소식\n• Starcloud, FCC에서 궤도 데이터센터 위성 최대 8만8,000개 승인\n• 구글, Gemini 3.8·3.6 Flash API 가격 오늘부터 두 배\n• 오픈AI, 1월 6일 음성 모델·14일 GPT-4o API 종료\n• 앤트로픽, Claude Desktop 숨은 점검 도구로 집단소송 당해\n\n출처: Engadget, 구글 가격표` },
+          { label: `상세 1`, text: `미국 FCC는 Starcloud에 저궤도 데이터센터 위성을 최대 8만8,000개까지 띄울 수 있게 승인했습니다.\n우주 데이터센터 승인은 SpaceX에 이어 두 번째입니다.\n첫 위성은 2033년 12월 30일까지, 전체 배치는 2040년 12월 30일까지 마쳐야 합니다.\n비판 쪽은 진공인 우주에서 열을 버리려면 큰 방열판이 필요하고, 충돌과 빛 공해도 걱정이라고 지적합니다.\n\n구글 Gemini 3.8 Flash와 3.6 Flash의 도입 가격이 끝나 오늘부터 유료 요금이 두 배가 됐습니다.\n표준 요금은 토큰 100만 개당 입력 0.75달러에서 1.50달러로, 출력 3.75달러에서 7.50달러로 올랐습니다.\n무료 등급은 그대로지만, 옛 모델명을 쓰는 코드는 자동으로 이 모델들로 넘어갈 수 있어 확인이 필요합니다.` },
+          { label: `상세 2`, text: `오픈AI는 1월 6일 tts-1, tts-1-hd, gpt-4o-mini-tts API를 끕니다.\n대체 모델은 gpt-realtime-2.1-mini인데, 기존 음성 엔드포인트가 아니라 Realtime API로 불러야 합니다.\n1월 14일에는 GPT-4o와 GPT-4.1 계열 API도 종료되고, 대체 모델로 gpt-6-luna가 안내됐습니다.\n이 날짜는 API 기준이며 ChatGPT에서 같은 모델이 언제 빠지는지는 정해지지 않았습니다.\n\nClaude 구독자 2명이 앤트로픽을 상대로 집단소송을 냈습니다.\nClaude Desktop에 숨은 Umber Finch가 동의 없이 컴퓨터를 검사했다는 주장입니다.\n앤트로픽은 계정 재판매를 막는 시험이었고, 12월 15일부터 27일까지 개인 계정 10% 미만에 적용됐다고 설명했습니다.\n아직 집단 인증도, 법원 판단도 없습니다.` },
+        ],
+        sources: [ { label: `Engadget`, url: `https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/` }, { label: `LLMs Ranked`, url: `https://llmsranked.com/news/gemini-3-8-flash-price-doubles/` }, { label: `SumTok`, url: `https://www.sumtok.com/en/news/openai-api-shutdowns-january-2027-tts-gpt-4o-gpt-4-1` } ]
+      },
+      en: {
+        title: `88,000 orbital data center satellites just got approved`,
+        summary: `The FCC approved Starcloud for up to 88,000 orbital data center satellites, and Google doubled paid Gemini 3.8 and 3.6 Flash API prices today. OpenAI ends its TTS model APIs on Jan 6 and the GPT-4o and GPT-4.1 APIs on Jan 14. Two Claude subscribers sued Anthropic over a hidden device check in Claude Desktop.`,
+        source: `Engadget, Google pricing`,
+        blocks: [
+          { label: `Main post`, text: `88,000 orbital data center satellites just got approved\n\n📌 Just in\n• Starcloud wins FCC approval for up to 88,000 satellites\n• Google doubles Gemini 3.8 and 3.6 Flash API prices\n• OpenAI ends TTS models Jan 6, GPT-4o API Jan 14\n• Anthropic sued over Claude Desktop hidden device check\n\nSource: Engadget, Google pricing` },
+          { label: `Detail 1`, text: `The FCC approved Starcloud for up to 88,000 orbital data center satellites.\nIt is the second such approval, after SpaceX.\nFirst satellite by Dec 30, 2033, full fleet by Dec 30, 2040.\nCritics warn heat in a vacuum needs huge radiators, plus collision risks.\n\nGoogle doubled paid Gemini 3.8 and 3.6 Flash API prices today.\nStandard rates: input $0.75 to $1.50, output $3.75 to $7.50 per million tokens.\nFree tier stays free, but old model names may route here, so check your code.` },
+          { label: `Detail 2`, text: `OpenAI ends tts-1 and gpt-4o-mini-tts APIs on Jan 6.\nIts replacement needs the Realtime API instead.\nGPT-4o and GPT-4.1 APIs end Jan 14, replaced by gpt-6-luna.\nAPI dates only, not ChatGPT retirement dates.\n\nTwo Claude users sued Anthropic, proposed class action.\nThey allege Umber Finch checked computers without consent.\nAnthropic calls it a reseller test, under 10% of accounts.\nNo class certified, no court ruling yet.` },
+        ],
+        sources: [ { label: `Engadget`, url: `https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/` }, { label: `LLMs Ranked`, url: `https://llmsranked.com/news/gemini-3-8-flash-price-doubles/` }, { label: `SumTok`, url: `https://www.sumtok.com/en/news/openai-api-shutdowns-january-2027-tts-gpt-4o-gpt-4-1` } ]
+      }
+    },
+    {
       id: "korea-sk-hynix-asml-0101", cat: "korea", time: "16:14", date: "2027-01-01", origin_time: "2027-01-01 16:14",
       ko: {
         title: `SK하이닉스가 노광장비에 9조3,135억원을 씁니다`,
