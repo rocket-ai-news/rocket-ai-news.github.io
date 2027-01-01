@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-dawn-0102", cat: "justin", time: "04:02", date: "2027-01-02", origin_time: "2027-01-02 04:02",
+      ko: {
+        title: `앤트로픽이 Claude 대화 제목을 외부 업체에 2년 반 보냈습니다`,
+        summary: `앤트로픽이 Claude 대화 제목과 일부 위치 정보를 사기 방지 업체 Sift에 2024년 6월부터 2026년 12월까지 잘못 보냈다고 밝혔습니다. 뉴욕주 RAISE법이 1월 1일 시행돼 앤트로픽, 구글, 메타, 마이크로소프트, 오픈AI, SpaceX Super Intelligence 6곳이 등록했습니다. 중국은 통제 잃은 AI를 끄거나 없앨 수 있는 종합 AI 법안 초안을 공개했고, Apodex는 과학 연구용 모델 Flash 1.0을 API로 출시했습니다.`,
+        source: `앤트로픽 공지, 뉴욕주 금융서비스국`,
+        blocks: [
+          { label: `대표글`, text: `앤트로픽이 Claude 대화 제목을 외부 업체에 2년 반 보냈습니다\n\n📌 방금 들어온 소식\n• 앤트로픽, Claude 대화 제목을 사기 방지 업체 Sift에 잘못 보내\n• 뉴욕 RAISE법 시행, 대형 AI 기업 6곳이 주에 등록\n• 중국, 통제 잃은 AI를 끄거나 없앨 수 있는 법안 공개\n• Apodex, 과학 연구용 모델 Flash 1.0을 API로 출시\n\n출처: 앤트로픽 공지, 뉴욕주 금융서비스국` },
+          { label: `상세 1`, text: `앤트로픽은 Claude 대화와 프로젝트, 아티팩트 제목을 사기 방지 업체 Sift에 의도치 않게 보냈다고 밝혔습니다.\n웹과 데스크톱 앱의 모든 요금제에서 2024년 6월부터 2026년 12월까지 이어졌습니다.\n제목은 보통 Claude가 만든 요약이지만, 사용자가 쓴 문장을 그대로 담을 수도 있습니다.\n일부 모바일 앱에서는 위치 정보도 수집됐을 수 있고, 전체 대화는 보내지 않았다고 회사는 설명했습니다.\nSift는 제목을 모델 학습에 쓰지 않았다고 했고, 받은 데이터를 지우는 중입니다.\n\n뉴욕주 RAISE법이 1월 1일부터 시행됐습니다.\n뉴욕에서 운영하는 대형 프런티어 AI 기업은 주에 등록하고 안전 체계를 공개해야 합니다.\n중대한 안전 사고는 72시간 안에, 사망이나 중상 위험이 임박하면 24시간 안에 알려야 합니다.\n등록을 마친 기업은 앤트로픽, 구글, 메타, 마이크로소프트, 오픈AI, SpaceX Super Intelligence 6곳입니다.` },
+          { label: `상세 2`, text: `중국이 첫 종합 AI 법안 전문을 공개하고 1월 29일까지 의견을 받습니다.\n법안은 6개 장 81개 조항으로, AI가 늘 사람 통제 아래 있어야 한다고 정합니다.\n통제를 잃거나 사람을 조종하는 극단적 위험을 막을 의무를 제공자에게 지웁니다.\n심각한 경우 규제 당국이 AI 시스템을 끄거나 없애라고 명령할 수 있습니다.\n아직 법이 아니라 초안이며, 시행 날짜도 비어 있습니다.\n\nApodex가 과학 연구용 모델 Flash 1.0을 API로 내놨습니다.\n전체 매개변수는 2,000억 개이고 토큰마다 약 70억 개만 켜집니다.\n물리 연구 과제 평가 FrontierPhysics에서 비교한 6개 구성 중 가장 높은 4.00%를 받았습니다.\n다만 그 점수는 강화학습 전 옛 버전 기준이고, 출시본 점수는 아직 공개되지 않았습니다.\n가격은 토큰 100만 개당 입력 0.15달러, 출력 0.60달러입니다.` },
+        ],
+        sources: [ { label: `앤트로픽 공지`, url: `https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider` }, { label: `뉴욕주 금융서비스국`, url: `https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101` }, { label: `Geo News`, url: `https://www.geo.tv/latest/697330-china-unveils-draft-ai-law-targeting-extreme-risks` } ]
+      },
+      en: {
+        title: `Anthropic sent Claude chat titles to an outside vendor for two and a half years`,
+        summary: `Anthropic said it mistakenly sent Claude chat titles and some location data to fraud vendor Sift from June 2024 to December 2026. New York's RAISE Act took effect January 1 with six big AI firms registered. China published a draft AI law that lets regulators shut down or destroy runaway systems, and Apodex launched its science research model Flash 1.0 via API.`,
+        source: `Anthropic notice, New York DFS`,
+        blocks: [
+          { label: `Main post`, text: `Anthropic sent Claude chat titles to an outside vendor for two and a half years\n\n📌 Just in\n• Anthropic mistakenly sent Claude chat titles to fraud vendor Sift\n• New York RAISE Act takes effect, six big AI firms register\n• China unveils draft law to shut down or destroy runaway AI\n• Apodex launches Flash 1.0, a model built for science research\n\nSource: Anthropic notice, New York DFS` },
+          { label: `Detail 1`, text: `Anthropic sent Claude chat, project and artifact titles to fraud vendor Sift by mistake, June 2024 to December 2026, all plans.\nTitles can quote prompts word for word. Some mobile versions may have collected location.\nFull chats were not shared. Sift is deleting the data.\n\nNew York's RAISE Act took effect January 1.\nBig developers must register and publish safety frameworks.\nCritical incidents: report in 72 hours, 24 if death or serious injury is imminent.\nSix firms registered.` },
+          { label: `Detail 2`, text: `China published its first AI law draft, comments until January 29.\n81 articles: AI must stay under human control.\nIn serious cases regulators could order a system shut down or destroyed.\nStill a draft.\n\nApodex launched Flash 1.0 for science via API: 200B parameters, about 7B active per token.\nIts 4.00% FrontierPhysics score led six setups, pre reinforcement learning.\n$0.15 per million input tokens, $0.60 output.` },
+        ],
+        sources: [ { label: `Anthropic notice`, url: `https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider` }, { label: `New York DFS`, url: `https://www.dfs.ny.gov/reports_and_publications/press_releases/pr20270101` }, { label: `Geo News`, url: `https://www.geo.tv/latest/697330-china-unveils-draft-ai-law-targeting-extreme-risks` } ]
+      }
+    },
+    {
       id: "digest-evening-0101", cat: "justin", time: "20:05", date: "2027-01-01", origin_time: "2027-01-01 20:05",
       ko: {
         title: `우주 데이터센터 위성 8만8,000개가 승인됐습니다`,
