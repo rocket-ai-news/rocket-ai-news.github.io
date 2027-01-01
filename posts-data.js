@@ -1,5 +1,46 @@
     var POSTS = [
     {
+      id: "deepdive-review-cost-0101", cat: "deep", time: "10:09", date: "2027-01-01", origin_time: "2026-12-31 20:00",
+      ko: {
+        title: `AI가 일을 끝내면 사람 일이 시작됩니다`,
+        summary: `The Rundown이 2026년 결산에서 활성 독자 350만 명 돌파를 알리며, 독자 워크플로 사례를 소개했습니다. 교육 담당 Nate Grahek은 AI가 일을 끝낸 뒤 남는 검수 비용을 경고했고, 정답지와 평가(eval)로 검증하는 방법을 제시했습니다. 구직 탐색, 가계부 구독 해지 같은 사례가 이어졌지만, 2027년에는 끝났다고 한 결과를 누가 얼마에 검증하느냐가 병목이 될 전망입니다.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `대표글`, text: `AI가 일을 끝내면 사람 일이 시작됩니다 ✅\n\n독자는 AI로 월 38달러 구독을 끊고, 구직 탐색까지 맡겼습니다.\n그런데 The Rundown 2026년 결산이 짚은 진짜 비용은 따로 있습니다.\n\nAI가 "다 했습니다"라고 말한 뒤에 남는 검수 비용입니다.` },
+          { label: `분석 1`, text: `먼저 무슨 일이 있었는지 보겠습니다.\nThe Rundown은 2026년 마지막 발송으로 한 해를 결산했습니다.\n활성 독자는 350만 명을 넘겼고, 열람률은 55%를 넘겼습니다.\n구글 CEO 순다르 피차이와 DeepMind 공동창업자 데미스 허사비스를 인터뷰했습니다.\n지난 7월에는 독자 워크플로를 모으는 무료 허브도 열었습니다.\n즉 이 글은 모델 발표가 아니라, 사람들이 실제로 어떻게 썼는지에 대한 기록입니다.` },
+          { label: `분석 2`, text: `핵심 경고는 교육 담당 Nate Grahek이 던졌습니다.\nAI로 15쪽 보고서를 만들면, 읽는 부담이 그대로 사람에게 넘어옵니다.\n그는 이를 남의 오후를 망치는 "슬롭 수류탄"이라고 불렀습니다.\n그런데 자기 자신에게 던지기도 쉽다고 했습니다.\nAI가 한 일을 보고 감탄한 다음, 그 전부를 읽어야 하는 사람이 바로 본인이기 때문입니다.\n생성이 싸질수록 검수가 비싸지는 구조입니다.` },
+          { label: `분석 3`, text: `숫자로 보면 더 분명합니다.\n판매 통화 1만 건 중 AI가 80건을 골랐다고 해 보겠습니다.\n놓친 건이 있는지 알려면 나머지 9,920건을 읽어야 합니다.\n그래서 먼저 사람이 검수한 통화 100건으로 정답지를 만듭니다.\n모델 6개에 같은 자료를 주고, 답 600개를 표로 채점합니다.\n이것이 평가(eval)이고, 프롬프트 한 문장을 고칠 근거가 됩니다.` },
+          { label: `분석 4`, text: `그럼에도 독자 워크플로는 실제로 굴러가고 있었습니다.\n한 독자는 ChatGPT가 월요일부터 목요일까지 구인 공고를 찾고 점수를 매기게 했습니다.\n가장 좋은 공고에는 맞춤 이력서를 메일로 받습니다.\n다른 독자는 어떤 주제든 강의와 퀴즈가 있는 자기주도 코스로 바꾸는 스킬을 만들었습니다.\n또 다른 독자는 Claude가 만든 가계부로 월 38달러 QuickBooks 구독을 끊었습니다.\n은행과 카드 명세를 예산으로 분류하는 도구였습니다.` },
+          { label: `분석 5`, text: `생활 쪽 사례도 이어졌습니다.\n음성으로 하루를 말하면 Gemini가 기분과 에너지, 활동을 구글 시트에 정리합니다.\n스타트렉 승무원처럼 꾸민 에이전트 6개가 집 네트워크를 돌리는 사례도 있었습니다.\n모델 비용은 한 달에 몇 센트 수준이라고 했습니다.\n사진 수백 장을 자르고 바로잡는 도구를 ChatGPT로 만든 독자도 있었습니다.\n해외에서 다리를 다친 독자는 AI로 의료 내용을 번역하고 약과 재활 일정을 관리했습니다.` },
+          { label: `분석 6`, text: `프로젝트 전체를 AI로 굴리는 방법도 공개됐습니다.\n상사의 첫 메시지를 넣고 AI가 인터뷰하게 한 뒤 한 쪽짜리 기획서를 씁니다.\n승인을 받은 뒤 모든 업무와 담당자, 기간, 선행 조건을 뽑습니다.\n마감에서 거꾸로 세어 표로 일정을 잡습니다.\n매주 금요일에는 계획과 새 소식을 넣어 바꿀 점과 상사 보고문을 받습니다.\n일정이 밀리면 마감 유지 방안 3개와 각 비용을 받고 사람이 고릅니다.` },
+          { label: `분석 7`, text: `왜 중요할까요.\n2026년의 질문은 "AI가 이걸 할 수 있나"였습니다.\n2027년의 질문은 "끝났다고 한 결과를 누가, 얼마에 검증하나"로 옮겨 가고 있습니다.\n검수 비용이 크면 AI를 써도 사람은 관리자처럼 계속 뒤를 봐야 합니다.\n반대로 정답지와 평가가 있으면, 한 번 고친 프롬프트가 다음에도 통하는지 확인할 수 있습니다.\n워크플로의 가치는 자동화 자체보다 검증 가능한 반복에 있습니다.` },
+          { label: `분석 8`, text: `반론도 분명합니다.\n소개된 사례는 투표로 뽑힌 인기 워크플로라, 실패한 사례는 보이지 않습니다.\n월 38달러를 아꼈다는 이야기는 은행 명세를 AI 도구에 맡긴다는 뜻이기도 합니다.\n구직 탐색도 맞춤 이력서가 사실과 다르면 오히려 해가 됩니다.\n에이전트 6개가 집 네트워크를 돌린다면, 권한과 보안 경계가 먼저입니다.\n잘 되는 사례만 보고 따라 하면 검수 비용을 과소평가하기 쉽습니다.` },
+          { label: `분석 9`, text: `그래서 전망은 단순합니다.\n2027년에는 프롬프트를 잘 쓰는 사람보다, 작은 정답지를 먼저 만드는 사람이 유리해집니다.\n통화 100건, 문서 50건처럼 사람이 이미 판단한 자료가 출발점입니다.\n모델을 바꿀 때마다 같은 자료로 다시 채점하면 감이 아니라 숫자로 고를 수 있습니다.\nThe Rundown도 2027년에는 뉴스레터를 귀로 듣는 기능을 준비 중입니다.\n읽는 부담 자체를 줄이는 방향과도 맞닿아 있습니다.` },
+          { label: `분석 10`, text: `관전 포인트는 세 가지입니다.\n첫째, 독자 워크플로 허브에 실패와 검수 방법까지 공유되는지입니다.\n둘째, 기업이 모델 성능표보다 자기 업무용 평가를 먼저 요구하는지입니다.\n셋째, 구독을 끊게 만든 개인 도구가 보안과 유지보수를 견디는지입니다.\n2026년 AI는 일을 만들어 냈고, 2027년 AI는 검수를 통과해야 합니다.\n그 통과 기준을 누가 쥐느냐가 다음 승부처입니다.` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/the-rundown-s-2026-year-in-review` } ]
+      },
+      en: {
+        title: `When AI finishes, your work begins`,
+        summary: `The Rundown's 2026 review reported 3.5M active readers and showcased reader AI workflows. Educator Nate Grahek warned about the review cost left after AI finishes a task, and pointed to answer keys and evals as the fix. Reader cases ranged from job hunting to dropping a $38/mo subscription, but the 2027 bottleneck looks like who verifies finished results, and at what cost.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `Main post`, text: `When AI finishes, your work begins ✅\n\nReaders dropped a $38/mo subscription and handed job hunting to AI.\nBut The Rundown 2026 review points to a different cost.\n\nIt is the review cost left after AI says "I'm done."` },
+          { label: `Analysis 1`, text: `First, what actually happened.\nThe Rundown closed 2026 with its final send of the year.\nIt passed 3.5M active readers, with open rates over 55%.\nIt interviewed Google CEO Sundar Pichai and DeepMind co-founder Demis Hassabis.\nIn July, it opened a free hub for reader AI workflows.\nSo this is not a model launch. It is a record of how people actually used AI.` },
+          { label: `Analysis 2`, text: `The key warning came from educator Nate Grahek.\nAsk AI for a 15-page report and the reading burden lands on you.\nHe called that a slop grenade thrown at someone else's afternoon.\nBut it is just as easy to throw one at yourself.\nYou marvel at the work, then realize you have to read all of it.\nAs generation gets cheaper, review gets more expensive.` },
+          { label: `Analysis 3`, text: `The numbers make it clearer.\nSay AI flags 80 of your 10,000 sales call transcripts.\nTo find what it missed, you would have to read the other 9,920.\nSo start with 100 calls your team already reviewed as an answer key.\nGive six models the same transcripts and score all 600 answers.\nThat is an eval, and it tells you which prompt sentence to fix.` },
+          { label: `Analysis 4`, text: `Even so, reader workflows were really running.\nOne reader has ChatGPT search job boards Monday through Thursday and score openings.\nThe best opening arrives with a tailored resume by email.\nAnother built a skill that turns any topic into a self-paced course with quizzes.\nAnother dropped a $38/mo QuickBooks subscription for a tracker Claude built.\nIt sorts bank and card statements into a budget.` },
+          { label: `Analysis 5`, text: `The personal cases kept coming.\nA voice log sends mood, energy, and activity notes to a Google Sheet via Gemini.\nSix Star Trek themed agents run one reader's home network.\nThe model cost is a few cents a month, the reader said.\nChatGPT also built a tool to crop and straighten hundreds of scanned photos.\nA reader who broke a leg abroad used AI to translate medical details and track recovery.` },
+          { label: `Analysis 6`, text: `The issue also lays out running a whole project with AI.\nPaste your boss's message, let AI interview you, then write a one-page brief.\nAfter approval, list every task, owner, duration, and dependency.\nCount back from the deadline in a spreadsheet.\nEach Friday, paste in the plan and what you heard to get changes and a boss update.\nIf something slips, get three ways to keep the date, each with its cost.` },
+          { label: `Analysis 7`, text: `Why does this matter?\nThe 2026 question was whether AI could do the task at all.\nThe 2027 question is who verifies the finished result, and at what cost.\nIf review is expensive, you stay a manager watching AI's back.\nWith an answer key and an eval, a prompt fix can be checked again next time.\nThe value of a workflow is not automation alone. It is verifiable repetition.` },
+          { label: `Analysis 8`, text: `The counterarguments are real.\nThese are top-voted workflows, so the failures stay invisible.\nSaving $38/mo also means trusting an AI tool with bank statements.\nA tailored resume hurts if it drifts from the facts.\nSix agents on a home network need permission and security boundaries first.\nCopying only the wins makes review costs easy to underestimate.` },
+          { label: `Analysis 9`, text: `The outlook is simple.\nIn 2027, people who build a small answer key first will beat prompt tricks.\nStart with 100 calls or 50 documents humans already judged.\nRescore the same set whenever you change models, and choose by numbers.\nThe Rundown is also building a listen option for 2027.\nThat fits the same direction: cut the reading burden itself.` },
+          { label: `Analysis 10`, text: `Three things to watch.\nFirst, whether the workflow hub starts sharing failures and review methods too.\nSecond, whether companies demand task-specific evals before model scorecards.\nThird, whether personal tools that replaced subscriptions survive security and upkeep.\nIn 2026, AI produced the work. In 2027, AI has to pass review.\nWhoever sets that passing bar holds the next advantage.` }
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/the-rundown-s-2026-year-in-review` } ]
+      }
+    },
+    {
       id: "daily-workflows-0101", cat: "daily", time: "08:05", date: "2027-01-01", origin_time: "2026-12-31 20:00",
       ko: {
         title: `독자가 AI로 월 38달러 구독을 끊었습니다`,

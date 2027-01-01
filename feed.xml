@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 31 Dec 2026 23:05:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 01:09:00 GMT</lastBuildDate>
+    <item>
+      <title>AI가 일을 끝내면 사람 일이 시작됩니다</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-review-cost-0101/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-review-cost-0101/</guid>
+      <pubDate>Fri, 01 Jan 2027 01:09:00 GMT</pubDate>
+      <category>심층</category>
+      <description>The Rundown이 2026년 결산에서 활성 독자 350만 명 돌파를 알리며, 독자 워크플로 사례를 소개했습니다. 교육 담당 Nate Grahek은 AI가 일을 끝낸 뒤 남는 검수 비용을 경고했고, 정답지와 평가(eval)로 검증하는 방법을 제시했습니다. 구직 탐색, 가계부 구독 해지 같은 사례가 이어졌지만, 2027년에는 끝났다고 한 결과를 누가 얼마에 검증하느냐가 병목이 될 전망입니다.</description>
+      <content:encoded><![CDATA[<p>The Rundown이 2026년 결산에서 활성 독자 350만 명 돌파를 알리며, 독자 워크플로 사례를 소개했습니다. 교육 담당 Nate Grahek은 AI가 일을 끝낸 뒤 남는 검수 비용을 경고했고, 정답지와 평가(eval)로 검증하는 방법을 제시했습니다. 구직 탐색, 가계부 구독 해지 같은 사례가 이어졌지만, 2027년에는 끝났다고 한 결과를 누가 얼마에 검증하느냐가 병목이 될 전망입니다.</p>
+<p><a href="https://www.therundown.ai/articles/the-rundown-s-2026-year-in-review">The Rundown AI</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>독자가 AI로 월 38달러 구독을 끊었습니다</title>
       <link>https://rocket-ai-news.github.io/posts/daily-workflows-0101/</link>
