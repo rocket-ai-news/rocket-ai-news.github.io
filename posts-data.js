@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "daily-predictions-0102", cat: "daily", time: "08:11", date: "2027-01-02", origin_time: "2027-01-01 20:00",
+      ko: {
+        title: `AI가 올해 암 같은 큰 병의 치료법을 찾을 거랍니다`,
+        summary: `The Rundown 팀이 2027년 AI 전망을 공개했습니다. 편집장은 대형 연구소의 내부 모델이 암 같은 큰 병의 치료법을 찾을 것으로 보고, 로보택시 확산과 가정용 휴머노이드 보급도 점쳤습니다. 앤트로픽은 Claude 데스크톱 앱의 숨긴 사기 방지 시험으로 집단소송을 당했고 사과했습니다. 음성 모드 활용법과 1월 업무를 칸반 보드로 정리하는 방법도 소개됐습니다.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `대표글`, text: `AI가 올해 암 같은 큰 병의 치료법을 찾을 거랍니다\n\n📌 오늘의 AI 요약\n• The Rundown, 2027년 AI 전망을 공개했습니다\n• 앤트로픽, 숨긴 Claude 점검으로 소송까지 갔습니다\n• 말로 대화하는 음성 모드, 지금 써볼 만합니다\n• 1월 업무를 칸반 보드로 바꾸는 방법\n\n⚡ 한 줄 뉴스\n• SpaceXSI, Grok 5 베타를 공개했습니다\n• River AI, 공개 모델 River-1-Base 출시\n• 미 NSA 등 5개 기관, 위험한 암호 방식 지목\n• 마이크로소프트 AI CEO, 2027년 전망 15개 공개\n\n출처: The Rundown AI` },
+          { label: `상세 1`, text: `The Rundown 팀이 2027년 AI 전망을 내놨습니다.\n편집장 Zach은 AI가 암 같은 큰 병의 치료법을 찾을 거라고 봅니다.\n그 치료법은 대형 연구소의 내부 모델에서 나올 거라고 합니다.\n2026년 수학에서 본 속도가 과학 전반으로 번질 거라는 전망입니다.\n신약 개발과 의료가 앤트로픽, 오픈AI, 구글의 우선순위이기도 합니다.\n미디어 담당 Darren은 Adobe의 반격을 점쳤습니다.\nPremiere와 After Effects에 AI 영상 기능이 깊이 들어갈 거라고 봅니다.\n로봇 담당 Jennifer는 로보택시가 수십 개 도시로 번질 거라고 봅니다.\n휴머노이드는 하루 종일 일하는 시험대에 오를 거라고 합니다.\n1X가 첫 가정용 휴머노이드를 배송한 만큼 거실에도 로봇이 옵니다.\n비싸고 제한적이어도 집마다 로봇이 있는 시대의 첫 모습입니다.\nJason은 카메라, 로봇, 차에 AI가 번진다고 봅니다.\n가정용 로봇이 진짜 소비재가 되는 해라는 전망입니다.` },
+          { label: `상세 2`, text: `앤트로픽은 새해부터 신뢰 문제에 부딪혔습니다.\nClaude 데스크톱 앱의 숨긴 사기 방지 시험을 거둬들였습니다.\nUmber Finch라는 이 시험은 개인 계정의 10% 미만에 적용됐습니다.\n알림 없이 키 입력 횟수를 셀 수 있는 코드가 있었습니다.\n구독자 2명은 수요일에 집단소송을 제기했습니다.\n앱이 컴퓨터 검사를 앤트로픽에는 물었지만 고객에게는 묻지 않았다는 주장입니다.\n별도 추적기도 발견됐습니다.\n대화 제목과 링크, 계정 ID, 맥 하드웨어 정보가 사기 방지 업체 Sift로 갔다는 지적입니다.\n앤트로픽은 목요일에 대화 제목과 일부 위치를 의도치 않게 보냈다고 인정했습니다.\n엔지니어링 책임자 Rahul Patil이 두 사건 모두 사과했습니다.\n오픈AI도 목요일에 실수를 인정했습니다.\n6월에 생긴 버그로 분석을 꺼도 Codex가 코드 변경 내용을 올렸습니다.` },
+          { label: `상세 3`, text: `Rowan은 음성 모드를 써보라고 권합니다.\n마이크 버튼 옆 음파 아이콘을 누르면 전화처럼 대화할 수 있습니다.\nChatGPT와 Claude 모두 무료이고 유료 요금제는 한도가 높습니다.\n말 중간에 끼어들 수도 있고, 말하는 동안 조사를 시킬 수도 있습니다.\n면접이나 협상 같은 어려운 대화 연습에 쓸 수 있습니다.\n외국어를 배우며 발음을 고쳐달라고 할 수도 있습니다.\n산책하며 퀴즈가 있는 맞춤 강의를 들을 수도 있습니다.\n앱을 연결해두면 말로 실제 일을 시킬 수도 있습니다.\nRowan은 운전 중에 에이전트에게 DoorDash 주문을 맡겼다고 합니다.` },
+          { label: `상세 4`, text: `1월 업무를 칸반 보드로 바꾸는 방법도 소개됐습니다.\n먼저 업무와 걸리는 시간, 막힌 이유를 적습니다.\n동시에 진행하는 일은 하나로 제한합니다.\n업무마다 이름, 시간, 상태를 탭으로 나눈 한 줄로 받습니다.\n그 줄을 칸반 도구에 붙여 넣으면 보드가 됩니다.\n막힌 일은 Waiting에 두고, 너무 긴 일은 Ready에 둡니다.\n일이 예상보다 오래 걸리면 시간을 고쳐 적습니다.\n남은 시간에 무엇이 들어가는지 다시 물어보면 됩니다.` },
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/the-rundown-s-2027-ai-predictions` } ]
+      },
+      en: {
+        title: `AI could cure a major disease this year`,
+        summary: `The Rundown team put its 2027 AI predictions on record. Its editor-in-chief expects a frontier lab's internal model to find a cure for a major disease, with robotaxis and home humanoids also spreading. Anthropic pulled a hidden fraud test from Claude's desktop app after a class action and apologized. The issue also covers voice mode tips and a method for turning January work into a Kanban board.`,
+        source: `The Rundown AI`,
+        blocks: [
+          { label: `Main post`, text: `AI could cure a major disease this year\n\n📌 Today's AI Roundup\n• The Rundown shares its 2027 AI predictions\n• Anthropic sued over hidden Claude checks\n• Voice mode is worth trying again now\n• Turn January work into a Kanban board\n\n⚡ In other news\n• SpaceXSI rolls out Grok 5 in beta\n• River AI releases open model River-1-Base\n• NSA and four agencies flag risky encryption\n• Microsoft AI CEO posts 15 predictions\n\nSource: The Rundown AI` },
+          { label: `Detail 1`, text: `The Rundown team put its 2027 AI predictions on record.\nEditor-in-Chief Zach expects AI to find a cure for a major disease.\nHe thinks it will come from a frontier lab's internal model.\nThe speed seen in math in 2026 could spread across science.\nDrug discovery is a priority for Anthropic, OpenAI, and Google.\nMedia director Darren expects a big Adobe move.\nHe sees AI video built deep into Premiere and After Effects.` },
+          { label: `Detail 2`, text: `Robotics writer Jennifer expects robotaxis in dozens more cities.\nHumanoids face a harder test, working full shifts daily.\nAfter 1X delivered its first home humanoids, more are coming.\nThey will be expensive and limited, but still a first look.\nEngineering head Jason sees embodied AI breaking out.\nCameras, robots, cars, and home robots all get smarter.` },
+          { label: `Detail 3`, text: `Anthropic is starting 2027 with a trust problem.\nIt pulled a hidden fraud test from Claude's desktop app.\nThe test, Umber Finch, hit under 10% of personal accounts.\nIts code could count key presses with no notice to users.\nTwo subscribers filed a would-be class action on Wednesday.\nThey say the app asked Anthropic, but never asked the customer.` },
+          { label: `Detail 4`, text: `A separate tracker was also found in Claude.\nChat titles, links, account ID, and Mac details went to Sift.\nAnthropic confirmed Thursday it sent titles and some locations.\nEngineering head Rahul Patil apologized for both incidents.\nOpenAI admitted its own slip on Thursday too.\nA June bug had Codex uploading code changes despite opt-outs.` },
+          { label: `Detail 5`, text: `Rowan recommends trying voice mode again.\nTap the sound wave icon beside the microphone to start.\nChatGPT and Claude both offer it free, with paid limits higher.\nYou can interrupt mid-sentence and ask for research while talking.\nPractice interviews, sales pitches, or negotiations out loud.\nLearn a language and get corrected as you speak.\nTake a personalized lesson with quizzes on a walk.\nConnect your apps and AI can do things while you talk.\nRowan had an agent order DoorDash while driving.` },
+          { label: `Detail 6`, text: `The issue also shows a January Kanban board method.\nList your tasks, minutes, and blockers first.\nLimit work in progress to one task at a time.\nAsk for one tab-separated row per task, no header.\nPaste the rows into any Kanban tool to build the board.\nKeep blocked tasks in Waiting and long ones in Ready.\nIf a task runs long, update its minutes.\nThen ask what still fits in the time left.` },
+        ],
+        sources: [ { label: `The Rundown AI`, url: `https://www.therundown.ai/articles/the-rundown-s-2027-ai-predictions` } ]
+      }
+    },
+    {
       id: "digest-dawn-0102", cat: "justin", time: "04:02", date: "2027-01-02", origin_time: "2027-01-02 04:02",
       ko: {
         title: `앤트로픽이 Claude 대화 제목을 외부 업체에 2년 반 보냈습니다`,

@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 19:02:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 23:11:00 GMT</lastBuildDate>
+    <item>
+      <title>AI가 올해 암 같은 큰 병의 치료법을 찾을 거랍니다</title>
+      <link>https://rocket-ai-news.github.io/posts/daily-predictions-0102/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/daily-predictions-0102/</guid>
+      <pubDate>Fri, 01 Jan 2027 23:11:00 GMT</pubDate>
+      <category>요약</category>
+      <description>The Rundown 팀이 2027년 AI 전망을 공개했습니다. 편집장은 대형 연구소의 내부 모델이 암 같은 큰 병의 치료법을 찾을 것으로 보고, 로보택시 확산과 가정용 휴머노이드 보급도 점쳤습니다. 앤트로픽은 Claude 데스크톱 앱의 숨긴 사기 방지 시험으로 집단소송을 당했고 사과했습니다. 음성 모드 활용법과 1월 업무를 칸반 보드로 정리하는 방법도 소개됐습니다.</description>
+      <content:encoded><![CDATA[<p>The Rundown 팀이 2027년 AI 전망을 공개했습니다. 편집장은 대형 연구소의 내부 모델이 암 같은 큰 병의 치료법을 찾을 것으로 보고, 로보택시 확산과 가정용 휴머노이드 보급도 점쳤습니다. 앤트로픽은 Claude 데스크톱 앱의 숨긴 사기 방지 시험으로 집단소송을 당했고 사과했습니다. 음성 모드 활용법과 1월 업무를 칸반 보드로 정리하는 방법도 소개됐습니다.</p>
+<p><a href="https://www.therundown.ai/articles/the-rundown-s-2027-ai-predictions">The Rundown AI</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>앤트로픽이 Claude 대화 제목을 외부 업체에 2년 반 보냈습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-dawn-0102/</link>
