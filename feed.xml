@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:01:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 07:14:00 GMT</lastBuildDate>
+    <item>
+      <title>SK하이닉스가 노광장비에 9조3,135억원을 씁니다</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-sk-hynix-asml-0101/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-sk-hynix-asml-0101/</guid>
+      <pubDate>Fri, 01 Jan 2027 07:14:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>SK하이닉스가 ASML 심자외선 노광장비를 9조3,135억원에 들이기로 했고, 올해 ASML 장비 결정액만 21조2,600억원대에 달합니다. 배경훈 부총리는 프론티어 AI 착수와 피지컬 AI 세계 1강을 선언했고 AI 중심대학을 18개에서 67개로 늘립니다. 국산 휴머노이드 200대는 대학과 연구기관에 보급되고, 정부는 외국 투자자용 데이터센터 가이드북을 펴냈습니다.</description>
+      <content:encoded><![CDATA[<p>SK하이닉스가 ASML 심자외선 노광장비를 9조3,135억원에 들이기로 했고, 올해 ASML 장비 결정액만 21조2,600억원대에 달합니다. 배경훈 부총리는 프론티어 AI 착수와 피지컬 AI 세계 1강을 선언했고 AI 중심대학을 18개에서 67개로 늘립니다. 국산 휴머노이드 200대는 대학과 연구기관에 보급되고, 정부는 외국 투자자용 데이터센터 가이드북을 펴냈습니다.</p>
+<p><a href="https://m.etnews.com/20261230000441">전자신문</a> · <a href="https://www.aitimes.com/news/articleView.html?idxno=219079">AI타임스</a> · <a href="https://www.irobotnews.com/news/articleView.html?idxno=50376">로봇신문</a> · <a href="https://www.yna.co.kr/amp/view/AKR20261230165600003">연합뉴스</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>테슬라 로봇 둘이 사람 조종 없이 축구를 했다고 합니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-noon-0101/</link>

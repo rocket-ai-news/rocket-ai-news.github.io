@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "korea-sk-hynix-asml-0101", cat: "korea", time: "16:14", date: "2027-01-01", origin_time: "2027-01-01 16:14",
+      ko: {
+        title: `SK하이닉스가 노광장비에 9조3,135억원을 씁니다`,
+        summary: `SK하이닉스가 ASML 심자외선 노광장비를 9조3,135억원에 들이기로 했고, 올해 ASML 장비 결정액만 21조2,600억원대에 달합니다. 배경훈 부총리는 프론티어 AI 착수와 피지컬 AI 세계 1강을 선언했고 AI 중심대학을 18개에서 67개로 늘립니다. 국산 휴머노이드 200대는 대학과 연구기관에 보급되고, 정부는 외국 투자자용 데이터센터 가이드북을 펴냈습니다.`,
+        source: `전자신문, AI타임스, 로봇신문, 연합뉴스`,
+        blocks: [
+          { label: `대표글`, text: `SK하이닉스가 노광장비에 9조3,135억원을 씁니다\n\n📌 오늘의 국내 AI 소식\n• SK하이닉스, ASML 장비 9조3,135억원어치 도입 결정\n• 배경훈 부총리, 프론티어 AI와 피지컬 AI 세계 1강 선언\n• 국산 휴머노이드 200대, 대학과 연구기관에 보급 추진\n• 정부, 외국 투자자용 데이터센터 가이드북 발간\n\n출처: 전자신문, AI타임스, 로봇신문, 연합뉴스` },
+          { label: `상세 1`, text: `SK하이닉스가 ASML의 심자외선 노광장비를 9조3,135억원에 들이기로 했습니다.\n계약 금액은 65억3,000만 유로로, 지난해 말 자산총액의 5.3%에 해당합니다.\n장비는 설치와 개조 비용까지 포함해 2028년 말까지 순차적으로 들어옵니다.\n지난 3월 극자외선 장비 계약까지 합치면 올해 ASML 장비 결정액만 21조2,600억원대입니다.\nAI 메모리 수요가 늘면서 장비 공급이 늦어지는 위험을 미리 막으려는 선택입니다.\n\n배경훈 부총리가 새해 프론티어 AI 개발에 본격 착수하겠다고 밝혔습니다.\n피지컬 AI 핵심 기술을 국산화하고 산업 현장 실증을 늘려 세계 1강에 도전합니다.\nAI 중심대학은 지난해 18개에서 올해 67개로 확대합니다.\n국산 보안 특화 AI 모델 개발에도 속도를 냅니다.\n지난해 12월 출시한 모두의 AI는 공공서비스와 더 연결할 계획입니다.` },
+          { label: `상세 2`, text: `한국로봇산업진흥원이 국산 휴머노이드 200대를 대학과 연구기관에 보급합니다.\n올해 하반기부터 300억원을 투입하고, 2030년까지 총 840대로 늘립니다.\n진흥원의 올해 정부출연금은 창립 이래 최대인 1,686억원입니다.\n공공부문이 먼저 사서 국내 기업에 초기 시장을 열어 주겠다는 전략입니다.\n실증에서 끝나지 않고 실제 구매와 매출로 이어지는지가 올해 관건입니다.\n\n정부가 외국 투자자를 위한 한국 데이터센터 투자 가이드북을 펴냈습니다.\n사업 기획부터 구축까지 인허가 절차와 주민 수용성, 환경 규제를 담았습니다.\n새해 3월 시행 예정인 AI 데이터센터 특별법과 전력계통영향평가도 소개합니다.\n가이드북은 국문과 영문으로 나왔고 무료로 볼 수 있습니다.\n해외 자본을 국내 AI 데이터센터로 끌어오려는 준비가 본격화됐습니다.` },
+        ],
+        sources: [ { label: `전자신문`, url: `https://m.etnews.com/20261230000441` }, { label: `AI타임스`, url: `https://www.aitimes.com/news/articleView.html?idxno=219079` }, { label: `로봇신문`, url: `https://www.irobotnews.com/news/articleView.html?idxno=50376` }, { label: `연합뉴스`, url: `https://www.yna.co.kr/amp/view/AKR20261230165600003` } ]
+      },
+      en: {
+        title: `SK hynix to spend 9.3 trillion won on lithography tools`,
+        summary: `SK hynix will buy ASML deep ultraviolet lithography tools for 9.3135 trillion won, taking its ASML orders decided this year past 21.26 trillion won. Deputy Prime Minister Bae Kyung-hoon vowed to start frontier AI development and lead in physical AI, expanding AI-focused universities from 18 to 67. Two hundred Korean humanoid robots will go to universities and research institutes, and the government published a data center investment guide for foreign investors.`,
+        source: `ET News, AI Times, Robot News, Yonhap`,
+        blocks: [
+          { label: `Main post`, text: `SK hynix to spend 9.3 trillion won on lithography tools\n\n📌 Today's AI news from Korea\n• SK hynix decides to buy 9.3135 trillion won of ASML tools\n• Deputy PM Bae vows frontier AI push and physical AI leadership\n• 200 Korean humanoid robots to go to universities and institutes\n• Government publishes data center guide for foreign investors\n\nSources: ET News, AI Times, Robot News, Yonhap` },
+          { label: `Detail 1`, text: `SK hynix will buy ASML deep ultraviolet lithography tools for 9.3135 trillion won.\nThe contract is 6.53 billion euros, equal to 5.3 percent of its assets at the end of last year.\nThe tools, including installation and modification costs, will arrive in stages through the end of 2028.\nWith the extreme ultraviolet deal from March, its ASML orders decided this year total about 21.26 trillion won.\nIt is a move to guard against equipment supply delays as AI memory demand grows.\n\nDeputy Prime Minister Bae Kyung-hoon said Korea will begin frontier AI development in earnest this year.\nKorea will localize core physical AI technology and expand industrial trials to lead the world.\nAI-focused universities will grow from 18 last year to 67 this year.\nDevelopment of a Korean security-focused AI model will also speed up.\nThe Moduui AI service launched last December will connect with more public services.` },
+          { label: `Detail 2`, text: `The Korea Institute for Robot Industry Advancement will supply 200 Korean humanoid robots to universities and research institutes.\nIt will spend 30 billion won starting in the second half of this year and reach 840 units by 2030.\nThe institute secured a record 168.6 billion won in government funding this year.\nThe strategy is for the public sector to buy first and open an early market for Korean companies.\nThe key question this year is whether trials turn into real purchases and revenue.\n\nThe government published a Korean data center investment guide for foreign investors.\nIt covers permits from planning to construction, community acceptance and environmental rules.\nIt also explains the AI data center special act taking effect in March and power grid impact assessments.\nThe guide is available free in Korean and English.\nPreparations to draw overseas capital into Korean AI data centers are now in full swing.` },
+        ],
+        sources: [ { label: `ET News`, url: `https://m.etnews.com/20261230000441` }, { label: `AI Times`, url: `https://www.aitimes.com/news/articleView.html?idxno=219079` }, { label: `Robot News`, url: `https://www.irobotnews.com/news/articleView.html?idxno=50376` }, { label: `Yonhap`, url: `https://www.yna.co.kr/amp/view/AKR20261230165600003` } ]
+      }
+    },
+    {
       id: "digest-noon-0101", cat: "justin", time: "12:01", date: "2027-01-01", origin_time: "2027-01-01 12:01",
       ko: {
         title: `테슬라 로봇 둘이 사람 조종 없이 축구를 했다고 합니다`,
