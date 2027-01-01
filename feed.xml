@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 01:09:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:01:00 GMT</lastBuildDate>
+    <item>
+      <title>테슬라 로봇 둘이 사람 조종 없이 축구를 했다고 합니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-noon-0101/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-noon-0101/</guid>
+      <pubDate>Fri, 01 Jan 2027 03:01:00 GMT</pubDate>
+      <category>속보</category>
+      <description>테슬라가 옵티머스 Gen 3 영상을 처음 공개하며 로봇 둘이 원격 조종 없이 축구를 했다고 주장했지만 독립 검증은 없습니다. River AI는 2조6,600억 개 매개변수의 River-1-Base 가중치를 공개했고, 오픈AI는 분석을 꺼도 Git 변경 내용이 서버로 올라가던 Codex 기능을 껐습니다. OpenBMB는 보고 들으며 말하는 MiniCPM-o 5.5를 Apache 2.0으로 공개했습니다.</description>
+      <content:encoded><![CDATA[<p>테슬라가 옵티머스 Gen 3 영상을 처음 공개하며 로봇 둘이 원격 조종 없이 축구를 했다고 주장했지만 독립 검증은 없습니다. River AI는 2조6,600억 개 매개변수의 River-1-Base 가중치를 공개했고, 오픈AI는 분석을 꺼도 Git 변경 내용이 서버로 올라가던 Codex 기능을 껐습니다. OpenBMB는 보고 들으며 말하는 MiniCPM-o 5.5를 Apache 2.0으로 공개했습니다.</p>
+<p><a href="https://therobotdaily.com/tesla-optimus-gen-3-soccer-no-teleoperation-reveal">The Robot Daily</a> · <a href="https://river.ai/river-1-base">River AI</a> · <a href="https://www.arageek.com/en/openai-disables-codex-feature-after-app-sent-local-code-changes-despite-analytics-opt-out">AraGeek</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>AI가 일을 끝내면 사람 일이 시작됩니다</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-review-cost-0101/</link>

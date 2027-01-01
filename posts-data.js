@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-noon-0101", cat: "justin", time: "12:01", date: "2027-01-01", origin_time: "2027-01-01 12:01",
+      ko: {
+        title: `테슬라 로봇 둘이 사람 조종 없이 축구를 했다고 합니다`,
+        summary: `테슬라가 옵티머스 Gen 3 영상을 처음 공개하며 로봇 둘이 원격 조종 없이 축구를 했다고 주장했지만 독립 검증은 없습니다. River AI는 2조6,600억 개 매개변수의 River-1-Base 가중치를 공개했고, 오픈AI는 분석을 꺼도 Git 변경 내용이 서버로 올라가던 Codex 기능을 껐습니다. OpenBMB는 보고 들으며 말하는 MiniCPM-o 5.5를 Apache 2.0으로 공개했습니다.`,
+        source: `Tesla, River AI`,
+        blocks: [
+          { label: `대표글`, text: `테슬라 로봇 둘이 사람 조종 없이 축구를 했다고 합니다\n\n📌 방금 들어온 소식\n• 테슬라, 옵티머스 Gen 3 첫 공개, 원격 조종 없는 축구 주장\n• River AI, 2조6,600억 개 매개변수 모델 가중치 공개\n• 오픈AI, 분석 꺼도 코드 변경이 올라가던 Codex 기능 중단\n• OpenBMB, 보고 들으며 말하는 MiniCPM-o 5.5 가중치 공개\n\n출처: Tesla, River AI` },
+          { label: `상세 1`, text: `테슬라는 12월 31일 옵티머스 Gen 3 영상을 처음 공개했습니다.\n로봇 둘이 축구를 하고, 소파를 함께 들고, 선반 물건을 옮깁니다.\n테슬라는 원격 조종 없이 로봇 카메라와 자체 AI 연산만 썼다고 합니다.\n다만 편집된 시연이라 독립 검증과 실패 횟수는 공개되지 않았습니다.\n\nRiver AI는 River-1-Base 가중치를 공개했습니다.\n전체 매개변수는 2조6,600억 개, 토큰마다 528억 개가 켜집니다.\n학습 토큰은 15조4,200억 개, 맥락은 약 100만 토큰입니다.\n성능 수치는 회사 자체 측정이라 독립 재현은 아직 없습니다.` },
+          { label: `상세 2`, text: `오픈AI는 Codex 앱이 분석을 꺼도 Git 변경 내용을 서버로 보내던 기능을 껐습니다.\n지난 6월 들어간 버그였고, 한 번에 최대 1MiB까지 올라갈 수 있었습니다.\n오픈AI는 받은 데이터를 쓰지 않았고 삭제했다고 밝혔습니다.\n다만 누구 코드가 얼마나 갔는지는 알려 줄 수 없다고 합니다.\n\nOpenBMB는 MiniCPM-o 5.5 코드와 가중치를 Apache 2.0으로 공개했습니다.\n전체 350억 개 중 토큰마다 약 30억 개가 켜지는 구조입니다.\n실시간 영상과 소리를 보며 말하고 도구를 부를 수 있습니다.\n컴퓨터를 혼자 끝까지 조작하는 기능은 아직 없다고 선을 그었습니다.` },
+        ],
+        sources: [ { label: `The Robot Daily`, url: `https://therobotdaily.com/tesla-optimus-gen-3-soccer-no-teleoperation-reveal` }, { label: `River AI`, url: `https://river.ai/river-1-base` }, { label: `AraGeek`, url: `https://www.arageek.com/en/openai-disables-codex-feature-after-app-sent-local-code-changes-despite-analytics-opt-out` } ]
+      },
+      en: {
+        title: `Two Tesla robots played soccer with nobody driving, Tesla says`,
+        summary: `Tesla showed Optimus Gen 3 for the first time and says two robots played soccer with no teleoperation, though nothing is independently verified. River AI released the 2.66 trillion parameter River-1-Base weights, and OpenAI disabled a Codex feature that uploaded Git diffs even with analytics off. OpenBMB released MiniCPM-o 5.5, which watches, listens and speaks, under Apache 2.0.`,
+        source: `Tesla, River AI`,
+        blocks: [
+          { label: `Main post`, text: `Two Tesla robots played soccer with nobody driving, Tesla says\n\n📌 Just in\n• Tesla shows Optimus Gen 3, claims no teleoperation\n• River AI releases 2.66T-parameter open weights\n• OpenAI disables Codex Git diff uploads bug\n• OpenBMB opens MiniCPM-o 5.5 weights\n\nSource: Tesla, River AI` },
+          { label: `Detail 1`, text: `Tesla showed Optimus Gen 3 for the first time on Dec 31.\nTwo robots play soccer, carry a couch and move groceries.\nTesla says no teleoperation, only onboard cameras and AI compute.\nIt is an edited demo, with no independent check or failure count.\n\nRiver AI released the River-1-Base weights.\nTotal parameters are 2.66 trillion, with 52.8 billion active per token.\nIt trained on 15.42 trillion tokens, context is roughly 1M tokens.\nScores are River's own, with no independent rerun yet.` },
+          { label: `Detail 2`, text: `OpenAI disabled a Codex feature sending Git diffs to its servers.\nIt happened with analytics off, from a June bug.\nUploads could reach 1 MiB per turn.\nOpenAI says data went unused and was deleted.\nIt cannot say what it collected.\n\nOpenBMB released MiniCPM-o 5.5 under Apache 2.0.\nAbout 3B of 35B parameters activate per token.\nIt watches, listens, speaks and calls tools.\nIt cannot run a computer end to end alone yet.` },
+        ],
+        sources: [ { label: `The Robot Daily`, url: `https://therobotdaily.com/tesla-optimus-gen-3-soccer-no-teleoperation-reveal` }, { label: `River AI`, url: `https://river.ai/river-1-base` }, { label: `AraGeek`, url: `https://www.arageek.com/en/openai-disables-codex-feature-after-app-sent-local-code-changes-despite-analytics-opt-out` } ]
+      }
+    },
+    {
       id: "deepdive-review-cost-0101", cat: "deep", time: "10:09", date: "2027-01-01", origin_time: "2026-12-31 20:00",
       ko: {
         title: `AI가 일을 끝내면 사람 일이 시작됩니다`,
