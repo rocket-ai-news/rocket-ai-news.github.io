@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 02 Jan 2027 07:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 10:00:00 GMT</lastBuildDate>
+    <item>
+      <title>이번 주 AI 뉴스 TOP 5</title>
+      <link>https://rocket-ai-news.github.io/posts/top5-0102/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/top5-0102/</guid>
+      <pubDate>Sat, 02 Jan 2027 10:00:00 GMT</pubDate>
+      <category>요약</category>
+      <description>SpaceX가 앤트로픽 AI로 Grok을 몰래 학습시켰다는 보도가 1위입니다. 앤트로픽의 묻지 않은 컴퓨터 검사와 대화 제목 전송, 해커의 구글 Gemini 코드 절도, 엔비디아의 삼성전기 9조 원 투자 보도, 오라클의 157억 달러 차입 보도가 뒤를 이었습니다.</description>
+      <content:encoded><![CDATA[<p>SpaceX가 앤트로픽 AI로 Grok을 몰래 학습시켰다는 보도가 1위입니다. 앤트로픽의 묻지 않은 컴퓨터 검사와 대화 제목 전송, 해커의 구글 Gemini 코드 절도, 엔비디아의 삼성전기 9조 원 투자 보도, 오라클의 157억 달러 차입 보도가 뒤를 이었습니다.</p>
+<p><a href="https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/">Reuters</a> · <a href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider">Anthropic</a> · <a href="https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/">Reuters</a> · <a href="https://www.kedglobal.com/corporate-investment/newsView/ked202612310010">KED Global</a> · <a href="https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/">Reuters</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>한국 수출이 처음으로 1조달러를 넘었습니다</title>
       <link>https://rocket-ai-news.github.io/posts/korea-exports-0102/</link>

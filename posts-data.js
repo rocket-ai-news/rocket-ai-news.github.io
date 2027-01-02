@@ -1,5 +1,36 @@
     var POSTS = [
     {
+      id: "top5-0102", cat: "top5", time: "19:00", date: "2027-01-02",
+      ko: {
+        title: `이번 주 AI 뉴스 TOP 5`,
+        summary: `SpaceX가 앤트로픽 AI로 Grok을 몰래 학습시켰다는 보도가 1위입니다. 앤트로픽의 묻지 않은 컴퓨터 검사와 대화 제목 전송, 해커의 구글 Gemini 코드 절도, 엔비디아의 삼성전기 9조 원 투자 보도, 오라클의 157억 달러 차입 보도가 뒤를 이었습니다.`,
+        source: `Reuters, Anthropic, KED Global`,
+        blocks: [
+          { label: `대표글`, text: `이번 주 1위는 SpaceX가 앤트로픽 AI로 Grok을 몰래 학습시켰다는 보도예요\n\n🏆 이번 주 AI 뉴스 TOP 5\n1위 SpaceX, 앤트로픽 AI로 Grok 몰래 학습시켰다는 보도\n2위 앤트로픽, 묻지 않고 컴퓨터 검사하고 대화 제목도 보냈다\n3위 해커, 구글 Gemini 모델 2개 코드를 훔쳐 갔다\n4위 엔비디아, 삼성전기 기판 공장에 9조 원 넣는다는 보도\n5위 오라클, 브로드컴에서 157억 달러 빌려 오픈AI 칩 산다는 보도\n\n놓친 소식, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `1위 SpaceX, 앤트로픽 AI로 Grok 몰래 학습시켰다는 보도\n엔지니어들이 1년 넘게 Claude 답변으로 Grok을 증류 학습시켰다는 NYT 보도가 나왔어요.\n코딩 예시 목표 100만 개 중 10만 개를 모았고, 항의 뒤 수백 명 프로젝트가 중단됐어요.` },
+          { label: `상세 2`, text: `2위 앤트로픽, 묻지 않고 컴퓨터 검사하고 대화 제목도 보냈다\n12월 15일부터 27일까지 개인 계정 10% 미만에 숨긴 기기 검사를 돌렸다고 인정했어요.\n대화 제목은 2024년 6월부터 2026년 12월까지 외부 업체 Sift에 전송됐어요.` },
+          { label: `상세 3`, text: `3위 해커, 구글 Gemini 모델 2개 코드를 훔쳐 갔다\n공격자가 시험 환경에 침입해 Gemini 4 Hydrogen과 Carbon 코드 사본을 가져갔어요.\n알파벳은 중대한 사이버 사고로 공시했고, 가중치 포함 여부는 밝히지 않았어요.` },
+          { label: `상세 4`, text: `4위 엔비디아, 삼성전기 기판 공장에 9조 원 넣는다는 보도\n세종 약 7조 원, 부산 약 2조 원을 AI 반도체용 기판 시설에 투자한다는 보도예요.\n이달 계약 예정이고 2029년 가동 목표지만, 양사 공식 확인은 아직 없어요.` },
+          { label: `상세 5`, text: `5위 오라클, 브로드컴에서 157억 달러 빌려 오픈AI 칩 산다는 보도\n최대 157억 달러를 빌려 오픈AI 설계 Jalapeño 칩을 산다는 The Information 보도예요.\n칩을 소유해 오픈AI에 다시 빌려줄 수 있고, 세 회사는 응답하지 않았어요.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/` }, { label: `Anthropic`, url: `https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider` }, { label: `Reuters`, url: `https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/` }, { label: `KED Global`, url: `https://www.kedglobal.com/corporate-investment/newsView/ked202612310010` }, { label: `Reuters`, url: `https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/` } ]
+      },
+      en: {
+        title: `AI News TOP 5 of the Week`,
+        summary: `SpaceX reportedly training Grok on Anthropic AI in secret leads the week. Anthropic's unasked computer checks and chat title sharing, a hacker's theft of Google Gemini code, Nvidia's reported 9 trillion won Samsung Electro-Mechanics investment, and Oracle's reported $15.7 billion borrowing follow.`,
+        source: `Reuters, Anthropic, KED Global`,
+        blocks: [
+          { label: `Main post`, text: `This week's No. 1: SpaceX reportedly trained Grok on Anthropic AI in secret\n\n🏆 AI News TOP 5 of the Week\n1. SpaceX reportedly trained Grok on Anthropic AI in secret\n2. Anthropic checked computers unasked and sent chat titles out\n3. A hacker stole code for two Google Gemini models\n4. Nvidia reportedly puts 9 trillion won into Samsung Electro-Mechanics\n5. Oracle reportedly borrows $15.7B from Broadcom for OpenAI chips\n\nMissed a story? Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `1. SpaceX reportedly trained Grok on Anthropic AI in secret\nThe NYT reported engineers distilled Grok from Claude answers for over a year.\nThey collected 100,000 of a 1 million coding example goal, and a project with hundreds stopped.` },
+          { label: `Detail 2`, text: `2. Anthropic checked computers unasked and sent chat titles out\nIt admitted a hidden device check on under 10% of personal accounts from Dec 15 to 27.\nChat titles went to outside vendor Sift from June 2024 to December 2026.` },
+          { label: `Detail 3`, text: `3. A hacker stole code for two Google Gemini models\nAn attacker entered a testing environment and took copies of Gemini 4 Hydrogen and Carbon code.\nAlphabet disclosed a material cyber incident and did not say whether weights were included.` },
+          { label: `Detail 4`, text: `4. Nvidia reportedly puts 9 trillion won into Samsung Electro-Mechanics\nThe report says about 7 trillion won in Sejong and 2 trillion won in Busan for AI chip substrates.\nA contract is expected this month with 2029 operation targeted, but neither company confirmed it.` },
+          { label: `Detail 5`, text: `5. Oracle reportedly borrows $15.7B from Broadcom for OpenAI chips\nThe Information reported borrowing of up to $15.7 billion to buy OpenAI-designed Jalapeño chips.\nOracle could own the chips and lease them back to OpenAI, and the three companies did not respond.` }
+        ],
+        sources: [ { label: `Reuters`, url: `https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/` }, { label: `Anthropic`, url: `https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider` }, { label: `Reuters`, url: `https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/` }, { label: `KED Global`, url: `https://www.kedglobal.com/corporate-investment/newsView/ked202612310010` }, { label: `Reuters`, url: `https://www.reuters.com/technology/oracle-borrowing-up-16-billion-buy-openais-jalapeo-chips-information-reports-2026-12-30/` } ]
+      }
+    },
+    {
       id: "korea-exports-0102", cat: "korea", time: "16:00", date: "2027-01-02", origin_time: "2027-01-01 10:51",
       ko: {
         title: `한국 수출이 처음으로 1조달러를 넘었습니다`,
