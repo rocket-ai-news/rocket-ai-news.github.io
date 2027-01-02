@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "korea-exports-0102", cat: "korea", time: "16:00", date: "2027-01-02", origin_time: "2027-01-01 10:51",
+      ko: {
+        title: `한국 수출이 처음으로 1조달러를 넘었습니다`,
+        summary: `지난해 한국 수출이 1조1,931억달러로 사상 처음 1조달러를 넘었고 반도체가 전체의 44.8%를 차지했습니다. LG전자는 CES 2027에서 자동차 AI 온스파이어를 공개하고, 마음AI 로봇 AI는 학습 시간 82분의 1로 기존 모델 성능을 앞섰습니다. 정부는 올해 AI 분야에 9조4,000억원을 투입합니다.`,
+        source: `뉴시스, AI타임스, IT조선`,
+        blocks: [
+          { label: `대표글`, text: `한국 수출이 처음으로 1조달러를 넘었습니다\n\n📌 오늘의 국내 AI 소식\n• 지난해 수출 1조1,931억달러, 반도체가 전체의 44.8%\n• LG전자, CES에서 자동차 AI 온스파이어 공개\n• 마음AI 로봇 AI, 학습 시간 82분의 1로 성능 앞섰다\n• 정부, 올해 AI 분야에 9조4,000억원 투입\n\n출처: 뉴시스, AI타임스, IT조선\n\n반도체 한 품목이 수출 절반을 차지한 이유부터 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `지난해 한국 수출이 1조1,931억달러로 사상 처음 1조달러를 넘었습니다.\n전년보다 68.2% 늘었고, 반도체 수출만 5,342억달러로 208.1% 급증했습니다.\n반도체 비중은 전체 수출의 44.8%까지 커졌고, 수출 증가분의 74.6%가 반도체에서 나왔습니다.\nAI 서버용 SSD 수요로 컴퓨터 수출도 357.7% 늘어난 629억달러를 기록했습니다.\nAI 투자가 한국 수출 구조를 반도체 중심으로 바꿔 놓은 해였습니다.\n\nLG전자가 CES 2027에서 AI 통합 전장 솔루션 온스파이어를 공개합니다.\n인지, 컴퓨팅, 통신, 디스플레이, AI 에이전트 5개 영역을 하나로 묶었습니다.\n핵심은 여러 에이전트를 총괄하는 마스터 에이전트로, 운전자의 의도와 주행 상황을 파악해 필요한 기능을 알아서 제공합니다.\n엔비디아, 퀄컴, 구글과 협력해 부품 공급에서 자동차 AI 플랫폼으로 넓히겠다는 전략입니다.\n완성차 업체를 대상으로 현장 시연도 진행합니다.` },
+          { label: `상세 2`, text: `마음AI와 서울대, KAIST 등 공동 연구진이 로봇 AI WoRV-0을 공개했습니다.\n90억 매개변수 모델이 관찰한 정보를 기억하고 행동 결과를 바탕으로 판단합니다.\n물체 조작 평가에서 71.5%를 기록해 기존 로봇 전문 AI의 62.1%를 앞섰습니다.\n로봇 제어 추가 학습은 401 GPU시간으로, 비교 모델의 약 82분의 1 수준이었습니다.\n다만 GPU 종류와 학습 방식이 다르고, 아직 시뮬레이션 검증 단계입니다.\n\n정부가 올해 AI 분야에 9조4,000억원을 투입합니다.\n모두의 AI 예산 2,500억원 중 인프라 지원비 1,700억원을 실적에 따라 나눕니다.\n올해 2월에는 독자 AI 모델 사업 참여 팀 가운데 최종 2개 팀을 선정합니다.\n피지컬 AI에는 5,000억원을 투입해 산업 현장 실증을 진행합니다.\n정책 무게가 기술 개발에서 국민과 제조 현장의 활용 확대로 옮겨갑니다.` }
+        ],
+        sources: [ { label: `뉴시스`, url: `https://www.newsis.com/view/NISX20270101_0003932191` } ]
+      },
+      en: {
+        title: `South Korea's exports passed $1 trillion for the first time`,
+        summary: `South Korea's exports hit $1,193.1 billion last year, passing $1 trillion for the first time, with chips making up 44.8% of the total. LG Electronics will unveil in-car AI OnSpire at CES 2027, and Maum.AI's robot AI beat its baseline model with 1/82 of the training time. The government will put 9.4 trillion won into AI this year.`,
+        source: `Newsis, AI Times, IT Chosun`,
+        blocks: [
+          { label: `Main post`, text: `South Korea's exports passed $1 trillion for the first time\n\n📌 Today's AI news from Korea\n• Last year's exports hit $1,193.1 billion, with chips at 44.8% of the total\n• LG Electronics unveils in-car AI OnSpire at CES\n• Maum.AI's robot AI beats its baseline with 1/82 of the training time\n• Government to put 9.4 trillion won into AI this year\n\nSources: Newsis, AI Times, IT Chosun\n\nWhy one product made up nearly half of all exports is in the replies 👇` },
+          { label: `Detail 1`, text: `South Korea's exports reached $1,193.1 billion last year, passing $1 trillion for the first time.\nThat is up 68.2% from the year before, and chip exports alone jumped 208.1% to $534.2 billion.\nChips grew to 44.8% of all exports and supplied 74.6% of the increase.\nDemand for AI server SSDs lifted computer exports 357.7% to $62.9 billion.\nIt was the year AI investment reshaped Korean exports around semiconductors.\n\nLG Electronics will unveil OnSpire, an integrated AI cockpit solution, at CES 2027.\nIt bundles five areas: perception, computing, communication, displays and AI agents.\nAt its core is a master agent that coordinates several agents and reads the driver's intent and driving conditions to offer the right features.\nWorking with Nvidia, Qualcomm and Google, LG aims to grow from parts supplier to automotive AI platform.\nIt will also run on-site demos for automakers.` },
+          { label: `Detail 2`, text: `Maum.AI and joint researchers from Seoul National University, KAIST and others released the robot AI WoRV-0.\nThe 9 billion parameter model remembers what it observes and decides based on the results of its actions.\nIt scored 71.5% on an object manipulation benchmark, ahead of the 62.1% of an existing robot-specialized AI.\nIts extra robot-control training took 401 GPU hours, about 1/82 of the comparison model.\nHowever, the GPU types and training methods differ, and it is still at the simulation-validation stage.\n\nThe government will put 9.4 trillion won into AI this year.\nOf the 250 billion won "AI for Everyone" budget, 170 billion won in infrastructure support will be shared out based on results.\nIn February, it will pick the final 2 teams in the sovereign AI model program.\nIt will invest 500 billion won in physical AI for on-site industrial demonstrations.\nPolicy emphasis is shifting from technology development to wider use by citizens and factories.` }
+        ],
+        sources: [ { label: `Newsis`, url: `https://www.newsis.com/view/NISX20270101_0003932191` } ]
+      }
+    },
+    {
       id: "digest-noon-0102", cat: "justin", time: "12:02", date: "2027-01-02", origin_time: "2027-01-02 01:18",
       ko: {
         title: `해커가 AI 녹음기의 회의 녹음에 들어갔습니다`,

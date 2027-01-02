@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 02 Jan 2027 03:02:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 07:00:00 GMT</lastBuildDate>
+    <item>
+      <title>한국 수출이 처음으로 1조달러를 넘었습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/korea-exports-0102/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/korea-exports-0102/</guid>
+      <pubDate>Sat, 02 Jan 2027 07:00:00 GMT</pubDate>
+      <category>국내 소식</category>
+      <description>지난해 한국 수출이 1조1,931억달러로 사상 처음 1조달러를 넘었고 반도체가 전체의 44.8%를 차지했습니다. LG전자는 CES 2027에서 자동차 AI 온스파이어를 공개하고, 마음AI 로봇 AI는 학습 시간 82분의 1로 기존 모델 성능을 앞섰습니다. 정부는 올해 AI 분야에 9조4,000억원을 투입합니다.</description>
+      <content:encoded><![CDATA[<p>지난해 한국 수출이 1조1,931억달러로 사상 처음 1조달러를 넘었고 반도체가 전체의 44.8%를 차지했습니다. LG전자는 CES 2027에서 자동차 AI 온스파이어를 공개하고, 마음AI 로봇 AI는 학습 시간 82분의 1로 기존 모델 성능을 앞섰습니다. 정부는 올해 AI 분야에 9조4,000억원을 투입합니다.</p>
+<p><a href="https://www.newsis.com/view/NISX20270101_0003932191">뉴시스</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>해커가 AI 녹음기의 회의 녹음에 들어갔습니다</title>
       <link>https://rocket-ai-news.github.io/posts/digest-noon-0102/</link>
