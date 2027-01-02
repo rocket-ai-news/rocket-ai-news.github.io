@@ -1,5 +1,30 @@
     var POSTS = [
     {
+      id: "digest-evening-0102", cat: "justin", time: "20:00", date: "2027-01-02", origin_time: "2027-01-01 21:21",
+      ko: {
+        title: `메타가 로봇 연구팀을 통째로 없앴다고 르쿤이 밝혔습니다`,
+        summary: `얀 르쿤은 메타를 떠난 이유로 로봇 연구팀 해체와 논문·오픈소스 제한을 꼽았습니다. 마이크로소프트 TRELLIS.3는 3D 물체의 부분만 골라 고치지만 가중치가 아직 승인 전입니다. Sabi는 머리카락 위에서 뇌 신호를 읽는 칩을 공개했고, 미국 여러 주에서는 AI 표시와 아이 챗봇 규칙이 시행됐습니다.`,
+        source: `The Times of India, Microsoft, Sabi, The Verge`,
+        blocks: [
+          { label: `대표글`, text: `메타가 로봇 연구팀을 통째로 없앴다고 르쿤이 밝혔습니다\n\n📌 방금 들어온 소식\n• 얀 르쿤, 메타 떠난 이유로 논문·오픈소스 제한 꼽아\n• 마이크로소프트 TRELLIS.3, 3D 부분만 골라 고칩니다\n• Sabi, 머리카락 위에서 뇌 신호 읽는 칩 공개\n• 미국 여러 주, AI 표시와 아이 챗봇 규칙 시행\n\n출처: The Times of India, 마이크로소프트\n\n왜 떠났는지와 아직 못 쓰는 3D 모델 사정, 댓글에 이어서 풀어드릴게요 👇` },
+          { label: `상세 1`, text: `얀 르쿤은 1월 1일 X에 메타를 떠난 이유를 길게 적었습니다.\n29세 상사 때문이 아니라 연구 환경이 바뀌었기 때문이라고 했습니다.\nFAIR 지도부가 로봇 연구팀을 해체했다고 주장했습니다.\n논문과 오픈소스 공개에도 제한이 붙었다고 했습니다.\n언어모델 밖 연구 자원이 줄며 연구자들이 대거 떠났다고 했습니다.\n메타의 반박은 보도에서 확인되지 않았습니다.\n\n마이크로소프트 TRELLIS.3는 3D 물체를 만들고 부분만 고칩니다.\n사진 최대 8장과 글 지시를 함께 넣을 수 있습니다.\n매개변수는 38억8,000만 개, 해상도는 최대 2048³입니다.\n사람 평가 700번 중 599번 선택됐다는 연구진 발표입니다.\n다만 학습된 가중치가 아직 승인 전이라 지금은 못 돌립니다.\n코드는 MIT로 공개됐지만 훈련 코드도 아직 없습니다.` },
+          { label: `상세 2`, text: `Sabi는 머리카락 위에서 뇌 신호를 읽는 Nimbus-1 칩을 공개했습니다.\n젤을 바르거나 두피에 붙이지 않는 방식이라고 설명했습니다.\n입력 정전용량은 0.5pF로 기존 칩의 40분의 1이라는 주장입니다.\n센서 19개짜리 시제품을 CES 2027에서 보여줄 예정입니다.\n실제 사람 머리카락으로 읽은 기록은 아직 공개되지 않았습니다.\n\n미국 여러 주의 새 기술법이 1월 1일부터 시행됐습니다.\n캘리포니아에서는 표시 없는 AI 콘텐츠를 플랫폼이 못 올립니다.\n뉴욕과 콜로라도는 아이 대상 챗봇의 감정 표현을 제한합니다.\n오리건은 챗봇이 사람인 척하지 못하게 했습니다.\n뉴욕의 청소년 맞춤 피드 제한은 1월 25일부터 시작됩니다.` }
+        ],
+        sources: [ { label: `The Times of India`, url: `https://timesofindia.indiatimes.com/technology/tech-news/metas-former-chief-scientist-yann-lecun-makes-it-clear-that-he-did-not-leave-meta-because-a-29-year-old-was-made-his-manager-says-when-i-first-joined-facebook-i-was-/articleshow/137228625.cms` } ]
+      },
+      en: {
+        title: `LeCun says Meta disbanded its whole robotics research team`,
+        summary: `Yann LeCun blamed a disbanded robotics team and publishing limits for leaving Meta. Microsoft TRELLIS.3 edits selected parts of 3D objects, but its weights still await approval. Sabi unveiled a chip to read brain signals through hair, and US states started AI labeling and kids' chatbot rules.`,
+        source: `The Times of India, Microsoft, Sabi, The Verge`,
+        blocks: [
+          { label: `Main post`, text: `LeCun says Meta disbanded its whole robotics research team\n\n📌 Just in\n• Yann LeCun blames publishing and open-source limits for leaving Meta\n• Microsoft TRELLIS.3 edits just one part of a 3D object\n• Sabi unveils a chip to read brain signals through hair\n• US states start AI labeling and kids' chatbot rules\n\nSource: The Times of India, Microsoft\n\nWhy he left, and why that 3D model cannot run yet. Full breakdown in the replies 👇` },
+          { label: `Detail 1`, text: `LeCun explained his Meta exit on X, January 1.\nNot his 29-year-old boss, but a changed climate.\nFAIR disbanded its robotics group, he claims.\nPapers and open source were constrained too.\nNon-LLM resources fell and researchers left.\nNo Meta response was reported.\n\nTRELLIS.3 builds 3D objects, edits selected parts.\nUp to eight images plus text.\n3.88B parameters, up to 2048³.\nPicked in 599 of 700 comparisons, the team reports.\nWeights await approval. Cannot run yet.` },
+          { label: `Detail 2`, text: `Sabi's Nimbus-1 reads brain signals through hair.\nNo gel or scalp contact, it says.\n0.5 pF, one fortieth of a rival chip.\n19 sensors, headed to CES 2027.\nReal-hair recordings are not public yet.\n\nUS state tech laws took effect January 1.\nCalifornia platforms cannot host unlabeled AI content.\nNY, Colorado limit chatbot emotions for minors.\nOregon bars chatbots presenting as human.\nNY teen feed limits start January 25.` }
+        ],
+        sources: [ { label: `The Times of India`, url: `https://timesofindia.indiatimes.com/technology/tech-news/metas-former-chief-scientist-yann-lecun-makes-it-clear-that-he-did-not-leave-meta-because-a-29-year-old-was-made-his-manager-says-when-i-first-joined-facebook-i-was-/articleshow/137228625.cms` } ]
+      }
+    },
+    {
       id: "top5-0102", cat: "top5", time: "19:00", date: "2027-01-02",
       ko: {
         title: `이번 주 AI 뉴스 TOP 5`,

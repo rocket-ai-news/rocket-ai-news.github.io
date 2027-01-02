@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 02 Jan 2027 10:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 11:00:00 GMT</lastBuildDate>
+    <item>
+      <title>메타가 로봇 연구팀을 통째로 없앴다고 르쿤이 밝혔습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-evening-0102/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-evening-0102/</guid>
+      <pubDate>Sat, 02 Jan 2027 11:00:00 GMT</pubDate>
+      <category>속보</category>
+      <description>얀 르쿤은 메타를 떠난 이유로 로봇 연구팀 해체와 논문·오픈소스 제한을 꼽았습니다. 마이크로소프트 TRELLIS.3는 3D 물체의 부분만 골라 고치지만 가중치가 아직 승인 전입니다. Sabi는 머리카락 위에서 뇌 신호를 읽는 칩을 공개했고, 미국 여러 주에서는 AI 표시와 아이 챗봇 규칙이 시행됐습니다.</description>
+      <content:encoded><![CDATA[<p>얀 르쿤은 메타를 떠난 이유로 로봇 연구팀 해체와 논문·오픈소스 제한을 꼽았습니다. 마이크로소프트 TRELLIS.3는 3D 물체의 부분만 골라 고치지만 가중치가 아직 승인 전입니다. Sabi는 머리카락 위에서 뇌 신호를 읽는 칩을 공개했고, 미국 여러 주에서는 AI 표시와 아이 챗봇 규칙이 시행됐습니다.</p>
+<p><a href="https://timesofindia.indiatimes.com/technology/tech-news/metas-former-chief-scientist-yann-lecun-makes-it-clear-that-he-did-not-leave-meta-because-a-29-year-old-was-made-his-manager-says-when-i-first-joined-facebook-i-was-/articleshow/137228625.cms">The Times of India</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>이번 주 AI 뉴스 TOP 5</title>
       <link>https://rocket-ai-news.github.io/posts/top5-0102/</link>
