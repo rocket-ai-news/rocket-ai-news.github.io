@@ -1,5 +1,40 @@
     var POSTS = [
     {
+      id: "digest-noon-0102", cat: "justin", time: "12:02", date: "2027-01-02", origin_time: "2027-01-02 01:18",
+      ko: {
+        title: `해커가 AI 녹음기의 회의 녹음에 들어갔습니다`,
+        summary: `Plaud는 일부 고객의 녹음과 전사, AI 요약이 해커에게 열렸다고 밝혔지만 피해 고객 수는 밝히지 않았습니다. 마이크로소프트 보안 모델 MAI Cyber 2 Flash는 자체 평가에서 큰 모델 비용의 약 11%로 취약점 찾기 성공률 85.14%를 기록했습니다. Arcee는 토큰 65조 개로 학습한 오픈 모델을 공개했고, 미국 스타트업 투자 6,185억 달러 중 약 80%가 AI 회사로 갔습니다.`,
+        source: `9to5Google, 마이크로소프트`,
+        blocks: [
+          { label: `대표글`, text: `해커가 AI 녹음기의 회의 녹음에 들어갔습니다\n\n📌 방금 들어온 소식\n• Plaud 녹음·전사·AI 요약 일부가 해커에게 열렸습니다\n• 마이크로소프트 보안 모델이 큰 모델 비용 11%로 취약점을 찾습니다\n• Arcee가 토큰 65조 개로 학습한 오픈 모델을 공개했습니다\n• 미국 스타트업 투자 6,185억 달러 중 80%가 AI로 갔습니다\n\n출처: 9to5Google, 마이크로소프트` },
+          { label: `상세 1`, text: `Plaud는 12월 15일 AWS 클라우드 저장소에서 무단 활동을 발견했습니다.\n12월 31일에야 일부 고객 작업 공간의 파일이 영향을 받았다고 확정했습니다.\n열린 것은 녹음 파일과 전사, AI 요약이며 사람마다 범위가 다릅니다.\n피해 고객 수와 해커가 얼마나 오래 들어와 있었는지는 밝히지 않았습니다.\n악용 증거는 아직 없다는 것이 회사 주장입니다.\n\n마이크로소프트는 보안 전용 모델 MAI Cyber 2 Flash를 MDASH에 넣었습니다.\n자체 평가에서 취약점 찾기 성공률 85.14%를 기록했습니다.\n비교 대상 GPT-6 Cyber는 90.70%였고 비용은 그 모델의 약 11%였습니다.\n독립 검증이 아닌 마이크로소프트 내부 평가라는 점은 감안해야 합니다.` },
+          { label: `상세 2`, text: `Arcee는 오픈 가중치 베이스 모델 두 개를 공개했습니다.\nNeo-Lite-Base는 전체 2,060억 개 중 토큰마다 40억7,000만 개가 켜집니다.\n학습 토큰은 65조 개로, 공개된 오픈 모델 중 가장 많다는 회사 주장입니다.\nNeo-Flash-Base는 전체 4,260억 개를 약 19일 만에 학습했다고 합니다.\n둘 다 지시를 따르는 챗봇이 아니라 추가 학습용 베이스 모델입니다.\n\nPitchBook 예비 집계로 미국 스타트업은 2026년 6,185억 달러를 모았습니다.\n2025년 3,218억 달러의 거의 두 배이고, 그중 약 80%가 AI 회사로 갔습니다.\n4분기만 보면 AI 비중은 63%로 내려갔습니다.\n최종 보고서는 다음 주에 나올 예정이라 수치는 바뀔 수 있습니다.` }
+        ],
+        sources: [
+          { label: `9to5Google`, url: `https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/` },
+          { label: `마이크로소프트`, url: `https://microsoft.ai/models/mai-cyber-2-flash/` },
+          { label: `Arcee`, url: `https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base` },
+          { label: `The Next Web`, url: `https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook` }
+        ]
+      },
+      en: {
+        title: `A hacker got into AI recorder meeting files`,
+        summary: `Plaud says some customers' recordings, transcripts and AI summaries were accessed, without saying how many people were affected. Microsoft's security model MAI Cyber 2 Flash scored 85.14% on vulnerability discovery in its own test at about 11% of a bigger model's cost. Arcee released an open model trained on 65 trillion tokens, and AI took about 80% of $618.5 billion in US startup funding.`,
+        source: `9to5Google, Microsoft`,
+        blocks: [
+          { label: `Main post`, text: `A hacker got into AI recorder meeting files\n\n📌 Just in\n• Some Plaud recordings, transcripts and AI summaries were accessed\n• Microsoft security model finds flaws at 11% of a bigger model's cost\n• Arcee released an open model trained on 65 trillion tokens\n• AI took 80% of $618.5B in US startup funding\n\nSource: 9to5Google, Microsoft` },
+          { label: `Detail 1`, text: `Plaud found unauthorized AWS activity on December 15.\nOn December 31 it confirmed some customer files were affected.\nRecordings, transcripts and AI summaries were accessed.\nIt has not said how many customers were hit, or for how long.\nNo misuse evidence yet, the company says.\n\nMicrosoft put MAI Cyber 2 Flash into MDASH.\nIts own test: 85.14% flaw-finding success.\nGPT-6 Cyber scored 90.70% at about 9x the model cost.\nInternal results, not independent verification.` },
+          { label: `Detail 2`, text: `Arcee released two open-weight base models.\nNeo-Lite-Base: 206B parameters, 4.07B active per token.\n65 trillion training tokens, a reported open-model record.\nNeo-Flash-Base: 426B, trained in about 19 days.\nBoth need more training. Not chatbots yet.\n\nPitchBook: 2026 US startup funding hit $618.5B, preliminarily.\nNearly double 2025. About 80% went to AI companies.\nAI share fell to 63% in Q4. Final figures next week.` }
+        ],
+        sources: [
+          { label: `9to5Google`, url: `https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/` },
+          { label: `Microsoft`, url: `https://microsoft.ai/models/mai-cyber-2-flash/` },
+          { label: `Arcee`, url: `https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base` },
+          { label: `The Next Web`, url: `https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook` }
+        ]
+      }
+    },
+    {
       id: "deepdive-anthropic-privacy-0102", cat: "deep", time: "10:03", date: "2027-01-02", origin_time: "2027-01-01 11:04",
       ko: {
         title: `앤트로픽이 사용자에게 묻지 않고 컴퓨터를 검사했습니다`,

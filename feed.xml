@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 02 Jan 2027 01:03:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 03:02:00 GMT</lastBuildDate>
+    <item>
+      <title>해커가 AI 녹음기의 회의 녹음에 들어갔습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/digest-noon-0102/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/digest-noon-0102/</guid>
+      <pubDate>Sat, 02 Jan 2027 03:02:00 GMT</pubDate>
+      <category>속보</category>
+      <description>Plaud는 일부 고객의 녹음과 전사, AI 요약이 해커에게 열렸다고 밝혔지만 피해 고객 수는 밝히지 않았습니다. 마이크로소프트 보안 모델 MAI Cyber 2 Flash는 자체 평가에서 큰 모델 비용의 약 11%로 취약점 찾기 성공률 85.14%를 기록했습니다. Arcee는 토큰 65조 개로 학습한 오픈 모델을 공개했고, 미국 스타트업 투자 6,185억 달러 중 약 80%가 AI 회사로 갔습니다.</description>
+      <content:encoded><![CDATA[<p>Plaud는 일부 고객의 녹음과 전사, AI 요약이 해커에게 열렸다고 밝혔지만 피해 고객 수는 밝히지 않았습니다. 마이크로소프트 보안 모델 MAI Cyber 2 Flash는 자체 평가에서 큰 모델 비용의 약 11%로 취약점 찾기 성공률 85.14%를 기록했습니다. Arcee는 토큰 65조 개로 학습한 오픈 모델을 공개했고, 미국 스타트업 투자 6,185억 달러 중 약 80%가 AI 회사로 갔습니다.</p>
+<p><a href="https://9to5google.com/2027/01/01/plaud-says-data-breach-compromised-user-recordings-and-ai-transcripts/">9to5Google</a> · <a href="https://microsoft.ai/models/mai-cyber-2-flash/">마이크로소프트</a> · <a href="https://www.arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base">Arcee</a> · <a href="https://thenextweb.com/news/us-startups-record-618-5-billion-2026-ai-80-percent-pitchbook">The Next Web</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>앤트로픽이 사용자에게 묻지 않고 컴퓨터를 검사했습니다</title>
       <link>https://rocket-ai-news.github.io/posts/deepdive-anthropic-privacy-0102/</link>
