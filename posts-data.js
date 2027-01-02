@@ -1,5 +1,46 @@
     var POSTS = [
     {
+      id: "deepdive-anthropic-privacy-0102", cat: "deep", time: "10:03", date: "2027-01-02", origin_time: "2027-01-01 11:04",
+      ko: {
+        title: `앤트로픽이 사용자에게 묻지 않고 컴퓨터를 검사했습니다`,
+        summary: `앤트로픽이 12월 15일부터 27일까지 Claude 데스크톱 앱에 Umber Finch라는 기기 검사를 숨겨 넣었고, 개인 계정의 10% 미만에 적용됐습니다. 별도로 대화와 프로젝트 제목이 2024년 6월부터 2026년 12월까지 사기 방지 업체 Sift로 잘못 전송됐습니다. 12월 30일에는 구독자 2명이 캘리포니아 연방 법원에 집단소송을 냈습니다. 엔지니어링 책임자 Rahul Patil은 사과하며 협력 업체 감사를 약속했습니다.`,
+        source: `앤트로픽 공지`,
+        blocks: [
+          { label: `대표글`, text: `앤트로픽이 사용자에게 묻지 않고 컴퓨터를 검사했습니다\n\n안전을 앞세워 온 회사가 일주일 사이 개인정보 사고 2건을 인정했습니다.\n숨긴 기기 검사에, 대화 제목을 외부 업체에 2년 반 보낸 일까지 겹쳤습니다.` },
+          { label: `분석 1`, text: `먼저 무슨 일이 있었는지 시간순으로 보겠습니다.\n12월 15일, Claude 데스크톱 앱 업데이트에 Umber Finch라는 구성 요소가 들어갔습니다.\n사용자에게는 알리지 않았습니다.\n앱은 실행 전에 앤트로픽 서버에 허락을 구했지만, 고객에게는 묻지 않았습니다.\n개발자들이 앱을 뜯어보고 나서야 이 검사가 드러났습니다.\n앤트로픽은 12월 28일 업데이트로 코드를 걷어냈습니다.` },
+          { label: `분석 2`, text: `앤트로픽 설명은 이렇습니다.\n최근 가짜 계정을 대량으로 만들어 되파는 악용이 늘었다는 겁니다.\n금지된 사람이나 지원하지 않는 지역 사용자에게 계정을 파는 수법입니다.\n그래서 계정 뒤의 기기를 식별하는 시험을 했다고 합니다.\n시험은 12월 15일부터 27일까지, 개인 요금제 계정의 10% 미만에 적용됐습니다.\nTeam과 Enterprise, API 계정에는 돌리지 않았다고 합니다.` },
+          { label: `분석 3`, text: `숫자로 보면 범위가 분명합니다.\nSift 전송은 웹과 데스크톱 모든 요금제에서 2024년 6월부터 2026년 12월까지입니다.\n모바일 위치는 2025년 9월부터 2026년 7월까지, 위치 권한을 준 경우에만 해당합니다.\nUmber Finch는 12월 15일부터 27일까지 개인 계정 10% 미만입니다.\n기간은 하나가 2년 반, 다른 하나가 13일입니다.\n성격이 다른 두 사고가 같은 주에 터진 셈입니다.` },
+          { label: `분석 4`, text: `두 번째 사고는 더 오래됐습니다.\n앤트로픽은 대화와 프로젝트, 아티팩트 제목을 사기 방지 업체 Sift에 잘못 보냈다고 인정했습니다.\n웹과 데스크톱 모든 요금제에서 2024년 6월부터 2026년 12월까지 이어졌습니다.\n미리 채운 프롬프트가 담긴 페이지 주소도 함께 나갔습니다.\n일부 모바일 앱에서는 위치 정보도 수집됐을 수 있습니다.\n전체 대화는 보내지 않았다고 회사는 설명했습니다.` },
+          { label: `분석 5`, text: `제목만 나가면 괜찮을까요.\n제목은 보통 Claude가 만든 짧은 요약입니다.\n하지만 사용자가 쓴 문장을 그대로 담을 수도 있고, 직접 고칠 수도 있습니다.\n병명이나 돈 문제, 회사 프로젝트 이름이 제목에 들어가면 내용의 핵심이 드러납니다.\n앤트로픽도 "Sift는 이 데이터가 필요 없고, 보내지 말았어야 했다"고 적었습니다.\nSift는 제목을 모델 학습에 쓰지 않았다고 했고, 받은 데이터를 지우는 중입니다.` },
+          { label: `분석 6`, text: `Umber Finch 쪽 쟁점은 코드의 범위입니다.\n연구자들은 오프라인 시험에서 시스템 조회 153건과 항목 136개가 나왔다고 보고했습니다.\n5초 동안의 키보드와 마우스 입력 횟수를 세는 항목도 있었다는 주장입니다.\n앤트로픽은 대화와 문서, 입력한 내용은 읽지 않았다고 합니다.\n동시에 코드가 시험에 필요한 것보다 넓었다고 인정했습니다.\n수집하지 않은 데이터에도 닿을 수 있는 코드였다는 겁니다.` },
+          { label: `분석 7`, text: `법적 대응도 바로 나왔습니다.\n12월 30일, 구독자 2명이 캘리포니아 연방 법원에 집단소송을 제기했습니다.\n소장은 56쪽에 청구가 11개입니다.\n핵심 주장은 단순합니다.\n앱이 앤트로픽에게는 물었지만 고객에게는 묻지 않았다는 겁니다.\n아직 집단 인증도, 법원 판단도 없습니다.\n앤트로픽의 공식 답변도 아직 확인되지 않았습니다.` },
+          { label: `분석 8`, text: `왜 중요할까요.\nAI 비서는 이제 메일과 문서, 코드까지 맡는 자리로 올라갔습니다.\n그만큼 사용자는 회사에 더 민감한 일을 맡기고 있습니다.\n그런데 정작 앱이 내 컴퓨터에서 무엇을 보는지, 제목이 어느 업체로 가는지는 보이지 않았습니다.\n안전을 브랜드로 내세운 회사일수록 이 간극은 크게 느껴집니다.\n신뢰는 모델 성능이 아니라 이런 기본기에서 갈립니다.` },
+          { label: `분석 9`, text: `반론도 있습니다.\n가짜 계정과 계정 재판매는 실제 문제이고, 사기 방지는 필요합니다.\n제목 전송도 전체 대화 유출과는 다르고, 악용 증거는 아직 없습니다.\n앤트로픽은 두 사고 모두 인정하고 데이터 삭제를 진행 중이라고 합니다.\n12월 31일에는 엔지니어링 책임자 Rahul Patil이 직접 사과했습니다.\n사용자가 회사보다 다른 곳에서 먼저 알았다며, 소통이 느렸다고 했습니다.` },
+          { label: `분석 10`, text: `앞으로 볼 것은 약속의 이행입니다.\n앤트로픽은 개인정보 원칙을 공개하고, 모든 협력 업체를 감사하겠다고 했습니다.\n자체 수집 항목도 점검해 필요 없는 것은 지우겠다고 합니다.\n영향을 받은 사람이 몇 명인지, 개별 통지가 가는지도 아직 밝혀지지 않았습니다.\n소송의 집단 인증 여부도 관전 포인트입니다.\n사과 다음에 검증 가능한 기록이 나오는지가 진짜 시험입니다.` },
+        ],
+        sources: [ { label: `앤트로픽 공지 (대화 제목)`, url: `https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider` }, { label: `앤트로픽 공지 (기기 검사)`, url: `https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude` } ]
+      },
+      en: {
+        title: `Anthropic checked users' computers without asking them`,
+        summary: `Anthropic hid a device check called Umber Finch in the Claude Desktop app from December 15 to 27, applied to under 10% of personal accounts. Separately, chat and project titles went to fraud vendor Sift by mistake from June 2024 to December 2026. Two subscribers filed a proposed class action in California federal court on December 30. Engineering head Rahul Patil apologized and promised an audit of vendors.`,
+        source: `Anthropic notices`,
+        blocks: [
+          { label: `Main post`, text: `Anthropic checked users' computers without asking them\n\nThe safety-first lab admitted two privacy incidents in one week.\nA hidden device check, plus chat titles sent to an outside vendor for two and a half years.\n\nHow it led to a lawsuit and an apology.` },
+          { label: `Analysis 1`, text: `First, the timeline.\nOn December 15, a component called Umber Finch arrived in a Claude Desktop update.\nUsers were not told about it.\nThe app asked Anthropic's servers for permission to run, but never asked the customer.\nDevelopers found the check by taking the app apart.\nAnthropic removed the code in a December 28 update.` },
+          { label: `Analysis 2`, text: `Anthropic's explanation goes like this.\nAbuse had spiked, with fake accounts created in bulk and resold.\nThe buyers were banned users or people in unsupported regions.\nSo the company tested a way to identify the device behind an account.\nThe test ran December 15 to 27, on under 10% of personal accounts.\nTeam, Enterprise and API accounts were not included, it says.` },
+          { label: `Analysis 3`, text: `The numbers show two very different scopes.\nTitles went to Sift from June 2024 to December 2026, all plans, web and desktop.\nMobile location may have been collected from September 2025 to July 2026, only with permission.\nUmber Finch ran December 15 to 27, under 10% of personal accounts.\nOne incident lasted two and a half years, the other 13 days.\nTwo different failures surfaced in the same week.` },
+          { label: `Analysis 4`, text: `The second incident is the older one.\nAnthropic admitted it sent chat, project and artifact titles to fraud vendor Sift by mistake.\nIt ran on web and desktop, all plans, from June 2024 to December 2026.\nPage addresses with pre-filled prompts went out too.\nSome mobile versions may have collected location data.\nFull conversations were not shared, the company says.` },
+          { label: `Analysis 5`, text: `Is a title alone harmless?\nTitles are usually short summaries Claude generates.\nBut they can quote a prompt word for word, and users can edit them.\nA diagnosis, a money problem or a project name in a title reveals the core of a chat.\nAnthropic itself wrote that Sift did not need this data and it should not have been sent.\nSift says titles were not used for training, and deletion is under way.` },
+          { label: `Analysis 6`, text: `With Umber Finch, the issue is the code's reach.\nResearchers reported 153 system queries producing 136 fields in an offline test.\nOne field allegedly counted keyboard and mouse actions in a five-second window.\nAnthropic says it did not read chats, documents or anything typed.\nAt the same time, it admitted the code was broader than the test required.\nIt could have reached data the company says it did not collect.` },
+          { label: `Analysis 7`, text: `The legal response came fast.\nOn December 30, two subscribers filed a proposed class action in California federal court.\nThe complaint runs 56 pages with 11 claims.\nIts core argument is simple.\nThe app asked Anthropic, but it never asked the customer.\nNo class has been certified and no court has ruled.\nAnthropic has not publicly answered the suit yet.` },
+          { label: `Analysis 8`, text: `Why does this matter?\nAI assistants now handle email, documents and code.\nUsers hand them more sensitive work every month.\nYet what the app inspected on a computer, and where titles went, stayed invisible.\nFor a lab that sells safety as its brand, that gap hits harder.\nTrust will be decided by these basics, not by model scores.` },
+          { label: `Analysis 9`, text: `There is a counterpoint.\nFake accounts and resale are real problems, and fraud prevention is necessary.\nTitles are not full transcripts, and there is no evidence of misuse so far.\nAnthropic admitted both incidents and says deletion is in progress.\nOn December 31, engineering head Rahul Patil apologized in public.\nUsers heard it elsewhere first, he said, because the company was too slow.` },
+          { label: `Analysis 10`, text: `What matters now is follow-through.\nAnthropic promised privacy principles users can hold it to, plus an audit of every vendor.\nIt will also review its own collection and remove what it does not need.\nHow many people were affected, and whether they get direct notice, is still undisclosed.\nClass certification in the lawsuit is another point to watch.\nThe real test is whether verifiable records follow the apology.` },
+        ],
+        sources: [ { label: `Anthropic notice (chat titles)`, url: `https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider` }, { label: `Anthropic notice (device check)`, url: `https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude` } ]
+      }
+    },
+    {
       id: "daily-predictions-0102", cat: "daily", time: "08:11", date: "2027-01-02", origin_time: "2027-01-01 20:00",
       ko: {
         title: `AI가 올해 암 같은 큰 병의 치료법을 찾을 거랍니다`,

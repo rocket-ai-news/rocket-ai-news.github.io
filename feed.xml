@@ -6,7 +6,17 @@
     <atom:link href="https://rocket-ai-news.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>AI 정보를 로켓배송해드리는 로켓AI. 매일 AI 뉴스와 도구 소식을 전해드려요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 01 Jan 2027 23:11:00 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:03:00 GMT</lastBuildDate>
+    <item>
+      <title>앤트로픽이 사용자에게 묻지 않고 컴퓨터를 검사했습니다</title>
+      <link>https://rocket-ai-news.github.io/posts/deepdive-anthropic-privacy-0102/</link>
+      <guid isPermaLink="true">https://rocket-ai-news.github.io/posts/deepdive-anthropic-privacy-0102/</guid>
+      <pubDate>Sat, 02 Jan 2027 01:03:00 GMT</pubDate>
+      <category>심층</category>
+      <description>앤트로픽이 12월 15일부터 27일까지 Claude 데스크톱 앱에 Umber Finch라는 기기 검사를 숨겨 넣었고, 개인 계정의 10% 미만에 적용됐습니다. 별도로 대화와 프로젝트 제목이 2024년 6월부터 2026년 12월까지 사기 방지 업체 Sift로 잘못 전송됐습니다. 12월 30일에는 구독자 2명이 캘리포니아 연방 법원에 집단소송을 냈습니다. 엔지니어링 책임자 Rahul Patil은 사과하며 협력 업체 감사를 약속했습니다.</description>
+      <content:encoded><![CDATA[<p>앤트로픽이 12월 15일부터 27일까지 Claude 데스크톱 앱에 Umber Finch라는 기기 검사를 숨겨 넣었고, 개인 계정의 10% 미만에 적용됐습니다. 별도로 대화와 프로젝트 제목이 2024년 6월부터 2026년 12월까지 사기 방지 업체 Sift로 잘못 전송됐습니다. 12월 30일에는 구독자 2명이 캘리포니아 연방 법원에 집단소송을 냈습니다. 엔지니어링 책임자 Rahul Patil은 사과하며 협력 업체 감사를 약속했습니다.</p>
+<p><a href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider">앤트로픽 공지 (대화 제목)</a> · <a href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">앤트로픽 공지 (기기 검사)</a></p>]]></content:encoded>
+    </item>
     <item>
       <title>AI가 올해 암 같은 큰 병의 치료법을 찾을 거랍니다</title>
       <link>https://rocket-ai-news.github.io/posts/daily-predictions-0102/</link>
